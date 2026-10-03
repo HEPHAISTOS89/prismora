@@ -1,0 +1,398 @@
+{
+  "warning": "Counts are unresolved machine candidates, not confirmed relevant atomic rules. Manual small spans <=16 lines interpret context but do not certify every sentence atom.",
+  "counts": {
+    "tracked_population": 3455,
+    "included_sources": 146,
+    "included_text_sources": 90,
+    "included_taste_texts": 40,
+    "native_sources": 56,
+    "source_statements": 11805,
+    "normative_candidates": 8060,
+    "context_statements": 3745,
+    "canonical_rule_annotations": 150,
+    "unique_canonical_rule_annotation_ids": 150,
+    "native_detector_ids": 61,
+    "maintained_policies": 17,
+    "legacy_rules": 53,
+    "manual_scoped_interpretations": 261,
+    "normative_candidates_in_manually_interpreted_single_lines": 252,
+    "normative_candidates_in_manually_interpreted_small_spans": 619,
+    "normative_candidates_outside_manually_interpreted_small_spans": 7441,
+    "statement_decisions": {
+      "adapt": 11663,
+      "reject": 142
+    },
+    "population_decisions": {
+      "mapped": 1176,
+      "exclude": 2133,
+      "include": 146
+    }
+  },
+  "by_source": [
+    {
+      "source_id": "T136",
+      "path": "skills/imagegen-frontend-mobile/SKILL.md",
+      "unresolved_normative_candidates": 973
+    },
+    {
+      "source_id": "T135",
+      "path": "skills/image-to-code-skill/SKILL.md",
+      "unresolved_normative_candidates": 695
+    },
+    {
+      "source_id": "T146",
+      "path": "skills/taste-skill/SKILL.md",
+      "unresolved_normative_candidates": 681
+    },
+    {
+      "source_id": "T137",
+      "path": "skills/imagegen-frontend-web/SKILL.md",
+      "unresolved_normative_candidates": 592
+    },
+    {
+      "source_id": "T132",
+      "path": "skills/brandkit/SKILL.md",
+      "unresolved_normative_candidates": 361
+    },
+    {
+      "source_id": "I078",
+      "path": "skill/reference/critique.md",
+      "unresolved_normative_candidates": 350
+    },
+    {
+      "source_id": "T145",
+      "path": "skills/taste-skill-v1/SKILL.md",
+      "unresolved_normative_candidates": 224
+    },
+    {
+      "source_id": "I082",
+      "path": "skill/reference/document.md",
+      "unresolved_normative_candidates": 191
+    },
+    {
+      "source_id": "I095",
+      "path": "skill/reference/new-work.md",
+      "unresolved_normative_candidates": 164
+    },
+    {
+      "source_id": "T141",
+      "path": "skills/redesign-skill/SKILL.md",
+      "unresolved_normative_candidates": 164
+    },
+    {
+      "source_id": "T143",
+      "path": "skills/stitch-skill/DESIGN.md",
+      "unresolved_normative_candidates": 156
+    },
+    {
+      "source_id": "I085",
+      "path": "skill/reference/harden.md",
+      "unresolved_normative_candidates": 147
+    },
+    {
+      "source_id": "I091",
+      "path": "skill/reference/live.md",
+      "unresolved_normative_candidates": 142
+    },
+    {
+      "source_id": "I066",
+      "path": "skill/reference/adapt.md",
+      "unresolved_normative_candidates": 125
+    },
+    {
+      "source_id": "I098",
+      "path": "skill/reference/optimize.md",
+      "unresolved_normative_candidates": 125
+    },
+    {
+      "source_id": "T144",
+      "path": "skills/stitch-skill/SKILL.md",
+      "unresolved_normative_candidates": 121
+    },
+    {
+      "source_id": "I096",
+      "path": "skill/reference/onboard.md",
+      "unresolved_normative_candidates": 108
+    },
+    {
+      "source_id": "T142",
+      "path": "skills/soft-skill/SKILL.md",
+      "unresolved_normative_candidates": 93
+    },
+    {
+      "source_id": "T139",
+      "path": "skills/minimalist-skill/SKILL.md",
+      "unresolved_normative_candidates": 90
+    },
+    {
+      "source_id": "I065",
+      "path": "skill/agents/impeccable-manual-edit-applier.md",
+      "unresolved_normative_candidates": 82
+    },
+    {
+      "source_id": "I099",
+      "path": "skill/reference/overdrive.md",
+      "unresolved_normative_candidates": 79
+    },
+    {
+      "source_id": "I003",
+      "path": "README.md",
+      "unresolved_normative_candidates": 67
+    },
+    {
+      "source_id": "T133",
+      "path": "skills/brutalist-skill/SKILL.md",
+      "unresolved_normative_candidates": 66
+    },
+    {
+      "source_id": "I061",
+      "path": "skill/SKILL.src.md",
+      "unresolved_normative_candidates": 65
+    },
+    {
+      "source_id": "I084",
+      "path": "skill/reference/generate.md",
+      "unresolved_normative_candidates": 65
+    },
+    {
+      "source_id": "T111",
+      "path": "CHANGELOG.md",
+      "unresolved_normative_candidates": 65
+    },
+    {
+      "source_id": "I071",
+      "path": "skill/reference/audit.native.md",
+      "unresolved_normative_candidates": 61
+    },
+    {
+      "source_id": "I080",
+      "path": "skill/reference/distill.md",
+      "unresolved_normative_candidates": 61
+    },
+    {
+      "source_id": "I070",
+      "path": "skill/reference/audit.md",
+      "unresolved_normative_candidates": 60
+    },
+    {
+      "source_id": "I064",
+      "path": "skill/agents/impeccable-finish-reviewer.md",
+      "unresolved_normative_candidates": 56
+    },
+    {
+      "source_id": "I101",
+      "path": "skill/reference/quieter.md",
+      "unresolved_normative_candidates": 56
+    },
+    {
+      "source_id": "I097",
+      "path": "skill/reference/operate.md",
+      "unresolved_normative_candidates": 55
+    },
+    {
+      "source_id": "I088",
+      "path": "skill/reference/ios.md",
+      "unresolved_normative_candidates": 54
+    },
+    {
+      "source_id": "I086",
+      "path": "skill/reference/hooks.md",
+      "unresolved_normative_candidates": 53
+    },
+    {
+      "source_id": "I105",
+      "path": "skill/reference/typeset.md",
+      "unresolved_normative_candidates": 49
+    },
+    {
+      "source_id": "I089",
+      "path": "skill/reference/layout.md",
+      "unresolved_normative_candidates": 47
+    },
+    {
+      "source_id": "I087",
+      "path": "skill/reference/init.md",
+      "unresolved_normative_candidates": 46
+    },
+    {
+      "source_id": "I100",
+      "path": "skill/reference/polish.md",
+      "unresolved_normative_candidates": 46
+    },
+    {
+      "source_id": "I068",
+      "path": "skill/reference/android.md",
+      "unresolved_normative_candidates": 45
+    },
+    {
+      "source_id": "I062",
+      "path": "skill/agents/impeccable-asset-producer.md",
+      "unresolved_normative_candidates": 43
+    },
+    {
+      "source_id": "T134",
+      "path": "skills/gpt-tasteskill/SKILL.md",
+      "unresolved_normative_candidates": 43
+    },
+    {
+      "source_id": "I104",
+      "path": "skill/reference/shape.md",
+      "unresolved_normative_candidates": 41
+    },
+    {
+      "source_id": "I069",
+      "path": "skill/reference/animate.md",
+      "unresolved_normative_candidates": 40
+    },
+    {
+      "source_id": "I073",
+      "path": "skill/reference/clarify.md",
+      "unresolved_normative_candidates": 39
+    },
+    {
+      "source_id": "I001",
+      "path": "LICENSE",
+      "unresolved_normative_candidates": 37
+    },
+    {
+      "source_id": "I074",
+      "path": "skill/reference/colorize.md",
+      "unresolved_normative_candidates": 37
+    },
+    {
+      "source_id": "I079",
+      "path": "skill/reference/delight.md",
+      "unresolved_normative_candidates": 35
+    },
+    {
+      "source_id": "I081",
+      "path": "skill/reference/doctor.md",
+      "unresolved_normative_candidates": 32
+    },
+    {
+      "source_id": "I060",
+      "path": "docs/ENGINE.md",
+      "unresolved_normative_candidates": 29
+    },
+    {
+      "source_id": "I067",
+      "path": "skill/reference/adapt.native.md",
+      "unresolved_normative_candidates": 29
+    },
+    {
+      "source_id": "T121",
+      "path": "research/laziness/remediation/prompt-engineering.md",
+      "unresolved_normative_candidates": 29
+    },
+    {
+      "source_id": "I083",
+      "path": "skill/reference/extract.md",
+      "unresolved_normative_candidates": 26
+    },
+    {
+      "source_id": "I106",
+      "path": "skill/reference/visualize.md",
+      "unresolved_normative_candidates": 26
+    },
+    {
+      "source_id": "I075",
+      "path": "skill/reference/component-review.md",
+      "unresolved_normative_candidates": 25
+    },
+    {
+      "source_id": "I102",
+      "path": "skill/reference/region-map.md",
+      "unresolved_normative_candidates": 24
+    },
+    {
+      "source_id": "T119",
+      "path": "research/laziness/remediation/architectural-patterns.md",
+      "unresolved_normative_candidates": 23
+    },
+    {
+      "source_id": "T140",
+      "path": "skills/output-skill/SKILL.md",
+      "unresolved_normative_candidates": 22
+    },
+    {
+      "source_id": "I076",
+      "path": "skill/reference/craft-floor.md",
+      "unresolved_normative_candidates": 21
+    },
+    {
+      "source_id": "T113",
+      "path": "README.md",
+      "unresolved_normative_candidates": 20
+    },
+    {
+      "source_id": "T117",
+      "path": "research/laziness/findings/empirical-results.md",
+      "unresolved_normative_candidates": 20
+    },
+    {
+      "source_id": "I072",
+      "path": "skill/reference/bolder.md",
+      "unresolved_normative_candidates": 19
+    },
+    {
+      "source_id": "I090",
+      "path": "skill/reference/live-setup.md",
+      "unresolved_normative_candidates": 18
+    },
+    {
+      "source_id": "T110",
+      "path": ".github/copilot-instructions.md",
+      "unresolved_normative_candidates": 15
+    },
+    {
+      "source_id": "I103",
+      "path": "skill/reference/routing.md",
+      "unresolved_normative_candidates": 12
+    },
+    {
+      "source_id": "T120",
+      "path": "research/laziness/remediation/parameter-tuning.md",
+      "unresolved_normative_candidates": 12
+    },
+    {
+      "source_id": "T116",
+      "path": "research/laziness/README.md",
+      "unresolved_normative_candidates": 10
+    },
+    {
+      "source_id": "T118",
+      "path": "research/laziness/findings/references.md",
+      "unresolved_normative_candidates": 10
+    },
+    {
+      "source_id": "T124",
+      "path": "research/laziness/root-causes/output-limits.md",
+      "unresolved_normative_candidates": 7
+    },
+    {
+      "source_id": "T138",
+      "path": "skills/llms.txt",
+      "unresolved_normative_candidates": 5
+    },
+    {
+      "source_id": "I063",
+      "path": "skill/agents/impeccable-documenter.md",
+      "unresolved_normative_candidates": 4
+    },
+    {
+      "source_id": "T126",
+      "path": "research/laziness/root-causes/training-data-bias.md",
+      "unresolved_normative_candidates": 4
+    },
+    {
+      "source_id": "T125",
+      "path": "research/laziness/root-causes/rlhf-and-compute.md",
+      "unresolved_normative_candidates": 3
+    },
+    {
+      "source_id": "I077",
+      "path": "skill/reference/craft.md",
+      "unresolved_normative_candidates": 1
+    }
+  ]
+}

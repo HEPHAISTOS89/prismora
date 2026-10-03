@@ -71,6 +71,8 @@ export async function runPlan(plan,out){
     browser=await chromium.launch({headless:true,...(channel==='chrome'?{channel:'chrome'}:{})});
     const ctx=await browser.newContext({viewport:plan.viewport??{width:1440,height:1000},reducedMotion:plan.reducedMotion??'reduce',serviceWorkers:'block'});
     await ctx.route('**/*',async route=>{const r=route.request(),u=new URL(r.url());if(!allowed.has(u.origin)){network.push({url:cleanURL(r.url()),method:r.method(),reason:'origin blocked'});await route.abort('blockedbyclient');}else if(plan.environment==='local-readonly'&&!['GET','HEAD','OPTIONS'].includes(r.method())){network.push({url:cleanURL(r.url()),method:r.method(),reason:'mutation blocked'});await route.abort('blockedbyclient');}else await route.continue();});
+    await ctx.routeWebSocket('**/*',ws=>{network.push({url:cleanURL(ws.url()),method:'WEBSOCKET',reason:'websocket blocked'});ws.close();});
+    ctx.on('page',p=>{if(page&&p!==page)p.close().catch(()=>{});});
     page=await ctx.newPage();page.on('response',r=>{if(r.status()>=400)httpErrors.push({url:cleanURL(r.url()),status:r.status()});});page.on('console',m=>{if(m.type()==='error')consoleErrors.push({type:'console',observation:'browser console error; raw message omitted to protect secrets'});});page.on('pageerror',()=>consoleErrors.push({type:'pageerror',observation:'uncaught page error; raw message omitted to protect secrets'}));
     for(let i=0;i<plan.steps.length;i++){
       const s=plan.steps[i],prefix=String(i+1).padStart(3,'0');let status='pass',observed,error;

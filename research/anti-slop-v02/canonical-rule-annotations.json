@@ -1,0 +1,2612 @@
+{
+  "schema_version": 2,
+  "annotations": [
+    {
+      "upstream_id": "skill-setup-context",
+      "source_id": "I061",
+      "lines": [
+        21,
+        21
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-setup-command-ref",
+      "source_id": "I061",
+      "lines": [
+        22,
+        22
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-setup-read-project",
+      "source_id": "I061",
+      "lines": [
+        22,
+        22
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-craft-floor-load",
+      "source_id": "I061",
+      "lines": [
+        23,
+        23
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-brief-wins",
+      "source_id": "I061",
+      "lines": [
+        29,
+        29
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-world-change-semantics",
+      "source_id": "I061",
+      "lines": [
+        30,
+        30
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "C14"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-new-work-gate",
+      "source_id": "I061",
+      "lines": [
+        31,
+        31
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "brand-register-core",
+      "source_id": "I061",
+      "lines": [
+        37,
+        37
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-register-core",
+      "source_id": "I061",
+      "lines": [
+        38,
+        38
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-read-register",
+      "source_id": "I061",
+      "lines": [
+        39,
+        39
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-experience-register",
+      "source_id": "I061",
+      "lines": [
+        40,
+        40
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-visitor-mode",
+      "source_id": "I061",
+      "lines": [
+        42,
+        42
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-routing",
+      "source_id": "I061",
+      "lines": [
+        73,
+        73
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-doctor-route",
+      "source_id": "I061",
+      "lines": [
+        87,
+        87
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-drift-not-a-side-quest",
+      "source_id": "I061",
+      "lines": [
+        89,
+        89
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-layout-adaptive-nav",
+      "source_id": "I068",
+      "lines": [
+        13,
+        13
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-layout-system-back",
+      "source_id": "I068",
+      "lines": [
+        14,
+        14
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-layout-window-insets",
+      "source_id": "I068",
+      "lines": [
+        15,
+        15
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-layout-top-app-bar",
+      "source_id": "I068",
+      "lines": [
+        16,
+        16
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-touch-target-48dp",
+      "source_id": "I068",
+      "lines": [
+        20,
+        20
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-typo-type-scale",
+      "source_id": "I068",
+      "lines": [
+        24,
+        24
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-typo-system-font",
+      "source_id": "I068",
+      "lines": [
+        25,
+        25
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-typo-scalable-sp",
+      "source_id": "I068",
+      "lines": [
+        26,
+        26
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-color-role-tokens",
+      "source_id": "I068",
+      "lines": [
+        30,
+        30
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-color-dynamic-color",
+      "source_id": "I068",
+      "lines": [
+        31,
+        31
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-color-dark-theme",
+      "source_id": "I068",
+      "lines": [
+        32,
+        32
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-color-tonal-elevation",
+      "source_id": "I068",
+      "lines": [
+        33,
+        33
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-components-material",
+      "source_id": "I068",
+      "lines": [
+        37,
+        37
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-components-single-fab",
+      "source_id": "I068",
+      "lines": [
+        38,
+        38
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-components-snackbar",
+      "source_id": "I068",
+      "lines": [
+        39,
+        39
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-motion-material-and-reduce",
+      "source_id": "I068",
+      "lines": [
+        40,
+        40
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-verify-emulator-capture",
+      "source_id": "I068",
+      "lines": [
+        44,
+        44
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-verify-theme-and-scale",
+      "source_id": "I068",
+      "lines": [
+        45,
+        45
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "android-verify-hardware-honesty",
+      "source_id": "I068",
+      "lines": [
+        46,
+        46
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TRUTH",
+      "mapped_rule": "SC-TRUTH",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-craft-floor",
+      "source_id": "I076",
+      "lines": [
+        3,
+        3
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-color-verify-contrast",
+      "source_id": "I076",
+      "lines": [
+        9,
+        9
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Retain technical accessibility purpose; check each text/control role rather than applying one ratio or pixel threshold to every object. Artistic contrast shortcuts never excuse unreadable actions or semantic failure.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A001"
+      ],
+      "existing_53_ids": [
+        "F05"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-color-no-glow-halo",
+      "source_id": "I076",
+      "lines": [
+        10,
+        10
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "D17"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-layout-spacing-rhythm",
+      "source_id": "I076",
+      "lines": [
+        11,
+        11
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "AIDA, centered/split hero preferences, full-viewport promises, max words/lines, fixed section counts, massive whitespace and layout-family quotas are context defaults. Do not force a marketing skeleton onto a working tool or legal/document surface.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-typo-floor",
+      "source_id": "I076",
+      "lines": [
+        12,
+        12
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A002"
+      ],
+      "existing_53_ids": [
+        "D11",
+        "D12",
+        "F06"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-text-overflow",
+      "source_id": "I076",
+      "lines": [
+        12,
+        12
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A002"
+      ],
+      "existing_53_ids": [
+        "D11",
+        "D12",
+        "F06"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-motion-floor",
+      "source_id": "I076",
+      "lines": [
+        13,
+        13
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A003"
+      ],
+      "existing_53_ids": [
+        "F06"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-motion-materials-palette",
+      "source_id": "I076",
+      "lines": [
+        13,
+        13
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A003"
+      ],
+      "existing_53_ids": [
+        "F06"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-motion-no-section-fade",
+      "source_id": "I076",
+      "lines": [
+        13,
+        13
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A003"
+      ],
+      "existing_53_ids": [
+        "F06"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-floor-shipping",
+      "source_id": "I076",
+      "lines": [
+        14,
+        14
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "F03",
+        "F06"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-craft-browser-surfaces",
+      "source_id": "I076",
+      "lines": [
+        15,
+        15
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A004"
+      ],
+      "existing_53_ids": [
+        "F03"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-copy-design-material",
+      "source_id": "I076",
+      "lines": [
+        16,
+        16
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COPY",
+      "mapped_rule": "SC-COPY",
+      "reason": "Reject interchangeable hype and misleading micro-proof, not valid punctuation, quotations, legal wording, longer lists or necessary detail. Exact word quotas and universal dash bans cannot establish quality.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "C08",
+        "D22",
+        "F03"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-floor-brief-coverage",
+      "source_id": "I076",
+      "lines": [
+        17,
+        17
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "F03"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-identical-card-grids",
+      "source_id": "I076",
+      "lines": [
+        25,
+        25
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Ban gratuitous nested cards/filler, not all containment. Soft double-bezel mandates conflict with flat-layout bans; industrial sharp corners, universal pills, three-card bans, bento density and fixed border/shadow recipes need local purpose. Comparable objects may correctly repeat.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A005"
+      ],
+      "existing_53_ids": [
+        "C03",
+        "D05",
+        "D09"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-layout-cards-lazy",
+      "source_id": "I076",
+      "lines": [
+        25,
+        25
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Ban gratuitous nested cards/filler, not all containment. Soft double-bezel mandates conflict with flat-layout bans; industrial sharp corners, universal pills, three-card bans, bento density and fixed border/shadow recipes need local purpose. Comparable objects may correctly repeat.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A005"
+      ],
+      "existing_53_ids": [
+        "C03",
+        "D05",
+        "D09"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-hero-metric",
+      "source_id": "I076",
+      "lines": [
+        26,
+        26
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "D03"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-eyebrow-on-every-section",
+      "source_id": "I076",
+      "lines": [
+        27,
+        27
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-LABEL",
+      "mapped_rule": "SC-LABEL",
+      "reason": "Impeccable zero-eyebrow, Taste one-per-three and Soft mandatory-eyebrow prescriptions conflict. None supersedes the information job; zero gratuitous labels is the default, not zero functional labels.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A006"
+      ],
+      "existing_53_ids": [
+        "D03",
+        "D04"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-numbered-section-markers",
+      "source_id": "I076",
+      "lines": [
+        28,
+        28
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-LABEL",
+      "mapped_rule": "SC-LABEL",
+      "reason": "Impeccable zero-eyebrow, Taste one-per-three and Soft mandatory-eyebrow prescriptions conflict. None supersedes the information job; zero gratuitous labels is the default, not zero functional labels.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A006"
+      ],
+      "existing_53_ids": [
+        "D03",
+        "D04"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-reflex-modal-by-reflex",
+      "source_id": "I076",
+      "lines": [
+        29,
+        29
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "D28"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-gradient-text",
+      "source_id": "I076",
+      "lines": [
+        33,
+        33
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A007"
+      ],
+      "existing_53_ids": [
+        "D16"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-glassmorphism-default",
+      "source_id": "I076",
+      "lines": [
+        34,
+        34
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A007"
+      ],
+      "existing_53_ids": [
+        "D16"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-side-stripe-borders",
+      "source_id": "I076",
+      "lines": [
+        35,
+        35
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Ban gratuitous nested cards/filler, not all containment. Soft double-bezel mandates conflict with flat-layout bans; industrial sharp corners, universal pills, three-card bans, bento density and fixed border/shadow recipes need local purpose. Comparable objects may correctly repeat.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A007"
+      ],
+      "existing_53_ids": [
+        "D17"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-hard-offset-shadow",
+      "source_id": "I076",
+      "lines": [
+        36,
+        36
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A007"
+      ],
+      "existing_53_ids": [
+        "D17"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-reflex-decorative-chrome",
+      "source_id": "I076",
+      "lines": [
+        37,
+        37
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A008"
+      ],
+      "existing_53_ids": [
+        "D17"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-reflex-mono-as-technical",
+      "source_id": "I076",
+      "lines": [
+        38,
+        38
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A008"
+      ],
+      "existing_53_ids": [
+        "D13"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-system-display-face",
+      "source_id": "I076",
+      "lines": [
+        39,
+        39
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A008"
+      ],
+      "existing_53_ids": [
+        "D13"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-glyph-icons",
+      "source_id": "I076",
+      "lines": [
+        40,
+        40
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A008"
+      ],
+      "existing_53_ids": [
+        "C10",
+        "D19"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-geometric-occlusion-mask",
+      "source_id": "I076",
+      "lines": [
+        41,
+        41
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A008"
+      ],
+      "existing_53_ids": [
+        "D20"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-reflex-theme-by-habit",
+      "source_id": "I076",
+      "lines": [
+        42,
+        42
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A008"
+      ],
+      "existing_53_ids": [
+        "C09",
+        "D14",
+        "D20"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-typo-codex-tracking-repeat",
+      "source_id": "I076",
+      "lines": [
+        45,
+        45
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [
+        "D20"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-codex-elevation-radius",
+      "source_id": "I076",
+      "lines": [
+        46,
+        46
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Ban gratuitous nested cards/filler, not all containment. Soft double-bezel mandates conflict with flat-layout bans; industrial sharp corners, universal pills, three-card bans, bento density and fixed border/shadow recipes need local purpose. Comparable objects may correctly repeat.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A009"
+      ],
+      "existing_53_ids": [
+        "C03",
+        "D09",
+        "D20"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-codex-ghost-card",
+      "source_id": "I076",
+      "lines": [
+        46,
+        46
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Ban gratuitous nested cards/filler, not all containment. Soft double-bezel mandates conflict with flat-layout bans; industrial sharp corners, universal pills, three-card bans, bento density and fixed border/shadow recipes need local purpose. Comparable objects may correctly repeat.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A009"
+      ],
+      "existing_53_ids": [
+        "C03",
+        "D09",
+        "D20"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-codex-over-round",
+      "source_id": "I076",
+      "lines": [
+        46,
+        46
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Ban gratuitous nested cards/filler, not all containment. Soft double-bezel mandates conflict with flat-layout bans; industrial sharp corners, universal pills, three-card bans, bento density and fixed border/shadow recipes need local purpose. Comparable objects may correctly repeat.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A009"
+      ],
+      "existing_53_ids": [
+        "C03",
+        "D09",
+        "D20"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-codex-sketchy-svg",
+      "source_id": "I076",
+      "lines": [
+        47,
+        47
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A009"
+      ],
+      "existing_53_ids": [
+        "C04",
+        "C10",
+        "D18",
+        "D20"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-codex-stripes",
+      "source_id": "I076",
+      "lines": [
+        48,
+        48
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A009"
+      ],
+      "existing_53_ids": [
+        "C04",
+        "D18"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-codex-grid-backgrounds",
+      "source_id": "I076",
+      "lines": [
+        48,
+        48
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A009"
+      ],
+      "existing_53_ids": [
+        "C04",
+        "D18"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-codex-material-honesty",
+      "source_id": "I076",
+      "lines": [
+        49,
+        49
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TRUTH",
+      "mapped_rule": "SC-TRUTH",
+      "reason": "Believable invented metrics, dates, testimonials, legal symbols and live-looking telemetry are not product evidence. Routine local design may proceed under existing authorization, but no source creates new sensitive-action permission.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A010"
+      ],
+      "existing_53_ids": [
+        "F01"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-ban-codex-x-theater",
+      "source_id": "I076",
+      "lines": [
+        49,
+        49
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A010"
+      ],
+      "existing_53_ids": [
+        "F01"
+      ],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-interaction-gemini-no-image-hover",
+      "source_id": "I076",
+      "lines": [
+        53,
+        53
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A011"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-floor-not-ceiling",
+      "source_id": "I076",
+      "lines": [
+        56,
+        56
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-layout-safe-area",
+      "source_id": "I088",
+      "lines": [
+        13,
+        13
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-layout-standard-navigation",
+      "source_id": "I088",
+      "lines": [
+        14,
+        14
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-layout-edge-swipe-back",
+      "source_id": "I088",
+      "lines": [
+        15,
+        15
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-layout-large-titles",
+      "source_id": "I088",
+      "lines": [
+        16,
+        16
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-touch-target-44pt",
+      "source_id": "I088",
+      "lines": [
+        20,
+        20
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-typo-dynamic-type",
+      "source_id": "I088",
+      "lines": [
+        24,
+        24
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-typo-system-font",
+      "source_id": "I088",
+      "lines": [
+        25,
+        25
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-typo-minimum-size",
+      "source_id": "I088",
+      "lines": [
+        26,
+        26
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-color-semantic-system",
+      "source_id": "I088",
+      "lines": [
+        30,
+        30
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-color-dark-mode",
+      "source_id": "I088",
+      "lines": [
+        31,
+        31
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-color-single-tint",
+      "source_id": "I088",
+      "lines": [
+        32,
+        32
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-color-system-materials",
+      "source_id": "I088",
+      "lines": [
+        33,
+        33
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-components-native-controls",
+      "source_id": "I088",
+      "lines": [
+        37,
+        37
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-components-sf-symbols",
+      "source_id": "I088",
+      "lines": [
+        38,
+        38
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-components-modality",
+      "source_id": "I088",
+      "lines": [
+        39,
+        39
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-components-grouped-lists",
+      "source_id": "I088",
+      "lines": [
+        40,
+        40
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-motion-system-transitions",
+      "source_id": "I088",
+      "lines": [
+        44,
+        44
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-motion-reduce-motion",
+      "source_id": "I088",
+      "lines": [
+        45,
+        45
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-verify-simulator-capture",
+      "source_id": "I088",
+      "lines": [
+        49,
+        49
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-verify-appearance-and-type",
+      "source_id": "I088",
+      "lines": [
+        50,
+        50
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "ios-verify-hardware-honesty",
+      "source_id": "I088",
+      "lines": [
+        51,
+        51
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TRUTH",
+      "mapped_rule": "SC-TRUTH",
+      "reason": "Native-platform prescription retained as a conditional platform rule; Prismora web does not inherit native controls, dp/pt sizes, materials or hardware proof. Transfer the task/accessibility purpose, applying actual web requirements.",
+      "scope": "native-only technical values; web transfer only when role applies",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-persuade-conversion-in-form",
+      "source_id": "I093",
+      "lines": [
+        9,
+        9
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A015"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-concept-procedure",
+      "source_id": "I095",
+      "lines": [
+        48,
+        48
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-verdict-and-donation",
+      "source_id": "I095",
+      "lines": [
+        48,
+        48
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-pick-card-one-only",
+      "source_id": "I095",
+      "lines": [
+        49,
+        49
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Ban gratuitous nested cards/filler, not all containment. Soft double-bezel mandates conflict with flat-layout bans; industrial sharp corners, universal pills, three-card bans, bento density and fixed border/shadow recipes need local purpose. Comparable objects may correctly repeat.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-canon-standing-exit",
+      "source_id": "I095",
+      "lines": [
+        51,
+        51
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-assigned-plus-reroll",
+      "source_id": "I095",
+      "lines": [
+        51,
+        51
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-visual-decision-page",
+      "source_id": "I095",
+      "lines": [
+        51,
+        51
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-decision-comps-full-fidelity",
+      "source_id": "I095",
+      "lines": [
+        53,
+        53
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-salience-parity",
+      "source_id": "I095",
+      "lines": [
+        53,
+        53
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-build-path-round",
+      "source_id": "I095",
+      "lines": [
+        55,
+        55
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-truth-binds-claims",
+      "source_id": "I095",
+      "lines": [
+        59,
+        59
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TRUTH",
+      "mapped_rule": "SC-TRUTH",
+      "reason": "Believable invented metrics, dates, testimonials, legal symbols and live-looking telemetry are not product evidence. Routine local design may proceed under existing authorization, but no source creates new sensitive-action permission.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-color-strategy",
+      "source_id": "I095",
+      "lines": [
+        65,
+        65
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-typo-reflex-faces",
+      "source_id": "I095",
+      "lines": [
+        67,
+        67
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-calibration-saturated-looks",
+      "source_id": "I095",
+      "lines": [
+        69,
+        69
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-constraints-rule-out-devices-not-energy",
+      "source_id": "I095",
+      "lines": [
+        69,
+        69
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-book-subject-not-cream-license",
+      "source_id": "I095",
+      "lines": [
+        69,
+        69
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-pinned-world-not-default-rendition",
+      "source_id": "I095",
+      "lines": [
+        69,
+        69
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-decide-then-build",
+      "source_id": "I095",
+      "lines": [
+        77,
+        77
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-design-md-from-the-build",
+      "source_id": "I095",
+      "lines": [
+        81,
+        81
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-visualize-before-build",
+      "source_id": "I095",
+      "lines": [
+        93,
+        93
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-commit-every-atom",
+      "source_id": "I095",
+      "lines": [
+        99,
+        99
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A237"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-comp-spec",
+      "source_id": "I095",
+      "lines": [
+        112,
+        112
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A238"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-plates-before-page",
+      "source_id": "I095",
+      "lines": [
+        115,
+        115
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-human-component-review",
+      "source_id": "I095",
+      "lines": [
+        115,
+        115
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-hero-gate",
+      "source_id": "I095",
+      "lines": [
+        117,
+        117
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-author-assets-not-chrome",
+      "source_id": "I095",
+      "lines": [
+        130,
+        130
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A239"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-capture-validity",
+      "source_id": "I095",
+      "lines": [
+        142,
+        142
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TRUTH",
+      "mapped_rule": "SC-TRUTH",
+      "reason": "Believable invented metrics, dates, testimonials, legal symbols and live-looking telemetry are not product evidence. Routine local design may proceed under existing authorization, but no source creates new sensitive-action permission.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-finish-separate-reviewer",
+      "source_id": "I095",
+      "lines": [
+        146,
+        146
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-verdict-bounds-the-finish",
+      "source_id": "I095",
+      "lines": [
+        148,
+        148
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A240"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-late-raster-provenance",
+      "source_id": "I095",
+      "lines": [
+        150,
+        150
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Mandatory image quotas, comp packs, regeneration-versus-crop bans, raster-versus-SVG bans and automatic stock/imagegen preference are conditional recipes. Image availability does not authorize spending; realism does not establish truth or clear third-party rights.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A240"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-user-evidence-reopens-review",
+      "source_id": "I095",
+      "lines": [
+        152,
+        152
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-WORKFLOW",
+      "mapped_rule": "SC-WORKFLOW",
+      "reason": "Demand loading, staged context, alternatives and inspection are useful. Mandatory interview/approval ceremony, tool names, provider installation instructions, full-file output and model superiority claims are not automatically inherited. Routine local work follows current user authorization.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A240"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-documenter-records-the-world",
+      "source_id": "I095",
+      "lines": [
+        154,
+        154
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Style archetypes are optional recipes, not universal premium proof. Operate protects familiar work affordances; Read protects comprehension; Persuade exposes the real offer/action; Experience gives the work priority. Redesign can replace identity, polish normally cannot.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A240"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-typo-one-family",
+      "source_id": "I097",
+      "lines": [
+        13,
+        13
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-typo-fixed-rem-scale",
+      "source_id": "I097",
+      "lines": [
+        14,
+        14
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-typo-tighter-ratio",
+      "source_id": "I097",
+      "lines": [
+        15,
+        15
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-typo-line-length",
+      "source_id": "I097",
+      "lines": [
+        16,
+        16
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-color-restrained-default",
+      "source_id": "I097",
+      "lines": [
+        20,
+        20
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A056"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-color-state-vocab",
+      "source_id": "I097",
+      "lines": [
+        22,
+        22
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A056"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-color-accent-only",
+      "source_id": "I097",
+      "lines": [
+        23,
+        23
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A056"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-color-second-neutral",
+      "source_id": "I097",
+      "lines": [
+        24,
+        24
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A056"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-layout-responsive-structural",
+      "source_id": "I097",
+      "lines": [
+        28,
+        28
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "AIDA, centered/split hero preferences, full-viewport promises, max words/lines, fixed section counts, massive whitespace and layout-family quotas are context defaults. Do not force a marketing skeleton onto a working tool or legal/document surface.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-components-all-states",
+      "source_id": "I097",
+      "lines": [
+        32,
+        32
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-components-skeleton-loading",
+      "source_id": "I097",
+      "lines": [
+        34,
+        34
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A057"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-components-empty-states",
+      "source_id": "I097",
+      "lines": [
+        35,
+        35
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-components-consistent-affordances",
+      "source_id": "I097",
+      "lines": [
+        36,
+        36
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "skill-interaction-dropdown-clipping",
+      "source_id": "I097",
+      "lines": [
+        37,
+        37
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-motion-quick-transitions",
+      "source_id": "I097",
+      "lines": [
+        41,
+        41
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-motion-state-not-decoration",
+      "source_id": "I097",
+      "lines": [
+        42,
+        42
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-motion-no-page-load-sequence",
+      "source_id": "I097",
+      "lines": [
+        43,
+        43
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-ban-decorative-motion",
+      "source_id": "I097",
+      "lines": [
+        47,
+        47
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Forced GSAP, universal springs, no-static-output, every-section fade-up, perpetual loops and transform-only mandates are not universal. Reduced-motion, cancellation, cleanup and measured cost govern any selected material or library.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-ban-inconsistent-components",
+      "source_id": "I097",
+      "lines": [
+        48,
+        48
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-ban-display-fonts-ui",
+      "source_id": "I097",
+      "lines": [
+        49,
+        49
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "No Inter/Geist/serif/system-font blacklist is universal. Preset font pools, exact tracking/body measure, mandatory uppercase and line-count caps are context defaults; observed clipping or unreadability is not.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-ban-reinvented-affordances",
+      "source_id": "I097",
+      "lines": [
+        50,
+        50
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [
+        "A058"
+      ],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-ban-heavy-inactive-color",
+      "source_id": "I097",
+      "lines": [
+        51,
+        51
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Purple/beige/cream/pure-black/pure-white bans and one-accent rules are conditional anti-reflex defaults, not technical defects. A recipe cannot remove error, warning, selection or data-series differentiation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    },
+    {
+      "upstream_id": "product-ban-modal-first-thought",
+      "source_id": "I097",
+      "lines": [
+        52,
+        52
+      ],
+      "decision": "adapt",
+      "policy_id": "SC-BEHAVIOR",
+      "mapped_rule": "SC-BEHAVIOR",
+      "reason": "Known control patterns, full relevant states and clear labels transfer. Fixed spinner/skeleton/toast/pill/active-transform prescriptions remain conditional; a disabled or mock control must not pretend to complete a real operation.",
+      "scope": "requested surface/mode and authorized scope",
+      "manual_interpretation_ids": [],
+      "existing_53_ids": [],
+      "mapping_origin": "identifier-domain interpretation plus explicit source-range manual links; not independent full semantic atomization"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "status": "PARTIAL_WHOLE_CORPUS_REVIEW",
+  "count_unique_entries": 1692,
+  "shards": [
+    {
+      "name": "taste-core",
+      "entries": 551,
+      "sha256": "43a316bc2213bb1928d1134bd10b376155d2d3cf7792112fd6535d79514d34c3",
+      "review_sha256": "0d9fca1584bc7e5aef18a0320b09bb077707a915bb72894588208096e4a92590",
+      "review_status": "PASS_SCOPED",
+      "review_scope": "Only both complete declared canonical Taste v2/v1 source files and their authored source-located dispositions; not all40 source texts, installed runtime or R9."
+    },
+    {
+      "name": "style-presets",
+      "entries": 514,
+      "sha256": "e699b326381bf879a02ee82a4dfa177bc74175a8826b97530b80dbd874925633",
+      "review_sha256": "2d13f5af765e1f6ff864e052a7243c737dc4014545cae48908aec38db53bbedc",
+      "review_status": "PASS_BOUNDED_SEMANTIC_REVIEW",
+      "review_scope": "Independent bounded semantic review of four canonical sources: original501 entries plus13 reviewed splits; final514 dispositions include502 source-located interpretations and12 adaptation-added guardrails. Not all40 Taste texts."
+    },
+    {
+      "name": "impeccable-core",
+      "entries": 627,
+      "sha256": "9030f7f221bf48fe761dc5b4ea2a10c96c2b1c5d70e0b7cfb25d090bd9f5aee3",
+      "review_sha256": "5a196d366d7f02738e88877a9928e2e7833219eea904f7dc242f3f5b8def53dd",
+      "review_status": "PASS_BOUNDED_SIX_FILE_SEMANTIC_REVIEW",
+      "review_scope": "All 627 current atoms across the six pinned canonical core files; 623 original atoms fully read, six defects repaired, four new register atoms individually read and source-checked. No all-46/all-corpus, runtime/native, backend execution, or rendered quality certification."
+    }
+  ],
+  "pending_core_shards": [],
+  "remaining_population": "Impeccable remaining40 canonical files and Taste remaining34 texts require atomic authoring, independent verification and integration. Context/excluded duties must be explicit.",
+  "precedence": [
+    "host/system authorization and execution integrity",
+    "verified product truth, task completion, accessibility, safety and agreed budgets",
+    "user surface brief and explicit redesign/refinement scope",
+    "visitor mode: Operate/Read/Persuade/Experience",
+    "incumbent identity and chosen direction where not explicitly replaced",
+    "conditional style recipe/default",
+    "upstream generic aesthetic prohibition or quota"
+  ],
+  "loading": "Load only applicable policy JSON from this directory. Entries retain scope and source-specific recipe conditions. Reject dispositions prohibit importing that source behavior; they are not commands to perform it.",
+  "limits": [
+    "Semantic source interpretation is not rendered quality, invocation or scanner implementation proof.",
+    "Retain duplicate source occurrences for provenance; same domain is not exact equivalence.",
+    "F constraints do not permit style exceptions; D needs demonstrated product-specific justification; C applies only inside its named scope.",
+    "No source tooling, seed, quota or execution recipe overrides host authorization or available capabilities."
+  ],
+  "policies": [
+    {
+      "id": "SC-ACCESS",
+      "file": "SC-ACCESS.json",
+      "entries": 52
+    },
+    {
+      "id": "SC-BEHAVIOR",
+      "file": "SC-BEHAVIOR.json",
+      "entries": 78
+    },
+    {
+      "id": "SC-COLOR",
+      "file": "SC-COLOR.json",
+      "entries": 100
+    },
+    {
+      "id": "SC-COMPOSITION",
+      "file": "SC-COMPOSITION.json",
+      "entries": 109
+    },
+    {
+      "id": "SC-COPY",
+      "file": "SC-COPY.json",
+      "entries": 49
+    },
+    {
+      "id": "SC-DIRECTION",
+      "file": "SC-DIRECTION.json",
+      "entries": 234
+    },
+    {
+      "id": "SC-ENGINEERING",
+      "file": "SC-ENGINEERING.json",
+      "entries": 124
+    },
+    {
+      "id": "SC-INTEGRITY",
+      "file": "SC-INTEGRITY.json",
+      "entries": 44
+    },
+    {
+      "id": "SC-LABEL",
+      "file": "SC-LABEL.json",
+      "entries": 22
+    },
+    {
+      "id": "SC-MEDIA",
+      "file": "SC-MEDIA.json",
+      "entries": 160
+    },
+    {
+      "id": "SC-MOTION",
+      "file": "SC-MOTION.json",
+      "entries": 113
+    },
+    {
+      "id": "SC-RESPONSIVE",
+      "file": "SC-RESPONSIVE.json",
+      "entries": 37
+    },
+    {
+      "id": "SC-STRUCTURE",
+      "file": "SC-STRUCTURE.json",
+      "entries": 115
+    },
+    {
+      "id": "SC-TRUTH",
+      "file": "SC-TRUTH.json",
+      "entries": 75
+    },
+    {
+      "id": "SC-TYPE",
+      "file": "SC-TYPE.json",
+      "entries": 129
+    },
+    {
+      "id": "SC-UNSUPPORTED",
+      "file": "SC-UNSUPPORTED.json",
+      "entries": 22
+    },
+    {
+      "id": "SC-WORKFLOW",
+      "file": "SC-WORKFLOW.json",
+      "entries": 229
+    }
+  ]
+}

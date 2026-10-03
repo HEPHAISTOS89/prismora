@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Prismora — File créateurs</title>
+  <style>
+    :root {
+      --ink: #172321;
+      --muted: #61706d;
+      --paper: #f3f0e8;
+      --sheet: #fffdf8;
+      --line: #d4d1c7;
+      --teal: #0d7069;
+      --teal-dark: #095750;
+      --copper: #a9532d;
+      --warning: #855b00;
+      --danger: #9b332d;
+      --success: #27744a;
+      --focus: #1b69d2;
+      --shadow: 0 16px 40px rgba(23, 35, 33, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { background: var(--paper); }
+    body {
+      margin: 0;
+      min-width: 280px;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, rgba(13,112,105,.045) 1px, transparent 1px) 0 0 / 32px 32px,
+        var(--paper);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+    }
+
+    button, input { font: inherit; }
+    button { color: inherit; }
+    button, input, [tabindex] { outline: none; }
+    button:focus-visible, input:focus-visible, [tabindex]:focus-visible {
+      box-shadow: 0 0 0 3px var(--sheet), 0 0 0 6px var(--focus);
+    }
+
+    .topbar {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 14px clamp(18px, 4vw, 64px);
+      color: #f8f7f0;
+      background: var(--ink);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 760; letter-spacing: -.02em; }
+    .brand-mark {
+      width: 22px; height: 22px; display: inline-block; flex: 0 0 auto;
+      background: linear-gradient(135deg, #45b9ae 0 49%, #cc7248 51% 100%);
+      clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    }
+    .environment { color: #c9d2d0; font-size: .82rem; text-align: right; }
+    .environment strong { color: #fff; font-weight: 680; }
+
+    .shell { max-width: 1440px; margin: 0 auto; padding: clamp(24px, 4vw, 56px) clamp(16px, 4vw, 64px) 64px; }
+    .intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 28px; margin-bottom: 26px; }
+    .kicker { margin: 0 0 8px; color: var(--teal-dark); font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0; max-width: 740px; font-size: clamp(2rem, 4vw, 4.15rem); line-height: .98; letter-spacing: -.055em; }
+    .intro-copy { max-width: 430px; margin: 10px 0 0; color: var(--muted); }
+    .fixture-stamp { max-width: 270px; border-left: 3px solid var(--copper); padding: 3px 0 3px 14px; color: var(--muted); font-size: .84rem; }
+    .fixture-stamp strong { display: block; color: var(--ink); margin-bottom: 2px; }
+
+    .workspace {
+      min-height: 590px;
+      display: grid;
+      grid-template-columns: minmax(390px, .9fr) minmax(420px, 1.1fr);
+      background: var(--sheet);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    .queue { min-width: 0; border-right: 1px solid var(--line); }
+    .queue-head { padding: 22px 24px 18px; border-bottom: 1px solid var(--line); }
+    .queue-title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 16px; }
+    h2 { margin: 0; font-size: 1rem; letter-spacing: -.01em; }
+    .count { color: var(--muted); font-size: .82rem; font-variant-numeric: tabular-nums; }
+    .search-label { display: block; color: var(--muted); font-size: .76rem; font-weight: 720; margin-bottom: 6px; }
+    .search-wrap { position: relative; }
+    .search-wrap::before { content: "⌕"; position: absolute; left: 12px; top: 8px; color: var(--teal-dark); font-size: 1.2rem; }
+    input[type="search"] { width: 100%; min-height: 43px; border: 1px solid #aaa99f; border-radius: 0; background: #fff; color: var(--ink); padding: 9px 38px; }
+    input[type="search"]::placeholder { color: #737d7a; }
+    .clear-search { position: absolute; right: 5px; top: 5px; min-width: 34px; height: 33px; border: 0; background: transparent; cursor: pointer; font-weight: 800; }
+    .clear-search[hidden] { display: none; }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .filter { min-height: 36px; padding: 6px 11px; border: 1px solid var(--line); background: transparent; cursor: pointer; font-size: .78rem; font-weight: 700; }
+    .filter:hover { border-color: var(--teal); }
+    .filter[aria-pressed="true"] { color: #fff; border-color: var(--teal-dark); background: var(--teal-dark); }
+
+    .record-list { list-style: none; margin: 0; padding: 0; }
+    .record-row { position: relative; border-bottom: 1px solid var(--line); }
+    .record-button { width: 100%; display: grid; grid-template-columns: 94px minmax(0,1fr) auto; gap: 14px; align-items: center; min-height: 94px; padding: 16px 24px; border: 0; background: transparent; text-align: left; cursor: pointer; }
+    .record-button:hover { background: #f7f5ee; }
+    .record-button[aria-current="true"] { background: #eaf3ef; }
+    .record-button[aria-current="true"]::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 5px; background: var(--teal); }
+    .record-id { color: var(--muted); font-size: .76rem; font-weight: 760; letter-spacing: .04em; }
+    .record-name { display: block; font-weight: 760; letter-spacing: -.015em; }
+    .record-blocker { display: block; margin-top: 3px; color: var(--muted); font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .record-amount { font-weight: 760; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .status { display: inline-flex; align-items: center; gap: 7px; margin-top: 7px; color: var(--muted); font-size: .75rem; font-weight: 700; }
+    .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 2px #fff, 0 0 0 3px currentColor; }
+    .pending { color: var(--warning); }
+    .ready { color: var(--success); }
+    .processing { color: var(--teal); }
+    .blocked { color: var(--danger); }
+
+    .empty { padding: 40px 24px; text-align: center; }
+    .empty h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .empty p { color: var(--muted); margin: 0 auto 18px; max-width: 310px; }
+    .secondary-btn { min-height: 42px; border: 1px solid var(--ink); background: transparent; padding: 9px 14px; cursor: pointer; font-weight: 720; }
+    .secondary-btn:hover { background: var(--ink); color: #fff; }
+
+    .detail { min-width: 0; padding: clamp(24px, 4vw, 52px); background: linear-gradient(150deg, rgba(13,112,105,.035), transparent 42%); }
+    .detail-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+    .detail-id { color: var(--muted); font-size: .78rem; font-weight: 760; letter-spacing: .05em; }
+    .detail h2 { margin: 8px 0 4px; font-size: clamp(1.7rem, 3vw, 2.8rem); line-height: 1.03; letter-spacing: -.045em; }
+    .detail-amount { flex: 0 0 auto; font-size: clamp(1.25rem, 2vw, 1.8rem); font-weight: 780; font-variant-numeric: tabular-nums; }
+    .detail-amount small { display: block; color: var(--muted); font-size: .7rem; font-weight: 650; text-align: right; }
+    .state-block { display: grid; grid-template-columns: minmax(150px,.75fr) minmax(0,1.25fr); gap: 28px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+    .label { color: var(--muted); font-size: .74rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .state-name { display: block; margin-top: 8px; font-size: 1.15rem; font-weight: 780; }
+    .state-copy { margin: 0; max-width: 510px; }
+    .blocker { margin-top: 16px; padding: 13px 15px; border-left: 3px solid currentColor; background: rgba(169,83,45,.06); }
+    .blocker strong { display: block; margin-bottom: 3px; font-size: .82rem; }
+    .blocker span { color: var(--ink); }
+    .next { padding-top: 28px; }
+    .next h3 { margin: 7px 0 8px; font-size: 1.25rem; letter-spacing: -.02em; }
+    .next p { margin: 0 0 20px; color: var(--muted); max-width: 570px; }
+    .local-action { display: inline-flex; align-items: center; gap: 9px; min-height: 46px; border: 1px solid var(--teal-dark); background: var(--teal-dark); color: #fff; padding: 10px 15px; cursor: pointer; font-weight: 760; }
+    .local-action:hover { background: var(--ink); border-color: var(--ink); }
+    .local-action[data-active="true"] { color: var(--teal-dark); background: transparent; }
+    .local-action::before { content: "+"; font-size: 1.15rem; line-height: 1; }
+    .local-action[data-active="true"]::before { content: "✓"; }
+    .action-note { margin-top: 10px; color: var(--muted); font-size: .76rem; }
+    .legend { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1px; margin-top: 28px; border: 1px solid var(--line); background: var(--line); }
+    .legend-item { min-width: 0; padding: 11px 12px; background: var(--sheet); }
+    .legend-item strong { display: block; font-size: .74rem; }
+    .legend-item span { display: block; margin-top: 2px; color: var(--muted); font-size: .68rem; }
+    .live-region { position: fixed; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    @media (max-width: 860px) {
+      .intro { grid-template-columns: 1fr; }
+      .fixture-stamp { max-width: 560px; }
+      .workspace { grid-template-columns: 1fr; }
+      .queue { border-right: 0; }
+      .detail { border-top: 5px solid var(--teal); }
+      .legend { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .topbar { padding: 12px 16px; }
+      .environment { max-width: 145px; font-size: .7rem; }
+      .shell { padding: 22px 10px 40px; }
+      .intro { padding: 0 6px; margin-bottom: 20px; }
+      h1 { font-size: clamp(2rem, 13vw, 3.1rem); }
+      .workspace { margin: 0; }
+      .queue-head { padding: 18px 14px 14px; }
+      .filters { flex-wrap: nowrap; overflow-x: auto; padding: 3px; margin-left: -3px; scrollbar-width: thin; }
+      .filter { flex: 0 0 auto; }
+      .record-button { grid-template-columns: 66px minmax(0,1fr); gap: 8px 10px; padding: 14px; }
+      .record-amount { grid-column: 2; }
+      .detail { padding: 26px 18px 32px; }
+      .detail-top { display: grid; }
+      .detail-amount small { display: inline; margin-left: 4px; }
+      .state-block { grid-template-columns: 1fr; gap: 13px; }
+      .legend { grid-template-columns: 1fr 1fr; }
+      .legend-item { padding: 9px; }
+      .local-action { width: 100%; justify-content: center; }
+    }
+    @media (max-width: 340px) {
+      .brand-name { display: none; }
+      .record-button { grid-template-columns: 1fr auto; }
+      .record-id { grid-column: 1 / -1; }
+      .record-amount { grid-column: 2; grid-row: 2; }
+      .legend { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">Prismora / Opérations</span></div>
+    <div class="environment"><strong>Prototype local</strong><br>Données synthétiques · aucune synchronisation</div>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="kicker">File de travail créateurs</p>
+        <h1 id="page-title">Voir le blocage.<br>Choisir la suite.</h1>
+        <p class="intro-copy">Quatre dossiers de démonstration, classés pour une lecture rapide de leur état et de la prochaine action permise.</p>
+      </div>
+      <aside class="fixture-stamp" aria-label="Nature des données">
+        <strong>Fixtures de démonstration</strong>
+        Noms, montants et états sont synthétiques. Aucun paiement réel ne peut être initié ici.
+      </aside>
+    </section>
+
+    <section class="workspace" aria-label="Espace de travail des dossiers créateurs">
+      <div class="queue">
+        <div class="queue-head">
+          <div class="queue-title"><h2>Dossiers</h2><span class="count" id="result-count">4 résultats</span></div>
+          <label class="search-label" for="search">Rechercher un identifiant ou un nom</label>
+          <div class="search-wrap">
+            <input id="search" type="search" autocomplete="off" placeholder="Ex. CR-01 ou Atelier Nord">
+            <button class="clear-search" id="clear-search" type="button" aria-label="Effacer la recherche" hidden>×</button>
+          </div>
+          <div class="filters" aria-label="Filtrer par statut">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">Tous · 4</button>
+            <button class="filter" type="button" data-filter="blocked" aria-pressed="false">Bloqués · 1</button>
+            <button class="filter" type="button" data-filter="pending" aria-pressed="false">En attente · 1</button>
+            <button class="filter" type="button" data-filter="processing" aria-pressed="false">En cours · 1</button>
+            <button class="filter" type="button" data-filter="ready" aria-pressed="false">Prêts · 1</button>
+          </div>
+        </div>
+        <ul class="record-list" id="record-list" aria-label="Résultats"></ul>
+        <div class="empty" id="empty" hidden>
+          <h3>Aucun dossier trouvé</h3>
+          <p>Essayez un autre nom ou revenez à l’ensemble de la file.</p>
+          <button class="secondary-btn" id="reset" type="button">Réinitialiser les filtres</button>
+        </div>
+      </div>
+
+      <article class="detail" id="detail" aria-live="polite"></article>
+    </section>
+  </main>
+  <div class="live-region" id="announcer" aria-live="polite"></div>
+
+  <script>
+    const records = [
+      { id: 'CR-01', name: 'Atelier Nord', status: 'pending', amount: 240, blocker: 'Document manquant', explanation: 'Le dossier attend une pièce obligatoire. Il ne peut pas avancer tant qu’elle n’est pas ajoutée.', next: 'Demander le document manquant', guidance: 'Contacter le créateur hors de ce prototype, puis revenir vérifier le dossier. Aucune relance n’est envoyée depuis cette page.' },
+      { id: 'CR-02', name: 'Studio Lune', status: 'ready', amount: 180, blocker: 'Documents complets', explanation: 'Les documents requis sont présents. Le dossier est prêt pour l’étape suivante, sans paiement automatique.', next: 'Préparer la revue finale', guidance: 'Vérifier les éléments une dernière fois dans le système autorisé. Ce prototype ne valide ni ne déclenche de paiement.' },
+      { id: 'CR-03', name: 'Collectif Rivage', status: 'processing', amount: 95, blocker: 'Simulation locale uniquement', explanation: 'Une étape locale est indiquée comme en cours. Aucun traitement distant ni synchronisation n’existe.', next: 'Attendre puis contrôler manuellement', guidance: 'Consulter de nouveau la source autorisée avant toute décision. Le statut affiché ici reste une fixture.' },
+      { id: 'CR-04', name: 'Camille Demo', status: 'blocked', amount: 320, blocker: 'Revue d’identité requise', explanation: 'Le dossier est arrêté jusqu’à une revue d’identité par une personne habilitée.', next: 'Transmettre à la revue habilitée', guidance: 'Utiliser le processus d’identité autorisé en dehors de ce prototype. Le blocage ne peut pas être levé ici.' }
+    ];
+    const labels = { pending: 'En attente', ready: 'Prêt', processing: 'En cours', blocked: 'Bloqué' };
+    const meanings = [
+      ['pending', 'En attente', 'Une pièce ou réponse manque'],
+      ['processing', 'En cours', 'Étape active, résultat non acquis'],
+      ['blocked', 'Bloqué', 'Intervention habilitée requise'],
+      ['ready', 'Prêt', 'Complet, à revoir avant suite']
+    ];
+    let activeFilter = 'all';
+    let selectedId = records[0].id;
+    const followed = new Set();
+    const list = document.querySelector('#record-list');
+    const detail = document.querySelector('#detail');
+    const search = document.querySelector('#search');
+    const count = document.querySelector('#result-count');
+    const empty = document.querySelector('#empty');
+    const clearSearch = document.querySelector('#clear-search');
+    const announcer = document.querySelector('#announcer');
+
+    function formatAmount(value) {
+      return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(value);
+    }
+    function filteredRecords() {
+      const term = search.value.trim().toLocaleLowerCase('fr');
+      return records.filter(record => (activeFilter === 'all' || record.status === activeFilter) && (`${record.id} ${record.name}`).toLocaleLowerCase('fr').includes(term));
+    }
+    function renderList() {
+      const visible = filteredRecords();
+      count.textContent = `${visible.length} résultat${visible.length === 1 ? '' : 's'}`;
+      clearSearch.hidden = !search.value;
+      empty.hidden = visible.length !== 0;
+      list.hidden = visible.length === 0;
+      list.innerHTML = visible.map(record => `
+        <li class="record-row">
+          <button class="record-button" type="button" data-id="${record.id}" aria-current="${record.id === selectedId}">
+            <span class="record-id">${record.id}</span>
+            <span><span class="record-name">${record.name}</span><span class="record-blocker">${record.blocker}</span><span class="status ${record.status}">${labels[record.status]}</span></span>
+            <span class="record-amount">${formatAmount(record.amount)}</span>
+          </button>
+        </li>`).join('');
+      list.querySelectorAll('button').forEach(button => button.addEventListener('click', () => selectRecord(button.dataset.id)));
+    }
+    function renderDetail() {
+      const record = records.find(item => item.id === selectedId);
+      const active = followed.has(record.id);
+      detail.innerHTML = `
+        <div class="detail-top">
+          <div><span class="detail-id">${record.id} · FIXTURE</span><h2>${record.name}</h2><span class="status ${record.status}">${labels[record.status]}</span></div>
+          <div class="detail-amount">${formatAmount(record.amount)}<small>montant synthétique</small></div>
+        </div>
+        <div class="state-block">
+          <div><span class="label">État du dossier</span><span class="state-name ${record.status}">${labels[record.status]}</span></div>
+          <div><p class="state-copy">${record.explanation}</p><div class="blocker ${record.status}"><strong>${record.status === 'ready' ? 'Condition constatée' : 'Point de vigilance'}</strong><span>${record.blocker}</span></div></div>
+        </div>
+        <div class="next">
+          <span class="label">Prochaine action permise</span>
+          <h3>${record.next}</h3>
+          <p>${record.guidance}</p>
+          <button class="local-action" type="button" data-active="${active}" id="follow-action">${active ? 'Retirer de mon suivi local' : 'Ajouter à mon suivi local'}</button>
+          <div class="action-note">Sélection réversible dans cette page uniquement · aucune donnée transmise ou persistée</div>
+        </div>
+        <div class="legend" aria-label="Signification des statuts">${meanings.map(item => `<div class="legend-item"><strong class="${item[0]}">${item[1]}</strong><span>${item[2]}</span></div>`).join('')}</div>`;
+      document.querySelector('#follow-action').addEventListener('click', toggleFollow);
+    }
+    function selectRecord(id) {
+      selectedId = id;
+      renderList();
+      renderDetail();
+      if (matchMedia('(max-width: 860px)').matches) detail.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+    function toggleFollow() {
+      const record = records.find(item => item.id === selectedId);
+      if (followed.has(record.id)) followed.delete(record.id); else followed.add(record.id);
+      renderDetail();
+      announcer.textContent = followed.has(record.id) ? `${record.id} ajouté au suivi local.` : `${record.id} retiré du suivi local.`;
+      document.querySelector('#follow-action').focus();
+    }
+    function resetFilters() {
+      activeFilter = 'all';
+      search.value = '';
+      document.querySelectorAll('.filter').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === 'all')));
+      renderList();
+      search.focus();
+      announcer.textContent = 'Filtres réinitialisés. Quatre dossiers affichés.';
+    }
+    document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter;
+      document.querySelectorAll('.filter').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      renderList();
+    }));
+    search.addEventListener('input', renderList);
+    clearSearch.addEventListener('click', () => { search.value = ''; renderList(); search.focus(); });
+    document.querySelector('#reset').addEventListener('click', resetFilters);
+    renderList();
+    renderDetail();
+  </script>
+</body>
+</html>

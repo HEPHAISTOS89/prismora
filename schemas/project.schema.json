@@ -1,0 +1,13 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://prismora.local/schemas/project-v2",
+ "title":"Prismora source-bound project model",
+ "type":"object",
+ "required":["schema_version","product","source_inventory","surfaces","decisions","assets","unknowns"],
+ "properties":{
+  "schema_version":{"const":2},
+  "product":{"type":"object","required":["name","status","rationale"],"properties":{"name":{"type":"string"},"status":{"enum":["observed","proposed","unknown"]},"rationale":{"type":"string"}}},
+  "source_inventory":{"type":"object","required":["files","exclusions","limitations"],"properties":{"files":{"type":"array","items":{"type":"object","required":["path","sha256","status","observation"],"properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},"status":{"const":"observed"},"observation":{"type":"string"}}}},"exclusions":{"type":"array","items":{"type":"string"}},"limitations":{"type":"array","items":{"type":"string"}}}},
+  "surfaces":{"type":"array"},"decisions":{"type":"array"},"assets":{"type":"array"},"unknowns":{"type":"array","items":{"type":"string"}}
+ }
+}

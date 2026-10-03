@@ -1,0 +1,2530 @@
+{
+  "schema_version": 2,
+  "definition_source": "crates/foundation/src/registry.rs:ANTIPATTERNS only; exclude registry test fake rule pack IDs",
+  "detectors": [
+    {
+      "id": "side-tab",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Remove reflexive thick accent edges unless they encode an actual stable information role.",
+      "name_metadata": "Side-tab accent border",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        33,
+        42
+      ],
+      "definition_sha256": "a3d43eddda7892e4f4bfeecd882f57d9a932e2ec2aea758b75c1337aabc625af",
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            2070,
+            2070
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            359,
+            359
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            1502,
+            1502
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            772,
+            772
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            894,
+            894
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            74,
+            74
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            78,
+            78
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            86,
+            86
+          ]
+        },
+        {
+          "source_id": "I043",
+          "lines": [
+            93,
+            93
+          ]
+        },
+        {
+          "source_id": "I043",
+          "lines": [
+            96,
+            96
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "border-accent-on-rounded",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Reconcile edge emphasis and corner geometry rather than adding competing card treatments.",
+      "name_metadata": "Border accent on rounded element",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        43,
+        52
+      ],
+      "definition_sha256": "3a047ff2004ada23bc8b5c84b7ff43273faa357272bdaa99c9d4df9ecf718e16",
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I025",
+          "lines": [
+            82,
+            82
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "overused-font",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "A common typeface needs a product-grounded selection, not an automatic font blacklist.",
+      "name_metadata": "Overused font",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        53,
+        62
+      ],
+      "definition_sha256": "8894c3ef5c7f926fb7bfeb573316d20e5c541bfaaf3d4d97f23a75eb3d6b6330",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            1091,
+            1091
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1963,
+            1963
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1995,
+            1995
+          ]
+        },
+        {
+          "source_id": "I016",
+          "lines": [
+            159,
+            159
+          ]
+        },
+        {
+          "source_id": "I016",
+          "lines": [
+            1446,
+            1446
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "flat-type-hierarchy",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Distinguish type roles through scale, weight and spacing; the registry 1.25× threshold conflicts with valid tighter operational scales and is not a universal failure.",
+      "name_metadata": "Flat type hierarchy",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        63,
+        72
+      ],
+      "definition_sha256": "9d80a336569d1d3ec669ea3471d795edc5dbc570282e06a5a2f16a19cddfa5f5",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            1461,
+            1461
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            961,
+            961
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "gradient-text",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Gradient lettering requires a deliberate readable emphasis role, not default decoration.",
+      "name_metadata": "Gradient text",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        73,
+        82
+      ],
+      "definition_sha256": "5bb096cf4eddbfd5ef16341e6ced92ab3b20fd95bf53b70c12ac083be7c225ea",
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            432,
+            432
+          ]
+        },
+        {
+          "source_id": "I022",
+          "lines": [
+            441,
+            441
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            181,
+            181
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            197,
+            197
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "ai-color-palette",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Review category-reflex neon and violet/cyan combinations for product specificity and contrast.",
+      "name_metadata": "AI color palette",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        83,
+        92
+      ],
+      "definition_sha256": "64a0605b51c1faa7749814ac338ecb80a2c823d9d695f993aa0a3eef50a48651",
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            1374,
+            1374
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1378,
+            1378
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1713,
+            1713
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1938,
+            1938
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1942,
+            1942
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1947,
+            1947
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1952,
+            1952
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            2015,
+            2015
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            2028,
+            2028
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            2051,
+            2051
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            824,
+            824
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            855,
+            855
+          ]
+        },
+        {
+          "source_id": "I022",
+          "lines": [
+            419,
+            419
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            169,
+            169
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            204,
+            204
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            211,
+            211
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "cream-palette",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Warm neutral surfaces are allowed when grounded in actual identity rather than premium-category habit.",
+      "name_metadata": "Cream / beige palette",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        93,
+        102
+      ],
+      "definition_sha256": "a177be58ef800729bb9155766da19362f301206d2567b3ab86b92d7f0091192e",
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            530,
+            530
+          ]
+        },
+        {
+          "source_id": "I016",
+          "lines": [
+            547,
+            547
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "nested-cards",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Remove meaningless enclosure layers; preserve containment that expresses scope or material meaning.",
+      "name_metadata": "Nested cards",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        103,
+        112
+      ],
+      "definition_sha256": "e025b7be3167b2e0f36fe436160f0f013f8332f7e0193ce6801214f40497df5c",
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            299,
+            299
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "monotonous-spacing",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Vary grouping and separation according to relatedness, not one repeated spacing number.",
+      "name_metadata": "Monotonous spacing",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        113,
+        122
+      ],
+      "definition_sha256": "0cb5a2835c910df1b374e7b269fcc299148374bd68bb34b8988233ec12d981de",
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            502,
+            502
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "bounce-easing",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Use elastic movement only where its meaning and comfort justify it.",
+      "name_metadata": "Bounce or elastic easing",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        123,
+        132
+      ],
+      "definition_sha256": "360950b7a5cb8810bdd4efda0473a86c818a4c723acacb10b16c94d9bd1537c2",
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            1092,
+            1092
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1277,
+            1277
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1993,
+            1993
+          ]
+        },
+        {
+          "source_id": "I022",
+          "lines": [
+            526,
+            526
+          ]
+        },
+        {
+          "source_id": "I022",
+          "lines": [
+            537,
+            537
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            766,
+            766
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            772,
+            772
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            784,
+            784
+          ]
+        },
+        {
+          "source_id": "I045",
+          "lines": [
+            204,
+            204
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "pulsing-dot",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "A status pulse must convey actual status or change, not simulate live activity.",
+      "name_metadata": "Pulsing status dot",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        133,
+        142
+      ],
+      "definition_sha256": "cdf9c36d6a6fb100ae9821a52faf21c708a7fd5a5b280041f0ddffddd08941ad",
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            765,
+            765
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            1356,
+            1356
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            1399,
+            1399
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "blinking-cursor",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Do not simulate a terminal input cursor on a non-input decorative surface.",
+      "name_metadata": "Decorative blinking cursor",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        143,
+        152
+      ],
+      "definition_sha256": "d4cb42a3eefae7db1b4269f17239dba0e14fd878c096e221000a574d14938cef",
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I014",
+          "lines": [
+            1384,
+            1384
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "shape-assembled-illustration",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Choose deliberate geometry or genuine artwork rather than crude picture imitation.",
+      "name_metadata": "Shape-assembled illustration",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        153,
+        162
+      ],
+      "definition_sha256": "1874d36012d5ef30eb09ecbc026fc2f2be2d0505d6a2b53c8f64a0370f121f5e",
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            149,
+            149
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "organic-clip-path",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "An organic subject edge needs faithful contour treatment, not arbitrary polygon approximation.",
+      "name_metadata": "Organic contour drawn as clip-path",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        163,
+        172
+      ],
+      "definition_sha256": "ded1a147cd3cb06ed4a0306a3fefdeb2f2356170e84eacd88288c8014af0f7ee",
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I021",
+          "lines": [
+            946,
+            946
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            977,
+            977
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "buried-raster",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Do not obscure the intended image role with arbitrary opacity or an excessive wash.",
+      "name_metadata": "Raster buried under a wash or opacity",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        173,
+        182
+      ],
+      "definition_sha256": "dc450ff14703c0cd7dec21e2b8ee44b880df2a7ada8b055e57870ee41bf91809",
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            254,
+            254
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            1186,
+            1186
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "dark-glow",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Glow must express a chosen material or information role rather than generic neon premium styling.",
+      "name_metadata": "Glowing shadow accents",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        183,
+        192
+      ],
+      "definition_sha256": "035f028ea287fb96433cb8711f43a6f8e63a3d67ddf10c4fe0758c1935586cda",
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I014",
+          "lines": [
+            1656,
+            1656
+          ]
+        },
+        {
+          "source_id": "I022",
+          "lines": [
+            581,
+            581
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            833,
+            833
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            839,
+            839
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "radial-halo",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "A radial atmosphere is contextual decoration and requires product rationale, not an accessibility verdict.",
+      "name_metadata": "Radial-gradient background halo",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        193,
+        202
+      ],
+      "definition_sha256": "26305b54143c63c8a75eed67b1a790014b459fae1bee7034064ed060476a5e11",
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            589,
+            589
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "radial-spotlight-glow",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Avoid unmotivated spotlight atmosphere that competes with actual content hierarchy.",
+      "name_metadata": "Decorative radial spotlight glow",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        203,
+        212
+      ],
+      "definition_sha256": "53779bbbb2e5aa9e6fee6915557601f75c80c3fe5852ec3dd7dfac844dd93207",
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I014",
+          "lines": [
+            1760,
+            1760
+          ]
+        },
+        {
+          "source_id": "I023",
+          "lines": [
+            82,
+            82
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "marquee",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "An automatically moving strip needs purpose, user control and an appropriate non-motion alternative.",
+      "name_metadata": "Auto-scrolling marquee",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        213,
+        222
+      ],
+      "definition_sha256": "6cbaa24a7915fa00ef097b447b9fcc209a5aa3eae4de59419169baa496b7930c",
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            68,
+            68
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            1199,
+            1199
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            1207,
+            1207
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            1209,
+            1209
+          ]
+        },
+        {
+          "source_id": "I021",
+          "lines": [
+            1232,
+            1232
+          ]
+        },
+        {
+          "source_id": "I055",
+          "lines": [
+            78,
+            78
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "icon-tile-stack",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Review a small rounded icon tile perched above a heading as a default ornament; its information role, not whole-page frequency, determines whether it stays.",
+      "name_metadata": "Icon tile stacked above heading",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        223,
+        232
+      ],
+      "definition_sha256": "e42db19d461db5391ef599a5281605058a6b42c9be24377f9e12e1729b35b916",
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I014",
+          "lines": [
+            1641,
+            1641
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            433,
+            433
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "italic-serif-display",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "A large italic serif voice needs identity and rendered readability justification, not a universal prohibition.",
+      "name_metadata": "Italic serif display headline",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        233,
+        242
+      ],
+      "definition_sha256": "60a500397bca0a6ba8f6247a76e77c903a4a3394ad4a4fec8a73a459d0038a2d",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I014",
+          "lines": [
+            1447,
+            1447
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            520,
+            520
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "hero-eyebrow-chip",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Remove gratuitous introductory chips; retain distinct necessary category/status information.",
+      "name_metadata": "Hero eyebrow / pill chip",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        243,
+        252
+      ],
+      "definition_sha256": "00b50460fe9b3a819dce093aa65b6a8bba303c36ec70bfdca94bf2feacdac477",
+      "decision": "adapt",
+      "policy_id": "SC-LABEL",
+      "mapped_rule": "SC-LABEL",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I025",
+          "lines": [
+            692,
+            692
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "kicker-above-heading",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "A heading label must add useful information instead of repeating decorative small-caps rhythm.",
+      "name_metadata": "Kicker / eyebrow label above heading",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        253,
+        262
+      ],
+      "definition_sha256": "c939b3e494595b2ac3fc973b08129333cdf57be55d9140822938260894f4cb4d",
+      "decision": "adapt",
+      "policy_id": "SC-LABEL",
+      "mapped_rule": "SC-LABEL",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I019",
+          "lines": [
+            507,
+            507
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            706,
+            706
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "numbered-section-labels",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Sequence markers stay only when the sequence itself informs the visitor.",
+      "name_metadata": "Tiny numbered section labels",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        263,
+        272
+      ],
+      "definition_sha256": "cfbc89174bd55fe26c4acc6bd47f28dfa7e69fde6a93ef118005f45f954921b9",
+      "decision": "adapt",
+      "policy_id": "SC-LABEL",
+      "mapped_rule": "SC-LABEL",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I026",
+          "lines": [
+            263,
+            263
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "em-dash-overuse",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Review saturated formulaic dash cadence rather than any single valid dash; the source count/density thresholds are diagnostics, not universal punctuation law.",
+      "name_metadata": "Em-dash overuse",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        273,
+        282
+      ],
+      "definition_sha256": "0b3666b474cbc9f5e2751039a137a4efb816e3efe6f28a17638ca32a11fd47a1",
+      "decision": "adapt",
+      "policy_id": "SC-COPY",
+      "mapped_rule": "SC-COPY",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I026",
+          "lines": [
+            315,
+            315
+          ]
+        },
+        {
+          "source_id": "I043",
+          "lines": [
+            102,
+            102
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "marketing-buzzword",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Replace interchangeable hype with specific truthful product language.",
+      "name_metadata": "Marketing buzzword",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        283,
+        292
+      ],
+      "definition_sha256": "efc8105a6d3d76d186f4f90fc281613d41d6221ae271d3c6482fb5740552f645",
+      "decision": "adapt",
+      "policy_id": "SC-COPY",
+      "mapped_rule": "SC-COPY",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "aphoristic-cadence",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Review repeated pseudo-profound contrast formulas across multiple sections, not one truthful useful contrast; source repetition thresholds remain contextual.",
+      "name_metadata": "Aphoristic-cadence copy",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        293,
+        302
+      ],
+      "definition_sha256": "575ae94662bc71eb134769c3fca87dcbbbae4a23db8eb6f6792691036745dac9",
+      "decision": "adapt",
+      "policy_id": "SC-COPY",
+      "mapped_rule": "SC-COPY",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "oversized-h1",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Balance headline scale with the actual offer, navigation, action and supported viewport.",
+      "name_metadata": "Oversized hero headline",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        303,
+        312
+      ],
+      "definition_sha256": "e159d65d61cd0238e5a31902c284a94dad311967c049e0eae9d9c303039bec94",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I023",
+          "lines": [
+            169,
+            169
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "extreme-negative-tracking",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Check glyph collisions and reading before retaining compressed tracking.",
+      "name_metadata": "Crushed letter spacing",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        313,
+        322
+      ],
+      "definition_sha256": "8f0a8bf068a3acb22901faa466f4cf08927a6df156958a0c3a1f6fcf3e4d7af3",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            744,
+            744
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1230,
+            1230
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "broken-image",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Verify intended assets actually load and do not present fallback placeholders as finished imagery.",
+      "name_metadata": "Broken or placeholder image",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        323,
+        332
+      ],
+      "definition_sha256": "2abaf2d16d0bef3b29b65c46695ec4074b3604173ca457daa2a7861ecaff751b",
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "script-error",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Investigate actual load exceptions and their task impact; source presence alone is not runtime failure proof.",
+      "name_metadata": "Uncaught script error on load",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        333,
+        342
+      ],
+      "definition_sha256": "1cb404011d43c1e2e2765e89f786ffba42d81edc562e899cf8328fc266680386",
+      "decision": "adapt",
+      "policy_id": "SC-ENGINEERING",
+      "mapped_rule": "SC-ENGINEERING",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I043",
+          "lines": [
+            107,
+            107
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "content-hidden-at-rest",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Core content remains available before or without animation/script execution.",
+      "name_metadata": "Content invisible at rest",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        343,
+        352
+      ],
+      "definition_sha256": "dbeffc15ca456c92ba404b5a248541db24374794e1551ac98556efe40e8ffb3c",
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I023",
+          "lines": [
+            272,
+            272
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "edge-flush-cards",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Provide intentional scroller-edge breathing room where it aids readability and target access.",
+      "name_metadata": "Cards flush against the scroller edge",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        353,
+        362
+      ],
+      "definition_sha256": "d13c28bbdb2ad9166c5bbcf1a741695c0c947dbc4b157425e353230a5dea098e",
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            752,
+            752
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "text-occlusion",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Prevent overlapping elements from obscuring required text or focus/action targets.",
+      "name_metadata": "Text occluded by an overlapping element",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        363,
+        372
+      ],
+      "definition_sha256": "eef0303dba80e9243cde228dd080d87bcf4127238620b3751d455230d4ca0bc2",
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            1083,
+            1083
+          ]
+        },
+        {
+          "source_id": "I016",
+          "lines": [
+            1177,
+            1177
+          ]
+        },
+        {
+          "source_id": "I016",
+          "lines": [
+            1257,
+            1257
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "first-viewport-column-overflow",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Resolve unintended column imbalance and viewport overflow without arbitrary clipping.",
+      "name_metadata": "One column stretches the first viewport",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        373,
+        382
+      ],
+      "definition_sha256": "9ca263b125f73f2418ecbca98344c7498cc43e24d1f4efe45fd901b9a4c0d7c7",
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            1379,
+            1379
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "gray-on-color",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Verify secondary text readability and intentional palette relationship; gray itself is not a technical failure.",
+      "name_metadata": "Gray text on colored background",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        383,
+        392
+      ],
+      "definition_sha256": "b47b52ad033b38f661b399817d7a71248b8abb062a54c3088d6069c3afd86b8c",
+      "decision": "adapt",
+      "policy_id": "SC-COLOR",
+      "mapped_rule": "SC-COLOR",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I025",
+          "lines": [
+            191,
+            191
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            251,
+            251
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            1084,
+            1084
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            1127,
+            1127
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "low-contrast",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Measure the actual rendered text/control role under applicable contrast requirements.",
+      "name_metadata": "Low contrast text",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        393,
+        402
+      ],
+      "definition_sha256": "4d464dd2ad8458da13e725d322d65dde3a21e65ac54453b1be59c675d78da5a8",
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            1063,
+            1063
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            2073,
+            2073
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            2079,
+            2079
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            2080,
+            2080
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            1562,
+            1562
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            1590,
+            1590
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            1613,
+            1613
+          ]
+        },
+        {
+          "source_id": "I020",
+          "lines": [
+            1031,
+            1031
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            278,
+            278
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            355,
+            355
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            1127,
+            1127
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            1147,
+            1147
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            1172,
+            1172
+          ]
+        },
+        {
+          "source_id": "I045",
+          "lines": [
+            202,
+            202
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "layout-transition",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Choose layout-affecting animation only when meaning and measured performance justify it.",
+      "name_metadata": "Layout property animation",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        403,
+        412
+      ],
+      "definition_sha256": "948ed0291c0cf1c0ed3225cd756faf176e80f8da2fa47df306ae89abf85f2886",
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            556,
+            556
+          ]
+        },
+        {
+          "source_id": "I025",
+          "lines": [
+            801,
+            801
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "line-length",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Set readable measure for the language and task; a character count is a contextual diagnostic.",
+      "name_metadata": "Line length too long",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        413,
+        422
+      ],
+      "definition_sha256": "74442cc42951b5c403d67745d3320c1e11169eae0ea9dbf163a2d7cf99b75ba6",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            309,
+            309
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            869,
+            869
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            949,
+            949
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            968,
+            968
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            995,
+            995
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1012,
+            1012
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1029,
+            1029
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "cramped-padding",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Ensure content and touch/focus targets have adequate space for their actual context.",
+      "name_metadata": "Cramped padding",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        423,
+        432
+      ],
+      "definition_sha256": "2e2c84410542c2e6d803a9e3cd7abbcc484131866704c6b21874283566db8b0b",
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            367,
+            367
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            377,
+            377
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            574,
+            574
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "body-text-viewport-edge",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Keep reading content comfortably separated from the viewport boundary at supported widths.",
+      "name_metadata": "Body text touching viewport edge",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        433,
+        442
+      ],
+      "definition_sha256": "1058b92eec238105aa9be347a7d5c36582f6175c75a970ba9cb01aa8a577860c",
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            614,
+            614
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            871,
+            871
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            872,
+            872
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "tight-leading",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Verify line separation and descender clearance on the real font and copy.",
+      "name_metadata": "Tight line height",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        443,
+        452
+      ],
+      "definition_sha256": "260d2746c7c86b42c8d50ec83de3e6af56afd47ca342248c4f9a864d9fe9473a",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            634,
+            634
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1224,
+            1224
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "skipped-heading",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Maintain meaningful semantic heading structure and assistive navigation rather than using heading tags for size.",
+      "name_metadata": "Skipped heading level",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        453,
+        462
+      ],
+      "definition_sha256": "f65f4502394a0cd4560c6334fd471848ee08d2784b915b3cdc252bade5b72eb3",
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            810,
+            810
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1270,
+            1270
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "heading-rhythm",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Use spacing to associate headings with the content they introduce.",
+      "name_metadata": "Heading crowded against the previous block",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        463,
+        472
+      ],
+      "definition_sha256": "be227d319c7f0bc4db9ee9542b6987af107e79fd66a7aba4dbe60e9608f6b40b",
+      "decision": "adapt",
+      "policy_id": "SC-COMPOSITION",
+      "mapped_rule": "SC-COMPOSITION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I016",
+          "lines": [
+            501,
+            501
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "justified-text",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Use justification only if actual column, language and hyphenation produce readable spacing.",
+      "name_metadata": "Justified text",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        473,
+        482
+      ],
+      "definition_sha256": "6b4ddb4ae23e372bb8b4f6aacc9e93b9187e8103e9ceac60322efe79a841b99d",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            654,
+            654
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1224,
+            1224
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "tiny-text",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Do not shrink ordinary reading content into decorative microtext.",
+      "name_metadata": "Tiny body text",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        483,
+        492
+      ],
+      "definition_sha256": "be2f8b11dd6986ed5692a1981e5c81806761cb1d6cd49fab11f111bd8d0a9df9",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            671,
+            671
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1242,
+            1242
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "undersized-ui-text",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Make functional labels readable and scalable for the supported use scene.",
+      "name_metadata": "Undersized functional text",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        493,
+        502
+      ],
+      "definition_sha256": "599d51f8af2b04c47d856be1a2c00ca295353931b1fb20bc8c20eccb0be1fe0a",
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            697,
+            697
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "all-caps-body",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Reserve uppercase treatment for deliberate roles instead of reflexively styling long reading text.",
+      "name_metadata": "All-caps body text",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        503,
+        512
+      ],
+      "definition_sha256": "6ea0ccbed7ab8234b7847f1bb9b0405265fd3506d53e45af9f377288997e55ab",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            713,
+            713
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1230,
+            1230
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "wide-tracking",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Keep extended tracking readable and role-specific rather than applying display styling to paragraphs.",
+      "name_metadata": "Wide letter spacing on body text",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        513,
+        522
+      ],
+      "definition_sha256": "6998d35ee46f1f9c8b3218e0e9fd1443bef82ab43a6456deabdee6f61a26df67",
+      "decision": "adapt",
+      "policy_id": "SC-TYPE",
+      "mapped_rule": "SC-TYPE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I017",
+          "lines": [
+            725,
+            725
+          ]
+        },
+        {
+          "source_id": "I017",
+          "lines": [
+            1224,
+            1224
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "text-overflow",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Prevent required content from clipping or escaping its usable container.",
+      "name_metadata": "Content overflowing its container",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        523,
+        532
+      ],
+      "definition_sha256": "909df8a9958c96e732205648acf5434bc0f81d191a9df0571acbd5d8739cc10a",
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I014",
+          "lines": [
+            1200,
+            1200
+          ]
+        },
+        {
+          "source_id": "I014",
+          "lines": [
+            1237,
+            1237
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "repeated-container-text",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Inspect the same literal repeated across three or more different slots of one panel for accidental duplication; useful repeated labels across navigation or screens remain legitimate.",
+      "name_metadata": "Same text repeated inside one container",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        533,
+        542
+      ],
+      "definition_sha256": "2b9de0ae78172240ecc2ae595ab845ba14ec891e6c7d37a62b76e9f1f90b1418",
+      "decision": "adapt",
+      "policy_id": "SC-COPY",
+      "mapped_rule": "SC-COPY",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I019",
+          "lines": [
+            462,
+            462
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "clipped-overflow-container",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Ensure positioned menus, popovers and focus targets are not clipped by ancestors.",
+      "name_metadata": "Positioned child clipped by overflow container",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        543,
+        552
+      ],
+      "definition_sha256": "10ab57288bebab14102326bc0282b5cd71ab8aba42dc76d468bebaf47b7e7fd2",
+      "decision": "adapt",
+      "policy_id": "SC-ACCESS",
+      "mapped_rule": "SC-ACCESS",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I014",
+          "lines": [
+            1137,
+            1137
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "design-system-font",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Check font drift against the current chosen contract; authorized redesign may replace the incumbent contract.",
+      "name_metadata": "Font outside DESIGN.md",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        553,
+        562
+      ],
+      "definition_sha256": "759ce7b3d5577d0c6aa3d2cad36babc400ca0ea428be99b9a2ffa18ad6976bd0",
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            384,
+            384
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            522,
+            522
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1093,
+            1093
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1589,
+            1589
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1836,
+            1836
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1842,
+            1842
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1848,
+            1848
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1862,
+            1862
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1867,
+            1867
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1882,
+            1882
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1964,
+            1964
+          ]
+        },
+        {
+          "source_id": "I045",
+          "lines": [
+            203,
+            203
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "design-system-color",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Resolve unexplained token drift while allowing justified semantic/data roles and authorized identity changes.",
+      "name_metadata": "Color outside DESIGN.md",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        563,
+        572
+      ],
+      "definition_sha256": "bd3353a5b6e23e162e1a98e2ab97ae3ecd9e7330093b9fddd0cf62caed96d210",
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            427,
+            427
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1094,
+            1094
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1299,
+            1299
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1589,
+            1589
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1837,
+            1837
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1849,
+            1849
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1855,
+            1855
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1861,
+            1861
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1943,
+            1943
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1948,
+            1948
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1953,
+            1953
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1967,
+            1967
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "design-system-radius",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Keep role-based shape rules consistent; authorized new design can change them.",
+      "name_metadata": "Radius outside DESIGN.md",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        573,
+        582
+      ],
+      "definition_sha256": "efa53a80eb6f88f34d22315cbf6198a744ca568c5fbe4cbe856bc90b11842972",
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            450,
+            450
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1095,
+            1095
+          ]
+        },
+        {
+          "source_id": "I013",
+          "lines": [
+            1589,
+            1589
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "design-system-font-size",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Verify role-based scale consistency with responsive and accessibility requirements.",
+      "name_metadata": "Font size outside DESIGN.md",
+      "upstream_category": "quality",
+      "source_id": "I051",
+      "lines": [
+        583,
+        592
+      ],
+      "definition_sha256": "a9be307b158f6364d0e0c4bd5bea646beece6d5a28962eedfaf8504ae29570e5",
+      "decision": "adapt",
+      "policy_id": "SC-DIRECTION",
+      "mapped_rule": "SC-DIRECTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I013",
+          "lines": [
+            1096,
+            1096
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "gpt-thin-border-wide-shadow",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Avoid redundant decorative depth treatments unless a coherent material system supports both.",
+      "name_metadata": "Hairline border with wide shadow",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        593,
+        602
+      ],
+      "definition_sha256": "2102f99917064c0d6ee768486216240ca111ae0c2560c98c097412197a62cd15",
+      "decision": "adapt",
+      "policy_id": "SC-STRUCTURE",
+      "mapped_rule": "SC-STRUCTURE",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I023",
+          "lines": [
+            203,
+            203
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "repeating-stripes-gradient",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "A repeating stripe texture needs subject or information meaning, not automatic AI atmosphere.",
+      "name_metadata": "Repeating-gradient stripes",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        603,
+        612
+      ],
+      "definition_sha256": "f77a7b0c283bfc4eb7c9d1e1c29ec8dd4af1d2b0f5e576cac399e1b6688c3c61",
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            598,
+            598
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "codex-grid-background",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "A visible grid must support an actual canvas/map/measurement or committed identity, not generic technical costume.",
+      "name_metadata": "Decorative grid-line background",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        613,
+        622
+      ],
+      "definition_sha256": "9eef3f5501f998cc240d3f17023bf5d8a5eed7a66a58ed28c405acb5c96489c7",
+      "decision": "adapt",
+      "policy_id": "SC-MEDIA",
+      "mapped_rule": "SC-MEDIA",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            608,
+            608
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "theater-slop-phrase",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Avoid reflexively dismissing concepts with the source-listed theater wording; a genuine analytical use is not automatically slop.",
+      "name_metadata": "Theater framing copy",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        623,
+        632
+      ],
+      "definition_sha256": "50906d5876fc7a8b78747672443560a2fab57eed0a7f0c139337a25f76c12446",
+      "decision": "adapt",
+      "policy_id": "SC-COPY",
+      "mapped_rule": "SC-COPY",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            621,
+            621
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    },
+    {
+      "id": "image-hover-transform",
+      "mapping_origin": "manual per-ID original interpretation following independent review",
+      "rule": "Animate image hover only for meaningful interaction with accessible equivalent feedback.",
+      "name_metadata": "Image hover transform",
+      "upstream_category": "slop",
+      "source_id": "I051",
+      "lines": [
+        633,
+        642
+      ],
+      "definition_sha256": "18eab51072d4ff281ef0fd45e1a77e2db1b334d7aaea65fc501fe9b9450e803b",
+      "decision": "adapt",
+      "policy_id": "SC-MOTION",
+      "mapped_rule": "SC-MOTION",
+      "reason": "Retain diagnostic identity and implementation references; upstream severity/matcher is not proof of product harm. Independently test applicable technical requirements; contextual detections require observed evidence and product judgment.",
+      "implementation_occurrences": [
+        {
+          "source_id": "I022",
+          "lines": [
+            632,
+            632
+          ]
+        },
+        {
+          "source_id": "I022",
+          "lines": [
+            640,
+            640
+          ]
+        }
+      ],
+      "implementation_coverage": "quoted-ID occurrences in included native implementation; not a callgraph or runtime behavior proof",
+      "semantic_status": "diagnostic metadata inventory, not adopted executable detector"
+    }
+  ]
+}

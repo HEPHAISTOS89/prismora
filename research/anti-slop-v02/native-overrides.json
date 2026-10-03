@@ -1,0 +1,246 @@
+{
+  "side-tab": [
+    "SC-STRUCTURE",
+    "Remove reflexive thick accent edges unless they encode an actual stable information role."
+  ],
+  "border-accent-on-rounded": [
+    "SC-STRUCTURE",
+    "Reconcile edge emphasis and corner geometry rather than adding competing card treatments."
+  ],
+  "overused-font": [
+    "SC-TYPE",
+    "A common typeface needs a product-grounded selection, not an automatic font blacklist."
+  ],
+  "flat-type-hierarchy": [
+    "SC-TYPE",
+    "Distinguish type roles through scale, weight and spacing; the registry 1.25× threshold conflicts with valid tighter operational scales and is not a universal failure."
+  ],
+  "gradient-text": [
+    "SC-COLOR",
+    "Gradient lettering requires a deliberate readable emphasis role, not default decoration."
+  ],
+  "ai-color-palette": [
+    "SC-COLOR",
+    "Review category-reflex neon and violet/cyan combinations for product specificity and contrast."
+  ],
+  "cream-palette": [
+    "SC-COLOR",
+    "Warm neutral surfaces are allowed when grounded in actual identity rather than premium-category habit."
+  ],
+  "nested-cards": [
+    "SC-STRUCTURE",
+    "Remove meaningless enclosure layers; preserve containment that expresses scope or material meaning."
+  ],
+  "monotonous-spacing": [
+    "SC-COMPOSITION",
+    "Vary grouping and separation according to relatedness, not one repeated spacing number."
+  ],
+  "bounce-easing": [
+    "SC-MOTION",
+    "Use elastic movement only where its meaning and comfort justify it."
+  ],
+  "pulsing-dot": [
+    "SC-MOTION",
+    "A status pulse must convey actual status or change, not simulate live activity."
+  ],
+  "blinking-cursor": [
+    "SC-MOTION",
+    "Do not simulate a terminal input cursor on a non-input decorative surface."
+  ],
+  "shape-assembled-illustration": [
+    "SC-MEDIA",
+    "Choose deliberate geometry or genuine artwork rather than crude picture imitation."
+  ],
+  "organic-clip-path": [
+    "SC-MEDIA",
+    "An organic subject edge needs faithful contour treatment, not arbitrary polygon approximation."
+  ],
+  "buried-raster": [
+    "SC-MEDIA",
+    "Do not obscure the intended image role with arbitrary opacity or an excessive wash."
+  ],
+  "dark-glow": [
+    "SC-COLOR",
+    "Glow must express a chosen material or information role rather than generic neon premium styling."
+  ],
+  "radial-halo": [
+    "SC-COLOR",
+    "A radial atmosphere is contextual decoration and requires product rationale, not an accessibility verdict."
+  ],
+  "radial-spotlight-glow": [
+    "SC-COLOR",
+    "Avoid unmotivated spotlight atmosphere that competes with actual content hierarchy."
+  ],
+  "marquee": [
+    "SC-MOTION",
+    "An automatically moving strip needs purpose, user control and an appropriate non-motion alternative."
+  ],
+  "icon-tile-stack": [
+    "SC-STRUCTURE",
+    "Review a small rounded icon tile perched above a heading as a default ornament; its information role, not whole-page frequency, determines whether it stays."
+  ],
+  "italic-serif-display": [
+    "SC-TYPE",
+    "A large italic serif voice needs identity and rendered readability justification, not a universal prohibition."
+  ],
+  "hero-eyebrow-chip": [
+    "SC-LABEL",
+    "Remove gratuitous introductory chips; retain distinct necessary category/status information."
+  ],
+  "kicker-above-heading": [
+    "SC-LABEL",
+    "A heading label must add useful information instead of repeating decorative small-caps rhythm."
+  ],
+  "numbered-section-labels": [
+    "SC-LABEL",
+    "Sequence markers stay only when the sequence itself informs the visitor."
+  ],
+  "em-dash-overuse": [
+    "SC-COPY",
+    "Review saturated formulaic dash cadence rather than any single valid dash; the source count/density thresholds are diagnostics, not universal punctuation law."
+  ],
+  "marketing-buzzword": [
+    "SC-COPY",
+    "Replace interchangeable hype with specific truthful product language."
+  ],
+  "aphoristic-cadence": [
+    "SC-COPY",
+    "Review repeated pseudo-profound contrast formulas across multiple sections, not one truthful useful contrast; source repetition thresholds remain contextual."
+  ],
+  "oversized-h1": [
+    "SC-TYPE",
+    "Balance headline scale with the actual offer, navigation, action and supported viewport."
+  ],
+  "extreme-negative-tracking": [
+    "SC-TYPE",
+    "Check glyph collisions and reading before retaining compressed tracking."
+  ],
+  "broken-image": [
+    "SC-MEDIA",
+    "Verify intended assets actually load and do not present fallback placeholders as finished imagery."
+  ],
+  "script-error": [
+    "SC-ENGINEERING",
+    "Investigate actual load exceptions and their task impact; source presence alone is not runtime failure proof."
+  ],
+  "content-hidden-at-rest": [
+    "SC-MOTION",
+    "Core content remains available before or without animation/script execution."
+  ],
+  "edge-flush-cards": [
+    "SC-COMPOSITION",
+    "Provide intentional scroller-edge breathing room where it aids readability and target access."
+  ],
+  "text-occlusion": [
+    "SC-ACCESS",
+    "Prevent overlapping elements from obscuring required text or focus/action targets."
+  ],
+  "first-viewport-column-overflow": [
+    "SC-COMPOSITION",
+    "Resolve unintended column imbalance and viewport overflow without arbitrary clipping."
+  ],
+  "gray-on-color": [
+    "SC-COLOR",
+    "Verify secondary text readability and intentional palette relationship; gray itself is not a technical failure."
+  ],
+  "low-contrast": [
+    "SC-ACCESS",
+    "Measure the actual rendered text/control role under applicable contrast requirements."
+  ],
+  "layout-transition": [
+    "SC-MOTION",
+    "Choose layout-affecting animation only when meaning and measured performance justify it."
+  ],
+  "line-length": [
+    "SC-TYPE",
+    "Set readable measure for the language and task; a character count is a contextual diagnostic."
+  ],
+  "cramped-padding": [
+    "SC-COMPOSITION",
+    "Ensure content and touch/focus targets have adequate space for their actual context."
+  ],
+  "body-text-viewport-edge": [
+    "SC-COMPOSITION",
+    "Keep reading content comfortably separated from the viewport boundary at supported widths."
+  ],
+  "tight-leading": [
+    "SC-TYPE",
+    "Verify line separation and descender clearance on the real font and copy."
+  ],
+  "skipped-heading": [
+    "SC-ACCESS",
+    "Maintain meaningful semantic heading structure and assistive navigation rather than using heading tags for size."
+  ],
+  "heading-rhythm": [
+    "SC-COMPOSITION",
+    "Use spacing to associate headings with the content they introduce."
+  ],
+  "justified-text": [
+    "SC-TYPE",
+    "Use justification only if actual column, language and hyphenation produce readable spacing."
+  ],
+  "tiny-text": [
+    "SC-TYPE",
+    "Do not shrink ordinary reading content into decorative microtext."
+  ],
+  "undersized-ui-text": [
+    "SC-ACCESS",
+    "Make functional labels readable and scalable for the supported use scene."
+  ],
+  "all-caps-body": [
+    "SC-TYPE",
+    "Reserve uppercase treatment for deliberate roles instead of reflexively styling long reading text."
+  ],
+  "wide-tracking": [
+    "SC-TYPE",
+    "Keep extended tracking readable and role-specific rather than applying display styling to paragraphs."
+  ],
+  "text-overflow": [
+    "SC-ACCESS",
+    "Prevent required content from clipping or escaping its usable container."
+  ],
+  "repeated-container-text": [
+    "SC-COPY",
+    "Inspect the same literal repeated across three or more different slots of one panel for accidental duplication; useful repeated labels across navigation or screens remain legitimate."
+  ],
+  "clipped-overflow-container": [
+    "SC-ACCESS",
+    "Ensure positioned menus, popovers and focus targets are not clipped by ancestors."
+  ],
+  "design-system-font": [
+    "SC-DIRECTION",
+    "Check font drift against the current chosen contract; authorized redesign may replace the incumbent contract."
+  ],
+  "design-system-color": [
+    "SC-DIRECTION",
+    "Resolve unexplained token drift while allowing justified semantic/data roles and authorized identity changes."
+  ],
+  "design-system-radius": [
+    "SC-DIRECTION",
+    "Keep role-based shape rules consistent; authorized new design can change them."
+  ],
+  "design-system-font-size": [
+    "SC-DIRECTION",
+    "Verify role-based scale consistency with responsive and accessibility requirements."
+  ],
+  "gpt-thin-border-wide-shadow": [
+    "SC-STRUCTURE",
+    "Avoid redundant decorative depth treatments unless a coherent material system supports both."
+  ],
+  "repeating-stripes-gradient": [
+    "SC-MEDIA",
+    "A repeating stripe texture needs subject or information meaning, not automatic AI atmosphere."
+  ],
+  "codex-grid-background": [
+    "SC-MEDIA",
+    "A visible grid must support an actual canvas/map/measurement or committed identity, not generic technical costume."
+  ],
+  "theater-slop-phrase": [
+    "SC-COPY",
+    "Avoid reflexively dismissing concepts with the source-listed theater wording; a genuine analytical use is not automatically slop."
+  ],
+  "image-hover-transform": [
+    "SC-MOTION",
+    "Animate image hover only for meaningful interaction with accessible equivalent feedback."
+  ]
+}

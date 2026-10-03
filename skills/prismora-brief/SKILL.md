@@ -18,7 +18,7 @@ Record: target routes/components; create vs visual refinement vs structural rede
 
 For new work, sketch a narrative as section jobs rather than fixed hero/features/testimonials/pricing. For apps, map navigation and state transitions before decorating containers. Each major element needs a role: explanation, proof, navigation, work or expressive identity. Remove duplication only when it does not hide required information.
 
-Keep durable product truth separate from per-surface art direction and temporary implementation notes. Existing PRODUCT.md/DESIGN.md are authoritative user files: read and extend only when authorized; do not replace them. Optional `.prismora` state is a record, not a second product model.
+Keep durable product truth separate from per-surface art direction and temporary implementation notes. Existing PRODUCT.md/DESIGN.md are authoritative user files: read and extend only when authorized; do not replace them. Versioned `.prismora` source/model/config observations are scoped records, not a second business backend or replacement for authoritative product facts. When the real Node package is available, `init` preserves existing PRODUCT.md/DESIGN.md and `validate` reports bounded source freshness; neither command establishes product understanding or visual quality.
 
 ## Failure tests
 Could this brief describe ten unrelated products unchanged? Does it invent features/users/proof? Does "premium" secretly mean "black/gold"? Does a redesign scope forbid the structural changes it needs? Does asking another question merely move design work back to the user? Resolve those failures before proceeding.

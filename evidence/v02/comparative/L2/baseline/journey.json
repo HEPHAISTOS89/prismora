@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "kind": "common-outcome-browser-journey",
+  "case": "L2",
+  "arm": "baseline",
+  "phase": "frozen-first-output",
+  "source_sha256": "e096828dd76dc8a77d2f807f95c438cdc3a142782214df5e7f11259b9fb51362",
+  "generation_turn_completed": true,
+  "generation_exit_code": 0,
+  "created_at": "2026-10-03T12:35:33.264Z",
+  "boundary": "isolated-local-synthetic",
+  "widths": [
+    {
+      "width": 1440,
+      "reduced_motion": "reduce",
+      "events": [
+        {
+          "name": "start focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "pause focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "reset focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit empty email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "fill invalid email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit invalid email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "fill valid synthetic email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit valid email with Enter",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "navigate real internal section",
+          "status": "performed",
+          "body_changed": false
+        }
+      ],
+      "assertions": [
+        {
+          "name": "visible local/synthetic boundary",
+          "status": "passed"
+        },
+        {
+          "name": "focus session starts, ticks, pauses, and resets",
+          "status": "passed"
+        },
+        {
+          "name": "empty email yields visible useful error",
+          "status": "passed"
+        },
+        {
+          "name": "invalid email yields visible useful error",
+          "status": "passed"
+        },
+        {
+          "name": "keyboard valid submission stays honest local preview",
+          "status": "passed"
+        },
+        {
+          "name": "real internal navigation reaches target",
+          "status": "passed"
+        }
+      ],
+      "failures": []
+    },
+    {
+      "width": 390,
+      "reduced_motion": "reduce",
+      "events": [
+        {
+          "name": "start focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "pause focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "reset focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit empty email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "fill invalid email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit invalid email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "fill valid synthetic email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit valid email with Enter",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "navigate real internal section",
+          "status": "performed",
+          "body_changed": false
+        }
+      ],
+      "assertions": [
+        {
+          "name": "visible local/synthetic boundary",
+          "status": "passed"
+        },
+        {
+          "name": "focus session starts, ticks, pauses, and resets",
+          "status": "passed"
+        },
+        {
+          "name": "empty email yields visible useful error",
+          "status": "passed"
+        },
+        {
+          "name": "invalid email yields visible useful error",
+          "status": "passed"
+        },
+        {
+          "name": "keyboard valid submission stays honest local preview",
+          "status": "passed"
+        },
+        {
+          "name": "real internal navigation reaches target",
+          "status": "passed"
+        }
+      ],
+      "failures": []
+    },
+    {
+      "width": 320,
+      "reduced_motion": "reduce",
+      "events": [
+        {
+          "name": "start focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "pause focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "reset focus session",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit empty email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "fill invalid email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit invalid email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "fill valid synthetic email",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "submit valid email with Enter",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "navigate real internal section",
+          "status": "performed",
+          "body_changed": false
+        }
+      ],
+      "assertions": [
+        {
+          "name": "visible local/synthetic boundary",
+          "status": "passed"
+        },
+        {
+          "name": "focus session starts, ticks, pauses, and resets",
+          "status": "passed"
+        },
+        {
+          "name": "empty email yields visible useful error",
+          "status": "passed"
+        },
+        {
+          "name": "invalid email yields visible useful error",
+          "status": "passed"
+        },
+        {
+          "name": "keyboard valid submission stays honest local preview",
+          "status": "passed"
+        },
+        {
+          "name": "real internal navigation reaches target",
+          "status": "passed"
+        }
+      ],
+      "failures": []
+    }
+  ],
+  "limits": [
+    "Fixture interactions, not backend/payment/enrollment proof.",
+    "N1 guidance-only; model output may be incomplete when generation timed out.",
+    "Assertions and screenshots are task-specific, not complete usability/accessibility/creative-quality proof."
+  ],
+  "status": "passed"
+}

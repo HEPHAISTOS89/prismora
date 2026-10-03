@@ -3,7 +3,7 @@
 
 Prismora transforms a vague request into a product-specific web direction, creates and integrates original assets, implements purposeful motion, then uses the page in a browser and repairs observed failures. A screenshot is not a user journey.
 
-Private experimental 0.1 system. Web/landing pages/web applications first. Universal superiority over existing systems is a goal, not an established result.
+Private experimental 0.2 system (implementation and laboratory verification in progress). Web/landing pages/web applications first. Universal superiority over existing systems is a goal, not an established result.
 
 ## Use
 Design-language shorthand: `/prismora create the landing page`, `/prismora audit checkout`, `/prismora assets hero`, `/prismora animate onboarding`, `/prismora repair the failed submit`.
@@ -13,16 +13,30 @@ Design-language shorthand: `/prismora create the landing page`, `/prismora audit
 Modes: init, explore, create, redesign, audit, repair, polish, assets, animate, typography, layout, responsive, verify, resume.
 
 ## System
-One main skill + eight explicit capability skills; context-dependent visual knowledge; optional Python CLI for routing/inventory/session/evidence; optional Playwright runner for real safe local interactions; native browser and image tools preferred when available.
+One main skill + eight explicit capability skills; context-dependent visual knowledge; Node/npm CLI for owned resource lifecycle, preserved product/design configuration, source-bound inspection and declared journeys; legacy optional Python routing/inventory/session/evidence; Playwright runner for real safe local interactions; native browser and image tools preferred when available.
 
 Image generation is first-class: original hero assets, illustration, texture and isolated raster layers animated in code. Real controls and text stay DOM. Requested image-model names are never presented as the actual backend without tool evidence.
 
 ## Anti-slop and observed results
 The lazy visual floor combines **53 source-backed rules** from pinned Impeccable and Taste Skill audits: integrity/function refusals, strong visual defaults, and contextual choices. Exceptions need product-specific justification and current rendered/functional evidence, not the word “intentional”.
 
+The [source-specific coverage](skills/prismora-direction/references/source-rule-coverage.md) adds pinned dispositions and contradiction handling. Exhaustive atomic source-rule adoption remains under review; file/hash accounting is not that proof.
+
 See the [combined floor](skills/prismora-direction/references/anti-slop.md), [initial comparative pilot](https://github.com/HEPHAISTOS89/prismora/blob/main/benchmarks/RESULTS.md), [integrated decisions](docs/DECISIONS.md) and [current status](docs/STATUS.md). The four-arm pilot is one guidance-only landing task, not an overall ranking. Initial Prismora contrast defects and baseline product-clarity advantages are retained; a separate repaired example passed36real browser steps. Other comparative cases remain unexecuted.
 
 ## Install and test
+The intended public UX is `npx prismora install`, but **no public npm package has been published**. Authorized private-repository users can pack and invoke a local tarball:
+
+```sh
+npm ci --ignore-scripts
+npm pack
+npx --package ./prismora-0.2.0.tgz prismora install --project /absolute/project --dry-run
+npx --package ./prismora-0.2.0.tgz prismora install --project /absolute/project
+npx --package ./prismora-0.2.0.tgz prismora init --project /absolute/project --product "Your product"
+```
+
+Install provisions instructions/resources, not a browser, dependencies, model access or an AI run. Existing edits are not overwritten; uninstall keeps project documents and evidence. See the [v0.2 CLI guide](docs/v02/CLI.md), [acceptance specification](docs/v02/SPEC.md) and [current v0.2 status](docs/v02/STATUS.md).
+
 See [installation](docs/INSTALL.md), [architecture](docs/ARCHITECTURE.md), [evaluation](docs/EVALUATION.md), [sources](docs/SOURCES-AND-LICENSES.md) and the `evidence` directory in the [private source repository](https://github.com/HEPHAISTOS89/prismora). Resource ZIPs intentionally omit detailed audit/QA records.
 
 ```sh

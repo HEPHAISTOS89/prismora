@@ -1,0 +1,4088 @@
+{
+  "schema_version": 1,
+  "policy": "SC-COLOR",
+  "status": "INDEPENDENTLY_REVIEWED_SCOPED_INTERPRETATIONS",
+  "not_runtime_detectors": true,
+  "not_whole_corpus_completion": true,
+  "rules": [
+    {
+      "id": "TC0014",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Avoid choosing purple gradients by default rather than for brand meaning.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          39,
+          39
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          39,
+          39
+        ],
+        "source_span_sha256": "3211a554b45f2c5c3b87a55f67adac70b72681b7b8f60ca593345ea602c0c1c8",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0073",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Limit decorative accent proliferation without erasing error, warning, selected or data-series meaning.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          186,
+          186
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          186,
+          186
+        ],
+        "source_span_sha256": "c4293fded9f222a4ab0ada9a4bc655bbb19729a529eb91f6ba06f4c6ee7d4d9e",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0074",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Choose saturation from actual gamut, contrast and identity, not an unqualified 80-percent cap.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          186,
+          186
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          186,
+          186
+        ],
+        "source_span_sha256": "c4293fded9f222a4ab0ada9a4bc655bbb19729a529eb91f6ba06f4c6ee7d4d9e",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0075",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Avoid reflexive purple glow/neon but retain a coherent intentionally purple brand.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          187,
+          188
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          187,
+          188
+        ],
+        "source_span_sha256": "46a97427d3ae7974f37b824cb4e37b904be025b666d68ac5f6b50c81bfc5b8b6",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0076",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Coordinate neutral harmony and gradient restraint with the chosen palette.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          188,
+          188
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          188,
+          188
+        ],
+        "source_span_sha256": "2f734aea58a84597f93d4b222423df809cf13c616f1a109b50526a63b1c42cdc",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0077",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep the neutral palette intentional; purposeful warm/cool roles may coexist.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          189,
+          189
+        ],
+        "source_span_sha256": "b7b392a6495356dbaecff6061f76c4ea3f1241f4d73da2dedfdcd226eec05fd1",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0078",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep decorative accent roles stable across the whole surface.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          190,
+          190
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          190,
+          190
+        ],
+        "source_span_sha256": "74a6cfdaf1b4317c9d28d15462729297d0f0e4eb80a674ef7b9f323c602b4dc3",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              922,
+              922
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0079",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not remove truthful distinct semantic state colors to force a one-accent lock.",
+      "reason": "The source expressly treats a different status hue as broken even when it carries essential meaning.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          190,
+          190
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          190,
+          190
+        ],
+        "source_span_sha256": "74a6cfdaf1b4317c9d28d15462729297d0f0e4eb80a674ef7b9f323c602b4dc3",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              922,
+              922
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0080",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not reach automatically for the listed cream/brass/espresso families on every consumer brief.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          193,
+          197
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          193,
+          197
+        ],
+        "source_span_sha256": "c33e0deaf482e0471ac55b0de2d7a51ada82b9f96939ecb7937ed263db871327",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              928,
+              928
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0081",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Treat named hex families as recipe identification, not a technical blacklist.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          193,
+          196
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          193,
+          196
+        ],
+        "source_span_sha256": "b4ea5332e70aa91164cdf0d869f04fb7862b61e25b429de2acaf25c71b87729d",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              928,
+              928
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0083",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Use alternative palette families as candidates rather than mandatory substitutes.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          198,
+          205
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          198,
+          205
+        ],
+        "source_span_sha256": "169144a962649bf586690f4f406b18b1b403fd7b61d10f00b2b1fca9ac46e7b8",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0084",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not require palette rotation at the cost of an established identity or explicit brief.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          206,
+          206
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          206,
+          206
+        ],
+        "source_span_sha256": "5ec31c3c1a72a77e8196ac921d2b96ae8b7f81ac89fe03afa32afa9cb9944aa3",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              928,
+              928
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0085",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Retain a genuinely justified warm-craft palette rather than inferring colors solely from product category.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          207,
+          207
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          207,
+          207
+        ],
+        "source_span_sha256": "80b7651fbcd62048b9d1d957a5b0f5081f6e1c03356bd01996833b6c3d85a7ab",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0176",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Avoid accidental theme inversion that makes neighboring sections feel like unrelated sites.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          343,
+          345
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          343,
+          345
+        ],
+        "source_span_sha256": "7f60f70bb249e68ef262ce5f98385db2e86c2fa88116321cdf19e45d059fbb95",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              921,
+              921
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0177",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "An intentional theme transition may serve a composition; one-switch-per-page is not a universal ceiling.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          346,
+          346
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          346,
+          346
+        ],
+        "source_span_sha256": "f14a24d5796eedb56f05897bd73dd12f97afb7506069d12d28e7ada97b0cbfc9",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0218",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Supported appearance modes follow product/user scope; not every consumer surface needs two themes.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          532,
+          532
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          532,
+          532
+        ],
+        "source_span_sha256": "d45790a84287f91a98ca86d44fe226e315cebc1daa392e2d3b00560509296266",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              967,
+              967
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0221",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep actual brand meaning recognizable when adapting dark appearance.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          534,
+          534
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          534,
+          534
+        ],
+        "source_span_sha256": "e0b63f6c614af8cf8ec3d7918e4f808b3cd422070d6813a3a623ae5241f832d8",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              967,
+              967
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0222",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Respect system appearance unless the actual product/user intentionally specifies otherwise.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          535,
+          535
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          535,
+          535
+        ],
+        "source_span_sha256": "34112d6b059e8cb37abafdd99b5fbbf02ffb37ff3b02a9ba26bacf63bdac34b3",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0239",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Choose supported themes from the brief rather than automatically assuming dual mode.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          574,
+          574
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          574,
+          574
+        ],
+        "source_span_sha256": "6244498505ab1c66fefcb67cee9a2dd926f94cecceed4df16704b2085350d175",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0244",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Maintain recognizable primary brand color without assuming literal hue/chroma invariance.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          584,
+          584
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          584,
+          584
+        ],
+        "source_span_sha256": "a51b0d6b06cdb8f65bcab68cb899158b011f93549d2e4ed37759e82db548597f",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0245",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Pure black/white may be appropriate; depth preference does not override task/contrast/identity.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          585,
+          585
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          585,
+          585
+        ],
+        "source_span_sha256": "5112e68ca3df80810e11fdc354b362121e4b16f4bc6e9715e2f44d1d3a7fff27",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0246",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Respect selected/system appearance and offer a toggle only where useful to the product.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          588,
+          588
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          588,
+          588
+        ],
+        "source_span_sha256": "0c1c4f7eb0657d849b73762e12bc1810bdd6f267833137eebb5f0bab6cb74d47",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0250",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Off-black is an optional surface choice rather than a ban on pure-black themes.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          601,
+          601
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          601,
+          601
+        ],
+        "source_span_sha256": "13f426a0aebad67b6b359d3dde1e8c85e487f566fbdfa85049fc6e878cc4033d",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0251",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Avoid saturation that fights readability or palette coherence, not all vivid accents.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          602,
+          602
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          602,
+          602
+        ],
+        "source_span_sha256": "5bf04373fb251a03cedb88321b6f49ce2a417978e690ad632ffefb431595d832",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0333",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Inspect existing brand colors before applying generic palette bans.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          806,
+          806
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          806,
+          806
+        ],
+        "source_span_sha256": "0ea88c2e150b494cb21cb177b0766edee2ed32990143cf1d18e8d064ec1a80b1",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0354",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Document block-specific supported appearance tokens.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          884,
+          884
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          884,
+          884
+        ],
+        "source_span_sha256": "24a192238bec5b6e803d79cb4e0d27aba5ee375eeb3e5e53394aa58912737857",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0375",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Adapt selected glass tokens to supported dark mode without assuming sample colors suit the product.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1181,
+          1190
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1181,
+          1190
+        ],
+        "source_span_sha256": "f5da41707ef8921ab8ca2ad73650c0de46235cbda1fa6064c858abe1ce4c3adc",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0403",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Restrain gratuitous decorative accents without erasing semantic state/data color distinctions.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          45,
+          45
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          45,
+          45
+        ],
+        "source_span_sha256": "034fbeeefcf7cabdb138aab6277a13dbb81a8ecef7ba7be41523e3617fdfefa4",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0404",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Choose saturation for actual contrast and identity rather than a universal eighty-percent ceiling.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          45,
+          45
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          45,
+          45
+        ],
+        "source_span_sha256": "034fbeeefcf7cabdb138aab6277a13dbb81a8ecef7ba7be41523e3617fdfefa4",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0405",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Avoid reflexive purple glow and neon, but retain a grounded coherent purple brand.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          46,
+          46
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          46,
+          46
+        ],
+        "source_span_sha256": "13f33102da3ca50cb0ee3a6e266ec44029d524710335ea0886f661ef3f6a70d5",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0406",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Keep palette roles stable; purposeful warm/cool neutrals may coexist.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          47,
+          47
+        ],
+        "source_span_sha256": "f673107caec73756e81cdade84512a7ffd0242c8a976245aa87466609c58ce29",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0445",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Pure black is a legitimate deliberate surface choice, not a universal defect.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          102,
+          102
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          102,
+          102
+        ],
+        "source_span_sha256": "d0cd330171b0161cb8b8b3c236ee3cb8a1a2a9df0b95f499c0906e18129913d5",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0446",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Restrain saturation that fights actual legibility or identity coherence.",
+      "reason": "Anti-generic diagnostic: remove unjustified repetition or costume, not a useful product pattern; check the actual rendered role.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          103,
+          103
+        ],
+        "source_span_sha256": "33516a59cc00e1698aeed5823af620b13cca1a5dc381b1225303a7f6ba083acb",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0472",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "The prescribed pale canvas/white card/border palette is one recipe, not a product-independent requirement.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          197,
+          197
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          197,
+          197
+        ],
+        "source_span_sha256": "052a08f2dcfca072c96fec6a8813b94be328ca4bff24489d9eb35dad1d994648",
+        "mappings": {
+          "policy_id": "SC-COLOR",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "SP-MINI-011",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Avoid expansive saturated primary-color surfaces by default in this restrained direction; an actual product need can earn a scoped exception.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          17,
+          17
+        ],
+        "line_sha256": "c9507bd4a5183718f2acfe7df15af727b85304a09f5a43b8b580542e8918164b",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L17"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-011",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-012",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Treat no-gradient styling as a conditional minimalist recipe, not a ban on gradients in all designs.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          18,
+          18
+        ],
+        "line_sha256": "df5fe32849f3db835b82dd0961b4d3b36476027a534c219c33e7f4319dac20e1",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L18"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-012",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-013",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Avoid neon atmosphere by reflex in the restrained identity.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          18,
+          18
+        ],
+        "line_sha256": "df5fe32849f3db835b82dd0961b4d3b36476027a534c219c33e7f4319dac20e1",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L18"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-013",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-014",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Treat the no-glass rule as contextual; its own navbar-blur exception must remain explicit.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          18,
+          18
+        ],
+        "line_sha256": "df5fe32849f3db835b82dd0961b4d3b36476027a534c219c33e7f4319dac20e1",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L18"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-014",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-029",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The off-black body-text preference does not forbid readable pure black.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          29,
+          29
+        ],
+        "line_sha256": "f46b2bf3f389aa7f66be8cf0401043d410db7eb139969f81d488939ce6b92834",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L29"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-029",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-030",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Use muted secondary gray only when its rendered text contrast remains adequate.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          29,
+          29
+        ],
+        "line_sha256": "f46b2bf3f389aa7f66be8cf0401043d410db7eb139969f81d488939ce6b92834",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L29"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-030",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-032",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Use color for deliberate semantic meaning or restrained accents in this preset.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          32,
+          32
+        ],
+        "line_sha256": "b8c69ba41782779a800b61726d2746d4c051bc187f1f1076c1fa7ff52f287f38",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L32"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-032",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-033",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The white/bone/off-white canvas options are preset alternatives, not a universal background law.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          33,
+          33
+        ],
+        "line_sha256": "258f3665507d5bb0caffdc09262c36d375af62fee0800091de94d6f184b4be15",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L33"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-033",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-034",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The white/near-white card surfaces are contextual palette roles rather than mandatory hex values.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          34,
+          34
+        ],
+        "line_sha256": "2c4832b7bf5a46a6a973c8b308e4d81a814898b70f7bddbc021bf7f67b14cb2f",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L34"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-034",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-036",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The pastel-only accent preference applies to this chosen identity, not to necessary warning/error/data distinctions.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          36,
+          36
+        ],
+        "line_sha256": "cf8e89a11b847274fad8278cba89ecd2c88db6eb28a3c6a214a8206a054e2f71",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L36"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-036",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-037",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The paired pale-red fill and darker-red text are palette examples; verify their actual foreground/background contrast before use.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          37,
+          37
+        ],
+        "line_sha256": "d5b8dcaf5a6e9e0f31d08d292d1974fda1907f1bf01ff54a27bfc8b7c532bf52",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L37"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-037",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-038",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The paired pale-blue fill and darker-blue text are palette examples; verify their actual foreground/background contrast before use.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          38,
+          38
+        ],
+        "line_sha256": "6e2f297e349c145c1f7ca6f11fbcde951ec30f6f20008d8d7c37175afbb8ede0",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L38"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-038",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-039",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The paired pale-green fill and darker-green text are palette examples; verify their actual foreground/background contrast before use.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          39,
+          39
+        ],
+        "line_sha256": "d7b15c2b0183922ae97dd46c9e079c12e5aba72c14bc9ab1d7ac775817627f27",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L39"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-039",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-040",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The paired pale-yellow fill and darker-yellow text are palette examples; verify their actual foreground/background contrast before use.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          40,
+          40
+        ],
+        "line_sha256": "a7f742d7c8aa609a64195c9fe3af33acc9460f6dffb177e7f37d76ffd62b6f1d",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L40"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-040",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-045",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The dark-fill/white-label CTA pair is a suggested hierarchy treatment; verify actual contrast and product palette fit.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          49,
+          49
+        ],
+        "line_sha256": "21ed1e91fe92a3fae187253bc5de7a7188122644aaf2f713020519fbaa8d6ac7",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L49"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-045",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-MINI-053",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Apply pastel badge fills only when consistent with actual status meaning and contrast.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          54,
+          54
+        ],
+        "line_sha256": "cad829943860df24c6fc2351a038bd830dbf6215ce7dbc325abf98847e2134d5",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L54"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-MINI-053",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-SOFT-025",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The near-black substrate is an optional ethereal-glass palette.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          25,
+          25
+        ],
+        "line_sha256": "e7b4ff0c9405828db9e388de4b0bab509f68231592f6fc81e7edb011b4b9c230",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L25"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-SOFT-025",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-SOFT-026",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Purple/emerald radial atmosphere is a selected material recipe, not an automatic technology-category identity.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          25,
+          25
+        ],
+        "line_sha256": "e7b4ff0c9405828db9e388de4b0bab509f68231592f6fc81e7edb011b4b9c230",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L25"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-SOFT-026",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-SOFT-029",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Cream, sage and espresso options are optional editorial-luxury roles, not automatic lifestyle colors.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          26,
+          26
+        ],
+        "line_sha256": "482c04aa64c3867e84c75235abd0e5b98a09d491d6f41fa1bd7ce6bf069e33b8",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L26"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-SOFT-029",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-SOFT-032",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "White/silver grounds are optional soft-structuralism palette choices.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          27,
+          27
+        ],
+        "line_sha256": "04a761c0b2dcb291a106f4a70c9ea5027be61815176149247c7caa5f073890b8",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L27"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-SOFT-032",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-010",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The print archetype uses a light paper-like substrate by choice.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          17,
+          17
+        ],
+        "line_sha256": "a0f85c23e7522448d98616d06f16785cc8b69acf60fadc06912dbe42438d81e6",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L17"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-010",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-011",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Primary red may act as its accent or alert role, but must not blur distinct semantic states.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          17,
+          17
+        ],
+        "line_sha256": "a0f85c23e7522448d98616d06f16785cc8b69acf60fadc06912dbe42438d81e6",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L17"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-011",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-016",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Dark-only presentation belongs to the terminal preset; user and use-scene needs can require another theme.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          21,
+          21
+        ],
+        "line_sha256": "bca49357ed5c124fb7b988d714fa12991c1853ed288ff3bfeaf7f56774f71778",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L21"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-016",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-044",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The no-gradient doctrine is scoped to the selected industrial material language.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          50,
+          50
+        ],
+        "line_sha256": "1b77ac68054e4cfcce5af7e8ef73d3fb04ddea2ee51a86c438dd7a1416c94a66",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L50"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-044",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-045",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A physical/primitive-display palette is an optional metaphor, not a universal product color system.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          50,
+          50
+        ],
+        "line_sha256": "1b77ac68054e4cfcce5af7e8ef73d3fb04ddea2ee51a86c438dd7a1416c94a66",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L50"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-045",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-048",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Choose a coherent substrate family for this direction.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          52,
+          52
+        ],
+        "line_sha256": "51be7304b7627e192ad4f2ce53a06b76c5a25e1b4d5b63646eb26b9fda65bf99",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L52"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-048",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-049",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A blanket ban on light/dark surfaces or themes is not adopted when semantics, use scene or user control requires them.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          52,
+          52
+        ],
+        "line_sha256": "51be7304b7627e192ad4f2ce53a06b76c5a25e1b4d5b63646eb26b9fda65bf99",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L52"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-049",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-050",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The two paper-like background values are optional print-substrate samples.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          55,
+          55
+        ],
+        "line_sha256": "e6709e08d7b6d40cb3aa8a0905ac39000cc32eee2bac8fb5eb0a27668fe1d8f9",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L55"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-050",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-051",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The carbon-like dark foreground range is an optional print-text role and must pass actual contrast.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          56,
+          56
+        ],
+        "line_sha256": "672b6e4c297ee5d141abae3e97b88a5294f77dbecddd346a74826a603597fe3b",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L56"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-051",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-052",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Hazard red is the proposed print accent.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          57,
+          57
+        ],
+        "line_sha256": "12f63676da40f0d3fb3444ca8a9a23e5906cbd65abe9f1aff7c57f00bbc46ef9",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L57"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-052",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-053",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A red-only accent rule cannot erase actual state/data distinctions.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          57,
+          57
+        ],
+        "line_sha256": "12f63676da40f0d3fb3444ca8a9a23e5906cbd65abe9f1aff7c57f00bbc46ef9",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L57"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-053",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-054",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Strike-through, structural emphasis and key-data emphasis each require true information meaning, not arbitrary red decoration.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          57,
+          57
+        ],
+        "line_sha256": "12f63676da40f0d3fb3444ca8a9a23e5906cbd65abe9f1aff7c57f00bbc46ef9",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L57"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-054",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-055",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The near-black values are proposed terminal substrates.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          60,
+          60
+        ],
+        "line_sha256": "ecd67e48ac02d2738e024c96e644d2d18113eca2dde5ac0248226c6b15d868b1",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L60"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-055",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-056",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Pure black is not universally forbidden; actual ambient/use-scene and contrast govern.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          60,
+          60
+        ],
+        "line_sha256": "ecd67e48ac02d2738e024c96e644d2d18113eca2dde5ac0248226c6b15d868b1",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L60"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-056",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-057",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The white-phosphor foreground is optional terminal styling and needs actual contrast verification.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          61,
+          61
+        ],
+        "line_sha256": "4f3cf34d4c2175da8681bb121edb581105dcd13a834c3fc8c96c3689fa81e6a1",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L61"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-057",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-058",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "The red accent carries the chosen terminal-world role; same-palette continuity is not permission to merge distinct statuses.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          62,
+          62
+        ],
+        "line_sha256": "1bae1798c7dd503a532a31193a2abc72560dcad8e807e306d4b183a56a470603",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L62"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-058",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-059",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Terminal green is an optional status/readout accent.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          63,
+          63
+        ],
+        "line_sha256": "f8a82cbc978f93beb74f8b2eb7c51b5260264586cf25ef96d3732f346cd70e00",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L63"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-059",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-060",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Restricting green to one element is a preset quota, not a universal semantic-color rule.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          63,
+          63
+        ],
+        "line_sha256": "f8a82cbc978f93beb74f8b2eb7c51b5260264586cf25ef96d3732f346cd70e00",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L63"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-060",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-061",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Do not use terminal-green body text solely as a technical costume.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          63,
+          63
+        ],
+        "line_sha256": "f8a82cbc978f93beb74f8b2eb7c51b5260264586cf25ef96d3732f346cd70e00",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L63"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-061",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-BRUT-062",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Omit the accent if it has no actual purpose.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          63,
+          63
+        ],
+        "line_sha256": "f8a82cbc978f93beb74f8b2eb7c51b5260264586cf25ef96d3732f346cd70e00",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L63"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-BRUT-062",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-025",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Off-black or tinted dark is a suggested palette choice, not a universal ban on pure-black surfaces.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          33,
+          33
+        ],
+        "line_sha256": "75ce2418ace9a55da056757153b3b125823942e6017e5806e2ae83752497c4b3",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L33"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-025",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-026",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Avoid oversaturation that undermines hierarchy or reading; the 80% threshold is a recipe, not a universal limit.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          34,
+          34
+        ],
+        "line_sha256": "3b67446d7f324bb2b80969885181281b4ba9764265204c0e06aa942a701d7520",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L34"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-026",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-027",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Maintain coherent accent roles rather than arbitrary color changes; one-accent doctrine cannot erase state or data-series meaning.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          35,
+          35
+        ],
+        "line_sha256": "62c079b9e56fc48500f9643fd7960547bc96cf209be023efbad7e139533e2ee4",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L35"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-027",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-028",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Use a deliberate neutral palette; purposeful warm/cool contrast is permitted when it serves real roles.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          36,
+          36
+        ],
+        "line_sha256": "f7cb1f91aa21f625b3cf13c3db582c42ae716cde66b50b820d7de0778163de32",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L36"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-028",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-029",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Do not reflexively give every technology product purple/blue gradients; use a grounded palette rather than globally banning those hues.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          37,
+          37
+        ],
+        "line_sha256": "1e44b298cbff07cc08b8f1fb0b97e9235929c4a71c25e843b070cd5de2ad459d",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L37"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-029",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-035",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Avoid unexplained section-to-section theme flips.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          42,
+          42
+        ],
+        "line_sha256": "bec1a2a16b720f16c1a39280e14ae394d60e2dae47a1d63c1d4367ba51030d0c",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L42"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-035",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-036",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A whole-page single-tone requirement is contextual; a grounded contrast section or theme switch may remain.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          42,
+          42
+        ],
+        "line_sha256": "bec1a2a16b720f16c1a39280e14ae394d60e2dae47a1d63c1d4367ba51030d0c",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L42"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-036",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-037",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A darker same-palette surface is one possible distinction, not mandatory treatment.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          42,
+          42
+        ],
+        "line_sha256": "bec1a2a16b720f16c1a39280e14ae394d60e2dae47a1d63c1d4367ba51030d0c",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L42"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-037",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "SP-RED-167",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Resolve actual palette clashes and inappropriate saturation before arbitrary novelty.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          164,
+          164
+        ],
+        "line_sha256": "34a7aadb49fc0fffcc24468a7059ebb8a5437a3592a81b4214ab0ff289d802c9",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L164"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-COLOR",
+        "mapped_existing_53_ids": [
+          "F05",
+          "D15",
+          "D16",
+          "C02"
+        ],
+        "mapped_policy_id": "SC-COLOR",
+        "new_source_rule_id": "SP-RED-167",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Token-role map, observed contrast on actual surfaces, light/dark/use-scene reasoning and state distinguishability."
+      }
+    },
+    {
+      "id": "IC0047",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Prefer cohesive readable secondary colors; a deliberate readable neutral remains valid.",
+      "reason": "Hue choice is a style preference, not an accessibility verdict.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          9,
+          9
+        ]
+      },
+      "source_meaning": "Secondary text on colored surfaces derives from surface hue or foreground, never neutral gray.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          9,
+          9
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A001"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0085",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Prefer readable hierarchy; a justified brand/material lettering effect is conditional.",
+      "reason": "Retain the source purpose while making its technique or quota conditional on user scope, visitor mode, platform and actual evidence; it cannot waive truth or usability.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          33,
+          33
+        ]
+      },
+      "source_meaning": "Avoid gradient lettering and use size or weight for emphasis.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          33,
+          33
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [
+          "D16"
+        ],
+        "manual_interpretation_ids": [
+          "A007"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0097",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Choose light/dark appearance from audience, setting and ambient light, not category habit.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          42,
+          42
+        ]
+      },
+      "source_meaning": "Choose light/dark appearance from audience, setting and ambient light, not category habit.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          42,
+          42
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A008"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0252",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Choose color strategy before individual colors.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Choose color strategy before individual colors.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0253.1",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Apply this subconstraint only within the original contextual adaptation: Treat strategies and percentage/role counts as optional recipes, preserving necessary state/data roles.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Restrained color uses tinted neutrals and one accent.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning.",
+        "split_from": "IC0253"
+      }
+    },
+    {
+      "id": "IC0253.2",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Apply this subconstraint only within the original contextual adaptation: Treat strategies and percentage/role counts as optional recipes, preserving necessary state/data roles.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Committed color assigns a saturated field roughly 30–60% of the surface.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning.",
+        "split_from": "IC0253"
+      }
+    },
+    {
+      "id": "IC0253.3",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Apply this subconstraint only within the original contextual adaptation: Treat strategies and percentage/role counts as optional recipes, preserving necessary state/data roles.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Full color uses three or four coordinated roles.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning.",
+        "split_from": "IC0253"
+      }
+    },
+    {
+      "id": "IC0253.4",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Apply this subconstraint only within the original contextual adaptation: Treat strategies and percentage/role counts as optional recipes, preserving necessary state/data roles.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Drenched color makes the surface itself the color.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning.",
+        "split_from": "IC0253"
+      }
+    },
+    {
+      "id": "IC0254",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Persuade/Experience may choose bolder strategies when the brief permits them.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Persuade/Experience may choose bolder strategies when the brief permits them.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0255",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Commit color at intentional region scale instead of scattering meaningless accents.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Commit color at intentional region scale instead of scattering meaningless accents.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0256",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Decide dark/light from audience location and physical lighting scene, not a habitual default.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "source_meaning": "Decide dark/light from audience location and physical lighting scene, not a habitual default.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          65,
+          65
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0470",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Use palette in shell/rail/header/ground, not only one unmotivated accent.",
+      "reason": "Preserve mode-specific intent; exact recipe or expressive intensity is conditional on the actual brief and supported interface.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "source_meaning": "Use palette in shell/rail/header/ground, not only one unmotivated accent.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0471",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Color communicates actual state.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "source_meaning": "Color communicates actual state.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0472",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Color differentiates data series.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "source_meaning": "Color differentiates data series.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0473",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Color identifies selection.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "source_meaning": "Color identifies selection.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0474",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Color may support the signature move.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "source_meaning": "Color may support the signature move.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0475",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Do not equate grayscale with quality; a deliberately neutral working surface can still be right.",
+      "reason": "Preserve mode-specific intent; exact recipe or expressive intensity is conditional on the actual brief and supported interface.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "source_meaning": "A gray screen with one accent is not inherently restrained or polished.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-COLOR"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          7,
+          7
+        ],
+        "policy_ids": [
+          "SC-COLOR"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "tracked_population": 3455,
+  "included_sources": 146,
+  "included_text_sources": 90,
+  "included_taste_texts": 40,
+  "native_sources": 56,
+  "source_statements": 11805,
+  "normative_candidates": 8060,
+  "context_statements": 3745,
+  "canonical_rule_annotations": 150,
+  "unique_canonical_rule_annotation_ids": 150,
+  "native_detector_ids": 61,
+  "maintained_policies": 17,
+  "legacy_rules": 53,
+  "manual_scoped_interpretations": 261,
+  "normative_candidates_in_manually_interpreted_single_lines": 252,
+  "normative_candidates_in_manually_interpreted_small_spans": 619,
+  "normative_candidates_outside_manually_interpreted_small_spans": 7441,
+  "statement_decisions": {
+    "adapt": 11663,
+    "reject": 142
+  },
+  "population_decisions": {
+    "mapped": 1176,
+    "exclude": 2133,
+    "include": 146
+  }
+}

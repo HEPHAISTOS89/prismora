@@ -234,7 +234,7 @@ def main(argv=None):
             for ancestor in [out,*out.absolute().parents]:
                 if ancestor.is_symlink(): raise ValueError('symlink archive path rejected')
             files=[]
-            for name in ('skills','references','src','scripts','docs','.codex-plugin','.agents/plugins','examples','assets'):
+            for name in ('skills','references','src','scripts','docs','.codex-plugin','.agents/plugins','examples','assets','bin','runtime','schemas','templates'):
                 d=repo/name
                 if d.is_symlink(): raise ValueError('symlink package directory rejected')
                 if not d.is_dir(): continue

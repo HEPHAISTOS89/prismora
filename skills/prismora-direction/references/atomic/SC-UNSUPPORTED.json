@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "policy": "SC-UNSUPPORTED",
+  "status": "INDEPENDENTLY_REVIEWED_SCOPED_INTERPRETATIONS",
+  "not_runtime_detectors": true,
+  "not_whole_corpus_completion": true,
+  "rules": [
+    {
+      "id": "TC0004",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not treat the asserted explanation of most bad LLM design as an established causal finding.",
+      "reason": "No controlled evidence is supplied for the source causal claim.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          15,
+          15
+        ],
+        "source_span_sha256": "a54bd253a827a2f3d4e5dde85313f2082287d7f622da4002a838621812d89a76",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0030",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not infer a current Shopify platform requirement solely from this source table.",
+      "reason": "Platform requirements need current official verification when acted on.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          92,
+          92
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          92,
+          92
+        ],
+        "source_span_sha256": "b2e7071cf4f1caffaaed6f58a8f74beff6412175c7ae9b66bd7b2ba10ec9bcd8",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0031",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not infer universal legal or regulatory mandates for named government design packages from this table.",
+      "reason": "Jurisdictional applicability and current requirements are not established by the source.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          95,
+          96
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          95,
+          96
+        ],
+        "source_span_sha256": "0658126c2ce5ae412dbb1d4e90a25db1b585c209b9ce0fe6ac4479b0a1d920c2",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0052",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not assert inevitable mobile collapse from any useState-driven animation.",
+      "reason": "The source performance generalization is not an observed profile.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          138,
+          138
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          138,
+          138
+        ],
+        "source_span_sha256": "9b452639fd3391e72095aeaf5fc3890adb5289f016b44897cacecfef854bd02e",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0067",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not claim a serif choice is the most experimentally established AI tell without evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          174,
+          174
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          174,
+          174
+        ],
+        "source_span_sha256": "f0da7d5e4ca94448c428105c9915e930a8ce9c73ecbba9b2f8f9c6b4b8e5d32f",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              927,
+              927
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0082",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not assert every previously shipped project used one palette without observing that history.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          197,
+          197
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          197,
+          197
+        ],
+        "source_span_sha256": "ee0b0bd7ca392346cff50a70403a0e928bc8f2eebc83a63a230696d34a662c82",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0272",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not treat the claimed production-test history as a quantified validated design benchmark.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          632,
+          632
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          632,
+          632
+        ],
+        "source_span_sha256": "5ab35e31b6fd0bb360df27905dd7ed308d5e2713a806d63f4b6550f043d922af",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0308",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not endorse the asserted most-common tested tell without source evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          687,
+          687
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          687,
+          687
+        ],
+        "source_span_sha256": "5ba20f150f016142126163b423d995d06f4f44648525aeafc4ee8f285bc9596d",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              920,
+              920
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0331",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not claim SEO is universally the single largest redesign risk without evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          802,
+          802
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          802,
+          802
+        ],
+        "source_span_sha256": "23a1d17c8d76c74fdacf4bb5214b375b7c5de49acbbe0eeba408ffd13446502a",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0340",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not report the stated seventy-percent value/forty-percent risk figures as measured evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          821,
+          821
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          821,
+          821
+        ],
+        "source_span_sha256": "0d7ce1c25c812e25fce978961291603b01e449021ff1f0d72cd3f6887ef44c3f",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [
+            "A246"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0400",
+      "level": "F",
+      "decision": "reject",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Do not treat an asserted statistical explanation of LLM design clichés as verified research.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          36,
+          36
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          36,
+          36
+        ],
+        "source_span_sha256": "4cb9acd2e089385b2551633969b3e6b44802003e99afce8a0ca9879937e6f22d",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0422",
+      "level": "F",
+      "decision": "reject",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Do not report inevitable mobile performance collapse without profiling.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          69,
+          69
+        ],
+        "source_span_sha256": "6e4f8490d5c4f6179e3063d95b87e738ec79fedd94ef8904b7ef4e443fd4875f",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0542",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not treat the claimed ranking of a palette as a recurring production-test tell as verified evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          192,
+          192
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          192,
+          192
+        ],
+        "source_span_sha256": "c37701e056468526d4e1c7c67b377f559fff06e7318479339131df96283b1d60",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0543",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not adopt the asserted most-violated eyebrow production-test ranking without the actual study evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          253,
+          253
+        ],
+        "source_span_sha256": "35de1706251feda09cae359d28929d949f95f6fae1f6e922e7e0fd6b7149284d",
+        "mappings": {
+          "policy_id": "SC-UNSUPPORTED",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              933,
+              933
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SP-SOFT-001",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Do not use an asserted agency price as evidence of visual quality or output value.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          10,
+          10
+        ],
+        "line_sha256": "f6bab75a3f76da6c8d22de8759a20239f1cd7748df99dff12c46e2fdab6d3d73",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L10"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-UNSUPPORTED",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02"
+        ],
+        "mapped_policy_id": "SC-UNSUPPORTED",
+        "new_source_rule_id": "SP-SOFT-001",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Traceable current primary source or an actual equal-condition experiment; otherwise mark hypothesis/unknown."
+      }
+    },
+    {
+      "id": "SP-SOFT-124",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reject the price-of-agency-build impression as a measurable acceptance criterion or cost/quality claim.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          98,
+          98
+        ],
+        "line_sha256": "162159d769f2b220a4d7b7ce923a290f3e743e0c54dbeeea48b4db1896f071c6",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L98"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-UNSUPPORTED",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02"
+        ],
+        "mapped_policy_id": "SC-UNSUPPORTED",
+        "new_source_rule_id": "SP-SOFT-124",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Traceable current primary source or an actual equal-condition experiment; otherwise mark hypothesis/unknown."
+      }
+    },
+    {
+      "id": "IC0235",
+      "level": "C",
+      "decision": "reject",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Do not use an unsupported equal-cost claim to justify spend or compulsory full-fidelity work.",
+      "reason": "The source supplies no provider/model/size timing experiment; actual cost depends on invoked service.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "source_meaning": "Image generation takes the same time at every fidelity.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ],
+        "policy_ids": [
+          "SC-UNSUPPORTED"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0266",
+      "level": "C",
+      "decision": "reject",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Do not claim measured provider behavior without a supplied experiment; evaluate this actual render instead.",
+      "reason": "No supporting measurement population or equal-condition evaluation accompanies the claim.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          72,
+          72
+        ]
+      },
+      "source_meaning": "Claude has a measured cream/serif/lamplight rendition prior, unlike other models.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          72,
+          72
+        ],
+        "policy_ids": [
+          "SC-UNSUPPORTED"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0289",
+      "level": "C",
+      "decision": "reject",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Treat this as an unverified design hypothesis, not superiority evidence or spending justification.",
+      "reason": "No experiment or primary supporting result is supplied in the source.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          93,
+          93
+        ]
+      },
+      "source_meaning": "Comp visualization is proven to produce the most ambitious compositions.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          93,
+          93
+        ],
+        "policy_ids": [
+          "SC-UNSUPPORTED"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0297",
+      "level": "C",
+      "decision": "reject",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Do not claim a measured universal model failure; retain source-bound rendered comparison as separate duty.",
+      "reason": "The causal/model-frequency assertion is unsupported by an accompanying experiment.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "source_meaning": "Models systematically mistake HTML/CSS/SVG recreation for success.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          103,
+          103
+        ],
+        "policy_ids": [
+          "SC-UNSUPPORTED"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0304",
+      "level": "C",
+      "decision": "reject",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Do not infer a provider/model capability ranking; inspect actual tools, budgets and demonstrated result.",
+      "reason": "No model benchmark supports the source ranking; workflow capability is not model-name proof.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          110,
+          110
+        ]
+      },
+      "source_meaning": "Comp-led requires frontier models and faster/smaller models stall at hero.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          110,
+          110
+        ],
+        "policy_ids": [
+          "SC-UNSUPPORTED"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0568",
+      "level": "F",
+      "decision": "reject",
+      "scope": "Core design work within applicable host authorization",
+      "constraint": "Do not adopt the empirical assertion without evidence.",
+      "reason": "A source assertion is not independently established evidence.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": "The source asserts that theming browser defaults is the cheapest craft signal and models most reliably omit it.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-UNSUPPORTED"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ],
+        "policy_ids": [
+          "SC-UNSUPPORTED"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered source read; direct line supports the concise meaning."
+      }
+    }
+  ]
+}

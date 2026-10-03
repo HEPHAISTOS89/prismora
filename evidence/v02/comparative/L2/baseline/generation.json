@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "case": "L2",
+  "arm": "baseline",
+  "phase": "frozen-first-output",
+  "model": {
+    "requested": "gpt-5.6-sol",
+    "reported": "per-call CLI selection; no hidden backend identity inferred"
+  },
+  "exit_code": 0,
+  "turn_completed": true,
+  "duration_seconds": 202.38,
+  "timeout": null,
+  "guidance_manifest": [],
+  "brief_sha256": "0d1be5bf72998e7372b3323cb1846e29a156f743ed7df4eb74099c98e8b05650",
+  "prompt_sha256": "86bed5efcde88af4bb4a1bc8a8ba1f5892d4d1ecf0e0b667175cc478ef87c426",
+  "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "index_sha256": "e096828dd76dc8a77d2f807f95c438cdc3a142782214df5e7f11259b9fb51362",
+  "tool_calls": 3,
+  "usage": [
+    {
+      "input_tokens": 140935,
+      "cached_input_tokens": 108544,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 7835,
+      "reasoning_output_tokens": 248
+    }
+  ],
+  "limits": [
+    "Guidance-only not full upstream engine.",
+    "N=1/case/arm; no statistical/global ranking.",
+    "No browser proof during generation; actual QA follows.",
+    "Raw host events retained privately in scratch, not published."
+  ]
+}

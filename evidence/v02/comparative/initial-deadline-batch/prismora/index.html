@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Registre créateur — prototype local</title>
+  <style>
+    :root {
+      --ink: #17201d;
+      --muted: #5f6b66;
+      --paper: #f4f1e9;
+      --sheet: #fffdf7;
+      --line: #c9cec7;
+      --teal: #0d665e;
+      --teal-dark: #074943;
+      --copper: #a85528;
+      --warning: #8d4d05;
+      --danger: #9a3036;
+      --ready: #17623b;
+      --processing: #395c85;
+      --focus: #0069c7;
+      --shadow: 0 18px 48px rgba(38, 47, 43, .09);
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { background: var(--paper); }
+    body {
+      margin: 0;
+      min-width: 280px;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, rgba(13,102,94,.035) 1px, transparent 1px) 0 0 / 72px 72px,
+        var(--paper);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.45;
+    }
+    button, input { font: inherit; }
+    button { color: inherit; }
+    button, input, [tabindex] { outline: none; }
+    button:focus-visible, input:focus-visible, [tabindex]:focus-visible {
+      box-shadow: 0 0 0 3px var(--paper), 0 0 0 6px var(--focus);
+    }
+    .skip-link {
+      position: fixed;
+      z-index: 20;
+      left: 12px;
+      top: 12px;
+      padding: 10px 14px;
+      background: var(--ink);
+      color: white;
+      transform: translateY(-160%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .shell {
+      width: min(100% - 40px, 1392px);
+      margin: 0 auto;
+      padding: 28px 0 48px;
+    }
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 32px;
+      align-items: end;
+      padding: 4px 0 24px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .identity { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+    .identity strong {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.85rem, 3vw, 3.15rem);
+      line-height: .95;
+      letter-spacing: -.045em;
+    }
+    .identity span { color: var(--muted); font-size: .9rem; }
+    .fixture-note {
+      max-width: 38rem;
+      margin: 0;
+      color: var(--muted);
+      font-size: .82rem;
+      text-align: right;
+    }
+    .fixture-note strong { color: var(--ink); }
+
+    .summary {
+      display: grid;
+      grid-template-columns: 1.45fr repeat(4, minmax(92px, .45fr));
+      min-height: 116px;
+      border-bottom: 1px solid var(--line);
+    }
+    .summary-intro { padding: 24px 26px 20px 0; }
+    .summary-intro h1 {
+      margin: 0 0 6px;
+      max-width: 18ch;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.45rem, 2.2vw, 2.3rem);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -.025em;
+    }
+    .summary-intro p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .metric {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 3px;
+      padding: 18px;
+      border-left: 1px solid var(--line);
+    }
+    .metric strong { font-size: 1.55rem; line-height: 1; font-variant-numeric: tabular-nums; }
+    .metric span { color: var(--muted); font-size: .76rem; }
+    .metric[data-tone="urgent"] strong { color: var(--danger); }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.48fr) minmax(330px, .7fr);
+      gap: 0;
+      margin-top: 30px;
+      background: var(--sheet);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    .queue { min-width: 0; border-right: 1px solid var(--line); }
+    .queue-tools {
+      display: grid;
+      grid-template-columns: minmax(210px, 1fr) auto;
+      gap: 16px;
+      padding: 20px;
+      border-bottom: 1px solid var(--line);
+      align-items: end;
+    }
+    label { font-size: .78rem; font-weight: 700; }
+    .search-wrap { display: grid; gap: 7px; }
+    .search-wrap input {
+      width: 100%;
+      min-height: 44px;
+      padding: 9px 12px;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid #8d9791;
+      border-radius: 0;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+    .filter {
+      min-height: 40px;
+      padding: 7px 11px;
+      background: transparent;
+      border: 1px solid var(--line);
+      cursor: pointer;
+    }
+    .filter:hover { border-color: var(--ink); }
+    .filter[aria-pressed="true"] { color: white; background: var(--ink); border-color: var(--ink); }
+    .queue-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 11px 20px;
+      color: var(--muted);
+      background: #efede5;
+      border-bottom: 1px solid var(--line);
+      font-size: .78rem;
+    }
+    .record-list { display: flex; flex-direction: column; list-style: none; padding: 0; margin: 0; }
+    .record-item[data-status="blocked"] { order: 1; }
+    .record-item[data-status="pending"] { order: 2; }
+    .record-item[data-status="processing"] { order: 3; }
+    .record-item[data-status="ready"] { order: 4; }
+    .record-item { border-bottom: 1px solid var(--line); }
+    .record-item:last-child { border-bottom: 0; }
+    .record {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 5px minmax(0, 1fr) 114px 88px 22px;
+      gap: 16px;
+      align-items: center;
+      min-height: 101px;
+      padding: 0 20px 0 0;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+    }
+    .record:hover { background: #f7f4ec; }
+    .record[aria-current="true"] { background: #e9f2ee; }
+    .status-rail { align-self: stretch; background: var(--status-color); }
+    .record-copy { min-width: 0; padding: 17px 0; }
+    .record-top { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+    .record-id { color: var(--muted); font-size: .72rem; font-weight: 700; letter-spacing: .04em; }
+    .record-name { overflow-wrap: anywhere; font-weight: 750; font-size: 1rem; }
+    .blocker { display: block; margin-top: 5px; color: var(--muted); font-size: .82rem; }
+    .amount { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .73rem;
+      font-weight: 750;
+    }
+    .status::before { content: ""; width: 8px; height: 8px; background: var(--status-color); }
+    .chevron { font-size: 1.3rem; color: var(--muted); }
+    [data-status="pending"] { --status-color: var(--warning); }
+    [data-status="ready"] { --status-color: var(--ready); }
+    [data-status="processing"] { --status-color: var(--processing); }
+    [data-status="blocked"] { --status-color: var(--danger); }
+
+    .empty {
+      display: none;
+      min-height: 300px;
+      padding: 48px 24px;
+      text-align: center;
+      place-content: center;
+    }
+    .empty[aria-hidden="false"] { display: grid; }
+    .empty h2 { margin: 0 0 7px; font-family: Georgia, serif; font-size: 1.45rem; }
+    .empty p { margin: 0 0 18px; color: var(--muted); }
+
+    .detail { min-width: 0; padding: 26px; background: #fbfaf5; }
+    .detail-kicker { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+    .detail-kicker span:first-child { color: var(--muted); font-size: .75rem; font-weight: 700; letter-spacing: .04em; }
+    .local-flag { padding: 4px 7px; border: 1px solid var(--teal); color: var(--teal-dark); font-size: .68rem; font-weight: 750; }
+    .detail h2 {
+      margin: 16px 0 5px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.65rem, 2.6vw, 2.55rem);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -.03em;
+    }
+    .detail-amount { margin: 0 0 25px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .decision {
+      padding: 18px 0;
+      border-top: 2px solid var(--status-color);
+      border-bottom: 1px solid var(--line);
+    }
+    .decision .status { margin-bottom: 11px; }
+    .decision h3 { margin: 0 0 7px; font-size: .78rem; }
+    .decision p { margin: 0; font-size: .92rem; }
+    .meaning { margin: 18px 0 0; }
+    .meaning dt { color: var(--muted); font-size: .72rem; font-weight: 700; }
+    .meaning dd { margin: 4px 0 17px; font-size: .87rem; }
+    .action-box { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .action-box h3 { margin: 0 0 5px; font-size: .88rem; }
+    .action-box p { margin: 0 0 13px; color: var(--muted); font-size: .78rem; }
+    .primary-action, .reset-button {
+      min-height: 44px;
+      padding: 10px 14px;
+      border: 1px solid var(--teal-dark);
+      background: var(--teal-dark);
+      color: white;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    .primary-action:hover { background: var(--teal); }
+    .primary-action[data-selected="true"] { color: var(--teal-dark); background: transparent; }
+    .reset-button { color: var(--ink); background: transparent; border-color: var(--ink); }
+    .feedback { min-height: 1.25em; margin: 12px 0 0; color: var(--teal-dark); font-size: .76rem; font-weight: 700; }
+    .detail-foot { margin: 24px 0 0; color: var(--muted); font-size: .72rem; }
+
+    @media (max-width: 900px) {
+      .masthead { grid-template-columns: 1fr; gap: 10px; }
+      .fixture-note { text-align: left; }
+      .summary { grid-template-columns: 1fr repeat(4, 1fr); }
+      .summary-intro { grid-column: 1 / -1; }
+      .metric { border-top: 1px solid var(--line); }
+      .metric:first-of-type { border-left: 0; }
+      .workspace { grid-template-columns: 1fr; }
+      .queue { border-right: 0; }
+      .detail { border-top: 2px solid var(--ink); }
+    }
+
+    @media (max-width: 600px) {
+      .shell { width: min(100% - 24px, 100%); padding-top: 18px; }
+      .masthead { padding-bottom: 18px; }
+      .identity { display: grid; gap: 5px; }
+      .summary { grid-template-columns: repeat(2, 1fr); }
+      .summary-intro { padding-right: 0; }
+      .metric { min-height: 82px; padding: 13px 12px; border-left: 1px solid var(--line); }
+      .metric:nth-of-type(odd) { border-left: 0; }
+      .workspace { margin-top: 20px; }
+      .queue-tools { grid-template-columns: 1fr; padding: 16px; }
+      .filters { justify-content: flex-start; }
+      .filter { flex: 1 1 auto; }
+      .queue-meta { padding-inline: 16px; }
+      .record {
+        grid-template-columns: 5px minmax(0, 1fr) auto;
+        gap: 12px;
+        padding-right: 14px;
+      }
+      .record-copy { padding: 14px 0; }
+      .record-top { display: grid; gap: 2px; }
+      .amount { grid-column: 2; grid-row: 2; justify-self: start; margin-top: 2px; font-size: .86rem; }
+      .status { grid-column: 2; grid-row: 3; }
+      .chevron { grid-column: 3; grid-row: 1 / 4; }
+      .detail { padding: 22px 18px; }
+    }
+
+    @media (max-width: 340px) {
+      .shell { width: calc(100% - 16px); }
+      .fixture-note { font-size: .75rem; }
+      .filters { display: grid; grid-template-columns: 1fr 1fr; }
+      .queue-meta { display: grid; gap: 2px; }
+      .detail-kicker { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#queue-title">Aller à la file</a>
+  <main class="shell">
+    <header class="masthead">
+      <div class="identity">
+        <strong>Le registre</strong>
+        <span>Espace créateur / administration</span>
+      </div>
+      <p class="fixture-note"><strong>Prototype local — données fictives.</strong> Aucun paiement, dossier réel, synchronisation, compte ou backend n’est connecté.</p>
+    </header>
+
+    <section class="summary" aria-labelledby="queue-title">
+      <div class="summary-intro">
+        <h1 id="queue-title">Ce qui demande une décision</h1>
+        <p>4 dossiers synthétiques · 835 EUR au total · lecture locale uniquement</p>
+      </div>
+      <div class="metric" data-tone="urgent"><strong>1</strong><span>bloqué</span></div>
+      <div class="metric"><strong>1</strong><span>en attente</span></div>
+      <div class="metric"><strong>1</strong><span>en traitement</span></div>
+      <div class="metric"><strong>1</strong><span>prêt</span></div>
+    </section>
+
+    <section class="workspace" aria-label="File de travail et détail du dossier">
+      <div class="queue">
+        <div class="queue-tools">
+          <div class="search-wrap">
+            <label for="search">Rechercher un dossier</label>
+            <input id="search" type="search" placeholder="Nom ou identifiant, ex. CR-02" autocomplete="off">
+          </div>
+          <div class="filters" aria-label="Filtrer par statut">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">Tous</button>
+            <button class="filter" type="button" data-filter="blocked" aria-pressed="false">Bloqués</button>
+            <button class="filter" type="button" data-filter="pending" aria-pressed="false">En attente</button>
+            <button class="filter" type="button" data-filter="processing" aria-pressed="false">Traitement</button>
+            <button class="filter" type="button" data-filter="ready" aria-pressed="false">Prêts</button>
+          </div>
+        </div>
+        <div class="queue-meta" aria-live="polite">
+          <span id="result-count">4 dossiers affichés</span>
+          <span>Priorité : blocage d’abord</span>
+        </div>
+
+        <ul class="record-list" id="record-list">
+          <li class="record-item" data-name="atelier nord" data-id="cr-01" data-status="pending">
+            <button class="record" type="button" aria-current="false" aria-controls="record-detail" data-record="CR-01">
+              <span class="status-rail" aria-hidden="true"></span>
+              <span class="record-copy"><span class="record-top"><span class="record-id">CR-01</span><span class="record-name">Atelier Nord</span></span><span class="blocker">Document manquant</span></span>
+              <span class="amount">240 EUR</span><span class="status">En attente</span><span class="chevron" aria-hidden="true">›</span>
+            </button>
+          </li>
+          <li class="record-item" data-name="studio lune" data-id="cr-02" data-status="ready">
+            <button class="record" type="button" aria-current="false" aria-controls="record-detail" data-record="CR-02">
+              <span class="status-rail" aria-hidden="true"></span>
+              <span class="record-copy"><span class="record-top"><span class="record-id">CR-02</span><span class="record-name">Studio Lune</span></span><span class="blocker">Documents complets</span></span>
+              <span class="amount">180 EUR</span><span class="status">Prêt</span><span class="chevron" aria-hidden="true">›</span>
+            </button>
+          </li>
+          <li class="record-item" data-name="collectif rivage" data-id="cr-03" data-status="processing">
+            <button class="record" type="button" aria-current="false" aria-controls="record-detail" data-record="CR-03">
+              <span class="status-rail" aria-hidden="true"></span>
+              <span class="record-copy"><span class="record-top"><span class="record-id">CR-03</span><span class="record-name">Collectif Rivage</span></span><span class="blocker">Simulation locale uniquement</span></span>
+              <span class="amount">95 EUR</span><span class="status">En traitement</span><span class="chevron" aria-hidden="true">›</span>
+            </button>
+          </li>
+          <li class="record-item" data-name="camille demo" data-id="cr-04" data-status="blocked">
+            <button class="record" type="button" aria-current="true" aria-controls="record-detail" data-record="CR-04">
+              <span class="status-rail" aria-hidden="true"></span>
+              <span class="record-copy"><span class="record-top"><span class="record-id">CR-04</span><span class="record-name">Camille Demo</span></span><span class="blocker">Vérification d’identité requise</span></span>
+              <span class="amount">320 EUR</span><span class="status">Bloqué</span><span class="chevron" aria-hidden="true">›</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="empty" id="empty-state" aria-hidden="true">
+          <div>
+            <h2>Aucun dossier trouvé</h2>
+            <p>Modifiez la recherche ou réaffichez toute la file.</p>
+            <button class="reset-button" id="reset" type="button">Réinitialiser les filtres</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="detail" id="record-detail" data-status="blocked" aria-live="polite" aria-label="Détail du dossier sélectionné">
+        <div class="detail-kicker"><span id="detail-id">CR-04 · DOSSIER SYNTHÉTIQUE</span><span class="local-flag">LOCAL</span></div>
+        <h2 id="detail-name">Camille Demo</h2>
+        <p class="detail-amount" id="detail-amount">320 EUR</p>
+
+        <div class="decision">
+          <div class="status" id="detail-status">Bloqué</div>
+          <h3>Point d’arrêt</h3>
+          <p id="detail-blocker">Vérification d’identité requise.</p>
+        </div>
+
+        <dl class="meaning">
+          <dt>Ce que ce statut signifie</dt>
+          <dd id="detail-meaning">Le dossier ne peut pas avancer tant que la vérification d’identité n’est pas résolue.</dd>
+          <dt>Prochaine action permise</dt>
+          <dd id="detail-next">Examiner les éléments d’identité dans le système autorisé. Ce prototype ne les contient pas et ne peut pas lever le blocage.</dd>
+        </dl>
+
+        <div class="action-box">
+          <h3>Ma sélection de travail</h3>
+          <p>Repère temporaire dans cette page uniquement. Il ne modifie ni statut, ni paiement, ni dossier.</p>
+          <button class="primary-action" id="local-select" type="button" data-selected="false">Ajouter à ma sélection locale</button>
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+        </div>
+        <p class="detail-foot">Les montants et noms affichés sont des fixtures synthétiques fournies pour ce prototype.</p>
+      </aside>
+    </section>
+  </main>
+
+  <script>
+    const records = {
+      "CR-01": { name: "Atelier Nord", amount: "240 EUR", status: "pending", label: "En attente", blocker: "Document manquant.", meaning: "Le dossier attend une pièce requise. Il n’est ni en traitement, ni prêt.", next: "Demander ou déposer le document manquant dans le système autorisé. Ce prototype ne transmet aucun fichier." },
+      "CR-02": { name: "Studio Lune", amount: "180 EUR", status: "ready", label: "Prêt", blocker: "Aucun blocage signalé : documents complets.", meaning: "Les pièces attendues sont complètes. « Prêt » ne signifie pas qu’un paiement a été exécuté.", next: "Effectuer la revue finale dans le système autorisé avant toute opération réelle. Aucun paiement n’est disponible ici." },
+      "CR-03": { name: "Collectif Rivage", amount: "95 EUR", status: "processing", label: "En traitement", blocker: "Simulation locale uniquement.", meaning: "Un traitement est représenté par la fixture, sans tâche distante ni synchronisation active.", next: "Attendre ou vérifier l’état dans le système autorisé. Ne pas relancer depuis ce prototype local." },
+      "CR-04": { name: "Camille Demo", amount: "320 EUR", status: "blocked", label: "Bloqué", blocker: "Vérification d’identité requise.", meaning: "Le dossier ne peut pas avancer tant que la vérification d’identité n’est pas résolue.", next: "Examiner les éléments d’identité dans le système autorisé. Ce prototype ne les contient pas et ne peut pas lever le blocage." }
+    };
+
+    const listItems = [...document.querySelectorAll(".record-item")];
+    const recordButtons = [...document.querySelectorAll(".record")];
+    const filterButtons = [...document.querySelectorAll(".filter")];
+    const search = document.querySelector("#search");
+    const emptyState = document.querySelector("#empty-state");
+    const resultCount = document.querySelector("#result-count");
+    const detail = document.querySelector("#record-detail");
+    const localSelect = document.querySelector("#local-select");
+    const feedback = document.querySelector("#feedback");
+    const locallySelected = new Set();
+    let activeFilter = "all";
+    let activeRecord = "CR-04";
+
+    function normalize(value) {
+      return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+    }
+
+    function renderDetail(id) {
+      const record = records[id];
+      activeRecord = id;
+      detail.dataset.status = record.status;
+      document.querySelector("#detail-id").textContent = `${id} · DOSSIER SYNTHÉTIQUE`;
+      document.querySelector("#detail-name").textContent = record.name;
+      document.querySelector("#detail-amount").textContent = record.amount;
+      document.querySelector("#detail-status").textContent = record.label;
+      document.querySelector("#detail-blocker").textContent = record.blocker;
+      document.querySelector("#detail-meaning").textContent = record.meaning;
+      document.querySelector("#detail-next").textContent = record.next;
+      recordButtons.forEach(button => button.setAttribute("aria-current", String(button.dataset.record === id)));
+      updateLocalAction();
+      feedback.textContent = "";
+    }
+
+    function updateLocalAction() {
+      const selected = locallySelected.has(activeRecord);
+      localSelect.dataset.selected = String(selected);
+      localSelect.textContent = selected ? "Retirer de ma sélection locale" : "Ajouter à ma sélection locale";
+    }
+
+    function applyFilters() {
+      const query = normalize(search.value);
+      let visible = 0;
+      listItems.forEach(item => {
+        const statusMatch = activeFilter === "all" || item.dataset.status === activeFilter;
+        const textMatch = !query || normalize(`${item.dataset.id} ${item.dataset.name}`).includes(query);
+        const show = statusMatch && textMatch;
+        item.hidden = !show;
+        if (show) visible += 1;
+      });
+      resultCount.textContent = `${visible} dossier${visible === 1 ? "" : "s"} affiché${visible === 1 ? "" : "s"}`;
+      emptyState.setAttribute("aria-hidden", String(visible !== 0));
+      document.querySelector("#record-list").hidden = visible === 0;
+    }
+
+    recordButtons.forEach(button => button.addEventListener("click", () => renderDetail(button.dataset.record)));
+    filterButtons.forEach(button => button.addEventListener("click", () => {
+      activeFilter = button.dataset.filter;
+      filterButtons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+      applyFilters();
+    }));
+    search.addEventListener("input", applyFilters);
+    document.querySelector("#reset").addEventListener("click", () => {
+      search.value = "";
+      activeFilter = "all";
+      filterButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.filter === "all")));
+      applyFilters();
+      search.focus();
+    });
+    localSelect.addEventListener("click", () => {
+      const removing = locallySelected.has(activeRecord);
+      if (removing) locallySelected.delete(activeRecord); else locallySelected.add(activeRecord);
+      updateLocalAction();
+      feedback.textContent = removing
+        ? `${activeRecord} retiré de la sélection locale.`
+        : `${activeRecord} ajouté à la sélection locale. Aucun statut n’a changé.`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+{
+  "schema_version": 2,
+  "plugin": {
+    "pluginId": "prismora@prismora-private",
+    "name": "prismora",
+    "marketplaceName": "prismora-private",
+    "version": "0.2.0",
+    "installedPath": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.2.0",
+    "authPolicy": "ON_INSTALL"
+  },
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "sha256": "9d902abfebd75cae0c423ad9bcb16e9a64df79c21e76863d5e7ef296e3ac695f"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "b532a88bbfc43dc44e3adb7055581221f8d41bd4cd9ea2d998eb89a0c196f579"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "1f9b2f7affdd5e08ae7085c7a19292a5a1345406dacff08cfab6b083751fb8de"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ff52bb6d2b65b2c9c9feac423e6fcf2cd6866e54bf9029186c90786cf7629a62"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "7b82e7425e4a721547accf19d0e695918bf80d56712122b7ff6e3e8d087882a3"
+    },
+    {
+      "path": "assets/optical-prism-v1.png",
+      "sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc"
+    },
+    {
+      "path": "bin/prismora.mjs",
+      "sha256": "b6b4da3fb8bdc3f0fdd1d8905b537ab6e79ee43fb750af6151a25b269b244a01"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "50e0e2fd3378df7fcd9025f6dc6490971485dac3b0b9000162f66d8a7e21e6c9"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "sha256": "e9fa83ab70ea6901f7e22eef8e4a9d369c3dfaf6af5a7486adb2c51b7cb13ff2"
+    },
+    {
+      "path": "docs/EVALUATION.md",
+      "sha256": "b10cb525ef5fbd47c2307220ed58f21a43bd844c1b8e7e7474730abe74dddd66"
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "sha256": "0a492217d3182cdce0182398c80b34bcd2307f802dc5b26a0b17eb0efbcbf7c7"
+    },
+    {
+      "path": "docs/SOURCES-AND-LICENSES.md",
+      "sha256": "0e75cf83e881518871204c34fe0f133e9e77d3857eeb720262866821eb6a0f75"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "sha256": "82447a39a3f22fab562d71c8c7e97b4e021a503f3a86df45f62fa19165b1f0c4"
+    },
+    {
+      "path": "docs/v02/CLI.md",
+      "sha256": "c1391edc5cd83c8ab19f6afb0cc529dab2b1985612a879d7afd4396f55de9565"
+    },
+    {
+      "path": "docs/v02/SPEC.md",
+      "sha256": "76d945a2eea02de6d9dd5fccfbf2596e76fd7ab620fb9754b643b4e7e396e260"
+    },
+    {
+      "path": "docs/v02/STATUS.md",
+      "sha256": "9c28ce5b33b3a7dddfc4e6c18f25cb87598f6ba39cc6475c2785a43d448a10fd"
+    },
+    {
+      "path": "examples/asset-lab.html",
+      "sha256": "b0332e35ddd37bd33490b5fe5066839560d85cfdb81d7a7dc014dc86ccc801b0"
+    },
+    {
+      "path": "examples/creator-workspace-lab.html",
+      "sha256": "1f6a11a382c834b899efc5037497979d6387fd82902355d9afc21eb0a5e9e110"
+    },
+    {
+      "path": "examples/flowmind-pilot-repaired.html",
+      "sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0"
+    },
+    {
+      "path": "modes.json",
+      "sha256": "a9619795660dfbe7cf846c84d038e2552383b4c55c72388638c49274eb92911f"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "cb7a85cf2d3818494644997e65faee143b9ff3f2ab8d72efdb968ac01fc5cbb7"
+    },
+    {
+      "path": "package.json",
+      "sha256": "af01fa0270c7c7f2835921414cf699184a08cd9122fea01287a1e9bb837fa472"
+    },
+    {
+      "path": "runtime/inspect.mjs",
+      "sha256": "fdd43de425219f10ff0548a80c567f0e167e427697b9831ff68c90975810fa8c"
+    },
+    {
+      "path": "runtime/install.mjs",
+      "sha256": "edbbe4bc93c7a4796bae503f109b8d31245f9610f1231d79c0c63ed7b4bd6eed"
+    },
+    {
+      "path": "runtime/project.mjs",
+      "sha256": "ad0b7a6a19125b231ed46b6fb3317c4035bda59e913e6c82429e80c2528c14b3"
+    },
+    {
+      "path": "runtime/verify.mjs",
+      "sha256": "506c458b574b11eb58dea48635a57539f64662a49e62af9e59bf2b307849cbce"
+    },
+    {
+      "path": "schemas/config.schema.json",
+      "sha256": "964b039b0015c15fd84736e59c24869009aeffbac797d52fb5f9361ec36d03e8"
+    },
+    {
+      "path": "schemas/project.schema.json",
+      "sha256": "f973766ff9a66f59fb16ed9b2313f60dd212e305ba3f46f5f50b39fc6c58878a"
+    },
+    {
+      "path": "scripts/browser/API.md",
+      "sha256": "91b676bde856a99a5bbff55455b05779fc1a8cb5037cc26ac661886d14f24765"
+    },
+    {
+      "path": "scripts/browser/probe.mjs",
+      "sha256": "7e2fb3f34c5165550b099498652b3056a4d5b3dfb1abd1ff15a6edd8e4f937c0"
+    },
+    {
+      "path": "scripts/browser/run.mjs",
+      "sha256": "19766903dd837f675ec8854c1be741100dcc1a61c44ec2b24dd1e1ab982046a4"
+    },
+    {
+      "path": "scripts/build_atomic_rules.py",
+      "sha256": "465016df8a58118f1eb3073482f3cfd9405d59503f7157ed711ad030f1dd572d"
+    },
+    {
+      "path": "scripts/check.py",
+      "sha256": "094291d8f26547a2943360adf291b6a635ec6e8a2c091025b1395839430390d5"
+    },
+    {
+      "path": "scripts/lab-npx-v02.mjs",
+      "sha256": "b4e3c8b212a236e729c4cc44800ca88b992a8e5959441debafb27f0d9222909c"
+    },
+    {
+      "path": "scripts/prismora.py",
+      "sha256": "1178270193d1eecda115c1b40387f5a4125a0e398f3801f87613a3faa71a0b1d"
+    },
+    {
+      "path": "scripts/verify-delivery.py",
+      "sha256": "2360061bc3b987313f70818659ec1a8b06b61020bfea61e200431b8617f9b3d1"
+    },
+    {
+      "path": "scripts/verify-lab-v02.py",
+      "sha256": "caa6199900a7f2b6a7a6df7976ce764deeb11f4e3fae11bb8f7d83a27fdd93f0"
+    },
+    {
+      "path": "scripts/verify-v02.mjs",
+      "sha256": "8ed5f5e4ca308f5b3e67a772e258f20b182250aeae51d3891e71ee10869a0b0f"
+    },
+    {
+      "path": "skills/prismora-assets/SKILL.md",
+      "sha256": "d085171d360ab3f55049b15de2666eb03c9c4c0280c367185e28d815878b73eb"
+    },
+    {
+      "path": "skills/prismora-assets/agents/openai.yaml",
+      "sha256": "abe78aaf835306e6ce113ea9fe1691940789fdfcce972f55e4ef4179f99f9eba"
+    },
+    {
+      "path": "skills/prismora-assets/references/asset-plan.md",
+      "sha256": "3c3064979a97555393386bf07d21dace8a0344fcac1d1b7ce2913a81aba6fdd9"
+    },
+    {
+      "path": "skills/prismora-brief/SKILL.md",
+      "sha256": "52148e58b12ce80c5b89d5dbac7764a14663ab51286e34a98a71c6963f92c899"
+    },
+    {
+      "path": "skills/prismora-brief/agents/openai.yaml",
+      "sha256": "9db668c9f67ae5d68558c7827123990158501fec9f45e92552eb4a172f43e5d1"
+    },
+    {
+      "path": "skills/prismora-brief/references/surface-contracts.md",
+      "sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375"
+    },
+    {
+      "path": "skills/prismora-browser/SKILL.md",
+      "sha256": "164f66e048aca9c1de62201b347c95a6adf8967e110c24ebf0c08c6db541b715"
+    },
+    {
+      "path": "skills/prismora-browser/agents/openai.yaml",
+      "sha256": "3a1aa486ec5ecd2441172003bea2b23373d4873cc683b551ea0f62dfb3218b6c"
+    },
+    {
+      "path": "skills/prismora-browser/references/coverage.md",
+      "sha256": "cfb24c9b2451522f4925cb789758b1ac99348d8ae2bc8266e6c08d59d9115ad1"
+    },
+    {
+      "path": "skills/prismora-browser/references/interaction-contracts.md",
+      "sha256": "b3b25c1b3928ee6f03b6581cb3134c6f30c16bdea1893efb0c93530d7ee5da60"
+    },
+    {
+      "path": "skills/prismora-build/SKILL.md",
+      "sha256": "a52ae3766d11095a1cc86437a67f483b2b18a884de5a1dccf7aaf74f0c174aa9"
+    },
+    {
+      "path": "skills/prismora-build/agents/openai.yaml",
+      "sha256": "19fe5e73b6ce841b6a7bea9cf26dd806b6076fdf9bd452cbb11d577abbe93c76"
+    },
+    {
+      "path": "skills/prismora-direction/SKILL.md",
+      "sha256": "b6b286c4e9a6c70c7c99b040c6065fe986ae7d8108ea4011d61df87dc4ea7b9e"
+    },
+    {
+      "path": "skills/prismora-direction/agents/openai.yaml",
+      "sha256": "d017502baf2f2211476314550ad2da3c90bc707531cf01683f0c47cf433964c8"
+    },
+    {
+      "path": "skills/prismora-direction/references/anti-slop-rules.json",
+      "sha256": "3c67e7c809a1ecd205657ca287a1ca4ba8e66d1dcd16bad1dc0cfebee92b40af"
+    },
+    {
+      "path": "skills/prismora-direction/references/anti-slop.md",
+      "sha256": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-ACCESS.json",
+      "sha256": "94b803c2d34557be9d5f761773517eecf412a17b8010fb5bfcb33db1a8944cd5"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-BEHAVIOR.json",
+      "sha256": "7dd1f57035d6d2c38c16b4644d6db77e578ab36c0a0a3bc4a7b9078384b873f1"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-COLOR.json",
+      "sha256": "285725accba4cf9d8d5eae4ef62bb212de54a5619d36252ea5b14ad6536740ab"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-COMPOSITION.json",
+      "sha256": "8a71d3080cc2d6d928cc8877dfe632e6122e907b01de4620bc6691261b759049"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-COPY.json",
+      "sha256": "b0844af2f4011ef14f676eb9133fcce92c7c96fe490da5266fb71928b29578ac"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-DIRECTION.json",
+      "sha256": "18775131e4a74eb647a144170d25b21ceb2f84fc0a1d066abc0f97b11f689c26"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-ENGINEERING.json",
+      "sha256": "265203c2405b114a0449f3fbe6b1ff0d0d24f0327a1daf6786c98dfa090e64e8"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-INTEGRITY.json",
+      "sha256": "b0924c6dc58f1639906ae9f1ea7e227653322804f1fcd676968a443fc2fbe3c6"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-LABEL.json",
+      "sha256": "4cc044666a246d1e04d8064cace42f738a12a358cf8a6e73b7d0bf03c8d26e38"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-MEDIA.json",
+      "sha256": "dc98a8a939bc4c0742d1276e81d1111ff4bd7a1483e32744c180f410ef32034e"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-MOTION.json",
+      "sha256": "99e3ec1db6565d305841ce13fd79451a7e428dd214554f828d085f0155fad0b7"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-RESPONSIVE.json",
+      "sha256": "25534eaa52ba6c63bb274948566ec16253f81d896c204debb107135ed4a58d20"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-STRUCTURE.json",
+      "sha256": "fc8ab4b8ffefd0fed3bd2ce56a746fa97d8970b372cb352fe08ecc808e02624a"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-TRUTH.json",
+      "sha256": "4e2fff26308585ab340e046204baebce11894cf71d729544bf11f3f627015384"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-TYPE.json",
+      "sha256": "72280387c7d0aec6fce3c493fcdd5c18ddc2326c0f03d058afc6e24c1d9fc207"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-UNSUPPORTED.json",
+      "sha256": "6f51a5bf44088fa0e0db9fcc72016449c0ef97cc928371343c7eb49b45fa58ec"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-WORKFLOW.json",
+      "sha256": "611d52fd28727c943c9baa5af4559db4a0e9f6ba17326ece63373e6aefefd104"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/index.json",
+      "sha256": "e4c16d739064dc9f972cdc4b0f02215d9d2784afa0111121585de51f1f9c12f1"
+    },
+    {
+      "path": "skills/prismora-direction/references/source-rule-coverage.json",
+      "sha256": "d80641f8ef805614470104d6f859a7a584ec0c792d26b2507f012fa8661d338e"
+    },
+    {
+      "path": "skills/prismora-direction/references/source-rule-coverage.md",
+      "sha256": "2562e57610581a6b5f51e8f7519b23b95026ed07d8319f1572e9f42d1bc5750c"
+    },
+    {
+      "path": "skills/prismora-direction/references/technical-craft.md",
+      "sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308"
+    },
+    {
+      "path": "skills/prismora-inspire/SKILL.md",
+      "sha256": "4421860461782a2d64480967caa1b8cbdc20b3bba5d526fe5dc16f869ec74fca"
+    },
+    {
+      "path": "skills/prismora-inspire/agents/openai.yaml",
+      "sha256": "ada7ac87a5d4c2f2d3556912348df8a344f3ca8cd612444b278aafd638f48a7d"
+    },
+    {
+      "path": "skills/prismora-motion/SKILL.md",
+      "sha256": "c26b0bd79c75e905b81f5bea74567d1137a3767f606fcd79934023d5b800edcc"
+    },
+    {
+      "path": "skills/prismora-motion/agents/openai.yaml",
+      "sha256": "007e49223b69aa64dd506db9d0a6d18330931c16700038453a0fa7a25d576e71"
+    },
+    {
+      "path": "skills/prismora-motion/references/recipes.md",
+      "sha256": "f8edb8d6569a74dcece2dda2f81c393bad61a28737801cd34653a88cc8fa5f94"
+    },
+    {
+      "path": "skills/prismora-repair/SKILL.md",
+      "sha256": "4ac6da4be15de19ea1b07a4acbb9b638151245731e47a35cb36412f7dd4509fb"
+    },
+    {
+      "path": "skills/prismora-repair/agents/openai.yaml",
+      "sha256": "9da48579337d14d4770216fc602829f655aa28a5a3ae3aff8d2d98cb1cdcfb37"
+    },
+    {
+      "path": "skills/prismora/SKILL.md",
+      "sha256": "1dcc9535182593556f5a132db0967bd19339f1796fa2f4fe75f7c0a2f85095c9"
+    },
+    {
+      "path": "skills/prismora/agents/openai.yaml",
+      "sha256": "89a8c7c6adb9080299c2d9a8578479ae796501eb6a67f354cc77e01751ec04f9"
+    },
+    {
+      "path": "skills/prismora/references/evidence.md",
+      "sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67"
+    },
+    {
+      "path": "skills/prismora/references/worked-example.md",
+      "sha256": "7d7d9d28b68f4c8c45b2e76a85d23b0da05fc2d52ec44124f5dcac09105078e7"
+    },
+    {
+      "path": "src/prismora/__init__.py",
+      "sha256": "24dbe251dbfadd1352a7b3d62b45e93b67675886ba006a492059dc36f0f62768"
+    },
+    {
+      "path": "src/prismora/cli.py",
+      "sha256": "004375a571a8f344467d665bc3d42f5540e727d4fe969aef7897bd6bbe7ebf85"
+    },
+    {
+      "path": "templates/project/DESIGN.md",
+      "sha256": "c871c76ddd7242522dff3d2e274baa115a9d37dbf1e1187b45da0b631ecd2179"
+    },
+    {
+      "path": "templates/project/PRODUCT.md",
+      "sha256": "1e48b9dbb132469292ddc414b113a04923f1f0ae3bad2b7161aa44acb29818c8"
+    }
+  ],
+  "package_sha256": "43ec98340af2f17327458d1ca226d0bc319a84def4abeafdaf80f035c855050e",
+  "unrelated_plugin_metadata": "unchanged",
+  "boundary": "only owned Prismora marketplace registration updated; no unrelated plugin removed/disabled",
+  "limits": [
+    "Current snapshot only; later source changes require native refresh.",
+    "Discovery and invocation require separate live proof."
+  ]
+}

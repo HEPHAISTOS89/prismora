@@ -11,6 +11,9 @@ def structure(root:Path)->list[str]:
   if not ok:errors.append(message)
  try:
   manifest=json.loads((root/'.codex-plugin/plugin.json').read_text());market=json.loads((root/'.agents/plugins/marketplace.json').read_text());modes=json.loads((root/'modes.json').read_text())['modes']
+  package=json.loads((root/'package.json').read_text())
+  require(package.get('name')=='prismora' and package.get('bin',{}).get('prismora')=='bin/prismora.mjs','npm CLI identity mismatch')
+  require(package.get('version')==manifest.get('version'),'npm/plugin version mismatch')
   require(manifest['name']=='prismora','plugin identity mismatch');require(manifest['skills']=='./skills/','plugin skill root mismatch')
   require(any(p['name']=='prismora' and p['source'].get('path')=='./' for p in market['plugins']),'marketplace source mismatch')
   require(set(modes)==MODES,'mode coverage differs from declared language')
@@ -52,7 +55,7 @@ def main():
  if args.structure_only:print(json.dumps({'structure':'pass','test_execution':'not-requested','aesthetic_quality':'not-evaluated'}));return 0
  if not list((ROOT/'tests').glob('test_*.py')) or not list((ROOT/'tests/browser').glob('*.test.mjs')):
   print('Missing regression suite: resource ZIP supports --structure-only, source repo required for full tests',file=sys.stderr);return 1
- commands=[[sys.executable,'-m','unittest','discover','-s','tests','-p','test_*.py'],['npm','run','test:browser']]
+ commands=[[sys.executable,'-m','unittest','discover','-s','tests','-p','test_*.py'],['npm','run','test:browser'],['npm','run','test:v02']]
  for cmd in commands:
   try:result=subprocess.run(cmd,cwd=ROOT,timeout=120)
   except (OSError,subprocess.TimeoutExpired) as exc:print(str(exc),file=sys.stderr);return 1

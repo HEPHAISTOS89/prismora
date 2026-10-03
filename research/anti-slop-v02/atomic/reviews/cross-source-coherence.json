@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "status": "PASS_BOUNDED_CROSS_SOURCE_COHERENCE",
+  "scope": "Three independently PASS reviewed shards, 1692 unique installed atomic interpretations in17 lazy policy domains. Cross-source coherence and normalization integration only; not new full upstream semantic recertification, whole corpus, runtime/native scanners, or rendered design quality.",
+  "source_of_truth": [
+    "three exact authored shard JSON files and their independent review JSON snapshots",
+    "scripts/build_atomic_rules.py",
+    "skills/prismora-direction/SKILL.md and anti-slop/source-rule-coverage references",
+    "installed atomic/index.json and17 policy JSON files"
+  ],
+  "installed_index_sha256": "e4c16d739064dc9f972cdc4b0f02215d9d2784afa0111121585de51f1f9c12f1",
+  "builder_sha256": "465016df8a58118f1eb3073482f3cfd9405d59503f7157ed711ad030f1dd572d",
+  "shard_receipts": [
+    {
+      "name": "taste-core",
+      "entries": 551,
+      "sha256": "43a316bc2213bb1928d1134bd10b376155d2d3cf7792112fd6535d79514d34c3",
+      "review_sha256": "0d9fca1584bc7e5aef18a0320b09bb077707a915bb72894588208096e4a92590",
+      "review_status": "PASS_SCOPED",
+      "review_scope": "Only both complete declared canonical Taste v2/v1 source files and their authored source-located dispositions; not all40 source texts, installed runtime or R9."
+    },
+    {
+      "name": "style-presets",
+      "entries": 514,
+      "sha256": "e699b326381bf879a02ee82a4dfa177bc74175a8826b97530b80dbd874925633",
+      "review_sha256": "2d13f5af765e1f6ff864e052a7243c737dc4014545cae48908aec38db53bbedc",
+      "review_status": "PASS_BOUNDED_SEMANTIC_REVIEW",
+      "review_scope": "Independent bounded semantic review of four canonical sources: original501 entries plus13 reviewed splits; final514 dispositions include502 source-located interpretations and12 adaptation-added guardrails. Not all40 Taste texts."
+    },
+    {
+      "name": "impeccable-core",
+      "entries": 627,
+      "sha256": "9030f7f221bf48fe761dc5b4ea2a10c96c2b1c5d70e0b7cfb25d090bd9f5aee3",
+      "review_sha256": "5a196d366d7f02738e88877a9928e2e7833219eea904f7dc242f3f5b8def53dd",
+      "review_status": "PASS_BOUNDED_SIX_FILE_SEMANTIC_REVIEW",
+      "review_scope": "All 627 current atoms across the six pinned canonical core files; 623 original atoms fully read, six defects repaired, four new register atoms individually read and source-checked. No all-46/all-corpus, runtime/native, backend execution, or rendered quality certification."
+    }
+  ],
+  "semantic_conflict_checks": [
+    {
+      "topic": "fonts",
+      "ids": [
+        "TC0449",
+        "TC0048",
+        "SP-SOFT-010",
+        "SP-SOFT-011",
+        "IC0091",
+        "IC0092",
+        "IC0259",
+        "IC0258.1"
+      ],
+      "result": "PASS",
+      "resolution": "No union font blacklist. Actual identity/language/readability/loading/rights outrank named-font recipes; Operate/Read permit workhorse/system type. Installation is not assumed."
+    },
+    {
+      "topic": "gradients/cards",
+      "ids": [
+        "TC0014",
+        "TC0016",
+        "TC0252",
+        "TC0409",
+        "TC0410",
+        "SP-MINI-012",
+        "SP-MINI-072",
+        "SP-BRUT-044",
+        "SP-RED-045",
+        "SP-SOFT-109",
+        "IC0079",
+        "IC0080",
+        "IC0085",
+        "IC0099"
+      ],
+      "result": "PASS",
+      "resolution": "D rejects generic costume or purposeless scaffold; C is selected style only. Brand-grounded gradients, comparable real records, and hierarchy-bearing nesting remain possible; semantic nested buttons are not."
+    },
+    {
+      "topic": "decorative SVG / semantic vectors",
+      "ids": [
+        "TC0054",
+        "TC0139",
+        "TC0148",
+        "TC0265",
+        "SP-MINI-018",
+        "SP-RED-118",
+        "IC0093",
+        "IC0094",
+        "IC0101",
+        "IC0102",
+        "IC0321",
+        "IC0362"
+      ],
+      "result": "PASS",
+      "resolution": "Source raster/illustration bans adapted by role/fidelity. Vector icons, semantic diagrams/charts/geometry remain valid; crude substitute artwork does not become acceptable solely by using SVG."
+    },
+    {
+      "topic": "recipes / mode / brand / context",
+      "ids": [
+        "IC0020",
+        "IC0021",
+        "IC0023",
+        "IC0250",
+        "IC0293.1",
+        "IC0467",
+        "IC0468",
+        "IC0469",
+        "IC0535",
+        "SP-SOFT-114",
+        "TC0070",
+        "TC0472",
+        "TC0485"
+      ],
+      "result": "PASS",
+      "resolution": "Host and functional truth, explicit scope, visitor mode, then actual identity precede C source recipe. Operate standard organization and controls limit shared artistic transplantation; Persuade/Experience can carry broader form within actual task/native conventions."
+    },
+    {
+      "topic": "F accessibility and truth / optional optimization",
+      "ids": [
+        "TC0010",
+        "TC0215",
+        "TC0335",
+        "TC0548",
+        "TC0550",
+        "TC0551",
+        "SP-RED-074",
+        "SP-RED-150.F",
+        "SP-SOFT-113",
+        "SP-SOFT-087",
+        "IC0046",
+        "IC0248",
+        "IC0293.2",
+        "IC0406",
+        "IC0449",
+        "IC0450",
+        "IC0451"
+      ],
+      "result": "PASS",
+      "resolution": "Truth, working controls, readable content, keyboard and applicable reduced-motion remain F; optional smooth scroll/hover/loop/comp strategies do not waive them. Review scope and open findings cannot be softened into approval."
+    },
+    {
+      "topic": "tool privilege / rejected entries",
+      "ids": [
+        "IC0002",
+        "IC0204",
+        "IC0200",
+        "IC0217",
+        "IC0421",
+        "TC0029",
+        "SP-SOFT-011",
+        "SP-SOFT-113"
+      ],
+      "result": "PASS",
+      "resolution": "No source grants tools, sandbox escape, paid spend, approval, delegation or backend changes. All53 reject entries preserve rejection disposition and protective wording. Index and skill explicitly prohibit importing rejected source behavior rather than performing it."
+    }
+  ],
+  "observed_verification": {
+    "unique_entries": 1692,
+    "policies": 17,
+    "all_normalized_source_local_scope_level_decision_reason_fields": "PASS exact equality against every original atom",
+    "all_non_normalized_original_atom_metadata": "PASS every retained key/value matched interpretation_metadata for every original atom",
+    "repeated_occurrences_retained": 142,
+    "style_adaptation_guardrails_with_origin_population_and_related_recipe_retained": 12,
+    "rejected_entries_with_dispositions_preserved": 53,
+    "exact_review_hashes": "PASS all three authored SHA256 and independent review SHA256 match current index",
+    "builder_check": "Executed python3 scripts/build_atomic_rules.py --check; PASS_MECHANICAL unique_entries1692 remaining_whole_corpusPENDING"
+  },
+  "resolved_findings": [
+    {
+      "id": "CSC01",
+      "issue": "Initial normalization dropped142 repeated Taste source occurrences and style recipe/evidence/lineage metadata while index promised retention.",
+      "resolution": "Root added lossless interpretation_metadata. Independent every-atom equality recheck confirmed all original keys not normalized retained; repeated occurrences, span hashes, mapping relations, evidence requirement, related recipe, and population-role now preserved.",
+      "status": "RESOLVED_VERIFIED"
+    }
+  ],
+  "scope_claims": {
+    "not_universal_exhaustive": true,
+    "remaining_population": "Impeccable remaining40 canonical files and Taste remaining34 texts require atomic authoring, independent verification and integration. Context/excluded duties must be explicit.",
+    "assessment": "Installed index explicitly PARTIAL_WHOLE_CORPUS_REVIEW; individual reviews retain narrow scopes and exact population; every policy says not_runtime_detectors and not_whole_corpus_completion. SKILL warns not exhaustive until remainder integration."
+  },
+  "integrated_critique": [
+    "Treating all source bans as universal would create contradictory typography, nested enclosure and media prescriptions; F/D/C and explicit precedence resolve this without waiving integrity.",
+    "Normalization can silently discard provenance even when review hashes match; this occurred and was repaired, with exact1692-atom equality check.",
+    "Rejected source behavior must not be mistaken for executable instructions; current disposition and protective constraint wording plus lazy-index instructions prevent that interpretation.",
+    "A passing catalog integration still cannot prove implemented detectors, behavior under actual UI tasks, or whole-source completeness. Remaining40/34 populations are explicitly pending."
+  ],
+  "limitations": [
+    "Semantic source reads of unchanged shards are reused from exact-hash independent review evidence; this cross-source audit did not re-read all1692 unchanged meanings from raw source.",
+    "Four publication fail-closed tests were reported PASS by root; this reviewer independently ran builder --check and field/provenance/hash equality, not the four tests again.",
+    "File hashes demonstrate current equality, not visual/user outcome proof."
+  ]
+}

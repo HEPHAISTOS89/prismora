@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "kind": "local-npx-laboratory",
+  "created_at": "2026-10-03T12:28:03.613Z",
+  "status": "pass",
+  "package": {
+    "name": "prismora",
+    "version": "0.2.0",
+    "sha256": "e410fac132cfe69a926ea5445e6e4a411e0f5f3d2b418b311b241a98c0a0e5c5",
+    "files": [
+      ".agents/plugins/marketplace.json",
+      ".codex-plugin/plugin.json",
+      "LICENSE",
+      "README.md",
+      "THIRD_PARTY_NOTICES.md",
+      "assets/optical-prism-v1.png",
+      "bin/prismora.mjs",
+      "docs/ARCHITECTURE.md",
+      "docs/DECISIONS.md",
+      "docs/EVALUATION.md",
+      "docs/INSTALL.md",
+      "docs/SOURCES-AND-LICENSES.md",
+      "docs/STATUS.md",
+      "docs/v02/CLI.md",
+      "docs/v02/SPEC.md",
+      "docs/v02/STATUS.md",
+      "modes.json",
+      "package.json",
+      "runtime/inspect.mjs",
+      "runtime/install.mjs",
+      "runtime/project.mjs",
+      "runtime/verify.mjs",
+      "schemas/config.schema.json",
+      "schemas/project.schema.json",
+      "scripts/browser/probe.mjs",
+      "scripts/browser/run.mjs",
+      "scripts/build_atomic_rules.py",
+      "scripts/check.py",
+      "scripts/prismora.py",
+      "scripts/verify-delivery.py",
+      "skills/prismora-assets/agents/openai.yaml",
+      "skills/prismora-assets/references/asset-plan.md",
+      "skills/prismora-assets/SKILL.md",
+      "skills/prismora-brief/agents/openai.yaml",
+      "skills/prismora-brief/references/surface-contracts.md",
+      "skills/prismora-brief/SKILL.md",
+      "skills/prismora-browser/agents/openai.yaml",
+      "skills/prismora-browser/references/coverage.md",
+      "skills/prismora-browser/references/interaction-contracts.md",
+      "skills/prismora-browser/SKILL.md",
+      "skills/prismora-build/agents/openai.yaml",
+      "skills/prismora-build/SKILL.md",
+      "skills/prismora-direction/agents/openai.yaml",
+      "skills/prismora-direction/references/anti-slop-rules.json",
+      "skills/prismora-direction/references/anti-slop.md",
+      "skills/prismora-direction/references/atomic/index.json",
+      "skills/prismora-direction/references/atomic/SC-ACCESS.json",
+      "skills/prismora-direction/references/atomic/SC-BEHAVIOR.json",
+      "skills/prismora-direction/references/atomic/SC-COLOR.json",
+      "skills/prismora-direction/references/atomic/SC-COMPOSITION.json",
+      "skills/prismora-direction/references/atomic/SC-COPY.json",
+      "skills/prismora-direction/references/atomic/SC-DIRECTION.json",
+      "skills/prismora-direction/references/atomic/SC-ENGINEERING.json",
+      "skills/prismora-direction/references/atomic/SC-INTEGRITY.json",
+      "skills/prismora-direction/references/atomic/SC-LABEL.json",
+      "skills/prismora-direction/references/atomic/SC-MEDIA.json",
+      "skills/prismora-direction/references/atomic/SC-MOTION.json",
+      "skills/prismora-direction/references/atomic/SC-RESPONSIVE.json",
+      "skills/prismora-direction/references/atomic/SC-STRUCTURE.json",
+      "skills/prismora-direction/references/atomic/SC-TRUTH.json",
+      "skills/prismora-direction/references/atomic/SC-TYPE.json",
+      "skills/prismora-direction/references/atomic/SC-UNSUPPORTED.json",
+      "skills/prismora-direction/references/atomic/SC-WORKFLOW.json",
+      "skills/prismora-direction/references/source-rule-coverage.json",
+      "skills/prismora-direction/references/source-rule-coverage.md",
+      "skills/prismora-direction/references/technical-craft.md",
+      "skills/prismora-direction/SKILL.md",
+      "skills/prismora-inspire/agents/openai.yaml",
+      "skills/prismora-inspire/SKILL.md",
+      "skills/prismora-motion/agents/openai.yaml",
+      "skills/prismora-motion/references/recipes.md",
+      "skills/prismora-motion/SKILL.md",
+      "skills/prismora-repair/agents/openai.yaml",
+      "skills/prismora-repair/SKILL.md",
+      "skills/prismora/agents/openai.yaml",
+      "skills/prismora/references/evidence.md",
+      "skills/prismora/references/worked-example.md",
+      "skills/prismora/SKILL.md",
+      "src/prismora/__init__.py",
+      "src/prismora/cli.py",
+      "templates/project/DESIGN.md",
+      "templates/project/PRODUCT.md"
+    ]
+  },
+  "steps": [
+    {
+      "command": [
+        "npm",
+        "pack",
+        "--json",
+        "--pack-destination",
+        "<disposable>"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "590fc5411ae48486b925c2c255cf189e1087cbbec26c02d8c4d96ec9bede6d3f",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "--version"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "install",
+        "--project",
+        "<disposable>/project",
+        "--dry-run"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "8912594349273e5d8c99183f3de69e7ff528eb7926059965f39870e42948d853",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "install",
+        "--project",
+        "<disposable>/project"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "21a2f65eee7a35d274257fabf6311ebf64e814f51e3d1db65d1188de308c7609",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "init",
+        "--project",
+        "<disposable>/project",
+        "--product",
+        "Synthetic npx lab"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "4ade406f3cc7bda8c639d71f4759b3b51db41a7b226bad9491c6c5d8c19b98b0",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "update",
+        "--project",
+        "<disposable>/project"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "e889dc1f9bcf116aa11786c7a55439be99937c4df073d5bbe07a0dd697c88679",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "doctor",
+        "--project",
+        "<disposable>/project"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "ffae237d5509da39d14a2ec5d6d2026b0993e5d863191ffdead03ad9f2821e94",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "uninstall",
+        "--project",
+        "<disposable>/project"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "86a85e42ae7f6b471be906c20c261de8583632abd30d3db93b090f68487f348c",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "install",
+        "--scope",
+        "global",
+        "--home",
+        "<disposable>/fake-home"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "a3ae45f12f807c673243066336b11295c85c324e4c20a45bb2a9dacb8b2d5e15",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "doctor",
+        "--scope",
+        "global",
+        "--home",
+        "<disposable>/fake-home"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "bec0458fbabc3f537ca3be1cca30c9b60ad97bb55c35550cb5bba2eddf68d06f",
+      "passed": true
+    },
+    {
+      "command": [
+        "npx",
+        "--offline",
+        "--yes",
+        "--package",
+        "<disposable>/prismora-0.2.0.tgz",
+        "prismora",
+        "uninstall",
+        "--scope",
+        "global",
+        "--home",
+        "<disposable>/fake-home"
+      ],
+      "expected_exit": 0,
+      "exit": 0,
+      "output_sha256": "a664e922e54d536a5236a3f4fefdfd114c70ba36d462e73325f44bc47952a91c",
+      "passed": true
+    }
+  ],
+  "source_files": [
+    {
+      "path": "package.json",
+      "sha256": "af01fa0270c7c7f2835921414cf699184a08cd9122fea01287a1e9bb837fa472"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "cb7a85cf2d3818494644997e65faee143b9ff3f2ab8d72efdb968ac01fc5cbb7"
+    },
+    {
+      "path": "bin/prismora.mjs",
+      "sha256": "b6b4da3fb8bdc3f0fdd1d8905b537ab6e79ee43fb750af6151a25b269b244a01"
+    },
+    {
+      "path": "runtime/install.mjs",
+      "sha256": "edbbe4bc93c7a4796bae503f109b8d31245f9610f1231d79c0c63ed7b4bd6eed"
+    },
+    {
+      "path": "scripts/lab-npx-v02.mjs",
+      "sha256": "b4e3c8b212a236e729c4cc44800ca88b992a8e5959441debafb27f0d9222909c"
+    }
+  ],
+  "limitations": [
+    "Local tarball npx with cached dependencies; public npm registry publication/name ownership not tested.",
+    "Only disposable project and fake-home global targets modified.",
+    "Resource installation is not model execution, native plugin activation, browser availability or design superiority."
+  ]
+}

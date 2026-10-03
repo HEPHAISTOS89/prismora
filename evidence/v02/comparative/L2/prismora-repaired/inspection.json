@@ -1,0 +1,154 @@
+{
+  "schema_version": 2,
+  "kind": "inspection",
+  "tool": {
+    "name": "prismora-inspect",
+    "implementation_sha256": "fdd43de425219f10ff0548a80c567f0e167e427697b9831ff68c90975810fa8c"
+  },
+  "captured_at": "2026-10-03T12:34:27.468Z",
+  "url": "http://127.0.0.1:55755/",
+  "source_files": [
+    {
+      "path": "index.html",
+      "sha256": "06177aed6c86b63a9f71f1c846c8b878411feb838ef0eff7def1275462584604"
+    }
+  ],
+  "source_scope": {
+    "extensions": "\\.(html?|css|[cm]?js|jsx|tsx?|vue|svelte|json)$",
+    "excluded": [],
+    "excluded_truncated": false,
+    "truncated": false,
+    "max_files": 500,
+    "max_bytes": 10485760,
+    "max_entries": 10000,
+    "out_file": "qa/inspection.json"
+  },
+  "coverage": {
+    "requested_widths": [
+      1440,
+      390,
+      320
+    ],
+    "states": [
+      {
+        "width": 1440,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 0,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791030868382-1440.png"
+      },
+      {
+        "width": 390,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 0,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791030869037-390.png"
+      },
+      {
+        "width": 320,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 0,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791030869606-320.png"
+      }
+    ],
+    "interactions": "not_attempted",
+    "aesthetic": "unknown"
+  },
+  "findings": [
+    {
+      "id": "finding-1",
+      "width": 1440,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 4,
+        "card_like_count": 0
+      }
+    },
+    {
+      "id": "finding-2",
+      "width": 390,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 4,
+        "card_like_count": 0
+      }
+    },
+    {
+      "id": "finding-3",
+      "width": 320,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 4,
+        "card_like_count": 0
+      }
+    }
+  ],
+  "runtime_failures": [],
+  "network": {
+    "blocked_external": 0,
+    "blocked_mutation": 0,
+    "blocked_websocket": 0
+  },
+  "limitations": [
+    "Only initial unauthenticated page states are observed; no button, persistence, backend, real-device, or journey success is inferred.",
+    "Accessibility rules and geometry are diagnostics, not complete accessibility certification. Contrast can remain incomplete for imagery, overlays, complex backgrounds or inaccessible nodes.",
+    "GET-only same-origin requests are allowed; a server that mutates on GET cannot be guaranteed read-only.",
+    "DOM-to-source association and aesthetic quality are unknown. No input values, storage, DOM text, raw axe HTML or console messages are exported.",
+    "Width 1440: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local.",
+    "Width 390: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local.",
+    "Width 320: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local."
+  ],
+  "status": "observed"
+}

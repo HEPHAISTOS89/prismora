@@ -1,0 +1,1506 @@
+{
+  "schema_version": 1,
+  "policy": "SC-RESPONSIVE",
+  "status": "INDEPENDENTLY_REVIEWED_SCOPED_INTERPRETATIONS",
+  "not_runtime_detectors": true,
+  "not_whole_corpus_completion": true,
+  "rules": [
+    {
+      "id": "TC0059",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Use a consistent responsive system whose breakpoints follow actual content and platform needs.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          151,
+          151
+        ],
+        "source_span_sha256": "42dd070fa64f93ab1859287fd055030d2b2a803f5612b3c7d019bf85a3915958",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0061",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Choose a stable full-height layout on actual mobile viewports; verify behavior rather than equating one utility with universal safety.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          153,
+          153
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          153,
+          153
+        ],
+        "source_span_sha256": "2fafc01de0fb41221e015c7cf0bbab5546e6d6cf37fe5bf77ff219a89ad6185c",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              969,
+              969
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0117",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep navigation understandable and operable at supported desktop widths; restructure rather than clip.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          247,
+          247
+        ],
+        "source_span_sha256": "e170e18dc0d4748ed8d6d3faf3c2029baf5334957f762adf331390d66306ebc6",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              943,
+              943
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0131",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Verify an explicit responsive plan for every multi-column section.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          260,
+          260
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          260,
+          260
+        ],
+        "source_span_sha256": "ee94f296600a733c0fe41bc3176a3b4de468ece3ad154b59eb7d436807461ad3",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0132",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not impose the same 768px threshold or code-locality on every responsive section.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          260,
+          260
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          260,
+          260
+        ],
+        "source_span_sha256": "ee94f296600a733c0fe41bc3176a3b4de468ece3ad154b59eb7d436807461ad3",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0226",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Reserve geometry for loaded media/fonts/embeds to reduce disruptive layout shifts.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          540,
+          540
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          540,
+          540
+        ],
+        "source_span_sha256": "e2193629a6e7389aa3b97eb8b288582b0fe3c358dcee424dee9e035a4018736c",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0232",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Translate asymmetric layouts into readable reachable mobile arrangements, not automatically one column at 768px.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          558,
+          558
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          558,
+          558
+        ],
+        "source_span_sha256": "7e583baf051f0e936bae28d29b48ceca67debc70f823eb5582b2a3daaa77a9ad",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              968,
+              968
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0352",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Describe and verify each reusable block's supported narrow-layout path.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          882,
+          882
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          882,
+          882
+        ],
+        "source_span_sha256": "b81497ee25757c5dbe18fd29c95c0ee691edb1323bfe6352a12c65ef5b5396fd",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0394",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Use coherent content-driven responsive breakpoints.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          28,
+          28
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          28,
+          28
+        ],
+        "source_span_sha256": "461fb4af009894618557f22b66591b408238d8530c4e00597403f0ba6b17f147",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0396",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Verify full-height behavior on actual mobile viewports rather than assuming any utility guarantees stability.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          30,
+          30
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          30,
+          30
+        ],
+        "source_span_sha256": "3015d4f9043937a2a6c87c5385e8dfdbe2c3b37f47e83dd503098e760fd2e3e2",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0433",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Make asymmetric layouts readable and reachable at supported narrow widths.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          85,
+          85
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          85,
+          85
+        ],
+        "source_span_sha256": "6a76dcf3470d273b6a20706d877ff77fdea6c231d8cdaae60f44faa40f19df2e",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0434",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "One-column, 768px and fixed padding are optional mobile recipes.",
+      "reason": "Contextual aesthetic or method recipe; retain its purpose only when justified by the product, existing identity, language, stack and agreed budget.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          85,
+          85
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          85,
+          85
+        ],
+        "source_span_sha256": "6a76dcf3470d273b6a20706d877ff77fdea6c231d8cdaae60f44faa40f19df2e",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0498",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Actually check responsive layout rather than promising that a utility guarantees mobile collapse.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          221,
+          221
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          221,
+          221
+        ],
+        "source_span_sha256": "8938c9d31b0ebdd56489b3dbdf13887573cce4c73e2771260ed110b2bb3ac634",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0499",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Verify actual mobile viewport stability rather than reporting a utility name as proof.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          222,
+          222
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          222,
+          222
+        ],
+        "source_span_sha256": "55d00900bf1789fec5313caa7c01f9567b614a5785656acd0a0b0b70fa849d62",
+        "mappings": {
+          "policy_id": "SC-RESPONSIVE",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "SP-SOFT-037",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A bento may collapse to one column where that preserves hierarchy.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          31,
+          31
+        ],
+        "line_sha256": "f32023a79ee47e2596f0c9246e2f56f39db1f55bf4fc87a69b5e6813df5e5adb",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L31"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-037",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-038",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Keep usable mobile group spacing; gap-6 is a proposed utility, not a universal requirement.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          31,
+          31
+        ],
+        "line_sha256": "f32023a79ee47e2596f0c9246e2f56f39db1f55bf4fc87a69b5e6813df5e5adb",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L31"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-038",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-039",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reset incompatible desktop span rules when adopting the single-column fallback.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          31,
+          31
+        ],
+        "line_sha256": "f32023a79ee47e2596f0c9246e2f56f39db1f55bf4fc87a69b5e6813df5e5adb",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L31"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-039",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-042",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Remove harmful overlap or rotation at constrained widths; 768px is a preset boundary rather than every product breakpoint.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          33,
+          33
+        ],
+        "line_sha256": "21e5d9a932c96da77ea7c6baa9e5d64038052de8e1f3e52921b3867fa4f58472",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L33"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-042",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-043",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A vertical stack is one mobile alternative.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          33,
+          33
+        ],
+        "line_sha256": "21e5d9a932c96da77ea7c6baa9e5d64038052de8e1f3e52921b3867fa4f58472",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L33"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-043",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-044",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Do not permit overlapping layers to steal or conflict with input targets.",
+      "reason": "Retain this actual task/accessibility/truth requirement as a nonwaivable invariant; style context cannot earn an exception.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          33,
+          33
+        ],
+        "line_sha256": "21e5d9a932c96da77ea7c6baa9e5d64038052de8e1f3e52921b3867fa4f58472",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L33"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-044",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-047",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Translate a split composition into a usable narrow-width order.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          35,
+          35
+        ],
+        "line_sha256": "e5c265539bde8f51cae32301322b0b0c5285839496f23a524513e6efb74d8867",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L35"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-047",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-048",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Copy-above-media is a recipe, not mandatory ordering for all tasks.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          35,
+          35
+        ],
+        "line_sha256": "e5c265539bde8f51cae32301322b0b0c5285839496f23a524513e6efb74d8867",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L35"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-048",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-049",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Preserve horizontal scrolling only when its content and targets remain usable.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          35,
+          35
+        ],
+        "line_sha256": "e5c265539bde8f51cae32301322b0b0c5285839496f23a524513e6efb74d8867",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L35"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-049",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-050",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Explicitly design narrow-width behavior rather than assuming desktop asymmetry works unchanged.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          37,
+          37
+        ],
+        "line_sha256": "4106d0ef456627e1c480f694e16162f4a407b47e87742b5f0b6f15e386efd018",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L37"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-050",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-051",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Full-width with fixed px-4/py-8 below 768px is a preset recipe, not a universal responsive law.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          37,
+          37
+        ],
+        "line_sha256": "4106d0ef456627e1c480f694e16162f4a407b47e87742b5f0b6f15e386efd018",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L37"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-051",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-SOFT-121",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Verify the chosen mobile composition; the single-column/768px/full-width/px-4 checklist is contextual.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          95,
+          95
+        ],
+        "line_sha256": "164f723dee49ac23e20b0739cbdaebe2c5a24c9efacc84308ef39eeae19a9816",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L95"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-SOFT-121",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "SP-RED-126",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Use flexible sizing where fixed widths cause overflow or inflexibility; not every pixel dimension is a defect.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          116,
+          116
+        ],
+        "line_sha256": "988620705514b41b3c00a17c6143ffcfe2f05dd9d5e62c0e62ec71fd4579ee5f",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L116"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-RESPONSIVE",
+        "mapped_existing_53_ids": [
+          "F06",
+          "F07",
+          "D28",
+          "C04"
+        ],
+        "mapped_policy_id": "SC-RESPONSIVE",
+        "new_source_rule_id": "SP-RED-126",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Declared widths, actual content/focus/scroll checks; separate viewport simulation, touch synthesis, browser/platform and physical-device evidence."
+      }
+    },
+    {
+      "id": "IC0006",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Inspect desktop and mobile together on web, and shipped device classes on native.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/SKILL.src.md",
+        "sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          17,
+          17
+        ]
+      },
+      "source_meaning": "Inspect desktop and mobile together on web, and shipped device classes on native.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/SKILL.src.md",
+        "source_sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          17,
+          17
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity."
+      }
+    },
+    {
+      "id": "IC0056",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Run real copy at supported breakpoints and repair overflow.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          12,
+          12
+        ]
+      },
+      "source_meaning": "Run real copy at supported breakpoints and repair overflow.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          12,
+          12
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [
+          "F06"
+        ],
+        "manual_interpretation_ids": [
+          "A002"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0065",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Composition works at supported widths rather than only one screenshot.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          14,
+          14
+        ]
+      },
+      "source_meaning": "Composition works at supported widths rather than only one screenshot.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          14,
+          14
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [
+          "F06"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity."
+      }
+    },
+    {
+      "id": "IC0214",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "Match the actual requested orientation/use case, not an assumed universal portrait requirement.",
+      "reason": "Retain this source-specific outcome within authorized scope; source workflow/tool or numeric prescriptions are conditional rather than new host authority.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "source_meaning": "Comp mobile/native surfaces in device portrait and desktop web in landscape, not a landscape phone.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0374",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Inspect declared supported widths and actual user width; these numbers are a source test recipe.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          120,
+          120
+        ]
+      },
+      "source_meaning": "Test first viewport at common 1280–1600 desktop widths as well as exact comp size.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          120,
+          120
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0375",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Use flexible columns/scale rather than fixed grid that wraps slightly narrower; preserve opening content where required.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          120,
+          120
+        ]
+      },
+      "source_meaning": "Use flexible columns/scale rather than fixed grid that wraps slightly narrower; preserve opening content where required.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          120,
+          120
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0379",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Mobile-first plates and comps use their actual portrait frame rather than desktop assumption.",
+      "reason": "Retain the source purpose but treat named tools, numerical recipes and workflow preferences as conditional on available capabilities and authorized scope; none establishes execution.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          120,
+          120
+        ]
+      },
+      "source_meaning": "Mobile-first plates and comps use their actual portrait frame rather than desktop assumption.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          120,
+          120
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0399",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Preserve supported responsive behavior.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          136,
+          136
+        ]
+      },
+      "source_meaning": "Preserve supported responsive behavior.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          136,
+          136
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0402",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Inspect desktop/mobile web or every shipped native device class per OS in one batch.",
+      "reason": "Preserve the precise finish/evidence purpose; named tool, budget or ceremony is conditional on actual host capabilities and user scope.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          140,
+          140
+        ]
+      },
+      "source_meaning": "Inspect desktop/mobile web or every shipped native device class per OS in one batch.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          140,
+          140
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0403",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Include the actual user-reported viewport width in the inspected set.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          140,
+          140
+        ]
+      },
+      "source_meaning": "Include the actual user-reported viewport width in the inspected set.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-RESPONSIVE"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          140,
+          140
+        ],
+        "policy_ids": [
+          "SC-RESPONSIVE"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    }
+  ]
+}

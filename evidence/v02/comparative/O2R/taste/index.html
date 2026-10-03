@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Atelier Ops - File créateurs</title>
+  <style>
+    :root {
+      --paper: #f2f1ec;
+      --surface: #fbfaf6;
+      --ink: #20231f;
+      --muted: #656b65;
+      --line: #c9ccc4;
+      --line-strong: #90978e;
+      --accent: #126f68;
+      --accent-dark: #07544e;
+      --accent-soft: #d7e8e4;
+      --warning: #795b00;
+      --danger: #912f28;
+      --ready: #176640;
+      --radius: 10px;
+      --focus: 0 0 0 3px #f2f1ec, 0 0 0 6px #126f68;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: var(--paper); }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      min-height: 100dvh;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, transparent 0, transparent calc(100% - 1px), rgba(32,35,31,.045) calc(100% - 1px)) 0 0 / 28px 28px,
+        var(--paper);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    button, input, select { font: inherit; }
+    button, select { cursor: pointer; }
+
+    button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+      outline: none;
+      box-shadow: var(--focus);
+    }
+
+    button:active { transform: translateY(1px); }
+
+    .shell {
+      width: min(100%, 1440px);
+      min-height: 100dvh;
+      margin: 0 auto;
+      background: var(--surface);
+      border-inline: 1px solid var(--line);
+    }
+
+    .masthead {
+      min-height: 72px;
+      padding: 14px clamp(16px, 3vw, 42px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      border: 1px solid var(--ink);
+      border-radius: var(--radius);
+      color: var(--surface);
+      background: var(--ink);
+      font-weight: 800;
+      letter-spacing: -.08em;
+    }
+    .brand strong { display: block; font-size: 15px; letter-spacing: -.02em; }
+    .brand small { display: block; color: var(--muted); font-size: 12px; }
+    .fixture-flag {
+      margin: 0;
+      max-width: 460px;
+      color: var(--muted);
+      font-size: 12px;
+      text-align: right;
+    }
+
+    .intro {
+      padding: clamp(24px, 4vw, 52px) clamp(16px, 3vw, 42px) 26px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 26px;
+      align-items: end;
+    }
+    h1 { margin: 0; max-width: 760px; font-size: clamp(34px, 4.3vw, 64px); line-height: .98; letter-spacing: -.065em; }
+    .intro p { margin: 10px 0 0; max-width: 55ch; color: var(--muted); }
+    .summary { display: grid; grid-template-columns: repeat(2, auto); gap: 1px; border: 1px solid var(--line); background: var(--line); border-radius: var(--radius); overflow: hidden; }
+    .summary div { min-width: 116px; padding: 12px 14px; background: var(--surface); }
+    .summary strong { display: block; font: 700 22px/1 ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .summary span { color: var(--muted); font-size: 12px; }
+
+    .controls {
+      padding: 0 clamp(16px, 3vw, 42px) 24px;
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) minmax(165px, 220px) auto;
+      gap: 10px;
+      align-items: end;
+    }
+    .field label { display: block; margin-bottom: 6px; color: var(--muted); font-size: 12px; font-weight: 700; }
+    .field input, .field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 9px 12px;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+    }
+    .reset {
+      min-height: 44px;
+      padding: 9px 14px;
+      color: var(--accent-dark);
+      background: transparent;
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      font-weight: 750;
+      white-space: nowrap;
+    }
+
+    .workspace {
+      min-height: 560px;
+      display: grid;
+      grid-template-columns: minmax(350px, 42%) minmax(0, 1fr);
+      border-top: 1px solid var(--ink);
+    }
+    .queue { border-right: 1px solid var(--ink); }
+    .queue-head {
+      min-height: 52px;
+      padding: 14px clamp(16px, 2.4vw, 32px);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .queue-head h2, .detail h2 { margin: 0; font-size: 14px; letter-spacing: -.01em; }
+    #resultCount { color: var(--muted); font-size: 12px; }
+    .records { margin: 0; padding: 0; list-style: none; }
+    .record-button {
+      width: 100%;
+      padding: 18px clamp(16px, 2.4vw, 32px);
+      display: grid;
+      grid-template-columns: 84px minmax(0, 1fr) auto;
+      gap: 14px;
+      align-items: start;
+      text-align: left;
+      color: inherit;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
+    }
+    .record-button:hover { background: #eeeee7; }
+    .record-button[aria-current="true"] { background: var(--accent-soft); box-shadow: inset 5px 0 0 var(--accent); }
+    .record-id { padding-top: 2px; color: var(--muted); font: 700 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .record-main strong { display: block; margin-bottom: 5px; font-size: 16px; letter-spacing: -.02em; }
+    .record-main small { color: var(--muted); }
+    .amount { font: 700 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; }
+    .status {
+      display: inline-block;
+      margin-top: 7px;
+      padding: 3px 7px;
+      border: 1px solid currentColor;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+    .status-pending { color: var(--warning); }
+    .status-ready { color: var(--ready); }
+    .status-processing { color: var(--accent-dark); }
+    .status-blocked { color: var(--danger); }
+
+    .detail { min-width: 0; padding: clamp(24px, 4vw, 52px); }
+    .detail-top { display: flex; justify-content: space-between; gap: 20px; align-items: start; }
+    .detail h3 { margin: 8px 0 4px; font-size: clamp(26px, 3vw, 43px); line-height: 1; letter-spacing: -.05em; }
+    .detail-id { color: var(--muted); font: 700 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .detail-amount { margin: 0; font: 700 clamp(24px, 3vw, 36px)/1 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; }
+    .detail-amount small { display: block; margin-top: 7px; color: var(--muted); font: 12px/1.3 ui-sans-serif, sans-serif; text-align: right; }
+    .state-block {
+      margin-top: 34px;
+      padding: 22px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      background: #fff;
+    }
+    .state-line { display: flex; justify-content: space-between; gap: 16px; align-items: start; }
+    .state-block h4 { margin: 0 0 7px; font-size: 16px; }
+    .state-block p { margin: 0; max-width: 64ch; color: var(--muted); }
+    .next {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+    .next strong { display: block; margin-bottom: 6px; font-size: 12px; }
+    .meta {
+      margin: 26px 0 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--line);
+    }
+    .meta div { padding: 15px; background: var(--surface); }
+    .meta dt { color: var(--muted); font-size: 12px; }
+    .meta dd { margin: 5px 0 0; font-weight: 700; }
+    .actions { margin-top: 26px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .local-action {
+      min-height: 44px;
+      padding: 10px 16px;
+      color: #f8faf7;
+      background: var(--accent-dark);
+      border: 1px solid var(--accent-dark);
+      border-radius: var(--radius);
+      font-weight: 800;
+    }
+    .local-action.is-set { color: var(--accent-dark); background: var(--accent-soft); }
+    .local-note { color: var(--muted); font-size: 12px; }
+    .message { min-height: 22px; margin: 14px 0 0; color: var(--accent-dark); font-weight: 700; }
+
+    .empty { padding: 54px 24px; text-align: center; }
+    .empty h3 { margin: 0 0 8px; font-size: 22px; letter-spacing: -.03em; }
+    .empty p { margin: 0 auto 20px; max-width: 42ch; color: var(--muted); }
+    .empty button { min-height: 44px; padding: 10px 16px; color: var(--surface); background: var(--ink); border: 1px solid var(--ink); border-radius: var(--radius); font-weight: 800; }
+    .hidden { display: none !important; }
+
+    .legend {
+      padding: 22px clamp(16px, 3vw, 42px) 28px;
+      display: grid;
+      grid-template-columns: 140px repeat(4, 1fr);
+      gap: 20px;
+      border-top: 1px solid var(--ink);
+      background: #e8e8e1;
+    }
+    .legend h2 { margin: 0; font-size: 14px; }
+    .legend-item strong { display: block; margin-bottom: 4px; font-size: 12px; }
+    .legend-item span { color: var(--muted); font-size: 12px; }
+
+    @media (max-width: 760px) {
+      .shell { border: 0; }
+      .masthead { min-height: 66px; align-items: flex-start; }
+      .fixture-flag { max-width: 160px; }
+      .intro { grid-template-columns: 1fr; }
+      .summary { width: 100%; grid-template-columns: repeat(2, 1fr); }
+      .controls { grid-template-columns: 1fr 1fr; }
+      .controls .field:first-child { grid-column: 1 / -1; }
+      .reset { width: 100%; }
+      .workspace { display: block; }
+      .queue { border-right: 0; border-bottom: 1px solid var(--ink); }
+      .detail { padding: 28px 16px 36px; }
+      .legend { grid-template-columns: 1fr 1fr; }
+      .legend h2 { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 420px) {
+      .brand small { display: none; }
+      .fixture-flag { font-size: 10px; }
+      h1 { font-size: 38px; }
+      .controls { grid-template-columns: 1fr; }
+      .controls .field:first-child { grid-column: auto; }
+      .record-button { grid-template-columns: 62px minmax(0, 1fr); gap: 10px; }
+      .amount { grid-column: 2; }
+      .detail-top { display: block; }
+      .detail-amount { margin-top: 20px; }
+      .detail-amount small { text-align: left; }
+      .meta, .legend { grid-template-columns: 1fr; }
+      .legend h2 { grid-column: auto; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      button, .record-button { transition: background-color 140ms ease, color 140ms ease, transform 90ms ease; }
+    }
+
+    @media (forced-colors: active) {
+      .record-button[aria-current="true"] { outline: 3px solid CanvasText; outline-offset: -3px; }
+      .status { forced-color-adjust: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">AO</span>
+        <div><strong>Atelier Ops</strong><small>Espace créateurs</small></div>
+      </div>
+      <p class="fixture-flag">Prototype local. Données synthétiques fournies, sans transaction réelle.</p>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Voir le blocage.<br>Choisir la suite.</h1>
+        <p>Une file courte, triée pour comprendre chaque état et agir sans ambiguïté.</p>
+      </div>
+      <div class="summary" aria-label="Résumé de la file">
+        <div><strong id="blockingCount">2</strong><span>à débloquer</span></div>
+        <div><strong id="readyCount">1</strong><span>prêt</span></div>
+      </div>
+    </section>
+
+    <form class="controls" id="filters" role="search">
+      <div class="field">
+        <label for="search">Rechercher par identifiant ou nom</label>
+        <input id="search" name="search" type="search" autocomplete="off" placeholder="Ex. CR-01 ou Atelier Nord">
+      </div>
+      <div class="field">
+        <label for="statusFilter">État</label>
+        <select id="statusFilter" name="status">
+          <option value="all">Tous les états</option>
+          <option value="blocked">Bloqué</option>
+          <option value="pending">En attente</option>
+          <option value="processing">En traitement</option>
+          <option value="ready">Prêt</option>
+        </select>
+      </div>
+      <button class="reset" id="resetFilters" type="button">Réinitialiser</button>
+    </form>
+
+    <section class="workspace" aria-label="File de travail et dossier sélectionné">
+      <section class="queue" aria-labelledby="queue-title">
+        <div class="queue-head">
+          <h2 id="queue-title">File active</h2>
+          <span id="resultCount" role="status" aria-live="polite">4 dossiers</span>
+        </div>
+        <ul class="records" id="recordList"></ul>
+        <div class="empty hidden" id="emptyState">
+          <h3>Aucun dossier trouvé</h3>
+          <p>La recherche ou le filtre exclut les quatre fixtures locales.</p>
+          <button type="button" id="emptyReset">Afficher toute la file</button>
+        </div>
+      </section>
+
+      <article class="detail" id="detail" aria-labelledby="detailName"></article>
+    </section>
+
+    <aside class="legend" aria-labelledby="legend-title">
+      <h2 id="legend-title">Sens des états</h2>
+      <div class="legend-item"><strong class="status-pending">En attente</strong><span>Une pièce requise manque.</span></div>
+      <div class="legend-item"><strong class="status-processing">En traitement</strong><span>Simulation locale en cours, aucune action externe.</span></div>
+      <div class="legend-item"><strong class="status-blocked">Bloqué</strong><span>Une revue obligatoire empêche la suite.</span></div>
+      <div class="legend-item"><strong class="status-ready">Prêt</strong><span>Dossier complet, à vérifier avant toute étape réelle.</span></div>
+    </aside>
+  </main>
+
+  <script>
+    const records = [
+      { id: 'CR-01', name: 'Atelier Nord', status: 'pending', amount: 240, blocker: 'Document manquant', explanation: 'Le dossier ne peut pas avancer tant que le document requis n’est pas disponible.', next: 'Contacter le créateur hors de ce prototype pour demander le document manquant.' },
+      { id: 'CR-02', name: 'Studio Lune', status: 'ready', amount: 180, blocker: 'Aucun blocage', explanation: 'Les documents fournis dans cette fixture sont complets. Aucun paiement n’est initié ici.', next: 'Vérifier le dossier dans le système autorisé avant toute opération réelle.' },
+      { id: 'CR-03', name: 'Collectif Rivage', status: 'processing', amount: 95, blocker: 'Simulation locale uniquement', explanation: 'Cet état représente seulement une simulation locale. Il ne reflète aucune synchronisation.', next: 'Attendre la fin du scénario local ou consulter le système réel séparément.' },
+      { id: 'CR-04', name: 'Camille Demo', status: 'blocked', amount: 320, blocker: 'Revue d’identité requise', explanation: 'Une revue d’identité est obligatoire. Ce prototype ne peut ni la lancer ni la valider.', next: 'Transmettre le dossier au canal de revue d’identité autorisé.' }
+    ];
+
+    const labels = { pending: 'En attente', ready: 'Prêt', processing: 'En traitement', blocked: 'Bloqué' };
+    const search = document.querySelector('#search');
+    const statusFilter = document.querySelector('#statusFilter');
+    const list = document.querySelector('#recordList');
+    const detail = document.querySelector('#detail');
+    const emptyState = document.querySelector('#emptyState');
+    const resultCount = document.querySelector('#resultCount');
+    let selectedId = records[0].id;
+    const attention = new Set();
+
+    function formatAmount(amount) {
+      return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(amount);
+    }
+
+    function filteredRecords() {
+      const query = search.value.trim().toLocaleLowerCase('fr');
+      const status = statusFilter.value;
+      return records.filter(record => {
+        const matchesQuery = !query || `${record.id} ${record.name}`.toLocaleLowerCase('fr').includes(query);
+        return matchesQuery && (status === 'all' || record.status === status);
+      });
+    }
+
+    function renderList() {
+      const visible = filteredRecords();
+      resultCount.textContent = `${visible.length} ${visible.length === 1 ? 'dossier' : 'dossiers'}`;
+      emptyState.classList.toggle('hidden', visible.length !== 0);
+      list.classList.toggle('hidden', visible.length === 0);
+      if (visible.length && !visible.some(record => record.id === selectedId)) selectedId = visible[0].id;
+
+      list.replaceChildren(...visible.map(record => {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'record-button';
+        button.dataset.id = record.id;
+        button.setAttribute('aria-current', String(record.id === selectedId));
+        button.setAttribute('aria-label', `Ouvrir ${record.id}, ${record.name}, ${labels[record.status]}`);
+        button.innerHTML = `
+          <span class="record-id">${record.id}</span>
+          <span class="record-main"><strong>${record.name}</strong><small>${record.blocker}</small><span class="status status-${record.status}">${labels[record.status]}</span></span>
+          <span class="amount">${formatAmount(record.amount)}</span>`;
+        button.addEventListener('click', () => { selectedId = record.id; renderList(); renderDetail(); });
+        item.append(button);
+        return item;
+      }));
+      renderDetail();
+    }
+
+    function renderDetail() {
+      const record = records.find(item => item.id === selectedId);
+      if (!record || filteredRecords().length === 0) {
+        detail.innerHTML = '<h2>Détail du dossier</h2><p>Sélectionnez un dossier après avoir ajusté les filtres.</p>';
+        return;
+      }
+      const isMarked = attention.has(record.id);
+      detail.innerHTML = `
+        <div class="detail-top">
+          <div><h2>Détail du dossier</h2><h3 id="detailName">${record.name}</h3><span class="detail-id">${record.id}</span></div>
+          <p class="detail-amount">${formatAmount(record.amount)}<small>Montant synthétique</small></p>
+        </div>
+        <section class="state-block" aria-labelledby="stateTitle">
+          <div class="state-line"><div><h4 id="stateTitle">${record.blocker}</h4><p>${record.explanation}</p></div><span class="status status-${record.status}">${labels[record.status]}</span></div>
+          <div class="next"><strong>Prochaine action permise</strong><p>${record.next}</p></div>
+        </section>
+        <dl class="meta">
+          <div><dt>Documents</dt><dd>${record.id === 'CR-02' ? 'Complets' : record.id === 'CR-01' ? 'Incomplets' : 'Non confirmés'}</dd></div>
+          <div><dt>Portée</dt><dd>Fixture locale</dd></div>
+        </dl>
+        <div class="actions">
+          <button type="button" class="local-action ${isMarked ? 'is-set' : ''}" id="attentionAction" aria-pressed="${isMarked}">${isMarked ? 'Retirer de mon attention' : 'Garder dans mon attention'}</button>
+          <span class="local-note">Sélection locale réversible, sans effet externe.</span>
+        </div>
+        <p class="message" id="actionMessage" role="status" aria-live="polite"></p>`;
+
+      document.querySelector('#attentionAction').addEventListener('click', event => {
+        const message = document.querySelector('#actionMessage');
+        if (attention.has(record.id)) {
+          attention.delete(record.id);
+          event.currentTarget.textContent = 'Garder dans mon attention';
+          event.currentTarget.classList.remove('is-set');
+          event.currentTarget.setAttribute('aria-pressed', 'false');
+          message.textContent = `${record.id} retiré de votre sélection locale.`;
+        } else {
+          attention.add(record.id);
+          event.currentTarget.textContent = 'Retirer de mon attention';
+          event.currentTarget.classList.add('is-set');
+          event.currentTarget.setAttribute('aria-pressed', 'true');
+          message.textContent = `${record.id} ajouté à votre sélection locale.`;
+        }
+      });
+    }
+
+    function resetFilters() {
+      search.value = '';
+      statusFilter.value = 'all';
+      selectedId = records[0].id;
+      renderList();
+      search.focus();
+    }
+
+    search.addEventListener('input', renderList);
+    statusFilter.addEventListener('change', renderList);
+    document.querySelector('#resetFilters').addEventListener('click', resetFilters);
+    document.querySelector('#emptyReset').addEventListener('click', resetFilters);
+    document.querySelector('#filters').addEventListener('submit', event => event.preventDefault());
+    renderList();
+  </script>
+</body>
+</html>

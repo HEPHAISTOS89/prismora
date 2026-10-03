@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "claim": "mechanical provenance/range/map/status checks only; NOT semantic completeness, scanner implementation, runtime or design quality",
+  "checks": {
+    "tracked_hashes_and_git_blobs": 3455,
+    "included_hashes": 146,
+    "ranges": 20049,
+    "contiguous_full_line_maps": 146,
+    "statement_maps_and_clause_hashes": 11805,
+    "manual_interpretation_maps": 261,
+    "native_registry_definitions_and_maps": 61,
+    "canonical_annotations_and_dispositions": 150,
+    "legacy_source_receipts": 138
+  },
+  "negative_controls": [
+    {
+      "control": "hash",
+      "expected_rejection_observed": true
+    },
+    {
+      "control": "range",
+      "expected_rejection_observed": true
+    },
+    {
+      "control": "policy",
+      "expected_rejection_observed": true
+    },
+    {
+      "control": "decision",
+      "expected_rejection_observed": true
+    }
+  ]
+}

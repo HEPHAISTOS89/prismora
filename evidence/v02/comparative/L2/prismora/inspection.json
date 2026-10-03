@@ -1,0 +1,553 @@
+{
+  "schema_version": 2,
+  "kind": "inspection",
+  "tool": {
+    "name": "prismora-inspect",
+    "implementation_sha256": "fdd43de425219f10ff0548a80c567f0e167e427697b9831ff68c90975810fa8c"
+  },
+  "captured_at": "2026-10-03T12:06:32.233Z",
+  "url": "http://127.0.0.1:54557/",
+  "source_files": [
+    {
+      "path": "guidance/prismora-direction/references/anti-slop-rules.json",
+      "sha256": "3c67e7c809a1ecd205657ca287a1ca4ba8e66d1dcd16bad1dc0cfebee92b40af"
+    },
+    {
+      "path": "guidance/prismora-direction/references/source-rule-coverage.json",
+      "sha256": "d80641f8ef805614470104d6f859a7a584ec0c792d26b2507f012fa8661d338e"
+    },
+    {
+      "path": "index.html",
+      "sha256": "9be6821b72f6f5060d99bb94c19c105c5cefd681c1336596e7cd82ca130c3ded"
+    },
+    {
+      "path": "run.json",
+      "sha256": "84ebfd7e704b27386c38f5dd4fd70e6e0e55a700f7366123fa1d2a150b57d4be"
+    }
+  ],
+  "source_scope": {
+    "extensions": "\\.(html?|css|[cm]?js|jsx|tsx?|vue|svelte|json)$",
+    "excluded": [],
+    "excluded_truncated": false,
+    "truncated": false,
+    "max_files": 500,
+    "max_bytes": 10485760,
+    "max_entries": 10000,
+    "out_file": "qa/inspection.json"
+  },
+  "coverage": {
+    "requested_widths": [
+      1440,
+      390,
+      320
+    ],
+    "states": [
+      {
+        "width": 1440,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 1,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791029193158-1440.png"
+      },
+      {
+        "width": 390,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 1,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791029193699-390.png"
+      },
+      {
+        "width": 320,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 1,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791029194384-320.png"
+      }
+    ],
+    "interactions": "not_attempted",
+    "aesthetic": "unknown"
+  },
+  "findings": [
+    {
+      "id": "finding-1",
+      "width": 1440,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 4,
+        "card_like_count": 0
+      }
+    },
+    {
+      "id": "finding-2",
+      "width": 1440,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-3",
+      "width": 1440,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(3)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-4",
+      "width": 1440,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-5",
+      "width": 1440,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-6",
+      "width": 1440,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-7",
+      "width": 390,
+      "state": "initial",
+      "rule": "horizontal-overflow",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "The document extends beyond the declared viewport. Localize and test intended scroll regions before repair.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "document_overflow": true
+      }
+    },
+    {
+      "id": "finding-8",
+      "width": 390,
+      "state": "initial",
+      "rule": "viewport-outside",
+      "category": "technical",
+      "severity": "warning",
+      "rationale": "Visible geometry extends outside the viewport; intentional carousels/off-canvas content may explain this observation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "x": -17,
+        "width": 425
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {}
+    },
+    {
+      "id": "finding-9",
+      "width": 390,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 4,
+        "card_like_count": 0
+      }
+    },
+    {
+      "id": "finding-10",
+      "width": 390,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-11",
+      "width": 390,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(3)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-12",
+      "width": 390,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-13",
+      "width": 390,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-14",
+      "width": 390,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-15",
+      "width": 320,
+      "state": "initial",
+      "rule": "horizontal-overflow",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "The document extends beyond the declared viewport. Localize and test intended scroll regions before repair.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "document_overflow": true
+      }
+    },
+    {
+      "id": "finding-16",
+      "width": 320,
+      "state": "initial",
+      "rule": "viewport-outside",
+      "category": "technical",
+      "severity": "warning",
+      "rationale": "Visible geometry extends outside the viewport; intentional carousels/off-canvas content may explain this observation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "x": -16,
+        "width": 351
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {}
+    },
+    {
+      "id": "finding-17",
+      "width": 320,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 4,
+        "card_like_count": 0
+      }
+    },
+    {
+      "id": "finding-18",
+      "width": 320,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-19",
+      "width": 320,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(3)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-20",
+      "width": 320,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-21",
+      "width": 320,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(2) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    },
+    {
+      "id": "finding-22",
+      "width": 320,
+      "state": "initial",
+      "rule": "axe:color-contrast",
+      "category": "technical",
+      "severity": "error",
+      "rationale": "Accessibility rule color-contrast reported serious impact. Review the rendered node and rule documentation.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(3) > span:nth-of-type(1)",
+        "status": "localized-dom",
+        "rule_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "impact": "serious"
+      }
+    }
+  ],
+  "runtime_failures": [],
+  "network": {
+    "blocked_external": 0,
+    "blocked_mutation": 0,
+    "blocked_websocket": 0
+  },
+  "limitations": [
+    "Only initial unauthenticated page states are observed; no button, persistence, backend, real-device, or journey success is inferred.",
+    "Accessibility rules and geometry are diagnostics, not complete accessibility certification. Contrast can remain incomplete for imagery, overlays, complex backgrounds or inaccessible nodes.",
+    "GET-only same-origin requests are allowed; a server that mutates on GET cannot be guaranteed read-only.",
+    "DOM-to-source association and aesthetic quality are unknown. No input values, storage, DOM text, raw axe HTML or console messages are exported.",
+    "Width 1440: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local.",
+    "Width 390: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local.",
+    "Width 320: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local."
+  ],
+  "status": "technical_findings"
+}

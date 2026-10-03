@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>File créateurs — prototype local</title>
+  <style>
+    :root {
+      --ink: #17211d;
+      --muted: #65716b;
+      --paper: #f4f2ec;
+      --surface: #fffefa;
+      --line: #d8d8cf;
+      --green: #155d4e;
+      --green-soft: #dcebe5;
+      --copper: #a44a2f;
+      --copper-soft: #f5e1d9;
+      --blue: #315e7d;
+      --blue-soft: #dfeaf0;
+      --gold: #765d16;
+      --gold-soft: #efe8c9;
+      --shadow: 0 18px 50px rgba(23, 33, 29, .08);
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--paper); }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    button, input, select { font: inherit; }
+    button, select { cursor: pointer; }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #117a65; outline-offset: 3px; }
+    .shell { min-height: 100vh; padding: 28px; }
+    .topbar { max-width: 1400px; margin: 0 auto 24px; display: flex; align-items: end; justify-content: space-between; gap: 24px; }
+    .eyebrow { margin: 0 0 8px; color: var(--green); font-size: .73rem; line-height: 1; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    h1 { margin: 0; font-family: ui-serif, Georgia, serif; font-size: clamp(2rem, 4vw, 4rem); line-height: .94; letter-spacing: -.045em; font-weight: 600; }
+    .fixture-note { max-width: 390px; margin: 0; color: var(--muted); font-size: .8rem; line-height: 1.55; }
+    .fixture-note strong { color: var(--ink); }
+    .workspace { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(390px, .88fr); min-height: 720px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .queue { padding: 32px; border-right: 1px solid var(--line); }
+    .detail { padding: 32px; background: #f9f8f3; }
+    .queue-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+    h2 { margin: 0; font-family: ui-serif, Georgia, serif; font-size: 1.55rem; font-weight: 600; letter-spacing: -.02em; }
+    .count { color: var(--muted); font-size: .84rem; font-variant-numeric: tabular-nums; }
+    .controls { display: grid; grid-template-columns: minmax(170px, 1fr) 180px; gap: 10px; margin-bottom: 22px; }
+    .field { display: grid; gap: 7px; }
+    .field label { font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    input, select { width: 100%; min-height: 44px; border: 1px solid #b9beb8; border-radius: 0; color: var(--ink); background: #fff; padding: 10px 12px; }
+    .list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+    .record { position: relative; border-bottom: 1px solid var(--line); }
+    .record-button { width: 100%; min-height: 120px; border: 0; padding: 19px 44px 19px 0; display: grid; grid-template-columns: 1fr auto; gap: 10px 20px; text-align: left; color: inherit; background: transparent; }
+    .record-button:hover { background: linear-gradient(90deg, transparent, rgba(21,93,78,.045)); }
+    .record-button[aria-current="true"] { background: linear-gradient(90deg, var(--green-soft), rgba(220,235,229,.2)); }
+    .record-button[aria-current="true"]::before { content: ""; position: absolute; inset: 0 auto 0 -32px; width: 5px; background: var(--green); }
+    .record-name { align-self: end; font-size: 1.08rem; font-weight: 760; }
+    .record-id { display: block; margin-bottom: 6px; color: var(--muted); font: 700 .68rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; }
+    .amount { align-self: end; font-family: ui-serif, Georgia, serif; font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+    .status-line { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; grid-column: 1 / -1; color: var(--muted); font-size: .82rem; }
+    .dot { color: #aaa; }
+    .badge { display: inline-flex; align-items: center; gap: 7px; padding: 5px 8px; font-size: .69rem; font-weight: 850; letter-spacing: .07em; text-transform: uppercase; }
+    .badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .pending { color: var(--gold); background: var(--gold-soft); }
+    .ready { color: var(--green); background: var(--green-soft); }
+    .processing { color: var(--blue); background: var(--blue-soft); }
+    .blocked { color: var(--copper); background: var(--copper-soft); }
+    .local-mark { position: absolute; right: 0; top: 22px; width: 25px; height: 25px; display: none; place-items: center; color: var(--green); background: var(--green-soft); font-size: .75rem; font-weight: 900; }
+    .record.is-selected .local-mark { display: grid; }
+    .empty { border: 1px dashed #afb5af; padding: 34px 20px; text-align: center; }
+    .empty h3 { margin: 0 0 8px; font-size: 1rem; }
+    .empty p { margin: 0 0 18px; color: var(--muted); font-size: .86rem; }
+    .text-button { border: 0; border-bottom: 1px solid currentColor; padding: 2px 0; color: var(--green); background: transparent; font-weight: 750; }
+    .detail-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 56px; }
+    .detail-label { color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .local-flag { color: var(--green); font-size: .73rem; font-weight: 750; }
+    .detail h2 { margin-top: 16px; font-size: clamp(2rem, 4vw, 3.5rem); line-height: .98; }
+    .detail-id { margin: 10px 0 26px; color: var(--muted); font: 700 .75rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; }
+    .summary { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin: 0 0 30px; background: var(--line); border: 1px solid var(--line); }
+    .summary div { min-height: 100px; padding: 18px; background: var(--surface); }
+    .summary dt { margin-bottom: 12px; color: var(--muted); font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .summary dd { margin: 0; font-size: 1rem; font-weight: 700; }
+    .summary .sum { font-family: ui-serif, Georgia, serif; font-size: 1.55rem; font-weight: 500; }
+    .blocker { margin-bottom: 28px; padding: 20px 20px 20px 22px; border-left: 4px solid var(--copper); background: var(--copper-soft); }
+    .blocker.ok { border-color: var(--green); background: var(--green-soft); }
+    .blocker.info { border-color: var(--blue); background: var(--blue-soft); }
+    .blocker h3 { margin: 0 0 7px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+    .blocker p { margin: 0; max-width: 53ch; font-size: .9rem; line-height: 1.55; }
+    .next { margin: 0 0 10px; color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    .guidance { margin: 0 0 22px; max-width: 54ch; font-size: 1rem; line-height: 1.55; }
+    .action { width: 100%; min-height: 50px; border: 1px solid var(--green); padding: 13px 18px; color: #fff; background: var(--green); font-weight: 780; }
+    .action:hover { background: #0f493d; }
+    .action[data-active="true"] { color: var(--green); background: transparent; }
+    .action-note { margin: 10px 0 0; color: var(--muted); font-size: .75rem; line-height: 1.45; }
+    .toast { position: fixed; right: 24px; bottom: 24px; z-index: 5; max-width: min(390px, calc(100vw - 32px)); display: flex; align-items: center; gap: 18px; padding: 14px 16px; color: #fff; background: var(--ink); box-shadow: var(--shadow); font-size: .84rem; }
+    .toast button { border: 0; border-bottom: 1px solid #a8cfc5; padding: 2px 0; color: #bce5da; background: transparent; font-weight: 800; }
+    [hidden] { display: none !important; }
+    @media (max-width: 820px) {
+      .shell { padding: 18px; }
+      .topbar { align-items: start; flex-direction: column; }
+      .fixture-note { max-width: 60ch; }
+      .workspace { grid-template-columns: 1fr; }
+      .queue { border-right: 0; border-bottom: 1px solid var(--line); }
+      .detail-top { margin-bottom: 30px; }
+    }
+    @media (max-width: 480px) {
+      .shell { padding: 0; }
+      .topbar { padding: 22px 18px; margin: 0; }
+      .fixture-note { font-size: .74rem; }
+      .workspace { border-left: 0; border-right: 0; box-shadow: none; }
+      .queue, .detail { padding: 24px 18px; }
+      .controls { grid-template-columns: 1fr; }
+      .record-button { min-height: 116px; padding-right: 34px; }
+      .record-button[aria-current="true"]::before { left: -18px; }
+      .detail h2 { font-size: 2.25rem; }
+      .summary { grid-template-columns: 1fr; }
+      .summary div { min-height: 82px; }
+      .toast { right: 16px; bottom: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Espace créateur · prototype</p>
+        <h1>File à traiter</h1>
+      </div>
+      <p class="fixture-note"><strong>Données de démonstration.</strong> Les 4 fiches, noms et montants affichés sont des fixtures synthétiques. Aucun paiement, compte réel, backend ou synchronisation n’est connecté.</p>
+    </header>
+
+    <main class="workspace">
+      <section class="queue" aria-labelledby="queue-title">
+        <div class="queue-head">
+          <h2 id="queue-title">Dossiers</h2>
+          <span class="count" id="result-count" aria-live="polite">4 résultats</span>
+        </div>
+        <form class="controls" id="filters" role="search">
+          <div class="field">
+            <label for="search">Rechercher</label>
+            <input id="search" type="search" placeholder="Nom ou identifiant" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="status-filter">État</label>
+            <select id="status-filter">
+              <option value="all">Tous les états</option>
+              <option value="blocked">Bloqué</option>
+              <option value="pending">En attente</option>
+              <option value="processing">En traitement</option>
+              <option value="ready">Prêt</option>
+            </select>
+          </div>
+        </form>
+
+        <ul class="list" id="record-list" aria-label="Dossiers créateurs"></ul>
+        <div class="empty" id="empty-state" hidden>
+          <h3>Aucun dossier trouvé</h3>
+          <p>Essayez un autre terme ou revenez à la file complète.</p>
+          <button class="text-button" id="reset-filters" type="button">Réinitialiser les filtres</button>
+        </div>
+      </section>
+
+      <aside class="detail" aria-labelledby="detail-name">
+        <div class="detail-top">
+          <span class="detail-label">Détail du dossier</span>
+          <span class="local-flag" id="local-flag" hidden>Dans ma sélection locale</span>
+        </div>
+        <span class="badge" id="detail-status"></span>
+        <h2 id="detail-name"></h2>
+        <p class="detail-id" id="detail-id"></p>
+        <dl class="summary">
+          <div><dt>Montant</dt><dd class="sum" id="detail-amount"></dd></div>
+          <div><dt>État</dt><dd id="detail-state"></dd></div>
+        </dl>
+        <section class="blocker" id="blocker-box" aria-labelledby="blocker-title">
+          <h3 id="blocker-title">Point de contrôle</h3>
+          <p id="detail-blocker"></p>
+        </section>
+        <p class="next">Prochaine action permise</p>
+        <p class="guidance" id="detail-guidance"></p>
+        <button class="action" id="local-action" type="button"></button>
+        <p class="action-note">Action de prototype uniquement : elle modifie une sélection dans cette page et reste réversible. Elle ne change jamais l’état du dossier.</p>
+      </aside>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-message"></span>
+    <button id="undo" type="button">Annuler</button>
+  </div>
+
+  <script>
+    const records = [
+      { id: "CR-01", name: "Atelier Nord", status: "pending", amount: "240 EUR", blocker: "Document manquant", state: "En attente", box: "", guidance: "Demander le document manquant au créateur avant toute autre étape." },
+      { id: "CR-02", name: "Studio Lune", status: "ready", amount: "180 EUR", blocker: "Documents complets. Aucun blocage documentaire signalé dans cette fixture.", state: "Prêt", box: "ok", guidance: "Vérifier une dernière fois le dossier. Aucun paiement ne peut être lancé depuis ce prototype." },
+      { id: "CR-03", name: "Collectif Rivage", status: "processing", amount: "95 EUR", blocker: "Simulation locale uniquement", state: "En traitement", box: "info", guidance: "Attendre la fin de la simulation locale ; aucune relance ni validation n’est requise ici." },
+      { id: "CR-04", name: "Camille Demo", status: "blocked", amount: "320 EUR", blocker: "Vérification d’identité requise", state: "Bloqué", box: "", guidance: "Ouvrir la vérification d’identité dans l’outil autorisé avant de poursuivre. Ce prototype ne l’effectue pas." }
+    ];
+    const labels = { pending: "En attente", ready: "Prêt", processing: "En traitement", blocked: "Bloqué" };
+    let currentId = "CR-04";
+    const selected = new Set();
+    let undoState = null;
+    let toastTimer;
+
+    const list = document.querySelector("#record-list");
+    const search = document.querySelector("#search");
+    const statusFilter = document.querySelector("#status-filter");
+    const emptyState = document.querySelector("#empty-state");
+    const resultCount = document.querySelector("#result-count");
+
+    function visibleRecords() {
+      const query = search.value.trim().toLocaleLowerCase("fr");
+      return records.filter(record => {
+        const matchesText = `${record.id} ${record.name}`.toLocaleLowerCase("fr").includes(query);
+        return matchesText && (statusFilter.value === "all" || record.status === statusFilter.value);
+      });
+    }
+
+    function renderList() {
+      const visible = visibleRecords();
+      list.replaceChildren(...visible.map(record => {
+        const item = document.createElement("li");
+        item.className = `record${selected.has(record.id) ? " is-selected" : ""}`;
+        item.innerHTML = `<button class="record-button" type="button" aria-current="${record.id === currentId}" data-id="${record.id}">
+          <span class="record-name"><span class="record-id">${record.id}</span>${record.name}</span>
+          <span class="amount">${record.amount}</span>
+          <span class="status-line"><span class="badge ${record.status}">${labels[record.status]}</span><span class="dot" aria-hidden="true">·</span>${record.blocker}</span>
+        </button><span class="local-mark" title="Sélection locale" aria-label="Sélection locale">✓</span>`;
+        return item;
+      }));
+      resultCount.textContent = `${visible.length} résultat${visible.length !== 1 ? "s" : ""}`;
+      emptyState.hidden = visible.length > 0;
+      list.hidden = visible.length === 0;
+    }
+
+    function renderDetail() {
+      const record = records.find(item => item.id === currentId);
+      document.querySelector("#detail-name").textContent = record.name;
+      document.querySelector("#detail-id").textContent = record.id;
+      document.querySelector("#detail-amount").textContent = record.amount;
+      document.querySelector("#detail-state").textContent = record.state;
+      document.querySelector("#detail-blocker").textContent = record.blocker;
+      document.querySelector("#detail-guidance").textContent = record.guidance;
+      const badge = document.querySelector("#detail-status");
+      badge.className = `badge ${record.status}`;
+      badge.textContent = labels[record.status];
+      document.querySelector("#blocker-box").className = `blocker ${record.box}`;
+      const active = selected.has(record.id);
+      const action = document.querySelector("#local-action");
+      action.dataset.active = String(active);
+      action.textContent = active ? "Retirer de ma sélection locale" : "Ajouter à ma sélection locale";
+      document.querySelector("#local-flag").hidden = !active;
+    }
+
+    function showToast(message, id, wasSelected) {
+      undoState = { id, wasSelected };
+      document.querySelector("#toast-message").textContent = message;
+      const toast = document.querySelector("#toast");
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; undoState = null; }, 5500);
+    }
+
+    list.addEventListener("click", event => {
+      const button = event.target.closest("button[data-id]");
+      if (!button) return;
+      currentId = button.dataset.id;
+      renderList();
+      renderDetail();
+    });
+    [search, statusFilter].forEach(control => control.addEventListener("input", renderList));
+    document.querySelector("#filters").addEventListener("submit", event => event.preventDefault());
+    document.querySelector("#reset-filters").addEventListener("click", () => {
+      search.value = "";
+      statusFilter.value = "all";
+      renderList();
+      search.focus();
+    });
+    document.querySelector("#local-action").addEventListener("click", () => {
+      const wasSelected = selected.has(currentId);
+      wasSelected ? selected.delete(currentId) : selected.add(currentId);
+      const record = records.find(item => item.id === currentId);
+      renderList();
+      renderDetail();
+      showToast(wasSelected ? `${record.name} retiré de la sélection.` : `${record.name} ajouté à la sélection locale.`, currentId, wasSelected);
+    });
+    document.querySelector("#undo").addEventListener("click", () => {
+      if (!undoState) return;
+      undoState.wasSelected ? selected.add(undoState.id) : selected.delete(undoState.id);
+      renderList();
+      renderDetail();
+      document.querySelector("#toast").hidden = true;
+      undoState = null;
+      clearTimeout(toastTimer);
+      document.querySelector("#local-action").focus();
+    });
+
+    renderList();
+    renderDetail();
+  </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+  "kind": "observed-protocol-deviation",
+  "observed_at": "2026-10-03T12:13:52.537603+00:00",
+  "cause": "Initial subprocess timeout stopped the Node launcher without proving descendant process termination; O2 Impeccable source changed after recorded deadline.",
+  "disposition": "All initial receipts retained. Late artifact not graded as within-window first output. Fixed process-group stopping and immediate source snapshots; repeat all four O2 arms once under same repaired harness.",
+  "records": [
+    {
+      "case": "O2",
+      "arm": "impeccable",
+      "recorded_window_hash": "e8bbc8abc29fb946f5beb5c94828ea8290d76b1ce413100ccd242f224c78efce",
+      "observed_current_hash": "268b937deb01c8db1d6af68f33265d7e5e0b89055c978ba5a6def3a4255c66b2",
+      "first_window_bytes_recovered_by_hash_match": false,
+      "snapshot_path": "O2/impeccable/frozen/late-artifact.html",
+      "generation_turn_completed": false
+    },
+    {
+      "case": "O2",
+      "arm": "baseline",
+      "recorded_window_hash": "3e130c0cf66f4ae4a11d521b93393a2d066c881c5107208210eae40261749346",
+      "observed_current_hash": "3e130c0cf66f4ae4a11d521b93393a2d066c881c5107208210eae40261749346",
+      "first_window_bytes_recovered_by_hash_match": true,
+      "snapshot_path": "O2/baseline/frozen/index.html",
+      "generation_turn_completed": true
+    },
+    {
+      "case": "O2",
+      "arm": "prismora",
+      "recorded_window_hash": "f3584cb1e7a63bd2d917d763c4c3f7125c4254dfb2b40f1efe76debc7d32c2a7",
+      "observed_current_hash": "f3584cb1e7a63bd2d917d763c4c3f7125c4254dfb2b40f1efe76debc7d32c2a7",
+      "first_window_bytes_recovered_by_hash_match": true,
+      "snapshot_path": "O2/prismora/frozen/index.html",
+      "generation_turn_completed": false
+    },
+    {
+      "case": "O2",
+      "arm": "taste",
+      "recorded_window_hash": "8b54705f2b7316df929e0ea15a85a35904e0c0b98919468fa3163242ae4cbdc9",
+      "observed_current_hash": "8b54705f2b7316df929e0ea15a85a35904e0c0b98919468fa3163242ae4cbdc9",
+      "first_window_bytes_recovered_by_hash_match": true,
+      "snapshot_path": "O2/taste/frozen/index.html",
+      "generation_turn_completed": true
+    },
+    {
+      "case": "L2",
+      "arm": "impeccable",
+      "recorded_window_hash": "b32d1ac4c1cdb349f8660c1d4d50400a61dfb67e88512621ce633bc1f163d10a",
+      "observed_current_hash": "b32d1ac4c1cdb349f8660c1d4d50400a61dfb67e88512621ce633bc1f163d10a",
+      "first_window_bytes_recovered_by_hash_match": true,
+      "snapshot_path": "L2/impeccable/frozen/index.html",
+      "generation_turn_completed": true
+    },
+    {
+      "case": "L2",
+      "arm": "baseline",
+      "recorded_window_hash": "e096828dd76dc8a77d2f807f95c438cdc3a142782214df5e7f11259b9fb51362",
+      "observed_current_hash": "e096828dd76dc8a77d2f807f95c438cdc3a142782214df5e7f11259b9fb51362",
+      "first_window_bytes_recovered_by_hash_match": true,
+      "snapshot_path": "L2/baseline/frozen/index.html",
+      "generation_turn_completed": true
+    },
+    {
+      "case": "L2",
+      "arm": "prismora",
+      "recorded_window_hash": "9be6821b72f6f5060d99bb94c19c105c5cefd681c1336596e7cd82ca130c3ded",
+      "observed_current_hash": "9be6821b72f6f5060d99bb94c19c105c5cefd681c1336596e7cd82ca130c3ded",
+      "first_window_bytes_recovered_by_hash_match": true,
+      "snapshot_path": "L2/prismora/frozen/index.html",
+      "generation_turn_completed": true
+    },
+    {
+      "case": "L2",
+      "arm": "taste",
+      "recorded_window_hash": "4e26422fcc517df3e1dc55169a97b3606176403d944861483719fa46e97fa8ce",
+      "observed_current_hash": "4e26422fcc517df3e1dc55169a97b3606176403d944861483719fa46e97fa8ce",
+      "first_window_bytes_recovered_by_hash_match": true,
+      "snapshot_path": "L2/taste/frozen/index.html",
+      "generation_turn_completed": true
+    }
+  ],
+  "navigation_locator_deviation": {
+    "affected": "L2 journey harness v1, not generation",
+    "cause": "hasNot descendant locator did not exclude skip-link element itself; hidden-until-focus skip link chosen for pointer navigation",
+    "disposition": "Raw v1 results/screens retained; corrected nav-only anchor grounding; rerun all L2 arms with same source hashes. Original timer/form observations remain valid."
+  }
+}

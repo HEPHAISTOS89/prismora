@@ -1,0 +1,2210 @@
+{
+  "schema_version": 1,
+  "policy": "SC-ACCESS",
+  "status": "INDEPENDENTLY_REVIEWED_SCOPED_INTERPRETATIONS",
+  "not_runtime_detectors": true,
+  "not_whole_corpus_completion": true,
+  "rules": [
+    {
+      "id": "TC0010",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Let accessibility and other actual trust/safety constraints outrank aesthetic preference.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          23,
+          23
+        ],
+        "source_span_sha256": "f48593ce96d74100224d7a95e29e25502588239c26d8f3873f6ce9e5f908e92d",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0029",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not assume using a library means accessibility is already completed.",
+      "reason": "Official package adoption does not verify the implemented roles, content or interactions.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          89,
+          89
+        ],
+        "source_span_sha256": "cea14b53e22b68c3498829b4d720ca8be68d0de0d426bb7543435a3333602b5a",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0039",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Provide a readable solid-surface path when transparent glass is unavailable or unwanted.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          111,
+          111
+        ],
+        "source_span_sha256": "15bb41a22e2cba8f87cc12511043176bd6f1fa696e700856c6bcdb993cd91f73",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0096",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Measure actual button-label contrast against its rendered surface.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          225,
+          225
+        ],
+        "source_span_sha256": "2149a81a45fc1e96a8237bd726c790b78cda146b9c4ac68149188c24bbf05179",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [
+            "A071"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              924,
+              924
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0097",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Use the applicable size/weight contrast criterion; ordinary 18px text is not automatically large text.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          225,
+          225
+        ],
+        "source_span_sha256": "2149a81a45fc1e96a8237bd726c790b78cda146b9c4ac68149188c24bbf05179",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [
+            "A071"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              924,
+              924
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0098",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep ghost/photographic CTA labels readable across the actual image region.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          225,
+          225
+        ],
+        "source_span_sha256": "2149a81a45fc1e96a8237bd726c790b78cda146b9c4ac68149188c24bbf05179",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [
+            "A071"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              924,
+              924
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0104",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Verify form labels, helper and error text against their actual rendered backgrounds.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          228,
+          228
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          228,
+          228
+        ],
+        "source_span_sha256": "bc816e22024df1aa15256887143ac3a956a64d16430223d35add05d1beed4533",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [
+            "A072"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              926,
+              926
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0105",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Verify applicable placeholder contrast without relying on placeholders as labels.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          228,
+          228
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          228,
+          228
+        ],
+        "source_span_sha256": "bc816e22024df1aa15256887143ac3a956a64d16430223d35add05d1beed4533",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [
+            "A072"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              926,
+              926
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0106",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Verify input boundaries and focus indicators by their applicable non-text criteria, not a blanket text ratio.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          228,
+          228
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          228,
+          228
+        ],
+        "source_span_sha256": "bc816e22024df1aa15256887143ac3a956a64d16430223d35add05d1beed4533",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [
+            "A072"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              926,
+              926
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0107",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Provide persistent input labels rather than placeholder-only identification.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          232,
+          232
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          232,
+          232
+        ],
+        "source_span_sha256": "d288cb5dec6d34c0c78e9a50826ea216dd13770ce7de2d7ef23affbfa0b23b78",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0145",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep meaningful logos perceivable in each supported appearance.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          280,
+          280
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          280,
+          280
+        ],
+        "source_span_sha256": "7667539b492a8f0bb7608d11e8e3d930ca36b54969a7b225d6672fc6dabba9a3",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0147",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Provide appropriate meaningful-logo alternative text/link semantics, not only optional decorative assumptions.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          281,
+          281
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          281,
+          281
+        ],
+        "source_span_sha256": "f929d6b0a0547a8391874ee214478350bd54b5cd2f0fee6949284f1370213002",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              937,
+              937
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0181",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep glass readable through an opaque fallback and absent transparency support.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          356,
+          356
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          356,
+          356
+        ],
+        "source_span_sha256": "8fb84188e20e2fd0a9a7b2dbf58d5db87a2cf1430bd83f37e0ca904d985f5ae4",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0194",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "The sticky-stack example skips animation setup under reduced-motion; verify the rendered non-motion reading path remains intact.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          381,
+          381
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          381,
+          381
+        ],
+        "source_span_sha256": "fc1ccc76aad0490a6aceff7627dc298c4bfea14018fe793d7bf85c7af564e3fd",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0199",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "The horizontal-pan example skips animation under reduced-motion; check that the static horizontal content is actually reachable.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          444,
+          444
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          444,
+          444
+        ],
+        "source_span_sha256": "a5d4a1e2f77e092010a89b67f773dacd4e08455c9dcb7de3720954fe9db6b553",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0204",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not initialize content invisibly when reduced-motion requires a static path.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          490,
+          490
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          490,
+          490
+        ],
+        "source_span_sha256": "535b33343d2af58854d09c0b367dd8b5bac8f55b42e3ca7b7ced28d7fb8a7f61",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0215",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Honor reduced-motion for all relevant nonessential motion, not only motion above a dial threshold.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          526,
+          526
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          526,
+          526
+        ],
+        "source_span_sha256": "8ffaa3ac764fe93e09e8fce8e63042ffcee0b9efc51d67f099b679925ba4fd2d",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              966,
+              966
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0216",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Provide a real static/reduced path using the mechanisms appropriate to the stack.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          527,
+          528
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          527,
+          528
+        ],
+        "source_span_sha256": "7affb9fc37b418be43aa7583002d4cefd4459de017f302845192f04cdaa1a319",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              966,
+              966
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0217",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Reduce or remove nonessential loops, parallax, scroll hijacks and pointer physics for reduced-motion users.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          529,
+          529
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          529,
+          529
+        ],
+        "source_span_sha256": "f4b6c980b36647b856354f667c07e94a4c4f70d5aaf9023e31a74666381f1011",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              966,
+              966
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0220",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Measure appropriate contrast and preserve hierarchy in supported themes; AAA body is a target, not universally mandatory.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          534,
+          534
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          534,
+          534
+        ],
+        "source_span_sha256": "e0b63f6c614af8cf8ec3d7918e4f808b3cd422070d6813a3a623ae5241f832d8",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              967,
+              967
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0242",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Check actual role-appropriate contrast; higher hero-copy contrast is a deliberate target, not universal compliance law.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          582,
+          582
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          582,
+          582
+        ],
+        "source_span_sha256": "4e07dedfacf02ee575e957e1c1dec6f2265847fb5fb6632f588cc5c03c26c7ef",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0335",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Preserve existing focus, alternative text, keyboard and contrast capabilities.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          808,
+          808
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          808,
+          808
+        ],
+        "source_span_sha256": "bd611d8dcb8e461528ef65562c948a5db121da20db7e115901bc32ec59da7fe8",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [
+            "A243"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0353",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Document actual selected motion variants and a reachable reduced-motion path.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          883,
+          883
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          883,
+          883
+        ],
+        "source_span_sha256": "9e7652b9033df5326c94724b96bc717128f5f58abef305d3321ec91d9081b77f",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0376",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Provide an opaque glass fallback for reduced transparency and absent blur support.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1193,
+          1199
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1193,
+          1199
+        ],
+        "source_span_sha256": "2efe727bf5c244c073d90280e75203176d2be940ed56052c7cb5e94f0c7e9c23",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0377",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Inspect transparency fallback support and preserve contrast even when blur is absent.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1202,
+          1202
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1202,
+          1202
+        ],
+        "source_span_sha256": "0e6d0d92fceeac8ac778fbc22dda45712775e043a79dd372a732e5d3092c1ccb",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0508",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Body foreground color must remain legible on its rendered surface.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          167,
+          167
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          167,
+          167
+        ],
+        "source_span_sha256": "2c579d1e758b46e6a1607e45020c388551f50e9d5b7c3300ebffcf92e3004539",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0513",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Persistent input labels must remain clearly associated; above-field placement is a recipe.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          231,
+          231
+        ],
+        "source_span_sha256": "5c722381be25b7d9ef652e35b37cf2078a2c50fc1fd1dbec4370fab3d318bc23",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0514",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Helper text should exist only when it provides useful instruction and semantic association.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          231,
+          231
+        ],
+        "source_span_sha256": "5c722381be25b7d9ef652e35b37cf2078a2c50fc1fd1dbec4370fab3d318bc23",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0515",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Error text should remain clearly associated with the field; below-field placement is a recipe.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          231,
+          231
+        ],
+        "source_span_sha256": "5c722381be25b7d9ef652e35b37cf2078a2c50fc1fd1dbec4370fab3d318bc23",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0526",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Choose body text color for actual contrast.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          42,
+          42
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          42,
+          42
+        ],
+        "source_span_sha256": "2cb7d3de4a922bddf94060134bf328b68c339658be7c0ba5c4e193fa0a03fdc2",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0529",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Provide associated persistent input labels; above-field placement is contextual.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          64,
+          64
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          64,
+          64
+        ],
+        "source_span_sha256": "5f200c6ce5c82e2eddd63599e5e5bcb1cb548c9e2d5a5b55c0e1727e9a75ed9e",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0530",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Useful helper text is conditional; empty markup is not a semantic requirement.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          64,
+          64
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          64,
+          64
+        ],
+        "source_span_sha256": "5f200c6ce5c82e2eddd63599e5e5bcb1cb548c9e2d5a5b55c0e1727e9a75ed9e",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0531",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Provide associated recoverable field errors; below-field placement is contextual.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          64,
+          64
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          64,
+          64
+        ],
+        "source_span_sha256": "5f200c6ce5c82e2eddd63599e5e5bcb1cb548c9e2d5a5b55c0e1727e9a75ed9e",
+        "mappings": {
+          "policy_id": "SC-ACCESS",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "SP-MINI-057",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Represent actual keyboard shortcuts with semantic key markup.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          59,
+          59
+        ],
+        "line_sha256": "d767d2851c70ae9ebd226aab3dd73e2a76a37d53ee5cb06291a48ac4d0bfbe4d",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L59"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-MINI-057",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-SOFT-113",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reject removing basic functional or accessible fallbacks merely to appear non-generic.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          84,
+          84
+        ],
+        "line_sha256": "fd2634fb12a96a51ce33893dead15d1e30ef34e8c6b975950ba5f0e505f17a18",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L84"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-SOFT-113",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-BRUT-089",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Use data/sample/key/output/description-list semantics only where the actual content role matches them.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          91,
+          91
+        ],
+        "line_sha256": "3db45d772b654476d7787783ff0fed45f2ad7776882cc6964f6f8660eb2a0431",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L91"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-BRUT-089",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-RED-074",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Maintain a visible keyboard focus indicator.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          68,
+          68
+        ],
+        "line_sha256": "86a3ce4325cba0873ae54fe28c46ad850f00718f4da93fc2a703c62b523e48cf",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L68"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-RED-074",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-RED-124",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Use semantic page/landmark elements matching actual content and navigation roles.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          114,
+          114
+        ],
+        "line_sha256": "637681a9d6499f912433e2b7ab8cd6381a4de8de5780b293bef100ad4ab31711",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L114"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-RED-124",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-RED-127",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Give meaningful images informative alternative text.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          117,
+          117
+        ],
+        "line_sha256": "d4c212edf14b38b2bfc8aaa7cfc20eae99164fd974d33966656250cbf45c1188",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L117"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-RED-127",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-RED-128",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Generic alt text does not communicate actual meaningful content.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          117,
+          117
+        ],
+        "line_sha256": "d4c212edf14b38b2bfc8aaa7cfc20eae99164fd974d33966656250cbf45c1188",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L117"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-RED-128",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-RED-129",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Decorative images may intentionally use empty alternative text; the meaningful-image requirement does not ban that.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          117,
+          117
+        ],
+        "line_sha256": "d4c212edf14b38b2bfc8aaa7cfc20eae99164fd974d33966656250cbf45c1188",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L117"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-RED-129",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-RED-140",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Provide a usable keyboard skip mechanism where repetitive chrome requires it.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          129,
+          129
+        ],
+        "line_sha256": "3a49dffc304f9f194e3c5a841432fb7b82dac65bab0052e68d29cb415c689653",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L129"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-RED-140",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "SP-RED-141",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "A visually hidden skip link must become discoverable on focus, not remain inaccessible.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          129,
+          129
+        ],
+        "line_sha256": "3a49dffc304f9f194e3c5a841432fb7b82dac65bab0052e68d29cb415c689653",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L129"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-ACCESS",
+        "mapped_existing_53_ids": [
+          "F05",
+          "F06",
+          "F07"
+        ],
+        "mapped_policy_id": "SC-ACCESS",
+        "new_source_rule_id": "SP-RED-141",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Applicable contrast measurement, keyboard path, semantic/AT checks, zoom and target geometry; resized viewport alone is not physical-device proof."
+      }
+    },
+    {
+      "id": "IC0046",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "all applicable UI work",
+      "constraint": "Measure the applicable rendered text role under required accessibility criteria; source ratios are not substitutes for verifying qualifying size/weight.",
+      "reason": "Contrast remains a floor; role applicability must be correct.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          9,
+          9
+        ]
+      },
+      "source_meaning": "Body and placeholder text need 4.5:1 contrast; large text needs 3:1.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          9,
+          9
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [
+          "F05"
+        ],
+        "manual_interpretation_ids": [
+          "A001"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0066",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Keyboard focus is visible and usable.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          14,
+          14
+        ]
+      },
+      "source_meaning": "Keyboard focus is visible and usable.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          14,
+          14
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [
+          "F07"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity."
+      }
+    },
+    {
+      "id": "IC0067",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Coordinate selection where useful while preserving standard affordances, legibility and assistive behavior.",
+      "reason": "Browser detail is positive craft, not permission to reinvent familiar behavior.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": "Theme browser selection as part of the designed surface.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A004"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0068",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Coordinate caret where useful while preserving standard affordances, legibility and assistive behavior.",
+      "reason": "Browser detail is positive craft, not permission to reinvent familiar behavior.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": "Theme browser caret as part of the designed surface.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A004"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0069",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Coordinate scrollbars where useful while preserving standard affordances, legibility and assistive behavior.",
+      "reason": "Browser detail is positive craft, not permission to reinvent familiar behavior.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": "Theme browser scrollbars as part of the designed surface.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A004"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0070",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Coordinate focus rings where useful while preserving standard affordances, legibility and assistive behavior.",
+      "reason": "Browser detail is positive craft, not permission to reinvent familiar behavior.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": "Theme browser focus rings as part of the designed surface.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A004"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0071",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Coordinate underline offset where useful while preserving standard affordances, legibility and assistive behavior.",
+      "reason": "Browser detail is positive craft, not permission to reinvent familiar behavior.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": "Theme browser underline offset as part of the designed surface.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          15,
+          15
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A004"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0397",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Preserve semantics and accessibility.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          136,
+          136
+        ]
+      },
+      "source_meaning": "Preserve semantics and accessibility.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          136,
+          136
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0552",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "Persuade/Experience; distinct mode stated in duty surface directions and comp translation",
+      "constraint": "Text is legible against actual underlying material.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-persuade.md",
+        "sha256": "b3f8b39cbf89392b62c07298361fb2a7e8e0b4ef13bbb38bac974ccd8fd835fd",
+        "lines": [
+          15,
+          15
+        ]
+      },
+      "source_meaning": "Text is legible against actual underlying material.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-ACCESS"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-persuade.md",
+        "source_sha256": "b3f8b39cbf89392b62c07298361fb2a7e8e0b4ef13bbb38bac974ccd8fd835fd",
+        "lines": [
+          15,
+          15
+        ],
+        "policy_ids": [
+          "SC-ACCESS"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A015"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    }
+  ]
+}

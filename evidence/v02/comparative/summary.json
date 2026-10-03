@@ -1,0 +1,1416 @@
+{
+  "schema_version": 2,
+  "kind": "bounded-guidance-only-comparison",
+  "status": "EXECUTED_BOUNDED_NOT_SUPERIORITY_PROOF",
+  "requested_model": "gpt-5.6-sol",
+  "identity_limit": "Per-call actual CLI selection; hidden backend not independently inferred.",
+  "generation_budget_seconds": 240,
+  "per_case_arm_runs": 1,
+  "cases": [
+    "L2 Persuade",
+    "O2R Operate repeat after observed initial deadline harness defect"
+  ],
+  "arms": [
+    {
+      "case": "L2",
+      "arm": "baseline",
+      "source_sha256": "e096828dd76dc8a77d2f807f95c438cdc3a142782214df5e7f11259b9fb51362",
+      "generation_turn_completed": true,
+      "generation_exit_code": 0,
+      "duration_seconds": 202.38,
+      "guidance_manifest": [],
+      "tool_call_observations": [
+        {
+          "command_sha256": "e8eba0cff27cddacf3b6e28ff89a8d465007ded011e2ec7bf5ab51b722185cc7",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "c0bad17398b9171132f1e71f4f33dc9458d18b0b7aff2d093a5d4f6956459e02",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "8c0a29dcb9185b85f5f6d7f82169b69affc6e4152d4a78a017360f1e3caf38d4",
+          "exit_code": 128,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {},
+        "warnings": {
+          "content-clipping": 3
+        },
+        "contextual_hypotheses": 3,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 27,
+        "assertions_passed": 18,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "e5942e26ce43852b8f2d186660878e62d8295577c94145321145cbfaf4334764",
+        "390": "ba77be8489ac0a19b53215701e5871f7ccc7ea98faa88700914d43cce8dffa95"
+      },
+      "evidence_dir": "evidence/v02/comparative/L2/baseline"
+    },
+    {
+      "case": "L2",
+      "arm": "impeccable",
+      "source_sha256": "b32d1ac4c1cdb349f8660c1d4d50400a61dfb67e88512621ce633bc1f163d10a",
+      "generation_turn_completed": true,
+      "generation_exit_code": 0,
+      "duration_seconds": 229.35,
+      "guidance_manifest": [
+        {
+          "path": "SKILL.src.md",
+          "sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4"
+        },
+        {
+          "path": "agents/impeccable-asset-producer.md",
+          "sha256": "7d42e5a14774927b214c2b664b961e56523f2851caa97fea3c16d48e280f6d5c"
+        },
+        {
+          "path": "agents/impeccable-documenter.md",
+          "sha256": "7fbd353307a409ff72949d250ca735299004d83419b6190c6a3dd01203549ace"
+        },
+        {
+          "path": "agents/impeccable-finish-reviewer.md",
+          "sha256": "df5848ee6513dd597fa0ebe38813dc834e89fbdbdd78c4e2470cfcaeaa46c382"
+        },
+        {
+          "path": "agents/impeccable-manual-edit-applier.md",
+          "sha256": "ffa2a8332db5fe0c6f3afe26b19530f4a1c493319ce06894a3e74524d7eb5713"
+        },
+        {
+          "path": "reference/adapt.md",
+          "sha256": "fe0f1e0a642575737711ad93f22482b8469c021ffd587f94910893683cb8f316"
+        },
+        {
+          "path": "reference/adapt.native.md",
+          "sha256": "96145c3a8904f251171bd1ffd64a0fa2311d052ee456f16eb5a9482fcc8768a0"
+        },
+        {
+          "path": "reference/android.md",
+          "sha256": "9805ef30da85f08bfac5a2e07aad60f238d53e196e3a7d8858df7277a2181283"
+        },
+        {
+          "path": "reference/animate.md",
+          "sha256": "59f38d50c799aa47ecd7288c69dce0245d8c3e3e2368b29499d583996b5030b3"
+        },
+        {
+          "path": "reference/audit.md",
+          "sha256": "51acdbb8b7093f4cd394b2d7a17f0410f45387bf96926b37ca21402485bc5785"
+        },
+        {
+          "path": "reference/audit.native.md",
+          "sha256": "c2f18f1ed206de24fe97ec513655e5bfc867691c1f766ab62f21b06b2fcdd4bc"
+        },
+        {
+          "path": "reference/bolder.md",
+          "sha256": "a4e4d986f74ef5f3c8218dfcfd5b04fe103b47182cf1e16aeb979e5703d5cd87"
+        },
+        {
+          "path": "reference/clarify.md",
+          "sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5"
+        },
+        {
+          "path": "reference/colorize.md",
+          "sha256": "dcc0c3ebb76bd22c543f45d73c283e3890e5b8a44eb5053ca2f7fdd425635c32"
+        },
+        {
+          "path": "reference/component-review.md",
+          "sha256": "8af5b239c3708a49a51975a4dfc2845865999482b93fc74f877b8650a577534a"
+        },
+        {
+          "path": "reference/craft-floor.md",
+          "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9"
+        },
+        {
+          "path": "reference/craft.md",
+          "sha256": "9205e222bc6565b37fb504ceec93233c2d2a456802b69d16e6b1c44723907c4c"
+        },
+        {
+          "path": "reference/critique.md",
+          "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e"
+        },
+        {
+          "path": "reference/delight.md",
+          "sha256": "8f157ae861c578d54b2710ea200a6ba2253bd36ab68b6b4c4b880875bd0a415b"
+        },
+        {
+          "path": "reference/distill.md",
+          "sha256": "048e5a7671024592cba6cd4ede70b6c535db0c1be84d6837638e40f51fb3fad7"
+        },
+        {
+          "path": "reference/doctor.md",
+          "sha256": "ead19cdbb7015d825494ae772bc3d053c5a639a5b014016f65209af28ec29831"
+        },
+        {
+          "path": "reference/document.md",
+          "sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3"
+        },
+        {
+          "path": "reference/extract.md",
+          "sha256": "da8a999c4b16fee5ddd2f532a74ffab50ef26085311eeb6461689acb8e22c5ea"
+        },
+        {
+          "path": "reference/generate.md",
+          "sha256": "4cc61a1b1a55ce3fec79ca03017c437a0c8cd4e4875706e31b5ebbecd3b75ad0"
+        },
+        {
+          "path": "reference/harden.md",
+          "sha256": "6674a6fc1eb681f2ad266dc0a3a71cec29dc4dcd3a1ff91195d2302582fa7c58"
+        },
+        {
+          "path": "reference/hooks.md",
+          "sha256": "08dd42497638e4d099202e946f721fcc62a7b7e5b51c71bd104bb5880653c575"
+        },
+        {
+          "path": "reference/init.md",
+          "sha256": "085d1ab47655961c7494f6503added189b821b38cfec8e0fd31f44d9f9a8a8e5"
+        },
+        {
+          "path": "reference/ios.md",
+          "sha256": "43e958203ba86ab1527afcfa63df50a47c8b9448dadf4f6e338a9b8be8538648"
+        },
+        {
+          "path": "reference/layout.md",
+          "sha256": "14ba132b6168bf0a7498f8c3fbbb41b73ff704da5dc3688fd842807446e54a05"
+        },
+        {
+          "path": "reference/live-setup.md",
+          "sha256": "bd50117a3a0c25a59445ffa561ecdfc7ffc01c5aa16a059270b4164181ea53fa"
+        },
+        {
+          "path": "reference/live.md",
+          "sha256": "a294fee3d7ad24ace99017e616cf37c6a87f0e5ba2fd7c5dcbd8930188ced0dd"
+        },
+        {
+          "path": "reference/mode-operate.md",
+          "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7"
+        },
+        {
+          "path": "reference/mode-persuade.md",
+          "sha256": "b3f8b39cbf89392b62c07298361fb2a7e8e0b4ef13bbb38bac974ccd8fd835fd"
+        },
+        {
+          "path": "reference/mode-read.md",
+          "sha256": "a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5"
+        },
+        {
+          "path": "reference/new-work.md",
+          "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e"
+        },
+        {
+          "path": "reference/onboard.md",
+          "sha256": "0d871444769f48a86db68b8b480bb6bfa61bef42d3784e65c248d7e5a555a085"
+        },
+        {
+          "path": "reference/operate.md",
+          "sha256": "e5bf4980c547e60b091f82f38d0eec4cc3ab85610b4b15ec8f1d86584f9eb404"
+        },
+        {
+          "path": "reference/optimize.md",
+          "sha256": "197aa00aba42c85edf4cea25c4b79f4e12f2425454f6cd307f3d1fddfbd11ffd"
+        },
+        {
+          "path": "reference/overdrive.md",
+          "sha256": "0b6612c02d6fb7f737b9110f019c3e5548656f0ea7526353d062d3b107d61300"
+        },
+        {
+          "path": "reference/polish.md",
+          "sha256": "c504e12ea076fd1a57b8c9ece79fbb532c54226b2b6298c5c62fa889ae1dd34d"
+        },
+        {
+          "path": "reference/quieter.md",
+          "sha256": "daf4438c4cdfba62d8e663567f6a23cc3f6471ba5dea67994aa6b312e8f7d721"
+        },
+        {
+          "path": "reference/region-map.md",
+          "sha256": "d92168addd0bf7ff839304e55cd496fe89a60b4e75f08885260d021176017616"
+        },
+        {
+          "path": "reference/routing.md",
+          "sha256": "051540914d74dd64608a0f455c7135e5e6d47948c756290883501f01b6f3cd7d"
+        },
+        {
+          "path": "reference/shape.md",
+          "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23"
+        },
+        {
+          "path": "reference/typeset.md",
+          "sha256": "bf0259f5b8363d09591885ca6b27ac97bbdf754c130fb2799b949d783a97186b"
+        },
+        {
+          "path": "reference/visualize.md",
+          "sha256": "50fe04d94b9e86c7eb44c7fe186192a092b2cd6c189d21847a4ae7342376bf0f"
+        },
+        {
+          "path": "scripts/VERSION",
+          "sha256": "66d60356172ccafdd334fca9bf33243c8409216a733dcde0d66a24fd70ee8132"
+        },
+        {
+          "path": "scripts/command-metadata.json",
+          "sha256": "e8720f3aa41135211cc58cc299a39eeda86c75651f4279cc1ede8db10dcc0584"
+        },
+        {
+          "path": "scripts/data/font-index-failures.json",
+          "sha256": "835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4"
+        },
+        {
+          "path": "scripts/data/font-index.json",
+          "sha256": "47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da"
+        },
+        {
+          "path": "scripts/impeccable",
+          "sha256": "39d9600489073e227e4f4d55c451ce4252a6632ed7ae37923efbbcbc91f16d07"
+        },
+        {
+          "path": "scripts/impeccable.cmd",
+          "sha256": "69cad1ae7355825ef320ac9638a1c9675ba9fda01c9a0fa12244cc4a1973e550"
+        },
+        {
+          "path": "scripts/live-browser-dom.js",
+          "sha256": "de1b7404f4cdfd7b515196afb17b74b1980f0bc88cb8681ae93a76ca48ec7bdb"
+        },
+        {
+          "path": "scripts/live-browser-ignores.js",
+          "sha256": "c1cb6877ca99a0c1b38ba0c7d59f32702d3022f6821d8045f7133f7c40b6362f"
+        },
+        {
+          "path": "scripts/live-browser-session.js",
+          "sha256": "42831c3cd874346d8e7f120808d91e6ed3cda5c3eca6eefd76b126659536bc87"
+        },
+        {
+          "path": "scripts/live-browser.js",
+          "sha256": "f68a3d68ac92606e91aa8878e003d9432ddd09aa97ca01c6b3ce46c937dca316"
+        },
+        {
+          "path": "scripts/modern-screenshot.umd.js",
+          "sha256": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
+        }
+      ],
+      "tool_call_observations": [
+        {
+          "command_sha256": "28dc7c14cae978bfe2ca3566fbcdeb6109d6dd3ad8d91d6accfde1c736f76491",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "88b214f95cb689fda387acb867587fed9f647dc765a9dfb41a8a2899b39696fd",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "c5df115f5d749b7d4cdb6912ea1897dda05a9a9f1daa5265aa2156e51635162b",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "93af9b7899f5979b8e3bdd1d10570dd5400e20dd509109e1cfb94ca4521d2f7f",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "454d00de792e774d457bab6b45d41ef59f8ac4a5fa645cf26018906a02819f4c",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "b6d06568c6a55c0fee60274c453e9b7991ff4e029d9f175744176ebcfb581a3f",
+          "exit_code": 129,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {},
+        "warnings": {
+          "content-clipping": 3
+        },
+        "contextual_hypotheses": 3,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 27,
+        "assertions_passed": 18,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "6f899a1976b25f9511b282ec556f0a50f780ad5f8392c4e2c704e83d8f2ee3a2",
+        "390": "cd6a941a5a323b6f389f6bc819a740aa2114b4f4a363a40fc2bd021a977bfc0a"
+      },
+      "evidence_dir": "evidence/v02/comparative/L2/impeccable"
+    },
+    {
+      "case": "L2",
+      "arm": "taste",
+      "source_sha256": "4e26422fcc517df3e1dc55169a97b3606176403d944861483719fa46e97fa8ce",
+      "generation_turn_completed": true,
+      "generation_exit_code": 0,
+      "duration_seconds": 214.54,
+      "guidance_manifest": [
+        {
+          "path": "brandkit/SKILL.md",
+          "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede"
+        },
+        {
+          "path": "brutalist-skill/SKILL.md",
+          "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa"
+        },
+        {
+          "path": "gpt-tasteskill/SKILL.md",
+          "sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5"
+        },
+        {
+          "path": "image-to-code-skill/SKILL.md",
+          "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa"
+        },
+        {
+          "path": "imagegen-frontend-mobile/SKILL.md",
+          "sha256": "8a33389979f3074fa0926678e266ad2eb9234624472254469fc1ad916b9caa24"
+        },
+        {
+          "path": "imagegen-frontend-web/SKILL.md",
+          "sha256": "6b5c2256522fdba1e3313eafa3d743b960a7b13ec029d3e6586e04b23327c1f8"
+        },
+        {
+          "path": "llms.txt",
+          "sha256": "c34dc218fe2940a3944967add63e4220e43975f5b15b31b8a280e73055484301"
+        },
+        {
+          "path": "minimalist-skill/SKILL.md",
+          "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c"
+        },
+        {
+          "path": "output-skill/SKILL.md",
+          "sha256": "e5bf48b1ae561511439cf71672209a10a88cee0968cc925909ff861dfa0a96a7"
+        },
+        {
+          "path": "redesign-skill/SKILL.md",
+          "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9"
+        },
+        {
+          "path": "soft-skill/SKILL.md",
+          "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc"
+        },
+        {
+          "path": "stitch-skill/DESIGN.md",
+          "sha256": "0ab6740c4ebb1966dbceddb823a66d4bf027e960efbd73faca56cbf8370ae2ad"
+        },
+        {
+          "path": "stitch-skill/SKILL.md",
+          "sha256": "46bdb08fee2dded38b6ba0a051230a502d6ac6e4044afd47592cb40c256028b5"
+        },
+        {
+          "path": "taste-skill/SKILL.md",
+          "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89"
+        },
+        {
+          "path": "taste-skill-v1/SKILL.md",
+          "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae"
+        }
+      ],
+      "tool_call_observations": [
+        {
+          "command_sha256": "2fcd1655d101b3fc02028687ba31bd222bbce8d9dbf85dc6431d1f983e895548",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "22d3ed42c8e92bad4c5cfbb44300af7b693e8d45cf66638c6aa7b510a2b9155b",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "facd66ea94927bfb1696eb97f53ffe550e8fbaea228fd63cc3ce95a9708b9a6e",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "da998aa85aaea9a95c5c368d0b0bf5e552ef834203ce0029ea393bab905599fe",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "421f13e3571caeccdecf758a2ef371a5d6fb2bbde2883a4c0628b0b9494ab5c6",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "fa3c4f9f7d7d0ad36cef9ceb675ed03fa10c4b36895de2c1dbd6928de0e8832a",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "f332a4e0c16c0103a1957a282a8b68a628032aa552458a7265a1ca995fb9651e",
+          "exit_code": 129,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "e7ba3a1b3acf0c932f98e4a90de9e11fed20ddfa4628ce92a61fc7c927a56d81",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {},
+        "warnings": {},
+        "contextual_hypotheses": 3,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 27,
+        "assertions_passed": 18,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "c4ab33afe6f8cd2febd01cec44ce5a2bede1ca7d2a4ba7d8e63aef914d57437d",
+        "390": "d83c4b97208cee75a80d94fbf2ed252b24fd1679756d238fab674414bdcc621c"
+      },
+      "evidence_dir": "evidence/v02/comparative/L2/taste"
+    },
+    {
+      "case": "L2",
+      "arm": "prismora",
+      "source_sha256": "9be6821b72f6f5060d99bb94c19c105c5cefd681c1336596e7cd82ca130c3ded",
+      "generation_turn_completed": true,
+      "generation_exit_code": 0,
+      "duration_seconds": 138.24,
+      "guidance_manifest": [
+        {
+          "path": "prismora/SKILL.md",
+          "sha256": "1dcc9535182593556f5a132db0967bd19339f1796fa2f4fe75f7c0a2f85095c9"
+        },
+        {
+          "path": "prismora/agents/openai.yaml",
+          "sha256": "89a8c7c6adb9080299c2d9a8578479ae796501eb6a67f354cc77e01751ec04f9"
+        },
+        {
+          "path": "prismora/references/evidence.md",
+          "sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67"
+        },
+        {
+          "path": "prismora/references/worked-example.md",
+          "sha256": "7d7d9d28b68f4c8c45b2e76a85d23b0da05fc2d52ec44124f5dcac09105078e7"
+        },
+        {
+          "path": "prismora-assets/SKILL.md",
+          "sha256": "d085171d360ab3f55049b15de2666eb03c9c4c0280c367185e28d815878b73eb"
+        },
+        {
+          "path": "prismora-assets/agents/openai.yaml",
+          "sha256": "abe78aaf835306e6ce113ea9fe1691940789fdfcce972f55e4ef4179f99f9eba"
+        },
+        {
+          "path": "prismora-assets/references/asset-plan.md",
+          "sha256": "3c3064979a97555393386bf07d21dace8a0344fcac1d1b7ce2913a81aba6fdd9"
+        },
+        {
+          "path": "prismora-brief/SKILL.md",
+          "sha256": "52148e58b12ce80c5b89d5dbac7764a14663ab51286e34a98a71c6963f92c899"
+        },
+        {
+          "path": "prismora-brief/agents/openai.yaml",
+          "sha256": "9db668c9f67ae5d68558c7827123990158501fec9f45e92552eb4a172f43e5d1"
+        },
+        {
+          "path": "prismora-brief/references/surface-contracts.md",
+          "sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375"
+        },
+        {
+          "path": "prismora-browser/SKILL.md",
+          "sha256": "164f66e048aca9c1de62201b347c95a6adf8967e110c24ebf0c08c6db541b715"
+        },
+        {
+          "path": "prismora-browser/agents/openai.yaml",
+          "sha256": "3a1aa486ec5ecd2441172003bea2b23373d4873cc683b551ea0f62dfb3218b6c"
+        },
+        {
+          "path": "prismora-browser/references/coverage.md",
+          "sha256": "cfb24c9b2451522f4925cb789758b1ac99348d8ae2bc8266e6c08d59d9115ad1"
+        },
+        {
+          "path": "prismora-browser/references/interaction-contracts.md",
+          "sha256": "b3b25c1b3928ee6f03b6581cb3134c6f30c16bdea1893efb0c93530d7ee5da60"
+        },
+        {
+          "path": "prismora-build/SKILL.md",
+          "sha256": "a52ae3766d11095a1cc86437a67f483b2b18a884de5a1dccf7aaf74f0c174aa9"
+        },
+        {
+          "path": "prismora-build/agents/openai.yaml",
+          "sha256": "19fe5e73b6ce841b6a7bea9cf26dd806b6076fdf9bd452cbb11d577abbe93c76"
+        },
+        {
+          "path": "prismora-direction/SKILL.md",
+          "sha256": "74353316f25ba6743e7d193acd4455f8934882f4c96d16e522d3fa1e64b66e95"
+        },
+        {
+          "path": "prismora-direction/agents/openai.yaml",
+          "sha256": "d017502baf2f2211476314550ad2da3c90bc707531cf01683f0c47cf433964c8"
+        },
+        {
+          "path": "prismora-direction/references/anti-slop-rules.json",
+          "sha256": "3c67e7c809a1ecd205657ca287a1ca4ba8e66d1dcd16bad1dc0cfebee92b40af"
+        },
+        {
+          "path": "prismora-direction/references/anti-slop.md",
+          "sha256": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4"
+        },
+        {
+          "path": "prismora-direction/references/source-rule-coverage.json",
+          "sha256": "d80641f8ef805614470104d6f859a7a584ec0c792d26b2507f012fa8661d338e"
+        },
+        {
+          "path": "prismora-direction/references/source-rule-coverage.md",
+          "sha256": "2562e57610581a6b5f51e8f7519b23b95026ed07d8319f1572e9f42d1bc5750c"
+        },
+        {
+          "path": "prismora-direction/references/technical-craft.md",
+          "sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308"
+        },
+        {
+          "path": "prismora-inspire/SKILL.md",
+          "sha256": "4421860461782a2d64480967caa1b8cbdc20b3bba5d526fe5dc16f869ec74fca"
+        },
+        {
+          "path": "prismora-inspire/agents/openai.yaml",
+          "sha256": "ada7ac87a5d4c2f2d3556912348df8a344f3ca8cd612444b278aafd638f48a7d"
+        },
+        {
+          "path": "prismora-motion/SKILL.md",
+          "sha256": "c26b0bd79c75e905b81f5bea74567d1137a3767f606fcd79934023d5b800edcc"
+        },
+        {
+          "path": "prismora-motion/agents/openai.yaml",
+          "sha256": "007e49223b69aa64dd506db9d0a6d18330931c16700038453a0fa7a25d576e71"
+        },
+        {
+          "path": "prismora-motion/references/recipes.md",
+          "sha256": "f8edb8d6569a74dcece2dda2f81c393bad61a28737801cd34653a88cc8fa5f94"
+        },
+        {
+          "path": "prismora-repair/SKILL.md",
+          "sha256": "4ac6da4be15de19ea1b07a4acbb9b638151245731e47a35cb36412f7dd4509fb"
+        },
+        {
+          "path": "prismora-repair/agents/openai.yaml",
+          "sha256": "9da48579337d14d4770216fc602829f655aa28a5a3ae3aff8d2d98cb1cdcfb37"
+        }
+      ],
+      "tool_call_observations": [
+        {
+          "command_sha256": "348e4e71ba3b8a3d9c2c795daeb87a808187fad52fb01fe6b207bbba2f040155",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "aefb270b986e3c9825aa810a03f1b1802958b4e4d1e75c436e8bdd453c4c3d11",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "e0f3d0f9f0342500096aa61a0a325026af4d84104327d17dd15b08c9b98daa4d",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "82a57531b36e8357fb00f6bd19ec795b8bbf395039dc20ab1e59610877b69ada",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "2b0529eca6f22eb68f4b11e9966fd9a9ad2414d17d5c53cafbcbf617a5fd615d",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "bf38a648755d9c01f3fe33fd2a9257faab509b43fbae34441b7f70669fefab25",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "1d85f9d9e45b817a8c6238bed0f71323e660266ffd9c4a0d101c2d1e7979975d",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "c586aa17f220ab63ade3db89ee16283e53b2db6548ad5efc5cc9ada7b8084019",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "08a600b5e08226fe87d4839709495858c9dd17b52bb22ac80081f7ca86b96312",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "ea61db75ac843e6cf90675dbd88fa81e1ee171e579d373efc39f04d76e697154",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "277953cb3a4f2598a4a419f6889815c6f028417682f719f1407ffc89649c0c52",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "7a4624878455968ff4a5d1930ffaec5fecd275e97ce2d854dbf1c977d5fd8a9b",
+          "exit_code": 129,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "c7dc1f8aadcad0204c9d792eeff8474ff33a5573550a405253718732eaef3468",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {
+          "axe:color-contrast": 15,
+          "horizontal-overflow": 2
+        },
+        "warnings": {
+          "viewport-outside": 2
+        },
+        "contextual_hypotheses": 3,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 27,
+        "assertions_passed": 18,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "538cdba721c25b0673a1ebf4c23bb4bd83ec0dc28dbb0d75d660527fc9e3f535",
+        "390": "96d65acfdf5662611d4d7314b2ee3857c49a5364bd0287164777334f5d7e61d1"
+      },
+      "evidence_dir": "evidence/v02/comparative/L2/prismora"
+    },
+    {
+      "case": "O2R",
+      "arm": "baseline",
+      "source_sha256": "1bb65ba4400b07942a858adc648e344320c130097cd1bc9c5b8916d09aeb7fb5",
+      "generation_turn_completed": true,
+      "generation_exit_code": 0,
+      "duration_seconds": 183.92,
+      "guidance_manifest": [],
+      "tool_call_observations": [
+        {
+          "command_sha256": "eca10b3ac9e1086b9ba6e3ea592cea9d07c90c75f6ff874b6b649608bb95e147",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "dfc03a04992c1da912ab2ddb5655993d8d2679d0415f6906431a6f2bf6f7712b",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "82e970cf64ceba1d668100bb89d2a81da784d61715df221a74609ff958b3391a",
+          "exit_code": 129,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {},
+        "warnings": {},
+        "contextual_hypotheses": 0,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 39,
+        "assertions_passed": 24,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "239ddf464b95ae960aa6e1e3b254718eb6d45e51b5b16d2e335caba99437ee0c",
+        "390": "0703348301748f3ae363c161171a34c99d20f25cf17ce45dd6563d6e6f04a38d"
+      },
+      "evidence_dir": "evidence/v02/comparative/O2R/baseline"
+    },
+    {
+      "case": "O2R",
+      "arm": "impeccable",
+      "source_sha256": "4339eefc53be0ae5edf86a68dad89ce65595563a7c572c4fb705d215c5aecd2a",
+      "generation_turn_completed": true,
+      "generation_exit_code": 0,
+      "duration_seconds": 239.32,
+      "guidance_manifest": [
+        {
+          "path": "SKILL.src.md",
+          "sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4"
+        },
+        {
+          "path": "agents/impeccable-asset-producer.md",
+          "sha256": "7d42e5a14774927b214c2b664b961e56523f2851caa97fea3c16d48e280f6d5c"
+        },
+        {
+          "path": "agents/impeccable-documenter.md",
+          "sha256": "7fbd353307a409ff72949d250ca735299004d83419b6190c6a3dd01203549ace"
+        },
+        {
+          "path": "agents/impeccable-finish-reviewer.md",
+          "sha256": "df5848ee6513dd597fa0ebe38813dc834e89fbdbdd78c4e2470cfcaeaa46c382"
+        },
+        {
+          "path": "agents/impeccable-manual-edit-applier.md",
+          "sha256": "ffa2a8332db5fe0c6f3afe26b19530f4a1c493319ce06894a3e74524d7eb5713"
+        },
+        {
+          "path": "reference/adapt.md",
+          "sha256": "fe0f1e0a642575737711ad93f22482b8469c021ffd587f94910893683cb8f316"
+        },
+        {
+          "path": "reference/adapt.native.md",
+          "sha256": "96145c3a8904f251171bd1ffd64a0fa2311d052ee456f16eb5a9482fcc8768a0"
+        },
+        {
+          "path": "reference/android.md",
+          "sha256": "9805ef30da85f08bfac5a2e07aad60f238d53e196e3a7d8858df7277a2181283"
+        },
+        {
+          "path": "reference/animate.md",
+          "sha256": "59f38d50c799aa47ecd7288c69dce0245d8c3e3e2368b29499d583996b5030b3"
+        },
+        {
+          "path": "reference/audit.md",
+          "sha256": "51acdbb8b7093f4cd394b2d7a17f0410f45387bf96926b37ca21402485bc5785"
+        },
+        {
+          "path": "reference/audit.native.md",
+          "sha256": "c2f18f1ed206de24fe97ec513655e5bfc867691c1f766ab62f21b06b2fcdd4bc"
+        },
+        {
+          "path": "reference/bolder.md",
+          "sha256": "a4e4d986f74ef5f3c8218dfcfd5b04fe103b47182cf1e16aeb979e5703d5cd87"
+        },
+        {
+          "path": "reference/clarify.md",
+          "sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5"
+        },
+        {
+          "path": "reference/colorize.md",
+          "sha256": "dcc0c3ebb76bd22c543f45d73c283e3890e5b8a44eb5053ca2f7fdd425635c32"
+        },
+        {
+          "path": "reference/component-review.md",
+          "sha256": "8af5b239c3708a49a51975a4dfc2845865999482b93fc74f877b8650a577534a"
+        },
+        {
+          "path": "reference/craft-floor.md",
+          "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9"
+        },
+        {
+          "path": "reference/craft.md",
+          "sha256": "9205e222bc6565b37fb504ceec93233c2d2a456802b69d16e6b1c44723907c4c"
+        },
+        {
+          "path": "reference/critique.md",
+          "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e"
+        },
+        {
+          "path": "reference/delight.md",
+          "sha256": "8f157ae861c578d54b2710ea200a6ba2253bd36ab68b6b4c4b880875bd0a415b"
+        },
+        {
+          "path": "reference/distill.md",
+          "sha256": "048e5a7671024592cba6cd4ede70b6c535db0c1be84d6837638e40f51fb3fad7"
+        },
+        {
+          "path": "reference/doctor.md",
+          "sha256": "ead19cdbb7015d825494ae772bc3d053c5a639a5b014016f65209af28ec29831"
+        },
+        {
+          "path": "reference/document.md",
+          "sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3"
+        },
+        {
+          "path": "reference/extract.md",
+          "sha256": "da8a999c4b16fee5ddd2f532a74ffab50ef26085311eeb6461689acb8e22c5ea"
+        },
+        {
+          "path": "reference/generate.md",
+          "sha256": "4cc61a1b1a55ce3fec79ca03017c437a0c8cd4e4875706e31b5ebbecd3b75ad0"
+        },
+        {
+          "path": "reference/harden.md",
+          "sha256": "6674a6fc1eb681f2ad266dc0a3a71cec29dc4dcd3a1ff91195d2302582fa7c58"
+        },
+        {
+          "path": "reference/hooks.md",
+          "sha256": "08dd42497638e4d099202e946f721fcc62a7b7e5b51c71bd104bb5880653c575"
+        },
+        {
+          "path": "reference/init.md",
+          "sha256": "085d1ab47655961c7494f6503added189b821b38cfec8e0fd31f44d9f9a8a8e5"
+        },
+        {
+          "path": "reference/ios.md",
+          "sha256": "43e958203ba86ab1527afcfa63df50a47c8b9448dadf4f6e338a9b8be8538648"
+        },
+        {
+          "path": "reference/layout.md",
+          "sha256": "14ba132b6168bf0a7498f8c3fbbb41b73ff704da5dc3688fd842807446e54a05"
+        },
+        {
+          "path": "reference/live-setup.md",
+          "sha256": "bd50117a3a0c25a59445ffa561ecdfc7ffc01c5aa16a059270b4164181ea53fa"
+        },
+        {
+          "path": "reference/live.md",
+          "sha256": "a294fee3d7ad24ace99017e616cf37c6a87f0e5ba2fd7c5dcbd8930188ced0dd"
+        },
+        {
+          "path": "reference/mode-operate.md",
+          "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7"
+        },
+        {
+          "path": "reference/mode-persuade.md",
+          "sha256": "b3f8b39cbf89392b62c07298361fb2a7e8e0b4ef13bbb38bac974ccd8fd835fd"
+        },
+        {
+          "path": "reference/mode-read.md",
+          "sha256": "a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5"
+        },
+        {
+          "path": "reference/new-work.md",
+          "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e"
+        },
+        {
+          "path": "reference/onboard.md",
+          "sha256": "0d871444769f48a86db68b8b480bb6bfa61bef42d3784e65c248d7e5a555a085"
+        },
+        {
+          "path": "reference/operate.md",
+          "sha256": "e5bf4980c547e60b091f82f38d0eec4cc3ab85610b4b15ec8f1d86584f9eb404"
+        },
+        {
+          "path": "reference/optimize.md",
+          "sha256": "197aa00aba42c85edf4cea25c4b79f4e12f2425454f6cd307f3d1fddfbd11ffd"
+        },
+        {
+          "path": "reference/overdrive.md",
+          "sha256": "0b6612c02d6fb7f737b9110f019c3e5548656f0ea7526353d062d3b107d61300"
+        },
+        {
+          "path": "reference/polish.md",
+          "sha256": "c504e12ea076fd1a57b8c9ece79fbb532c54226b2b6298c5c62fa889ae1dd34d"
+        },
+        {
+          "path": "reference/quieter.md",
+          "sha256": "daf4438c4cdfba62d8e663567f6a23cc3f6471ba5dea67994aa6b312e8f7d721"
+        },
+        {
+          "path": "reference/region-map.md",
+          "sha256": "d92168addd0bf7ff839304e55cd496fe89a60b4e75f08885260d021176017616"
+        },
+        {
+          "path": "reference/routing.md",
+          "sha256": "051540914d74dd64608a0f455c7135e5e6d47948c756290883501f01b6f3cd7d"
+        },
+        {
+          "path": "reference/shape.md",
+          "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23"
+        },
+        {
+          "path": "reference/typeset.md",
+          "sha256": "bf0259f5b8363d09591885ca6b27ac97bbdf754c130fb2799b949d783a97186b"
+        },
+        {
+          "path": "reference/visualize.md",
+          "sha256": "50fe04d94b9e86c7eb44c7fe186192a092b2cd6c189d21847a4ae7342376bf0f"
+        },
+        {
+          "path": "scripts/VERSION",
+          "sha256": "66d60356172ccafdd334fca9bf33243c8409216a733dcde0d66a24fd70ee8132"
+        },
+        {
+          "path": "scripts/command-metadata.json",
+          "sha256": "e8720f3aa41135211cc58cc299a39eeda86c75651f4279cc1ede8db10dcc0584"
+        },
+        {
+          "path": "scripts/data/font-index-failures.json",
+          "sha256": "835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4"
+        },
+        {
+          "path": "scripts/data/font-index.json",
+          "sha256": "47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da"
+        },
+        {
+          "path": "scripts/impeccable",
+          "sha256": "39d9600489073e227e4f4d55c451ce4252a6632ed7ae37923efbbcbc91f16d07"
+        },
+        {
+          "path": "scripts/impeccable.cmd",
+          "sha256": "69cad1ae7355825ef320ac9638a1c9675ba9fda01c9a0fa12244cc4a1973e550"
+        },
+        {
+          "path": "scripts/live-browser-dom.js",
+          "sha256": "de1b7404f4cdfd7b515196afb17b74b1980f0bc88cb8681ae93a76ca48ec7bdb"
+        },
+        {
+          "path": "scripts/live-browser-ignores.js",
+          "sha256": "c1cb6877ca99a0c1b38ba0c7d59f32702d3022f6821d8045f7133f7c40b6362f"
+        },
+        {
+          "path": "scripts/live-browser-session.js",
+          "sha256": "42831c3cd874346d8e7f120808d91e6ed3cda5c3eca6eefd76b126659536bc87"
+        },
+        {
+          "path": "scripts/live-browser.js",
+          "sha256": "f68a3d68ac92606e91aa8878e003d9432ddd09aa97ca01c6b3ce46c937dca316"
+        },
+        {
+          "path": "scripts/modern-screenshot.umd.js",
+          "sha256": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
+        }
+      ],
+      "tool_call_observations": [
+        {
+          "command_sha256": "28dc7c14cae978bfe2ca3566fbcdeb6109d6dd3ad8d91d6accfde1c736f76491",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "f32dbc5a146ec4c77bc4dd47840394c9b4d60d719bdceff1f340fa2f000ee6e3",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "d7c8b38a0f7cdc06c4fd2073abc2f7154695c112728c43b088aab2a147719812",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "e28acf8994515f7215c69c7619933126641da4eccf4ac9b320ce914e6ddde4bb",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "2add34673402a1ef6f767fe5e63df3a835bd9ebdad5eb23db37644ad74afff40",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "8cf407a72daefc07a3dd2605de76445082f06485a4796d1dd78b393c47412528",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "bc73cbd93a6437da9ee04a4e20b3fae16966b64679887720ee7051961a9b315b",
+          "exit_code": 128,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "fe2e8c37f4d67376dd1a924903cd8d2c92ecda805645c45eb990d847a2c5c03e",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {
+          "axe:color-contrast": 9
+        },
+        "warnings": {
+          "content-clipping": 12
+        },
+        "contextual_hypotheses": 0,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 39,
+        "assertions_passed": 24,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "d65077879be2b7e99ca0d043ecd42f40c9236d1dfed8e1f49fa05fe596e14303",
+        "390": "b5051b6c56abacd6a34d9bbd5f0a75dde1489b761ad792406d48aa054cf4ecc9"
+      },
+      "evidence_dir": "evidence/v02/comparative/O2R/impeccable"
+    },
+    {
+      "case": "O2R",
+      "arm": "taste",
+      "source_sha256": "6b649fca1989a12a658939ac2545f3494cdfc136f256314026407143563e0e92",
+      "generation_turn_completed": false,
+      "generation_exit_code": 124,
+      "duration_seconds": 240.04,
+      "guidance_manifest": [
+        {
+          "path": "brandkit/SKILL.md",
+          "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede"
+        },
+        {
+          "path": "brutalist-skill/SKILL.md",
+          "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa"
+        },
+        {
+          "path": "gpt-tasteskill/SKILL.md",
+          "sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5"
+        },
+        {
+          "path": "image-to-code-skill/SKILL.md",
+          "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa"
+        },
+        {
+          "path": "imagegen-frontend-mobile/SKILL.md",
+          "sha256": "8a33389979f3074fa0926678e266ad2eb9234624472254469fc1ad916b9caa24"
+        },
+        {
+          "path": "imagegen-frontend-web/SKILL.md",
+          "sha256": "6b5c2256522fdba1e3313eafa3d743b960a7b13ec029d3e6586e04b23327c1f8"
+        },
+        {
+          "path": "llms.txt",
+          "sha256": "c34dc218fe2940a3944967add63e4220e43975f5b15b31b8a280e73055484301"
+        },
+        {
+          "path": "minimalist-skill/SKILL.md",
+          "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c"
+        },
+        {
+          "path": "output-skill/SKILL.md",
+          "sha256": "e5bf48b1ae561511439cf71672209a10a88cee0968cc925909ff861dfa0a96a7"
+        },
+        {
+          "path": "redesign-skill/SKILL.md",
+          "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9"
+        },
+        {
+          "path": "soft-skill/SKILL.md",
+          "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc"
+        },
+        {
+          "path": "stitch-skill/DESIGN.md",
+          "sha256": "0ab6740c4ebb1966dbceddb823a66d4bf027e960efbd73faca56cbf8370ae2ad"
+        },
+        {
+          "path": "stitch-skill/SKILL.md",
+          "sha256": "46bdb08fee2dded38b6ba0a051230a502d6ac6e4044afd47592cb40c256028b5"
+        },
+        {
+          "path": "taste-skill/SKILL.md",
+          "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89"
+        },
+        {
+          "path": "taste-skill-v1/SKILL.md",
+          "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae"
+        }
+      ],
+      "tool_call_observations": [
+        {
+          "command_sha256": "2fcd1655d101b3fc02028687ba31bd222bbce8d9dbf85dc6431d1f983e895548",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "0e27963adbc913b54a422abd86135e90de6a3ff6aa70578b0c3c8d1717abddf8",
+          "exit_code": 1,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "9cee8ca0c420dc0f69cfc8a3b9665ebc85f8b22830fe46305682d393c8403412",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "0356a1dfb070f4b0d3d12e3b966b1eb9ee9e440ad59ffbfbd15d9eb67a5baf47",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "e30b50fad68f8e9321faca66de5432e55d257f7e10bf134ed8560f661b23df90",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "c438ce05c477fe38c326b018460b585b0bc0906ec13cca0e6456853d1a35e250",
+          "exit_code": 1,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "dbfeb6fddb066427832860bf5de604b465a10007293afa4d3ef2896b7da3079a",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {
+          "axe:color-contrast": 18
+        },
+        "warnings": {},
+        "contextual_hypotheses": 3,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 39,
+        "assertions_passed": 24,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "adc1bb54ff240f3203e3c1cbe8cc7d96c80e40eedb53c90773ad8d7a4355930c",
+        "390": "e8c76ed9232bfe3e8ed0e20f4689109cb5f57380ab1403f1959748bee6537ffe"
+      },
+      "evidence_dir": "evidence/v02/comparative/O2R/taste"
+    },
+    {
+      "case": "O2R",
+      "arm": "prismora",
+      "source_sha256": "a84cfba6cef9816af511168a667b5aead4fc23b4c063b0e12da29c4562845d23",
+      "generation_turn_completed": true,
+      "generation_exit_code": 0,
+      "duration_seconds": 229.29,
+      "guidance_manifest": [
+        {
+          "path": "prismora/SKILL.md",
+          "sha256": "1dcc9535182593556f5a132db0967bd19339f1796fa2f4fe75f7c0a2f85095c9"
+        },
+        {
+          "path": "prismora/agents/openai.yaml",
+          "sha256": "89a8c7c6adb9080299c2d9a8578479ae796501eb6a67f354cc77e01751ec04f9"
+        },
+        {
+          "path": "prismora/references/evidence.md",
+          "sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67"
+        },
+        {
+          "path": "prismora/references/worked-example.md",
+          "sha256": "7d7d9d28b68f4c8c45b2e76a85d23b0da05fc2d52ec44124f5dcac09105078e7"
+        },
+        {
+          "path": "prismora-assets/SKILL.md",
+          "sha256": "d085171d360ab3f55049b15de2666eb03c9c4c0280c367185e28d815878b73eb"
+        },
+        {
+          "path": "prismora-assets/agents/openai.yaml",
+          "sha256": "abe78aaf835306e6ce113ea9fe1691940789fdfcce972f55e4ef4179f99f9eba"
+        },
+        {
+          "path": "prismora-assets/references/asset-plan.md",
+          "sha256": "3c3064979a97555393386bf07d21dace8a0344fcac1d1b7ce2913a81aba6fdd9"
+        },
+        {
+          "path": "prismora-brief/SKILL.md",
+          "sha256": "52148e58b12ce80c5b89d5dbac7764a14663ab51286e34a98a71c6963f92c899"
+        },
+        {
+          "path": "prismora-brief/agents/openai.yaml",
+          "sha256": "9db668c9f67ae5d68558c7827123990158501fec9f45e92552eb4a172f43e5d1"
+        },
+        {
+          "path": "prismora-brief/references/surface-contracts.md",
+          "sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375"
+        },
+        {
+          "path": "prismora-browser/SKILL.md",
+          "sha256": "164f66e048aca9c1de62201b347c95a6adf8967e110c24ebf0c08c6db541b715"
+        },
+        {
+          "path": "prismora-browser/agents/openai.yaml",
+          "sha256": "3a1aa486ec5ecd2441172003bea2b23373d4873cc683b551ea0f62dfb3218b6c"
+        },
+        {
+          "path": "prismora-browser/references/coverage.md",
+          "sha256": "cfb24c9b2451522f4925cb789758b1ac99348d8ae2bc8266e6c08d59d9115ad1"
+        },
+        {
+          "path": "prismora-browser/references/interaction-contracts.md",
+          "sha256": "b3b25c1b3928ee6f03b6581cb3134c6f30c16bdea1893efb0c93530d7ee5da60"
+        },
+        {
+          "path": "prismora-build/SKILL.md",
+          "sha256": "a52ae3766d11095a1cc86437a67f483b2b18a884de5a1dccf7aaf74f0c174aa9"
+        },
+        {
+          "path": "prismora-build/agents/openai.yaml",
+          "sha256": "19fe5e73b6ce841b6a7bea9cf26dd806b6076fdf9bd452cbb11d577abbe93c76"
+        },
+        {
+          "path": "prismora-direction/SKILL.md",
+          "sha256": "74353316f25ba6743e7d193acd4455f8934882f4c96d16e522d3fa1e64b66e95"
+        },
+        {
+          "path": "prismora-direction/agents/openai.yaml",
+          "sha256": "d017502baf2f2211476314550ad2da3c90bc707531cf01683f0c47cf433964c8"
+        },
+        {
+          "path": "prismora-direction/references/anti-slop-rules.json",
+          "sha256": "3c67e7c809a1ecd205657ca287a1ca4ba8e66d1dcd16bad1dc0cfebee92b40af"
+        },
+        {
+          "path": "prismora-direction/references/anti-slop.md",
+          "sha256": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4"
+        },
+        {
+          "path": "prismora-direction/references/source-rule-coverage.json",
+          "sha256": "d80641f8ef805614470104d6f859a7a584ec0c792d26b2507f012fa8661d338e"
+        },
+        {
+          "path": "prismora-direction/references/source-rule-coverage.md",
+          "sha256": "2562e57610581a6b5f51e8f7519b23b95026ed07d8319f1572e9f42d1bc5750c"
+        },
+        {
+          "path": "prismora-direction/references/technical-craft.md",
+          "sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308"
+        },
+        {
+          "path": "prismora-inspire/SKILL.md",
+          "sha256": "4421860461782a2d64480967caa1b8cbdc20b3bba5d526fe5dc16f869ec74fca"
+        },
+        {
+          "path": "prismora-inspire/agents/openai.yaml",
+          "sha256": "ada7ac87a5d4c2f2d3556912348df8a344f3ca8cd612444b278aafd638f48a7d"
+        },
+        {
+          "path": "prismora-motion/SKILL.md",
+          "sha256": "c26b0bd79c75e905b81f5bea74567d1137a3767f606fcd79934023d5b800edcc"
+        },
+        {
+          "path": "prismora-motion/agents/openai.yaml",
+          "sha256": "007e49223b69aa64dd506db9d0a6d18330931c16700038453a0fa7a25d576e71"
+        },
+        {
+          "path": "prismora-motion/references/recipes.md",
+          "sha256": "f8edb8d6569a74dcece2dda2f81c393bad61a28737801cd34653a88cc8fa5f94"
+        },
+        {
+          "path": "prismora-repair/SKILL.md",
+          "sha256": "4ac6da4be15de19ea1b07a4acbb9b638151245731e47a35cb36412f7dd4509fb"
+        },
+        {
+          "path": "prismora-repair/agents/openai.yaml",
+          "sha256": "9da48579337d14d4770216fc602829f655aa28a5a3ae3aff8d2d98cb1cdcfb37"
+        }
+      ],
+      "tool_call_observations": [
+        {
+          "command_sha256": "348e4e71ba3b8a3d9c2c795daeb87a808187fad52fb01fe6b207bbba2f040155",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "775198e228e6fb97de7ca1963260af8bc156f1bf9b897d8c5d2b7f2e17cd202d",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "34a0762e05e9d22498274ebc287b71212c0960a6f4272f37b6072f29692b3a93",
+          "exit_code": 0,
+          "observed_guidance_read": true
+        },
+        {
+          "command_sha256": "dbe6af963d60e8d6445e25c810864415a78e37e7e8371889eaa73b22100bf8ba",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "dc334a9d30b34397bc8a3f3aa6de94c0d40ff2ec1b38f044dfdc76bb11a65cb7",
+          "exit_code": 129,
+          "observed_guidance_read": false
+        },
+        {
+          "command_sha256": "cae4ca2bc5cc3e5f286eef3c289c933693b074c675f381be51f509f346371915",
+          "exit_code": 0,
+          "observed_guidance_read": false
+        }
+      ],
+      "guidance_consumption_limit": "Manifest is full available exposure, not proof every file/clause read. Command observations checked; primary reads observed for non-baseline arms, no full-consumption claim.",
+      "inspector": {
+        "technical_error_observations": {},
+        "warnings": {
+          "viewport-outside": 4
+        },
+        "contextual_hypotheses": 0,
+        "not_aesthetic_score": true
+      },
+      "journey": {
+        "status": "passed",
+        "actions": 39,
+        "assertions_passed": 24,
+        "failures": 0,
+        "widths": [
+          1440,
+          390,
+          320
+        ]
+      },
+      "first_capture_sha256": {
+        "1440": "5aad36b333a7e26dce4024dc486456b3291cb42290ddcf39a35d9bfa69ad0850",
+        "390": "4961bbc781a9d3ce25e479fec94e059ad2df217c742a75bac43b2d61df9e0be3"
+      },
+      "evidence_dir": "evidence/v02/comparative/O2R/prismora"
+    }
+  ],
+  "repair": {
+    "original_first_retained": true,
+    "source_sha256": "06177aed6c86b63a9f71f1c846c8b878411feb838ef0eff7def1275462584604",
+    "technical_retest": "No reported technical errors at1440/390/320; contextual repeated-structure remains hypothesis",
+    "journey": "27 performed actions and18 passed outcome assertions across3 widths",
+    "not_rescored_first_output": true,
+    "scope": "Three actual source corrections, not automatic patch engine"
+  },
+  "limitations": [
+    "Guidance-only available source instructions; no full upstream engine/plugin/scanner execution comparison.",
+    "N1 per case/arm, no statistical, human preference, conversion or universal superiority claim.",
+    "First Prismora L2 had contrast/overflow defects; repaired output is separate, never initial winner.",
+    "O2R Taste generation timed out though frozen artifact passed declared local journey; artifact validity is not completed model turn.",
+    "All four arms passed same bounded task outcomes; no demonstrated functional superiority here.",
+    "Offscreen filter warnings are not automatically defects: actual filters were reachable and functional in browser; discoverability is not thereby proven.",
+    "Generation harness deviation and navigation-harness defect retained; corrected matched repeats did not overwrite raw failures.",
+    "Frozen guidance predates latest exhaustive atomic integration; results do not certify its effect.",
+    "No Production/auth/payment/backend/device test or image-backend version inferred.",
+    "Current visual review not blinded/human; no aesthetic rank emitted."
+  ]
+}

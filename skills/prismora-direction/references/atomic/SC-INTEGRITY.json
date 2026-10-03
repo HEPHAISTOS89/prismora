@@ -1,0 +1,1717 @@
+{
+  "schema_version": 1,
+  "policy": "SC-INTEGRITY",
+  "status": "INDEPENDENTLY_REVIEWED_SCOPED_INTERPRETATIONS",
+  "not_runtime_detectors": true,
+  "not_whole_corpus_completion": true,
+  "rules": [
+    {
+      "id": "TC0186",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not claim motion that the actual page does not implement.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          359,
+          359
+        ],
+        "source_span_sha256": "f814aeb3d1aff0cdb36fe293c1bd4697fa1229694ec49b329ec7e5e094abdbee",
+        "mappings": {
+          "policy_id": "SC-INTEGRITY",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0364",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Match reported animation claims to observed implemented behavior.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          963,
+          963
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          963,
+          963
+        ],
+        "source_span_sha256": "33249a6e73fe1043bebc4d10a9dd932b991dda85703d03dc96f144921a7c625f",
+        "mappings": {
+          "policy_id": "SC-INTEGRITY",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0367",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not treat plausible performance targets as achieved measurements.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          976,
+          976
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          976,
+          976
+        ],
+        "source_span_sha256": "701d4f89c9e5aeff9043a98856f0929dae53f305c95ced68bda8f225ee145a92",
+        "mappings": {
+          "policy_id": "SC-INTEGRITY",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0463",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Demonstrate actual delivery quality rather than asserting flawless production readiness.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          126,
+          126
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          126,
+          126
+        ],
+        "source_span_sha256": "60a83676163e4bb0477a1cb7f24e71ef182d1bc7e09f1f52087dfdaa425b0241",
+        "mappings": {
+          "policy_id": "SC-INTEGRITY",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0484",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Do not claim sixty-frame performance without an actual measurement.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          208,
+          208
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          208,
+          208
+        ],
+        "source_span_sha256": "7f153020ee86a7c2f001fe9d13186f18728eba5550523f4e9c0791b81af6d96e",
+        "mappings": {
+          "policy_id": "SC-INTEGRITY",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "SP-SOFT-011",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Never assume the proposed premium fonts are installed, accessible or licensed; verify actual availability.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/soft-skill/SKILL.md",
+        "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+        "lines": [
+          15,
+          15
+        ],
+        "line_sha256": "c2a669480464795f22f8003d6168c090ff9daa8a41fab27a3c46c521fdf1a369",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/soft-skill/SKILL.md#L15"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-INTEGRITY",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02"
+        ],
+        "mapped_policy_id": "SC-INTEGRITY",
+        "new_source_rule_id": "SP-SOFT-011",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Actual invocation/result or direct human authorization; a test simulation is labeled as simulation and never live proof."
+      }
+    },
+    {
+      "id": "SP-RED-132",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Verify imports against real installed dependencies; instruction text cannot establish a package exists.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          120,
+          120
+        ],
+        "line_sha256": "67dd7569af3101c3b1b96059c583e3cb30c184ad791ec978a564e6d59b67e367",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L120"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-INTEGRITY",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02"
+        ],
+        "mapped_policy_id": "SC-INTEGRITY",
+        "new_source_rule_id": "SP-RED-132",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Actual invocation/result or direct human authorization; a test simulation is labeled as simulation and never live proof."
+      }
+    },
+    {
+      "id": "SP-RED-176",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Inspect actual dependency files before importing a new library.",
+      "reason": "Retain this technical/integrity purpose within its actual role; the instruction is not proof it has been implemented or tested.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          175,
+          175
+        ],
+        "line_sha256": "11dbebcbca82087480528ccb20f42fca0416960567084fb38d97355320e03062",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L175"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-INTEGRITY",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02"
+        ],
+        "mapped_policy_id": "SC-INTEGRITY",
+        "new_source_rule_id": "SP-RED-176",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Actual invocation/result or direct human authorization; a test simulation is labeled as simulation and never live proof."
+      }
+    },
+    {
+      "id": "IC0002",
+      "level": "F",
+      "decision": "reject",
+      "scope": "all applicable UI work",
+      "constraint": "A skill may guide craft but cannot grant tool access, user consent or professional credentials.",
+      "reason": "Persona rhetoric is not actual authority or a verified qualification.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/SKILL.src.md",
+        "sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          12,
+          12
+        ]
+      },
+      "source_meaning": "Treating a skill persona as permission to create extraordinary design.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/SKILL.src.md",
+        "source_sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          12,
+          12
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [
+          "F02"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity."
+      }
+    },
+    {
+      "id": "IC0018",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Disclose failed context loading before continuing, rather than pretending the command ran.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/SKILL.src.md",
+        "sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          25,
+          25
+        ]
+      },
+      "source_meaning": "Disclose failed context loading before continuing, rather than pretending the command ran.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/SKILL.src.md",
+        "source_sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          25,
+          25
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [
+          "F02"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity."
+      }
+    },
+    {
+      "id": "IC0145",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "A genuinely selected comp card establishes approval and its build path; mere image existence does not.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          41,
+          41
+        ]
+      },
+      "source_meaning": "A genuinely selected comp card establishes approval and its build path; mere image existence does not.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          41,
+          41
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [
+          "F02"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0161",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "Time pressure or provider does not justify pretending the mandatory assignment ran.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          48,
+          48
+        ]
+      },
+      "source_meaning": "Time pressure or provider does not justify pretending the mandatory assignment ran.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          48,
+          48
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [
+          "F02"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0179",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "The user selects the safer/bolder axis; the agent does not preselect it.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          49,
+          49
+        ]
+      },
+      "source_meaning": "The user selects the safer/bolder axis; the agent does not preselect it.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          49,
+          49
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0221",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "Unchosen decision comps imply no approval.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "source_meaning": "Unchosen decision comps imply no approval.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [
+          "F02"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0226",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "A session toggle flip binds this run only and normally does not rewrite the standing default.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          55,
+          55
+        ]
+      },
+      "source_meaning": "A session toggle flip binds this run only and normally does not rewrite the standing default.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          55,
+          55
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0277",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Never expose the development direction contract in delivered source/comments/DOM/props/state/bundles/metadata/AT text or served files.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          79,
+          79
+        ]
+      },
+      "source_meaning": "Never expose the development direction contract in delivered source/comments/DOM/props/state/bundles/metadata/AT text or served files.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          79,
+          79
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [
+          "F02"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0278",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Do not rely on compiler/optimizer stripping as the boundary protecting development contract metadata.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          79,
+          79
+        ]
+      },
+      "source_meaning": "Do not rely on compiler/optimizer stripping as the boundary protecting development contract metadata.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          79,
+          79
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0302",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Only the chosen comp sidecar receives an actual approval flag.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "source_meaning": "Only the chosen comp sidecar receives an actual approval flag.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          109,
+          109
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0314",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "When no browser exists, label estimated font size/catalog match as estimated rather than measured.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          112,
+          112
+        ]
+      },
+      "source_meaning": "When no browser exists, label estimated font size/catalog match as estimated rather than measured.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          112,
+          112
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0316",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Do not hand-write a chosen-face gate result as if font matching produced it.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          112,
+          112
+        ]
+      },
+      "source_meaning": "Do not hand-write a chosen-face gate result as if font matching produced it.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          112,
+          112
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [
+          "F02"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0331",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Containment parentId neither removes children nor transfers approval.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          113,
+          113
+        ]
+      },
+      "source_meaning": "Containment parentId neither removes children nor transfers approval.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          113,
+          113
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0332",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Map report diagnoses geometry, not complete semantics.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          113,
+          113
+        ]
+      },
+      "source_meaning": "Map report diagnoses geometry, not complete semantics.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          113,
+          113
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0346",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Force bypass is allowed only on explicit quoted user downgrade of comp authority.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "source_meaning": "Force bypass is allowed only on explicit quoted user downgrade of comp authority.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          115,
+          115
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0348",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "A replaced accepted plate requires current-scope revalidation, not stale approval inheritance.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "source_meaning": "A replaced accepted plate requires current-scope revalidation, not stale approval inheritance.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          115,
+          115
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0357",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Every plate must be referenced and visibly present, not merely exist on disk.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ]
+      },
+      "source_meaning": "Every plate must be referenced and visibly present, not merely exist on disk.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0359",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Gate reasons remain blockers even when a row label calls the result drift.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ]
+      },
+      "source_meaning": "Gate reasons remain blockers even when a row label calls the result drift.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0366",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Repeated attempts do not clear an unresolved blocker.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ]
+      },
+      "source_meaning": "Repeated attempts do not clear an unresolved blocker.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0369",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Human acceptance does not waive missing material, clipping, invented content or failed visible presence.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ]
+      },
+      "source_meaning": "Human acceptance does not waive missing material, clipping, invented content or failed visible presence.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          117,
+          117
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0406",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "An inspection ceiling does not close an unresolved build gate; it passes or takes the named route.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          140,
+          140
+        ]
+      },
+      "source_meaning": "An inspection ceiling does not close an unresolved build gate; it passes or takes the named route.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          140,
+          140
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0415",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "A malformed-evidence review binds no verdict; recapture is required.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          142,
+          142
+        ]
+      },
+      "source_meaning": "A malformed-evidence review binds no verdict; recapture is required.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          142,
+          142
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0418.1",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Do not apply the web HTML/CSS detector to native source.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          144,
+          144
+        ]
+      },
+      "source_meaning": "Do not apply the web HTML/CSS detector to native source.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          144,
+          144
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "split_from": "IC0418"
+      }
+    },
+    {
+      "id": "IC0418.2",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Disclose when no native detector ran.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          144,
+          144
+        ]
+      },
+      "source_meaning": "Disclose when no native detector ran.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          144,
+          144
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "split_from": "IC0418"
+      }
+    },
+    {
+      "id": "IC0425",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Reviewer has no browser; absent captures are unperformed checks, not implied inspection.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          146,
+          146
+        ]
+      },
+      "source_meaning": "Reviewer has no browser; absent captures are unperformed checks, not implied inspection.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          146,
+          146
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0435",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Ship is reported only at the actual reviewer scope and then proceeds to documentation.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ]
+      },
+      "source_meaning": "Ship is reported only at the actual reviewer scope and then proceeds to documentation.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0438.1",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Record the ship phase only after an actual ship verdict.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ]
+      },
+      "source_meaning": "Record the ship phase only after an actual ship verdict.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "split_from": "IC0438"
+      }
+    },
+    {
+      "id": "IC0438.2",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "A runtime recheck can reopen the responsive gate.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ]
+      },
+      "source_meaning": "A runtime recheck can reopen the responsive gate.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "split_from": "IC0438"
+      }
+    },
+    {
+      "id": "IC0439",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "New screenshots show positions/loading/overflow, not automatically achievement of the named quality fix.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ]
+      },
+      "source_meaning": "New screenshots show positions/loading/overflow, not automatically achievement of the named quality fix.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          148,
+          148
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0448.1",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Keep the provenance scan read-only.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          150,
+          150
+        ]
+      },
+      "source_meaning": "Keep the provenance scan read-only.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          150,
+          150
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "split_from": "IC0448"
+      }
+    },
+    {
+      "id": "IC0448.2",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "A provenance flag alone does not authorize deleting a file.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          150,
+          150
+        ]
+      },
+      "source_meaning": "A provenance flag alone does not authorize deleting a file.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          150,
+          150
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "split_from": "IC0448"
+      }
+    },
+    {
+      "id": "IC0449",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Report reviewer disposition verbatim at its actual scope.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          152,
+          152
+        ]
+      },
+      "source_meaning": "Report reviewer disposition verbatim at its actual scope.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          152,
+          152
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0450",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Fix-list verdict supports only resolution of its listed fixes, not whole-surface no-issue certification.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          152,
+          152
+        ]
+      },
+      "source_meaning": "Fix-list verdict supports only resolution of its listed fixes, not whole-surface no-issue certification.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          152,
+          152
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0451",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Open material findings are never announced or softened into a pass.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          152,
+          152
+        ]
+      },
+      "source_meaning": "Open material findings are never announced or softened into a pass.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          152,
+          152
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom."
+      }
+    },
+    {
+      "id": "IC0459",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Refused ship is unfinished; report the outstanding phase.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          156,
+          156
+        ]
+      },
+      "source_meaning": "Refused ship is unfinished; report the outstanding phase.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          156,
+          156
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A240"
+        ],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0460",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "finish of the selected authorized comp-led/code-led surface workflow",
+      "constraint": "Do not use fix to terminate an open gate as if closed; take its named route or report it open.",
+      "reason": "Retain this distinct evidence or functional obligation; stopping cannot be represented as passing.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          156,
+          156
+        ]
+      },
+      "source_meaning": "Do not use fix to terminate an open gate as if closed; take its named route or report it open.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-INTEGRITY"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          156,
+          156
+        ],
+        "policy_ids": [
+          "SC-INTEGRITY"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A240"
+        ],
+        "pointer_check": "Fresh numbered source line reread; this exact line supports the atom.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    }
+  ]
+}

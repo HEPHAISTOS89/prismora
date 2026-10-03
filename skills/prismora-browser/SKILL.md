@@ -27,3 +27,6 @@ Use the portable `scripts/browser/probe.mjs` for region/control geometry only wh
 Finish only after relevant fixes are retested. Read [coverage](references/coverage.md) for prioritization, required states and bounds.
 
 Read [interaction contracts](references/interaction-contracts.md) when the corresponding decisions need deeper guidance.
+
+## Versioned runtime support
+When the actual Node package is available, use `audit --project … --url … --out …` for explainable initial-state inspection and `verify --project … --plan … --out …` for declared local journeys. Inspect the CLI help first. Plans require observable expectations and declared `coverage_ids`; configured read-only boundaries must not be upgraded silently. Preserve failed runs and rerun repairs into new output directories. `coverage` checks current bounded source/artifact hashes; it is not report authentication, aesthetic certification or proof of undeclared states. Technical findings and contextual hypotheses stay separate.

@@ -1,0 +1,4179 @@
+{
+  "reviewer": "taste_rule_verifier",
+  "status": "PASS_BOUNDED_SEMANTIC_REVIEW",
+  "scope": "Independent bounded semantic review of four canonical sources: original501 entries plus13 reviewed splits; final514 dispositions include502 source-located interpretations and12 adaptation-added guardrails. Not all40 Taste texts.",
+  "snapshot": {
+    "path": "outputs/prismora/research/anti-slop-v02/atomic/style-presets.json",
+    "sha256": "e699b326381bf879a02ee82a4dfa177bc74175a8826b97530b80dbd874925633",
+    "markdown_sha256": "68148309de9ce9e38741c6573a2877930f07e544c8707736a2c0c5c91817f314"
+  },
+  "method": "Read every source instruction with every associated authored atom; compare distinct predicates and alternatives, exact scope and contextual nonrule dispositions. Mechanical hashes/accounting checked separately, not used as semantic completeness proof.",
+  "reviewed_ids": [
+    "SP-MINI-001",
+    "SP-MINI-002",
+    "SP-MINI-003",
+    "SP-MINI-004",
+    "SP-MINI-005",
+    "SP-MINI-006",
+    "SP-MINI-007",
+    "SP-MINI-008",
+    "SP-MINI-009",
+    "SP-MINI-010",
+    "SP-MINI-011",
+    "SP-MINI-012",
+    "SP-MINI-013",
+    "SP-MINI-014",
+    "SP-MINI-015",
+    "SP-MINI-016",
+    "SP-MINI-017",
+    "SP-MINI-018",
+    "SP-MINI-019",
+    "SP-MINI-020",
+    "SP-MINI-021",
+    "SP-MINI-022",
+    "SP-MINI-023",
+    "SP-MINI-024",
+    "SP-MINI-025",
+    "SP-MINI-026",
+    "SP-MINI-027",
+    "SP-MINI-028",
+    "SP-MINI-029",
+    "SP-MINI-030",
+    "SP-MINI-031",
+    "SP-MINI-032",
+    "SP-MINI-033",
+    "SP-MINI-034",
+    "SP-MINI-035",
+    "SP-MINI-036",
+    "SP-MINI-037",
+    "SP-MINI-038",
+    "SP-MINI-039",
+    "SP-MINI-040",
+    "SP-MINI-041",
+    "SP-MINI-042",
+    "SP-MINI-043",
+    "SP-MINI-044",
+    "SP-MINI-045",
+    "SP-MINI-046",
+    "SP-MINI-047",
+    "SP-MINI-048",
+    "SP-MINI-049",
+    "SP-MINI-050",
+    "SP-MINI-051",
+    "SP-MINI-052",
+    "SP-MINI-053",
+    "SP-MINI-054",
+    "SP-MINI-055",
+    "SP-MINI-056",
+    "SP-MINI-057",
+    "SP-MINI-058",
+    "SP-MINI-059",
+    "SP-MINI-060",
+    "SP-MINI-061",
+    "SP-MINI-062",
+    "SP-MINI-063",
+    "SP-MINI-064",
+    "SP-MINI-065",
+    "SP-MINI-066",
+    "SP-MINI-067",
+    "SP-MINI-068",
+    "SP-MINI-069",
+    "SP-MINI-070",
+    "SP-MINI-071",
+    "SP-MINI-072",
+    "SP-MINI-073",
+    "SP-MINI-074",
+    "SP-MINI-075",
+    "SP-MINI-076",
+    "SP-MINI-077",
+    "SP-MINI-078",
+    "SP-MINI-079",
+    "SP-MINI-080",
+    "SP-MINI-081",
+    "SP-MINI-082",
+    "SP-MINI-083",
+    "SP-MINI-084",
+    "SP-MINI-085",
+    "SP-MINI-086",
+    "SP-MINI-087",
+    "SP-MINI-088",
+    "SP-MINI-089",
+    "SP-MINI-090",
+    "SP-MINI-091",
+    "SP-MINI-092",
+    "SP-MINI-093",
+    "SP-MINI-094",
+    "SP-MINI-095",
+    "SP-MINI-096",
+    "SP-MINI-097",
+    "SP-MINI-098",
+    "SP-MINI-099",
+    "SP-MINI-100",
+    "SP-MINI-101",
+    "SP-SOFT-001",
+    "SP-SOFT-002",
+    "SP-SOFT-003",
+    "SP-SOFT-004",
+    "SP-SOFT-005",
+    "SP-SOFT-006",
+    "SP-SOFT-007",
+    "SP-SOFT-008",
+    "SP-SOFT-009",
+    "SP-SOFT-010",
+    "SP-SOFT-011",
+    "SP-SOFT-012",
+    "SP-SOFT-013",
+    "SP-SOFT-014",
+    "SP-SOFT-015",
+    "SP-SOFT-016",
+    "SP-SOFT-017",
+    "SP-SOFT-018",
+    "SP-SOFT-019",
+    "SP-SOFT-020",
+    "SP-SOFT-021",
+    "SP-SOFT-022",
+    "SP-SOFT-023",
+    "SP-SOFT-024",
+    "SP-SOFT-025",
+    "SP-SOFT-026",
+    "SP-SOFT-027",
+    "SP-SOFT-028",
+    "SP-SOFT-029",
+    "SP-SOFT-030",
+    "SP-SOFT-031",
+    "SP-SOFT-032",
+    "SP-SOFT-033",
+    "SP-SOFT-034",
+    "SP-SOFT-035",
+    "SP-SOFT-036",
+    "SP-SOFT-037",
+    "SP-SOFT-038",
+    "SP-SOFT-039",
+    "SP-SOFT-040",
+    "SP-SOFT-041",
+    "SP-SOFT-042",
+    "SP-SOFT-043",
+    "SP-SOFT-044",
+    "SP-SOFT-045",
+    "SP-SOFT-046",
+    "SP-SOFT-047",
+    "SP-SOFT-048",
+    "SP-SOFT-049",
+    "SP-SOFT-050",
+    "SP-SOFT-051",
+    "SP-SOFT-052",
+    "SP-SOFT-053",
+    "SP-SOFT-054",
+    "SP-SOFT-055",
+    "SP-SOFT-056",
+    "SP-SOFT-057",
+    "SP-SOFT-058",
+    "SP-SOFT-059",
+    "SP-SOFT-060",
+    "SP-SOFT-061",
+    "SP-SOFT-062",
+    "SP-SOFT-063",
+    "SP-SOFT-064",
+    "SP-SOFT-065",
+    "SP-SOFT-066",
+    "SP-SOFT-067",
+    "SP-SOFT-068",
+    "SP-SOFT-069",
+    "SP-SOFT-070",
+    "SP-SOFT-071",
+    "SP-SOFT-072",
+    "SP-SOFT-073",
+    "SP-SOFT-074",
+    "SP-SOFT-075",
+    "SP-SOFT-076",
+    "SP-SOFT-077",
+    "SP-SOFT-078",
+    "SP-SOFT-079",
+    "SP-SOFT-080",
+    "SP-SOFT-081",
+    "SP-SOFT-082",
+    "SP-SOFT-083",
+    "SP-SOFT-084",
+    "SP-SOFT-085",
+    "SP-SOFT-086",
+    "SP-SOFT-087",
+    "SP-SOFT-088",
+    "SP-SOFT-089",
+    "SP-SOFT-090",
+    "SP-SOFT-091",
+    "SP-SOFT-092",
+    "SP-SOFT-093",
+    "SP-SOFT-094",
+    "SP-SOFT-095",
+    "SP-SOFT-096",
+    "SP-SOFT-097",
+    "SP-SOFT-098",
+    "SP-SOFT-099",
+    "SP-SOFT-100",
+    "SP-SOFT-101",
+    "SP-SOFT-102",
+    "SP-SOFT-103",
+    "SP-SOFT-104",
+    "SP-SOFT-105",
+    "SP-SOFT-106",
+    "SP-SOFT-107",
+    "SP-SOFT-108",
+    "SP-SOFT-109",
+    "SP-SOFT-110",
+    "SP-SOFT-111",
+    "SP-SOFT-112",
+    "SP-SOFT-113",
+    "SP-SOFT-114",
+    "SP-SOFT-115",
+    "SP-SOFT-116",
+    "SP-SOFT-117",
+    "SP-SOFT-118",
+    "SP-SOFT-119",
+    "SP-SOFT-120",
+    "SP-SOFT-121",
+    "SP-SOFT-122",
+    "SP-SOFT-123",
+    "SP-SOFT-124",
+    "SP-BRUT-001",
+    "SP-BRUT-002",
+    "SP-BRUT-003",
+    "SP-BRUT-004",
+    "SP-BRUT-005",
+    "SP-BRUT-006",
+    "SP-BRUT-007",
+    "SP-BRUT-008",
+    "SP-BRUT-009",
+    "SP-BRUT-010",
+    "SP-BRUT-011",
+    "SP-BRUT-012",
+    "SP-BRUT-013",
+    "SP-BRUT-014",
+    "SP-BRUT-015",
+    "SP-BRUT-016",
+    "SP-BRUT-017",
+    "SP-BRUT-018",
+    "SP-BRUT-019",
+    "SP-BRUT-020",
+    "SP-BRUT-021",
+    "SP-BRUT-022",
+    "SP-BRUT-023",
+    "SP-BRUT-024",
+    "SP-BRUT-025",
+    "SP-BRUT-026",
+    "SP-BRUT-027",
+    "SP-BRUT-028",
+    "SP-BRUT-029",
+    "SP-BRUT-030",
+    "SP-BRUT-031",
+    "SP-BRUT-032",
+    "SP-BRUT-033",
+    "SP-BRUT-034",
+    "SP-BRUT-035",
+    "SP-BRUT-036",
+    "SP-BRUT-037",
+    "SP-BRUT-038",
+    "SP-BRUT-039",
+    "SP-BRUT-040",
+    "SP-BRUT-041",
+    "SP-BRUT-042",
+    "SP-BRUT-043",
+    "SP-BRUT-044",
+    "SP-BRUT-045",
+    "SP-BRUT-046",
+    "SP-BRUT-047",
+    "SP-BRUT-048",
+    "SP-BRUT-049",
+    "SP-BRUT-050",
+    "SP-BRUT-051",
+    "SP-BRUT-052",
+    "SP-BRUT-053",
+    "SP-BRUT-054",
+    "SP-BRUT-055",
+    "SP-BRUT-056",
+    "SP-BRUT-057",
+    "SP-BRUT-058",
+    "SP-BRUT-059",
+    "SP-BRUT-060",
+    "SP-BRUT-061",
+    "SP-BRUT-062",
+    "SP-BRUT-063",
+    "SP-BRUT-064",
+    "SP-BRUT-065",
+    "SP-BRUT-066",
+    "SP-BRUT-067",
+    "SP-BRUT-068",
+    "SP-BRUT-069",
+    "SP-BRUT-070",
+    "SP-BRUT-071",
+    "SP-BRUT-072",
+    "SP-BRUT-073",
+    "SP-BRUT-074",
+    "SP-BRUT-075",
+    "SP-BRUT-076",
+    "SP-BRUT-077",
+    "SP-BRUT-078",
+    "SP-BRUT-079",
+    "SP-BRUT-080",
+    "SP-BRUT-081",
+    "SP-BRUT-082",
+    "SP-BRUT-083",
+    "SP-BRUT-084",
+    "SP-BRUT-085",
+    "SP-BRUT-086",
+    "SP-BRUT-087",
+    "SP-BRUT-088",
+    "SP-BRUT-089",
+    "SP-BRUT-090",
+    "SP-BRUT-091",
+    "SP-RED-001",
+    "SP-RED-002",
+    "SP-RED-003",
+    "SP-RED-004",
+    "SP-RED-005",
+    "SP-RED-006",
+    "SP-RED-007",
+    "SP-RED-008",
+    "SP-RED-009",
+    "SP-RED-010",
+    "SP-RED-011",
+    "SP-RED-012",
+    "SP-RED-013",
+    "SP-RED-014",
+    "SP-RED-015",
+    "SP-RED-016",
+    "SP-RED-017",
+    "SP-RED-018",
+    "SP-RED-019",
+    "SP-RED-020",
+    "SP-RED-021",
+    "SP-RED-022",
+    "SP-RED-023",
+    "SP-RED-024",
+    "SP-RED-025",
+    "SP-RED-026",
+    "SP-RED-027",
+    "SP-RED-028",
+    "SP-RED-029",
+    "SP-RED-030",
+    "SP-RED-031",
+    "SP-RED-032",
+    "SP-RED-033",
+    "SP-RED-034",
+    "SP-RED-035",
+    "SP-RED-036",
+    "SP-RED-037",
+    "SP-RED-038",
+    "SP-RED-039",
+    "SP-RED-040",
+    "SP-RED-041",
+    "SP-RED-042",
+    "SP-RED-043",
+    "SP-RED-044",
+    "SP-RED-045",
+    "SP-RED-046",
+    "SP-RED-047",
+    "SP-RED-048",
+    "SP-RED-049",
+    "SP-RED-050",
+    "SP-RED-051",
+    "SP-RED-052",
+    "SP-RED-053",
+    "SP-RED-054",
+    "SP-RED-055",
+    "SP-RED-056",
+    "SP-RED-057",
+    "SP-RED-058",
+    "SP-RED-059",
+    "SP-RED-060",
+    "SP-RED-061",
+    "SP-RED-062",
+    "SP-RED-063",
+    "SP-RED-064",
+    "SP-RED-065",
+    "SP-RED-066",
+    "SP-RED-067",
+    "SP-RED-068",
+    "SP-RED-069",
+    "SP-RED-070",
+    "SP-RED-071",
+    "SP-RED-072",
+    "SP-RED-073",
+    "SP-RED-074",
+    "SP-RED-075",
+    "SP-RED-076",
+    "SP-RED-077",
+    "SP-RED-078",
+    "SP-RED-079",
+    "SP-RED-080",
+    "SP-RED-081",
+    "SP-RED-082",
+    "SP-RED-083",
+    "SP-RED-084",
+    "SP-RED-085",
+    "SP-RED-086",
+    "SP-RED-087",
+    "SP-RED-088",
+    "SP-RED-089",
+    "SP-RED-090",
+    "SP-RED-091",
+    "SP-RED-092",
+    "SP-RED-093",
+    "SP-RED-094",
+    "SP-RED-095",
+    "SP-RED-096",
+    "SP-RED-097",
+    "SP-RED-098",
+    "SP-RED-099",
+    "SP-RED-100",
+    "SP-RED-101",
+    "SP-RED-102",
+    "SP-RED-103",
+    "SP-RED-104",
+    "SP-RED-105",
+    "SP-RED-106",
+    "SP-RED-107",
+    "SP-RED-108",
+    "SP-RED-109",
+    "SP-RED-110",
+    "SP-RED-111",
+    "SP-RED-112",
+    "SP-RED-113",
+    "SP-RED-114",
+    "SP-RED-115",
+    "SP-RED-116",
+    "SP-RED-117",
+    "SP-RED-118",
+    "SP-RED-119",
+    "SP-RED-120",
+    "SP-RED-121",
+    "SP-RED-122",
+    "SP-RED-123",
+    "SP-RED-124",
+    "SP-RED-125",
+    "SP-RED-126",
+    "SP-RED-127",
+    "SP-RED-128",
+    "SP-RED-129",
+    "SP-RED-130",
+    "SP-RED-131",
+    "SP-RED-132",
+    "SP-RED-133",
+    "SP-RED-134",
+    "SP-RED-135",
+    "SP-RED-136",
+    "SP-RED-137",
+    "SP-RED-138",
+    "SP-RED-139",
+    "SP-RED-140",
+    "SP-RED-141",
+    "SP-RED-142",
+    "SP-RED-143",
+    "SP-RED-144",
+    "SP-RED-145",
+    "SP-RED-146",
+    "SP-RED-147",
+    "SP-RED-148",
+    "SP-RED-149",
+    "SP-RED-150",
+    "SP-RED-151",
+    "SP-RED-152",
+    "SP-RED-153",
+    "SP-RED-154",
+    "SP-RED-155",
+    "SP-RED-156",
+    "SP-RED-157",
+    "SP-RED-158",
+    "SP-RED-159",
+    "SP-RED-160",
+    "SP-RED-161",
+    "SP-RED-162",
+    "SP-RED-163",
+    "SP-RED-164",
+    "SP-RED-165",
+    "SP-RED-166",
+    "SP-RED-167",
+    "SP-RED-168",
+    "SP-RED-169",
+    "SP-RED-170",
+    "SP-RED-171",
+    "SP-RED-172",
+    "SP-RED-173",
+    "SP-RED-174",
+    "SP-RED-175",
+    "SP-RED-176",
+    "SP-RED-177",
+    "SP-RED-178",
+    "SP-RED-179",
+    "SP-RED-180",
+    "SP-SOFT-125",
+    "SP-SOFT-126",
+    "SP-RED-181",
+    "SP-RED-182",
+    "SP-RED-183",
+    "SP-MINI-088.F",
+    "SP-SOFT-080.F",
+    "SP-BRUT-021.F",
+    "SP-BRUT-022.F",
+    "SP-BRUT-025.F",
+    "SP-BRUT-077.F",
+    "SP-BRUT-086.F",
+    "SP-RED-056.F",
+    "SP-RED-146.F",
+    "SP-RED-147.F",
+    "SP-RED-150.F",
+    "SP-RED-151.F",
+    "SP-RED-157.F"
+  ],
+  "entries": [
+    {
+      "id": "SP-MINI-001",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-002",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-003",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-004",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-005",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-006",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-007",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-008",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-009",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-010",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-011",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-012",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-013",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-014",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-015",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-016",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-017",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-018",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-019",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-020",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-021",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-022",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-023",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-024",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-025",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-026",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-027",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-028",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-029",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-030",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-031",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-032",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-033",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-034",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-035",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-036",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-037",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-038",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-039",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-040",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-041",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-042",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-043",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-044",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-045",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-046",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-047",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-048",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-049",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-050",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-051",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-052",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-053",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-054",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-055",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-056",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-057",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-058",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-059",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-060",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-061",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-062",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-063",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-064",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-065",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-066",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-067",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-068",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-069",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-070",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-071",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-072",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-073",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-074",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-075",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-076",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-077",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-078",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-079",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-080",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-081",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-082",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-083",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-084",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-085",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-086",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-087",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-088",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-089",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-090",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-091",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-092",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-093",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-094",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-095",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-096",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-097",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-098",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-099",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-100",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-101",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-001",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-002",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-003",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-004",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-005",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-006",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-007",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-008",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-009",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-010",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-011",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-012",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-013",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-014",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-015",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-016",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-017",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-018",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-019",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-020",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-021",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-022",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-023",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-024",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-025",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-026",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-027",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-028",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-029",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-030",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-031",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-032",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-033",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-034",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-035",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-036",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-037",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-038",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-039",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-040",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-041",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-042",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-043",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-044",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-045",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-046",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-047",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-048",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-049",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-050",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-051",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-052",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-053",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-054",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-055",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-056",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-057",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-058",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-059",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-060",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-061",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-062",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-063",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-064",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-065",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-066",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-067",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-068",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-069",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-070",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-071",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-072",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-073",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-074",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-075",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-076",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-077",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-078",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-079",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-080",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-081",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-082",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-083",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-084",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-085",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-086",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-087",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-088",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-089",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-090",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-091",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-092",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-093",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-094",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-095",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-096",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-097",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-098",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-099",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-100",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-101",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-102",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-103",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-104",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-105",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-106",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-107",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-108",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-109",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-110",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-111",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-112",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-113",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-114",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-115",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-116",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-117",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-118",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-119",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-120",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-121",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-122",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-123",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-124",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-001",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-002",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-003",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-004",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-005",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-006",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-007",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-008",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-009",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-010",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-011",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-012",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-013",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-014",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-015",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-016",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-017",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-018",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-019",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-020",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-021",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-022",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-023",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-024",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-025",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-026",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-027",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-028",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-029",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-030",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-031",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-032",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-033",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-034",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-035",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-036",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-037",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-038",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-039",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-040",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-041",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-042",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-043",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-044",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-045",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-046",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-047",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-048",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-049",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-050",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-051",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-052",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-053",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-054",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-055",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-056",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-057",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-058",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-059",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-060",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-061",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-062",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-063",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-064",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-065",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-066",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-067",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-068",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-069",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-070",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-071",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-072",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-073",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-074",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-075",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-076",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-077",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-078",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-079",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-080",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-081",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-082",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-083",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-084",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-085",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-086",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-087",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-088",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-089",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-090",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-BRUT-091",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-001",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-002",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-003",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-004",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-005",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-006",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-007",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-008",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-009",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-010",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-011",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-012",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-013",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-014",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-015",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-016",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-017",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-018",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-019",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-020",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-021",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-022",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-023",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-024",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-025",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-026",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-027",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-028",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-029",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-030",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-031",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-032",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-033",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-034",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-035",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-036",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-037",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-038",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-039",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-040",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-041",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-042",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-043",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-044",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-045",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-046",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-047",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-048",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-049",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-050",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-051",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-052",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-053",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-054",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-055",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-056",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-057",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-058",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-059",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-060",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-061",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-062",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-063",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-064",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-065",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-066",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-067",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-068",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-069",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-070",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-071",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-072",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-073",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-074",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-075",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-076",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-077",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-078",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-079",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-080",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-081",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-082",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-083",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-084",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-085",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-086",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-087",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-088",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-089",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-090",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-091",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-092",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-093",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-094",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-095",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-096",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-097",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-098",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-099",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-100",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-101",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-102",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-103",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-104",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-105",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-106",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-107",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-108",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-109",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-110",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-111",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-112",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-113",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-114",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-115",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-116",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-117",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-118",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-119",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-120",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-121",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-122",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-123",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-124",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-125",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-126",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-127",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-128",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-129",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-130",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-131",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-132",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-133",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-134",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-135",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-136",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-137",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-138",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-139",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-140",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-141",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-142",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-143",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-144",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-145",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-146",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-147",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-148",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-149",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-150",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-151",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-152",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-153",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-154",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-155",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-156",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-157",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-158",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-159",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-160",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-161",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-162",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-163",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-164",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-165",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-166",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-167",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-168",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-169",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-170",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-171",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-172",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-173",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-174",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-175",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-176",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-177",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-178",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-179",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-180",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-125",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-SOFT-126",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-181",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-182",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-RED-183",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": null
+    },
+    {
+      "id": "SP-MINI-088.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-MINI-088"
+    },
+    {
+      "id": "SP-SOFT-080.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-SOFT-080"
+    },
+    {
+      "id": "SP-BRUT-021.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-BRUT-021"
+    },
+    {
+      "id": "SP-BRUT-022.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-BRUT-022"
+    },
+    {
+      "id": "SP-BRUT-025.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-BRUT-025"
+    },
+    {
+      "id": "SP-BRUT-077.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-BRUT-077"
+    },
+    {
+      "id": "SP-BRUT-086.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-BRUT-086"
+    },
+    {
+      "id": "SP-RED-056.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-RED-056"
+    },
+    {
+      "id": "SP-RED-146.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-RED-146"
+    },
+    {
+      "id": "SP-RED-147.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-RED-147"
+    },
+    {
+      "id": "SP-RED-150.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-RED-150"
+    },
+    {
+      "id": "SP-RED-151.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-RED-151"
+    },
+    {
+      "id": "SP-RED-157.F",
+      "source_predicate": "SUPPORTED_WITH_DECLARED_ADAPTATION",
+      "compound_coverage": "reviewed",
+      "classification": "ACCEPT",
+      "related_recipe_id": "SP-RED-157"
+    }
+  ],
+  "source_sections_and_context": "All453 physical lines reviewed/accounted. No nonrule/context line hiding an additional injunction identified. Frontmatter summaries repeat covered rules, parent labels inherit covered subclauses, historical reference worlds are not product evidence.",
+  "mechanical_verification": {
+    "atoms": 514,
+    "unique_ids": 514,
+    "physical_lines": 453,
+    "source_file_and_span_hash_errors": 0,
+    "range_errors": 0,
+    "line_accountability_errors": 0
+  },
+  "critical_integrity": "Fabricated organic metrics/contact details, publication dates, believable company/person identities as proof, unrelated stock models as real team, unverified legal markers/terms and source claims of font/tool availability are explicitly rejected or truth-scoped. Source references are evidence of instructions, not evidence of rights, executed calls or legal compliance.",
+  "additional_observations": {
+    "SP-BRUT-025": "Optional supporting imagery stays C; if author intends task-critical subject preservation it is F. This is conditional interpretation, not a new universal image quota.",
+    "SP-SOFT-111": "Repeated choreography can remain a compound repeat if explicitly related to earlier atoms, not a new unique independent obligation.",
+    "SP-RED-175": "Batch checking cadence is adaptable workflow; actual verification before claiming completion is nonwaivable.",
+    "SP-MINI-099": "Reject universal all-major-block motion obligation, not actual justified all-block motion."
+  },
+  "residual_risk": "Bounded interpretation reviewed, not rendered product compliance or asset/font/model/tool rights. Twelve adaptation-added safeguards are not extra literal source clauses. No other36 canonical/noncanonical Taste text semantic closure claimed.",
+  "initial_snapshot": {
+    "path": "outputs/prismora/research/anti-slop-v02/atomic/style-presets.json",
+    "sha256": "2f3de93de96dcda92584daa129aa4f34974f6ee6f06074519b680aebc104793f",
+    "markdown_sha256": "b6df5f705af5a0aa7558648f5d149520c87552508a6605ede4b5145531d37a86"
+  },
+  "taxonomy_findings_closed": {
+    "SP-MINI-078": "F availability invariant",
+    "SP-MINI-088": "Split C fixed-layer placement from F input noninterception",
+    "SP-SOFT-044": "F input invariant",
+    "SP-SOFT-065": "F semantic control invariant",
+    "SP-SOFT-101": "F pointer noninterception",
+    "SP-SOFT-080": "Split C stagger timing from F keyboard/action availability",
+    "SP-SOFT-081": "Split C choreography from F initial menu availability",
+    "SP-BRUT-013": "Split C bleed from F no required-copy/target clipping",
+    "SP-BRUT-021": "Split C scanline style from F required readability",
+    "SP-BRUT-022": "Split C lowbit image from F functional text preservation",
+    "SP-BRUT-034": "Split C font-size recipe from F legible scalable functional text",
+    "SP-BRUT-039": "F meaningful identifier integrity",
+    "SP-BRUT-077": "Split C barcode texture from F encoded-identifier truth",
+    "SP-BRUT-082": "Split C dithering from F required text legibility",
+    "SP-BRUT-086": "Split C noise/theme recipe from F no required-content obstruction",
+    "SP-RED-163": "F pointer noninterception",
+    "SP-RED-056": "Explicit F content/target preservation separate from C negative-margin technique",
+    "SP-RED-146": "Explicit F semantic readable text separate from C media typography",
+    "SP-RED-147": "Explicit F information/target preservation separate from C offgrid bleed",
+    "SP-RED-150": "Explicit F scroll/content/reduced-motion invariant separate from C stacks",
+    "SP-RED-151": "Explicit F navigation/task-order invariant separate from C opposing-scroll recipe",
+    "SP-RED-157": "Explicit F fallback/semantic access separate from C reveals",
+    "SP-MINI-010": "C optional shadow-strength recipe",
+    "SP-MINI-076": "C optional gentle entrance",
+    "SP-MINI-077": "C optional motion parameter recipe",
+    "SP-SOFT-043": "C optional vertical-stack alternative",
+    "SP-RED-153": "C optional bounded stagger"
+  },
+  "repair_verification": "Every changed existing predicate/level and all13 additional splits reread against exact source spans. Optional recipes C, nonwaivable floor F; twelve new safeguards explicitly adaptation-added rather than literal source claims. Source-explicit pointer-events split remains source located."
+}

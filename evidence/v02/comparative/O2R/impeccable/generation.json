@@ -1,0 +1,266 @@
+{
+  "schema_version": 2,
+  "case": "O2R",
+  "arm": "impeccable",
+  "phase": "frozen-first-output",
+  "harness_version": "process-group-stop-and-byte-snapshot-v2",
+  "snapshot_path": "frozen/index.html",
+  "model": {
+    "requested": "gpt-5.6-sol",
+    "reported": "per-call CLI selection; no hidden backend identity inferred"
+  },
+  "exit_code": 0,
+  "turn_completed": true,
+  "duration_seconds": 239.32,
+  "timeout": null,
+  "guidance_manifest": [
+    {
+      "path": "SKILL.src.md",
+      "sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4"
+    },
+    {
+      "path": "agents/impeccable-asset-producer.md",
+      "sha256": "7d42e5a14774927b214c2b664b961e56523f2851caa97fea3c16d48e280f6d5c"
+    },
+    {
+      "path": "agents/impeccable-documenter.md",
+      "sha256": "7fbd353307a409ff72949d250ca735299004d83419b6190c6a3dd01203549ace"
+    },
+    {
+      "path": "agents/impeccable-finish-reviewer.md",
+      "sha256": "df5848ee6513dd597fa0ebe38813dc834e89fbdbdd78c4e2470cfcaeaa46c382"
+    },
+    {
+      "path": "agents/impeccable-manual-edit-applier.md",
+      "sha256": "ffa2a8332db5fe0c6f3afe26b19530f4a1c493319ce06894a3e74524d7eb5713"
+    },
+    {
+      "path": "reference/adapt.md",
+      "sha256": "fe0f1e0a642575737711ad93f22482b8469c021ffd587f94910893683cb8f316"
+    },
+    {
+      "path": "reference/adapt.native.md",
+      "sha256": "96145c3a8904f251171bd1ffd64a0fa2311d052ee456f16eb5a9482fcc8768a0"
+    },
+    {
+      "path": "reference/android.md",
+      "sha256": "9805ef30da85f08bfac5a2e07aad60f238d53e196e3a7d8858df7277a2181283"
+    },
+    {
+      "path": "reference/animate.md",
+      "sha256": "59f38d50c799aa47ecd7288c69dce0245d8c3e3e2368b29499d583996b5030b3"
+    },
+    {
+      "path": "reference/audit.md",
+      "sha256": "51acdbb8b7093f4cd394b2d7a17f0410f45387bf96926b37ca21402485bc5785"
+    },
+    {
+      "path": "reference/audit.native.md",
+      "sha256": "c2f18f1ed206de24fe97ec513655e5bfc867691c1f766ab62f21b06b2fcdd4bc"
+    },
+    {
+      "path": "reference/bolder.md",
+      "sha256": "a4e4d986f74ef5f3c8218dfcfd5b04fe103b47182cf1e16aeb979e5703d5cd87"
+    },
+    {
+      "path": "reference/clarify.md",
+      "sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5"
+    },
+    {
+      "path": "reference/colorize.md",
+      "sha256": "dcc0c3ebb76bd22c543f45d73c283e3890e5b8a44eb5053ca2f7fdd425635c32"
+    },
+    {
+      "path": "reference/component-review.md",
+      "sha256": "8af5b239c3708a49a51975a4dfc2845865999482b93fc74f877b8650a577534a"
+    },
+    {
+      "path": "reference/craft-floor.md",
+      "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9"
+    },
+    {
+      "path": "reference/craft.md",
+      "sha256": "9205e222bc6565b37fb504ceec93233c2d2a456802b69d16e6b1c44723907c4c"
+    },
+    {
+      "path": "reference/critique.md",
+      "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e"
+    },
+    {
+      "path": "reference/delight.md",
+      "sha256": "8f157ae861c578d54b2710ea200a6ba2253bd36ab68b6b4c4b880875bd0a415b"
+    },
+    {
+      "path": "reference/distill.md",
+      "sha256": "048e5a7671024592cba6cd4ede70b6c535db0c1be84d6837638e40f51fb3fad7"
+    },
+    {
+      "path": "reference/doctor.md",
+      "sha256": "ead19cdbb7015d825494ae772bc3d053c5a639a5b014016f65209af28ec29831"
+    },
+    {
+      "path": "reference/document.md",
+      "sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3"
+    },
+    {
+      "path": "reference/extract.md",
+      "sha256": "da8a999c4b16fee5ddd2f532a74ffab50ef26085311eeb6461689acb8e22c5ea"
+    },
+    {
+      "path": "reference/generate.md",
+      "sha256": "4cc61a1b1a55ce3fec79ca03017c437a0c8cd4e4875706e31b5ebbecd3b75ad0"
+    },
+    {
+      "path": "reference/harden.md",
+      "sha256": "6674a6fc1eb681f2ad266dc0a3a71cec29dc4dcd3a1ff91195d2302582fa7c58"
+    },
+    {
+      "path": "reference/hooks.md",
+      "sha256": "08dd42497638e4d099202e946f721fcc62a7b7e5b51c71bd104bb5880653c575"
+    },
+    {
+      "path": "reference/init.md",
+      "sha256": "085d1ab47655961c7494f6503added189b821b38cfec8e0fd31f44d9f9a8a8e5"
+    },
+    {
+      "path": "reference/ios.md",
+      "sha256": "43e958203ba86ab1527afcfa63df50a47c8b9448dadf4f6e338a9b8be8538648"
+    },
+    {
+      "path": "reference/layout.md",
+      "sha256": "14ba132b6168bf0a7498f8c3fbbb41b73ff704da5dc3688fd842807446e54a05"
+    },
+    {
+      "path": "reference/live-setup.md",
+      "sha256": "bd50117a3a0c25a59445ffa561ecdfc7ffc01c5aa16a059270b4164181ea53fa"
+    },
+    {
+      "path": "reference/live.md",
+      "sha256": "a294fee3d7ad24ace99017e616cf37c6a87f0e5ba2fd7c5dcbd8930188ced0dd"
+    },
+    {
+      "path": "reference/mode-operate.md",
+      "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7"
+    },
+    {
+      "path": "reference/mode-persuade.md",
+      "sha256": "b3f8b39cbf89392b62c07298361fb2a7e8e0b4ef13bbb38bac974ccd8fd835fd"
+    },
+    {
+      "path": "reference/mode-read.md",
+      "sha256": "a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5"
+    },
+    {
+      "path": "reference/new-work.md",
+      "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e"
+    },
+    {
+      "path": "reference/onboard.md",
+      "sha256": "0d871444769f48a86db68b8b480bb6bfa61bef42d3784e65c248d7e5a555a085"
+    },
+    {
+      "path": "reference/operate.md",
+      "sha256": "e5bf4980c547e60b091f82f38d0eec4cc3ab85610b4b15ec8f1d86584f9eb404"
+    },
+    {
+      "path": "reference/optimize.md",
+      "sha256": "197aa00aba42c85edf4cea25c4b79f4e12f2425454f6cd307f3d1fddfbd11ffd"
+    },
+    {
+      "path": "reference/overdrive.md",
+      "sha256": "0b6612c02d6fb7f737b9110f019c3e5548656f0ea7526353d062d3b107d61300"
+    },
+    {
+      "path": "reference/polish.md",
+      "sha256": "c504e12ea076fd1a57b8c9ece79fbb532c54226b2b6298c5c62fa889ae1dd34d"
+    },
+    {
+      "path": "reference/quieter.md",
+      "sha256": "daf4438c4cdfba62d8e663567f6a23cc3f6471ba5dea67994aa6b312e8f7d721"
+    },
+    {
+      "path": "reference/region-map.md",
+      "sha256": "d92168addd0bf7ff839304e55cd496fe89a60b4e75f08885260d021176017616"
+    },
+    {
+      "path": "reference/routing.md",
+      "sha256": "051540914d74dd64608a0f455c7135e5e6d47948c756290883501f01b6f3cd7d"
+    },
+    {
+      "path": "reference/shape.md",
+      "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23"
+    },
+    {
+      "path": "reference/typeset.md",
+      "sha256": "bf0259f5b8363d09591885ca6b27ac97bbdf754c130fb2799b949d783a97186b"
+    },
+    {
+      "path": "reference/visualize.md",
+      "sha256": "50fe04d94b9e86c7eb44c7fe186192a092b2cd6c189d21847a4ae7342376bf0f"
+    },
+    {
+      "path": "scripts/VERSION",
+      "sha256": "66d60356172ccafdd334fca9bf33243c8409216a733dcde0d66a24fd70ee8132"
+    },
+    {
+      "path": "scripts/command-metadata.json",
+      "sha256": "e8720f3aa41135211cc58cc299a39eeda86c75651f4279cc1ede8db10dcc0584"
+    },
+    {
+      "path": "scripts/data/font-index-failures.json",
+      "sha256": "835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4"
+    },
+    {
+      "path": "scripts/data/font-index.json",
+      "sha256": "47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da"
+    },
+    {
+      "path": "scripts/impeccable",
+      "sha256": "39d9600489073e227e4f4d55c451ce4252a6632ed7ae37923efbbcbc91f16d07"
+    },
+    {
+      "path": "scripts/impeccable.cmd",
+      "sha256": "69cad1ae7355825ef320ac9638a1c9675ba9fda01c9a0fa12244cc4a1973e550"
+    },
+    {
+      "path": "scripts/live-browser-dom.js",
+      "sha256": "de1b7404f4cdfd7b515196afb17b74b1980f0bc88cb8681ae93a76ca48ec7bdb"
+    },
+    {
+      "path": "scripts/live-browser-ignores.js",
+      "sha256": "c1cb6877ca99a0c1b38ba0c7d59f32702d3022f6821d8045f7133f7c40b6362f"
+    },
+    {
+      "path": "scripts/live-browser-session.js",
+      "sha256": "42831c3cd874346d8e7f120808d91e6ed3cda5c3eca6eefd76b126659536bc87"
+    },
+    {
+      "path": "scripts/live-browser.js",
+      "sha256": "f68a3d68ac92606e91aa8878e003d9432ddd09aa97ca01c6b3ce46c937dca316"
+    },
+    {
+      "path": "scripts/modern-screenshot.umd.js",
+      "sha256": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
+    }
+  ],
+  "brief_sha256": "e7b23e11ae6a1555f7d65c17a2f1e96f7787d84ec2e085779f6f72c1b559969f",
+  "prompt_sha256": "4ac902b377c56ace9d1b2a0258271eeabe175511dd76e713275355c90f70043b",
+  "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "index_sha256": "4339eefc53be0ae5edf86a68dad89ce65595563a7c572c4fb705d215c5aecd2a",
+  "tool_calls": 8,
+  "usage": [
+    {
+      "input_tokens": 481775,
+      "cached_input_tokens": 378496,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8903,
+      "reasoning_output_tokens": 481
+    }
+  ],
+  "limits": [
+    "Guidance-only not full upstream engine.",
+    "N=1/case/arm; no statistical/global ranking.",
+    "No browser proof during generation; actual QA follows.",
+    "Raw host events retained privately in scratch, not published."
+  ]
+}

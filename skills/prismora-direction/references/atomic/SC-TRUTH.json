@@ -1,0 +1,3155 @@
+{
+  "schema_version": 1,
+  "policy": "SC-TRUTH",
+  "status": "INDEPENDENTLY_REVIEWED_SCOPED_INTERPRETATIONS",
+  "not_runtime_detectors": true,
+  "not_whole_corpus_completion": true,
+  "rules": [
+    {
+      "id": "TC0027",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not present an aesthetic trend as an official design system.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          84,
+          84
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          84,
+          84
+        ],
+        "source_span_sha256": "7441d27d7b2a3f54b7673c1c9b42fc0a700fce1f960d145176e55669b675fd6c",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              918,
+              918
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0033",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Represent borrowed inspiration and actual official package use honestly.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          102,
+          102
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          102,
+          102
+        ],
+        "source_span_sha256": "34038a5bc2f2b1f264734e85fa5ddd6783b0dfd44759690272e8a6ffd4059518",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              918,
+              918
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0038",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Identify inspiration versus official implementation accurately in documentation.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          107,
+          107
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          107,
+          107
+        ],
+        "source_span_sha256": "9241477f53378cb45587ebaa682aa6bbf03d711d4acd66af4a04714258ae6b8d",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              918,
+              918
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0041",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Label a web imitation of Apple glass as an approximation, not an Apple-issued package.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          118,
+          118
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          118,
+          118
+        ],
+        "source_span_sha256": "a2551671186bc13c14007240e7fa386e9054946a6b6a76caed1c6cd5f80b517c",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0137",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not infer the subject of random placeholder imagery from its URL seed.",
+      "reason": "A descriptive keyword is not image-content verification.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          269,
+          269
+        ],
+        "source_span_sha256": "599232db550c624d385b50687cc39ffb1539e75e1bb09419707a7056edcbd795",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0142",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "An authentic logo file does not establish a customer relationship or endorsement.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          276,
+          276
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          276,
+          276
+        ],
+        "source_span_sha256": "de9062616c0232dc645e1ea50c33403f719e0cb16d733019a71545a667f11d56",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A082"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              939,
+              939
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0143",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not turn an invented mark/company into apparent social proof.",
+      "reason": "Fictional brand exploration is permitted only as visibly illustrative identity work.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          279,
+          279
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          279,
+          279
+        ],
+        "source_span_sha256": "8f6d481464140114a1be45af1e381ed01b3b9c353f433dc2ac125a20bd0af015",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A082"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              939,
+              939
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0149",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not present a simulated product preview as evidence of an actual functioning product.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          290,
+          290
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          290,
+          290
+        ],
+        "source_span_sha256": "97567e3538e292b78d8b20f07a02a0fe329d155180b69ad69158cbd17ee9fd8d",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A087"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              947,
+              947
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0151",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Generated previews may illustrate proposed designs but must not impersonate current function.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          292,
+          292
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          292,
+          292
+        ],
+        "source_span_sha256": "8c9c54198286e6ada7db1fa0962271378f8f9404d36efbcf2349caeae86006b1",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A087"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0168",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Source precise factual quantities from actual product evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          327,
+          328
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          327,
+          328
+        ],
+        "source_span_sha256": "6b24aab637dd57330349dd76b2afe465fbf9db7a8946788c31651155a35a3108",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A083"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              961,
+              961
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0169",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Make fictional/sample value status visible to the reader; a hidden mock HTML comment is inadequate.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          329,
+          329
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          329,
+          329
+        ],
+        "source_span_sha256": "ec89677cd362c53d600c45de5a319a402e72d1b85cd3d2420d4fe19517ab0fd5",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A083"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0170",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not invent engineering precision for aesthetic credibility.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          330,
+          330
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          330,
+          330
+        ],
+        "source_span_sha256": "404e313cf77c60e0a3db73180143b46e788a23a83616d87338b50eb7e1367972",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0174",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Attribute a quotation accurately using available permitted identity, not invented mandatory roles/companies.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          338,
+          338
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          338,
+          338
+        ],
+        "source_span_sha256": "fd039bd769c49df7535096daed5b58d7994a9999707b88995acc1552c661385e",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              962,
+              962
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0259",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not replace apparent placeholders with invented believable people presented as real.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          616,
+          616
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          616,
+          616
+        ],
+        "source_span_sha256": "2fbb466ab912169bc36caab7ecfd35edf8b9ea493ee3738a0952ef1b1beb426c",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              975,
+              975
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0261",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not imply an unrelated placeholder photo depicts a real user.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          617,
+          617
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          617,
+          617
+        ],
+        "source_span_sha256": "f5b141c7492757c00d5a755224549c0481875e97394220f8ba2f356b3e892026",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0262",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not replace authentic round values with irregular invented values for plausibility.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          618,
+          618
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          618,
+          618
+        ],
+        "source_span_sha256": "9025fdf45913bd3ff4d9b2607944611f9e7b6e12b5eb50abb0f9839c7e82471c",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A084"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0263",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not present fabricated plausible companies as actual customers or product facts.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          619,
+          619
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          619,
+          619
+        ],
+        "source_span_sha256": "561682684e763ac2e9af4515c348cedc52cdac95cb90df141268a28503ae00a3",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              975,
+              975
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0267",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep illustrative screenshots distinct from genuine current product evidence.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          625,
+          625
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          625,
+          625
+        ],
+        "source_span_sha256": "6de81d3ba4756ef8ce6cc50f5ab5827c917b0ed6c4cf8641db550782dc69b1ed",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0280",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Status indicators must correspond to an actual semantic state rather than fabricated availability.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          646,
+          646
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          646,
+          646
+        ],
+        "source_span_sha256": "9040010912b55f8b18f620744501cd528725375776414f0d6464082a3630526b",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              959,
+              959
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0286",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not fabricate a working product through ornamental fake UI in the hero.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          655,
+          655
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          655,
+          655
+        ],
+        "source_span_sha256": "1f9603097f8fd6e2355fedbc6c972361dfd1f24c0ef81196e5a2502973e57394",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0287",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not fabricate revision/sync metadata in a product preview.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          656,
+          656
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          656,
+          656
+        ],
+        "source_span_sha256": "71b44e9ff8d497cb7afeed5f06b21bd242aed16b63342372d91e1324dedb731a",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0291",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Locale/time/weather information must be accurate when shown.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          662,
+          662
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          662,
+          662
+        ],
+        "source_span_sha256": "9f2ed81221feb830411671e8ea78ea3eb217a5e4fe13e579614cfaa00de4a93b",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0296",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Credit the actual photographer/photo accurately rather than inventing an archive-style attribution.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          668,
+          668
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          668,
+          668
+        ],
+        "source_span_sha256": "1394be3b6a5df7895b95f4a759f663a104b1d98361bd0acc11349b5ab169775c",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A260"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed",
+        "repeated_source_occurrences": [
+          {
+            "path": "skills/taste-skill/SKILL.md",
+            "lines": [
+              949,
+              949
+            ],
+            "relation": "same source preflight repeats interpreted constraint; exceptions/limitations carry forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TC0299",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Limited-stock/reservation counters need real current data and honest meaning.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          670,
+          670
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          670,
+          670
+        ],
+        "source_span_sha256": "f103f3f23612e253bf459e87e6f7bacbaf58c002d4cba6eb4f93647bbc19506d",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0311",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Preserve truthful quote attribution and original meaning despite a prescribed separator style.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          692,
+          692
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          692,
+          692
+        ],
+        "source_span_sha256": "026380cad7525436198a569ae7835a17c60f5e84ed5088594e0ab33fbc269387",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0356",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Reference actual examples, not invented production implementations.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          886,
+          886
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          886,
+          886
+        ],
+        "source_span_sha256": "ea7fa32e7f8e356825371ab32288d3ed09798624b9602c3c481725bec0085e1f",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0369",
+      "level": "F",
+      "decision": "reject",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not assume cited installation snippets/docs are current working production material without verification.",
+      "reason": "The source provides examples, not a current installation test.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          985,
+          985
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          985,
+          985
+        ],
+        "source_span_sha256": "ed68b48793f4c9e8ce0a87a6b6beb5d2ba9b885c02cb7415535c98371811ce9e",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0371",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Do not label arbitrary CSS as official Apple platform material.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1115,
+          1118
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1115,
+          1118
+        ],
+        "source_span_sha256": "4c0a31794e15625e10f6e71b09b3e1b79876b3228d4b61208cf0a2473a8c8a78",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0372",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Clearly label browser glass as a web approximation rather than an Apple-issued web package.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1126,
+          1138
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1126,
+          1138
+        ],
+        "source_span_sha256": "19c30bc636c1dff4db4222a3a3bc0bcd2b65caefea8cf1162b5f71e8aff15a2e",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0378",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "selected marketing/portfolio/editorial/redesign surface; not automatic product/native law",
+      "constraint": "Keep example approximation and official vendor package claims distinct.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1206,
+          1206
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill/SKILL.md",
+        "file_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "lines": [
+          1206,
+          1206
+        ],
+        "source_span_sha256": "8733cf0be1a4a9dec653c43988fb533f5b82433a6d3aa8f95549c5e4f6d43c80",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0417",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Pressed feedback must not imply operation success before the actual result.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          61,
+          61
+        ],
+        "source_span_sha256": "ba1340be03c2a02fb4b431704ae948b41aeadecf6bab5f0ca6772836aa7a13ab",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0454",
+      "level": "F",
+      "decision": "reject",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Do not invent plausible real-seeming people to replace visibly fictional placeholder names.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          117,
+          117
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          117,
+          117
+        ],
+        "source_span_sha256": "d00f682f2a0e57fc9570f1ec6843cee8d588e3c2b914cdf07f8831e3bdb9c26e",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0456",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Do not imply a placeholder portrait depicts a real identified person.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          118,
+          118
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          118,
+          118
+        ],
+        "source_span_sha256": "0364fec0f695226618c80064f5d46c5d77bd73dd8c4991613be4dde530da4139",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0457",
+      "level": "F",
+      "decision": "reject",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Do not use invented irregular data/phone numbers to simulate authenticity.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          119,
+          119
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          119,
+          119
+        ],
+        "source_span_sha256": "9b25d64ba3c6e6c6961b409c9f9bdbc567eefae9c95d661850dbbfdee689584b",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [
+            "A085"
+          ],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0458",
+      "level": "F",
+      "decision": "reject",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Do not invent plausible companies presented as real customers or facts.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          120,
+          120
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          120,
+          120
+        ],
+        "source_span_sha256": "b49487d9152f593efc89504bbd923eed9fec284b05aeb5feff33f96bef6bcc96",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0487",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "A simulated prioritization loop must not appear to prove an actual AI decision process.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          212,
+          212
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          212,
+          212
+        ],
+        "source_span_sha256": "1565b145ff4c4dea5c5f7cb474744a115ec43268bac0ce23364f0d7f0a737d58",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0489",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "A simulated prompt-processing state must not masquerade as a completed real service call.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          213,
+          213
+        ],
+        "source_span_sha256": "27785103e6bff6cb83034405a19efebd6a07fb8a225fb0af50ed7daad9b1aff0",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0491",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "A decorative scheduling notification must not imply a real event occurred.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          214,
+          214
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          214,
+          214
+        ],
+        "source_span_sha256": "a7c07cc8079a5fedd55ae5e551e93af4eac5b489940daf807bdcbb4955b71eb9",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "TC0494",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "legacy v1 recipe applied only to the actual authorized surface/stack",
+      "constraint": "Metrics in a motion demo must remain sourced or visibly illustrative.",
+      "reason": "Truth, task or accessibility obligation transfers where applicable; configuration and intention are not observed compliance.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          215,
+          215
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "taste-core",
+      "interpretation_metadata": {
+        "repository": "taste-skill",
+        "path": "skills/taste-skill-v1/SKILL.md",
+        "file_sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+        "lines": [
+          215,
+          215
+        ],
+        "source_span_sha256": "851ba0f1df768469b55df09b3864befe377cae3b7ea2a4e9cdf446bfbd0d3a69",
+        "mappings": {
+          "policy_id": "SC-TRUTH",
+          "manual_ids": [],
+          "manual_relationship": "related scoped interpretation, not asserted exact rule equivalence"
+        },
+        "semantic_status": "authored atomic intent or explicitly identified indivisible recipe; independent review not yet completed"
+      }
+    },
+    {
+      "id": "SP-MINI-019",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Replace placeholder person/company/content labels with truthful product material or visibly illustrative samples; realistic-sounding fabrication is not an acceptable substitute.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          21,
+          21
+        ],
+        "line_sha256": "9e175bd9ee66854a8b8a22e1d24faf7d00c08afb7cdc05f592d166d5e1c6889b",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L21"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-MINI-019",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-MINI-060",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "OS-style window chrome is only an explicitly illustrative mockup treatment, not proof of an actual running app.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/minimalist-skill/SKILL.md",
+        "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+        "lines": [
+          61,
+          61
+        ],
+        "line_sha256": "144c42fe3ddc77b1077b1d7a8422ea25d0c128cc78b5ed38f3df42ec73e5a35a",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/minimalist-skill/SKILL.md#L61"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-MINI-060",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-BRUT-075",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reject arbitrary use of registered/trademark/copyright indicators that implies an unverified legal status; authentic notices remain and visibly fictional artwork does not become product proof.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          79,
+          79
+        ],
+        "line_sha256": "55590a7ff4a4de4f1b901ec958b0a83121641fba045bca61cbe23a1dbafd9737",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L79"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-BRUT-075",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-BRUT-079",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reject randomized revision/unit telemetry presented as active mechanical processes; an explicitly illustrative fictional interface may be labeled as such.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/brutalist-skill/SKILL.md",
+        "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+        "lines": [
+          80,
+          80
+        ],
+        "line_sha256": "a4ebf0444f61da39023992e91ba19d9f666366a635f7c7ecd5c87fef0981fbcd",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/brutalist-skill/SKILL.md#L80"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-BRUT-079",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-087",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Do not replace truthful or visibly fictional names with invented people presented as real merely to appear realistic.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          79,
+          79
+        ],
+        "line_sha256": "f07cb2cf4842986ad1fefb27cc390c73abf9d57a954a32d6d3c1d25505c00a63",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L79"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-087",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-089",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reject inventing irregular percentages, prices or contact data to appear real.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          80,
+          80
+        ],
+        "line_sha256": "6864dcbea76c481748122730f2c236650cc4a6acf5fb8ce9c2667093fa8b067f",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L80"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-089",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-090",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Do not alter authentic round numbers to satisfy a realism style rule.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          80,
+          80
+        ],
+        "line_sha256": "6864dcbea76c481748122730f2c236650cc4a6acf5fb8ce9c2667093fa8b067f",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L80"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-090",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-091",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reject believable invented customer/company identity presented as factual; clearly fictional demo identity is a separate permitted use.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          81,
+          81
+        ],
+        "line_sha256": "39711aa16fcfb31d16bb7aa941807c8e6e4343a79a15c75b7867313fe4577fd1",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L81"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-091",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-097",
+      "level": "F",
+      "decision": "reject",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Reject randomized publication dates used to create a false impression of real content.",
+      "reason": "Do not enact this blanket/unsupported/deceptive instruction; preserve any explicitly described truthful illustrative or task-grounded alternative.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          86,
+          86
+        ],
+        "line_sha256": "b1431b0abf8558972a9a28f8c6ecfcfcaa28805efd990db991e3f7de9cd77233",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L86"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-097",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-098",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Use authentic individual imagery when representing actual people; do not assign unrelated stock faces as real users.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          87,
+          87
+        ],
+        "line_sha256": "8c0514ab53ba7651648d9fc437beb880e3a3ce2632886c1d34e31985d34aaea8",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L87"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-098",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-122",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Do not imply unrelated stock models are actual team members.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          110,
+          110
+        ],
+        "line_sha256": "b498e6a2f630bfcec6af0840799afc7c5a4afaf726680c9aad5c2c0656059aba",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L110"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-122",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-135",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Link authentic applicable privacy/terms material; do not invent legal policies simply to fill a footer.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          125,
+          125
+        ],
+        "line_sha256": "9548409a285c56fe2bf7ff15aef8b82357f603a478d25d5d9f2862215ec7f71f",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L125"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-135",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-142",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "Consent behavior is conditional on actual tracking and applicable requirements, not a decorative global banner.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          130,
+          130
+        ],
+        "line_sha256": "6343932e52a94a1c64c6b1d6163cf7f4794ab6b9ab14fa9a7be4481fb438cd4a",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L130"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-142",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "SP-RED-143",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "This selected style recipe or explicitly scoped redesign; all technical/truth/task floors remain nonwaivable.",
+      "constraint": "No UI design instruction proves legal compliance.",
+      "reason": "Source recipe or prohibition is preserved as an explicit conditional decision: actual product/task/mode, legibility, rights and measured cost outrank the prescribed name, number, effect or workflow. Strong defaults still require correction or evidence-backed exceptions.",
+      "source": {
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "path": "skills/redesign-skill/SKILL.md",
+        "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+        "lines": [
+          130,
+          130
+        ],
+        "line_sha256": "6343932e52a94a1c64c6b1d6163cf7f4794ab6b9ab14fa9a7be4481fb438cd4a",
+        "permalink": "https://github.com/Leonxlnx/taste-skill/blob/ce26fc25c0e5e8cab638f883de62d9a86ee5e45b/skills/redesign-skill/SKILL.md#L130"
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual source-line clause interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "style-presets",
+      "interpretation_metadata": {
+        "policy_id": "SC-TRUTH",
+        "mapped_existing_53_ids": [
+          "F01",
+          "F02",
+          "D03"
+        ],
+        "mapped_policy_id": "SC-TRUTH",
+        "new_source_rule_id": "SP-RED-143",
+        "mapping_semantics": "purpose-level original53/policy link, not literal rule/matcher equivalence",
+        "evidence_requirement": "Claim-to-source ledger, visible illustrative labels, explicit scope and actual approval where requested."
+      }
+    },
+    {
+      "id": "IC0022",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Ask before replacing factual copy or adding claims.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/SKILL.src.md",
+        "sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          30,
+          30
+        ]
+      },
+      "source_meaning": "Ask before replacing factual copy or adding claims.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/SKILL.src.md",
+        "source_sha256": "0333d85ba408d29c7748838762b6d1e0a211dec22cd7e78ed6db987d983e91d4",
+        "lines": [
+          30,
+          30
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity."
+      }
+    },
+    {
+      "id": "IC0063",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Use actual content or clearly identified demonstration material.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          14,
+          14
+        ]
+      },
+      "source_meaning": "Use actual content or clearly identified demonstration material.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          14,
+          14
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity."
+      }
+    },
+    {
+      "id": "IC0089",
+      "level": "D",
+      "decision": "adopt",
+      "scope": "requested surface and explicit visitor mode",
+      "constraint": "Sparklines, rings and rounded-shadow boxes must not replace meaningful content.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          37,
+          37
+        ]
+      },
+      "source_meaning": "Sparklines, rings and rounded-shadow boxes must not replace meaningful content.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          37,
+          37
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A008"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0106",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Claims and configuration derive from supplied truth.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          49,
+          49
+        ]
+      },
+      "source_meaning": "Claims and configuration derive from supplied truth.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          49,
+          49
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [
+          "A010"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0107",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "all applicable UI work",
+      "constraint": "Illustrative values are visibly labeled as illustrative.",
+      "reason": "Retain the stated duty within its declared scope; it protects the specified user outcome without an aesthetic waiver.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/craft-floor.md",
+        "sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          49,
+          49
+        ]
+      },
+      "source_meaning": "Illustrative values are visibly labeled as illustrative.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/craft-floor.md",
+        "source_sha256": "d31766f5d4d1e9e2f510fa7b9214f57b678ece687ede90f3deb0973640d672a9",
+        "lines": [
+          49,
+          49
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [
+          "A010"
+        ],
+        "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0113.1",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "PRODUCT owns product facts.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "source_meaning": "PRODUCT owns product facts.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          3,
+          3
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty.",
+        "split_from": "IC0113"
+      }
+    },
+    {
+      "id": "IC0113.2",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "DESIGN owns durable visual decisions.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "source_meaning": "DESIGN owns durable visual decisions.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          3,
+          3
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty.",
+        "split_from": "IC0113"
+      }
+    },
+    {
+      "id": "IC0113.3",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "The surface brief owns local strategy.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "source_meaning": "The surface brief owns local strategy.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          3,
+          3
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty.",
+        "split_from": "IC0113"
+      }
+    },
+    {
+      "id": "IC0174",
+      "level": "C",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "Dropping a challenger requires a disclosed named product-truth failure.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          49,
+          49
+        ]
+      },
+      "source_meaning": "Dropping a challenger requires a disclosed named product-truth failure.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          49,
+          49
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0209",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; exact subflow named by the source duty",
+      "constraint": "Use real product name/content and do not invent commercial claims.",
+      "reason": "Retain the stated outcome in its scope without inventing execution, facts or approval.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "source_meaning": "Use real product name/content and do not invent commercial claims.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          53,
+          53
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; referenced source text directly supports this separated duty."
+      }
+    },
+    {
+      "id": "IC0241",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Every selectable direction must carry true relationships and claims before selection.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ]
+      },
+      "source_meaning": "Every selectable direction must carry true relationships and claims before selection.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0244",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Replace a factually invalid direction before a random deal rather than letting randomness rescue it.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ]
+      },
+      "source_meaning": "Replace a factually invalid direction before a random deal rather than letting randomness rescue it.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0246",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Visibly label synthetic material wherever visitors could mistake it for real.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ]
+      },
+      "source_meaning": "Visibly label synthetic material wherever visitors could mistake it for real.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0248",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Never invent commercial/factual prices, customers, benchmarks, endpoints or product capabilities.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ]
+      },
+      "source_meaning": "Never invent commercial/factual prices, customers, benchmarks, endpoints or product capabilities.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          59,
+          59
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [
+          "F01"
+        ],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0293.2",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Every factual claim must come from supplied or verified product truth; never invent commercial facts or capabilities to fit a visual world.",
+      "reason": "Factual integrity is nonwaivable, independent of the chosen visual form or visitor mode.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          99,
+          99
+        ]
+      },
+      "source_meaning": "The product supplies every factual claim.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          99,
+          99
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning.",
+        "split_from": "IC0293"
+      }
+    },
+    {
+      "id": "IC0384",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Full-fidelity demonstration is allowed only with visible synthetic labeling; factual claims remain uninventable.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          129,
+          129
+        ]
+      },
+      "source_meaning": "Full-fidelity demonstration is allowed only with visible synthetic labeling; factual claims remain uninventable.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          129,
+          129
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning."
+      }
+    },
+    {
+      "id": "IC0386",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "new or replacement visual work; comp/code and platform conditions stated by each duty",
+      "constraint": "Fill legitimate demonstration blanks at requested fidelity, but do not invent real evidence or live capabilities.",
+      "reason": "Retain this exact scoped obligation without aesthetic waiver; actual evidence remains required.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/new-work.md",
+        "sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          130,
+          130
+        ]
+      },
+      "source_meaning": "Fill legitimate demonstration blanks at requested fidelity, but do not invent real evidence or live capabilities.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/new-work.md",
+        "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+        "lines": [
+          130,
+          130
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A239"
+        ],
+        "pointer_check": "Fresh full numbered read; this source line supports the separated meaning.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0496",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Prompt with actual product name and real labels, not placeholder tiles.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          17,
+          17
+        ]
+      },
+      "source_meaning": "Prompt with actual product name and real labels, not placeholder tiles.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          17,
+          17
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0497.1",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Apply this subconstraint only within the original contextual adaptation: Source realism is demonstration only, not permission to fabricate real metrics.",
+      "reason": "Preserve mode-specific intent; exact recipe or expressive intensity is conditional on the actual brief and supported interface.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          17,
+          17
+        ]
+      },
+      "source_meaning": "Use plausible data values and units.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          17,
+          17
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "split_from": "IC0497",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0497.2",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "Operate surface directions and comp translation",
+      "constraint": "Original Prismora truth safeguard: visibly label synthetic demonstration content wherever it could be mistaken for live data; realism never permits invented factual metrics.",
+      "reason": "Preserve mode-specific intent; exact recipe or expressive intensity is conditional on the actual brief and supported interface.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-operate.md",
+        "sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          17,
+          17
+        ]
+      },
+      "source_meaning": "The Operate comp uses realistic, plausible product content rather than thin placeholder data.",
+      "additional_provenance": [
+        {
+          "path": "skill/reference/new-work.md",
+          "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+          "lines": [
+            59,
+            59
+          ]
+        },
+        {
+          "path": "skill/reference/new-work.md",
+          "source_sha256": "519cefd4e2f793ff6a59a139ac2c5171340949fce27aee42c5ca4b1aaae25d6e",
+          "lines": [
+            129,
+            129
+          ]
+        }
+      ],
+      "semantic_origin": "adaptation-added guardrail, supported by separate explicit synthetic-label duties",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-operate.md",
+        "source_sha256": "385a0efe833bd4afe4a257e7159590de0cf1b7fd8f7b213b732f1e537c62dab7",
+        "lines": [
+          17,
+          17
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A013"
+        ],
+        "pointer_check": "Primary line supports plausible demonstration content, not the label requirement; explicit label support is recorded in additional provenance.",
+        "split_from": "IC0497",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0526",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "Read surface directions and comp translation",
+      "constraint": "Prompt real title, real opening, real section names and one hardest-content example, not filler.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-read.md",
+        "sha256": "a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5",
+        "lines": [
+          17,
+          17
+        ]
+      },
+      "source_meaning": "Prompt real title, real opening, real section names and one hardest-content example, not filler.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-read.md",
+        "source_sha256": "a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5",
+        "lines": [
+          17,
+          17
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A014"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    },
+    {
+      "id": "IC0538",
+      "level": "F",
+      "decision": "adopt",
+      "scope": "Persuade/Experience; distinct mode stated in duty surface directions and comp translation",
+      "constraint": "Persuade demonstrates a specific real product mechanism/proof, not an interchangeable claim.",
+      "reason": "Preserve this separate mode-specific purpose; it outranks shared artistic recipes but cannot waive truth, task completion or native expectations.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/mode-persuade.md",
+        "sha256": "b3f8b39cbf89392b62c07298361fb2a7e8e0b4ef13bbb38bac974ccd8fd835fd",
+        "lines": [
+          9,
+          9
+        ]
+      },
+      "source_meaning": "Persuade demonstrates a specific real product mechanism/proof, not an interchangeable claim.",
+      "additional_provenance": [],
+      "semantic_origin": "source-located interpretation",
+      "policies": [
+        "SC-TRUTH"
+      ],
+      "reviewed_shard": "impeccable-core",
+      "interpretation_metadata": {
+        "path": "skill/reference/mode-persuade.md",
+        "source_sha256": "b3f8b39cbf89392b62c07298361fb2a7e8e0b4ef13bbb38bac974ccd8fd835fd",
+        "lines": [
+          9,
+          9
+        ],
+        "policy_ids": [
+          "SC-TRUTH"
+        ],
+        "existing_53_ids": [],
+        "manual_interpretation_ids": [
+          "A015"
+        ],
+        "pointer_check": "Fresh full numbered source read; the named line contains this distinct obligation.",
+        "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
+      }
+    }
+  ]
+}

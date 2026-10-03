@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "kind": "inspection",
+  "tool": {
+    "name": "prismora-inspect",
+    "implementation_sha256": "fdd43de425219f10ff0548a80c567f0e167e427697b9831ff68c90975810fa8c"
+  },
+  "captured_at": "2026-10-03T11:59:40.567Z",
+  "url": "http://127.0.0.1:54022/",
+  "source_files": [
+    {
+      "path": "guidance/scripts/command-metadata.json",
+      "sha256": "e8720f3aa41135211cc58cc299a39eeda86c75651f4279cc1ede8db10dcc0584"
+    },
+    {
+      "path": "guidance/scripts/data/font-index-failures.json",
+      "sha256": "835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4"
+    },
+    {
+      "path": "guidance/scripts/data/font-index.json",
+      "sha256": "47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da"
+    },
+    {
+      "path": "guidance/scripts/live-browser-dom.js",
+      "sha256": "de1b7404f4cdfd7b515196afb17b74b1980f0bc88cb8681ae93a76ca48ec7bdb"
+    },
+    {
+      "path": "guidance/scripts/live-browser-ignores.js",
+      "sha256": "c1cb6877ca99a0c1b38ba0c7d59f32702d3022f6821d8045f7133f7c40b6362f"
+    },
+    {
+      "path": "guidance/scripts/live-browser-session.js",
+      "sha256": "42831c3cd874346d8e7f120808d91e6ed3cda5c3eca6eefd76b126659536bc87"
+    },
+    {
+      "path": "guidance/scripts/live-browser.js",
+      "sha256": "f68a3d68ac92606e91aa8878e003d9432ddd09aa97ca01c6b3ce46c937dca316"
+    },
+    {
+      "path": "guidance/scripts/modern-screenshot.umd.js",
+      "sha256": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
+    },
+    {
+      "path": "index.html",
+      "sha256": "b32d1ac4c1cdb349f8660c1d4d50400a61dfb67e88512621ce633bc1f163d10a"
+    },
+    {
+      "path": "run.json",
+      "sha256": "f1e5ad7bb9c6882432fb206dd5fee4f3cbfae7d48176906f5ef838e860800104"
+    }
+  ],
+  "source_scope": {
+    "extensions": "\\.(html?|css|[cm]?js|jsx|tsx?|vue|svelte|json)$",
+    "excluded": [],
+    "excluded_truncated": false,
+    "truncated": false,
+    "max_files": 500,
+    "max_bytes": 10485760,
+    "max_entries": 10000,
+    "out_file": "qa/inspection.json"
+  },
+  "coverage": {
+    "requested_widths": [
+      1440,
+      390,
+      320
+    ],
+    "states": [
+      {
+        "width": 1440,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 0,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791028781631-1440.png"
+      },
+      {
+        "width": 390,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 0,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791028782253-390.png"
+      },
+      {
+        "width": 320,
+        "state": "initial",
+        "navigation": "observed",
+        "geometry": "observed",
+        "accessibility": "observed",
+        "interactions": "not_attempted",
+        "truncated": false,
+        "accessibility_counts": {
+          "violations": 0,
+          "incomplete": 2
+        },
+        "screenshot": "inspection-1791028782792-320.png"
+      }
+    ],
+    "interactions": "not_attempted",
+    "aesthetic": "unknown"
+  },
+  "findings": [
+    {
+      "id": "finding-1",
+      "width": 1440,
+      "state": "initial",
+      "rule": "content-clipping",
+      "category": "technical",
+      "severity": "warning",
+      "rationale": "Hidden/clip overflow contains content larger than its box; deliberate cropping is possible and requires contextual review.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1)"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {}
+    },
+    {
+      "id": "finding-2",
+      "width": 1440,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 5,
+        "card_like_count": 0
+      }
+    },
+    {
+      "id": "finding-3",
+      "width": 390,
+      "state": "initial",
+      "rule": "content-clipping",
+      "category": "technical",
+      "severity": "warning",
+      "rationale": "Hidden/clip overflow contains content larger than its box; deliberate cropping is possible and requires contextual review.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1)"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {}
+    },
+    {
+      "id": "finding-4",
+      "width": 390,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 5,
+        "card_like_count": 0
+      }
+    },
+    {
+      "id": "finding-5",
+      "width": 320,
+      "state": "initial",
+      "rule": "content-clipping",
+      "category": "technical",
+      "severity": "warning",
+      "rationale": "Hidden/clip overflow contains content larger than its box; deliberate cropping is possible and requires contextual review.",
+      "location": {
+        "selector": "html:nth-of-type(1) > body:nth-of-type(1) > main:nth-of-type(1) > section:nth-of-type(1)"
+      },
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {}
+    },
+    {
+      "id": "finding-6",
+      "width": 320,
+      "state": "initial",
+      "rule": "repeated-structure",
+      "category": "contextual",
+      "severity": "hypothesis",
+      "rationale": "Repeated sections or card-like regions were observed. This may be appropriate for catalog/data tasks; assess against product intent, not a universal style rule.",
+      "location": {},
+      "source_association": {
+        "status": "unknown",
+        "rationale": "Source hashes bind this observation to the inventory; no DOM-to-source map was established."
+      },
+      "evidence": {
+        "section_count": 5,
+        "card_like_count": 0
+      }
+    }
+  ],
+  "runtime_failures": [],
+  "network": {
+    "blocked_external": 0,
+    "blocked_mutation": 0,
+    "blocked_websocket": 0
+  },
+  "limitations": [
+    "Only initial unauthenticated page states are observed; no button, persistence, backend, real-device, or journey success is inferred.",
+    "Accessibility rules and geometry are diagnostics, not complete accessibility certification. Contrast can remain incomplete for imagery, overlays, complex backgrounds or inaccessible nodes.",
+    "GET-only same-origin requests are allowed; a server that mutates on GET cannot be guaranteed read-only.",
+    "DOM-to-source association and aesthetic quality are unknown. No input values, storage, DOM text, raw axe HTML or console messages are exported.",
+    "Width 1440: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local.",
+    "Width 390: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local.",
+    "Width 320: 2 accessibility rules require manual review; contrast completeness is not asserted.",
+    "Requested screenshots mask editable controls only; other displayed content may be private. Keep artifacts local."
+  ],
+  "status": "observed"
+}

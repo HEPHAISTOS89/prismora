@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><title>Network control</title></head><body><main><h1>Network control</h1></main><script>
+fetch('/mutation',{method:'POST',body:'SECRET_MUTATION_BODY'}).catch(()=>{});
+fetch('EXTERNAL_ENDPOINT/blocked').catch(()=>{});
+new WebSocket('WEBSOCKET_ENDPOINT');
+navigator.geolocation.getCurrentPosition(()=>fetch('/permission-granted'),()=>fetch('/permission-denied'));
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+</script></body></html>

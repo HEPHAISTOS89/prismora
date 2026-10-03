@@ -1,0 +1,542 @@
+# Atomic source interpretations — four Taste style/refinement skills
+
+Pinned commit: `ce26fc25c0e5e8cab638f883de62d9a86ee5e45b`. MIT Copyright 2026 Leonxlnx; original paraphrases, no upstream assets/executable copied or run.
+
+**514 source-located dispositions (502 source interpretations plus 12 adaptation-added nonwaivable guardrails) across four complete numbered-source reads.** Repeated source occurrences are traceable, not unique laws. Independent review repairs applied; final reviewer recheck pending.
+
+F floors are nonwaivable. A triggered D requires correction or actual local product need, an alternative, bounded scope and rendered plus affected-task evidence. Merely premium, intentional or context is insufficient. C is conditional recipe, not a permission to violate F. The maintained 261-entry catalog remains untouched.
+
+## Atomic catalog
+
+
+### skills/minimalist-skill/SKILL.md (102 occurrences)
+
+- **SP-MINI-001** · L10 · adapt/C · SC-DIRECTION: Choose a coherent restrained editorial identity rather than assuming generic workspace styling is the product direction.
+- **SP-MINI-002** · L10 · adapt/C · SC-DIRECTION: Use monochrome and pastel roles only when the chosen minimalist identity supports them.
+- **SP-MINI-003** · L10 · adapt/C · SC-DIRECTION: Let typography establish hierarchy rather than relying on generic SaaS decoration.
+- **SP-MINI-004** · L10 · adapt/C · SC-DIRECTION: Treat generous spacing as a chosen composition strategy, not a mandatory amount.
+- **SP-MINI-005** · L10 · adapt/C · SC-DIRECTION: Use bento grouping only where actual content supports it.
+- **SP-MINI-006** · L10 · adapt/C · SC-DIRECTION: Prefer a deliberately flat component treatment within this preset, not a universal rejection of depth.
+- **SP-MINI-007** · L14 · adapt/C · SC-TYPE: Do not automatically choose the source-listed common sans faces for this preset; judge Inter, Roboto and Open Sans by actual identity and readability rather than forbidding their names.
+- **SP-MINI-008** · L15 · adapt/C · SC-MEDIA: Choose purposeful consistent icon weight; Lucide, Feather and Heroicons are not universally disallowed because their default stroke is thin.
+- **SP-MINI-009** · L16 · adapt/D · SC-STRUCTURE: Avoid reflexive heavy default shadows in the restrained preset.
+- **SP-MINI-010** · L16 · adapt/C · SC-STRUCTURE: If using diffuse elevation, choose its strength deliberately; the proposed sub-0.05 opacity is a recipe rather than a universal depth limit.
+- **SP-MINI-011** · L17 · adapt/C · SC-COLOR: Avoid expansive saturated primary-color surfaces by default in this restrained direction; an actual product need can earn a scoped exception.
+- **SP-MINI-012** · L18 · adapt/C · SC-COLOR: Treat no-gradient styling as a conditional minimalist recipe, not a ban on gradients in all designs.
+- **SP-MINI-013** · L18 · adapt/C · SC-COLOR: Avoid neon atmosphere by reflex in the restrained identity.
+- **SP-MINI-014** · L18 · adapt/C · SC-COLOR: Treat the no-glass rule as contextual; its own navbar-blur exception must remain explicit.
+- **SP-MINI-015** · L19 · adapt/C · SC-STRUCTURE: The preset avoids large pill containers/cards.
+- **SP-MINI-016** · L19 · adapt/C · SC-STRUCTURE: The preset also avoids pill-shaped primary actions; button shape remains a product choice rather than a universal ban.
+- **SP-MINI-017** · L20 · adapt/C · SC-MEDIA: Do not replace functional symbols with arbitrary emoji; a blanket ban in code, copy and alt text is not appropriate to every product.
+- **SP-MINI-018** · L20 · adapt/C · SC-MEDIA: Use a deliberate coherent icon or authored vector vocabulary for symbols.
+- **SP-MINI-019** · L21 · adapt/F · SC-TRUTH: Replace placeholder person/company/content labels with truthful product material or visibly illustrative samples; realistic-sounding fabrication is not an acceptable substitute.
+- **SP-MINI-020** · L22 · adapt/D · SC-COPY: Replace interchangeable hype verbs from the source blacklist when they communicate no specific benefit; necessary terminology and factual quotations remain.
+- **SP-MINI-021** · L22 · adapt/D · SC-COPY: Use plain product-specific wording rather than generic promotion.
+- **SP-MINI-022** · L25 · adapt/C · SC-TYPE: Use distinguishable type roles for editorial character rather than treating a premium font name or extreme contrast as quality proof.
+- **SP-MINI-023** · L26 · adapt/C · SC-TYPE: Select a readable sans for body, controls and actions; the SF Pro/Geist/Helvetica/Switzer pool is a conditional specimen list, with installation and rights verified.
+- **SP-MINI-024** · L27 · adapt/C · SC-TYPE: A serif may lead headings and quotations when this editorial identity genuinely requires it.
+- **SP-MINI-025** · L27 · adapt/C · SC-TYPE: The Lyon/Newsreader/Playfair/Instrument Serif pool is a sample choice, not an entitlement or a universal preferred family.
+- **SP-MINI-026** · L27 · adapt/C · SC-TYPE: Use the proposed negative tracking only if actual glyphs remain readable.
+- **SP-MINI-027** · L27 · adapt/C · SC-TYPE: Treat the proposed 1.1 heading leading as a starting point, verifying wraps and descenders.
+- **SP-MINI-028** · L28 · adapt/C · SC-TYPE: Reserve monospaced type for appropriate code, key and metadata roles; the named Geist/SF/JetBrains pool is optional.
+- **SP-MINI-029** · L29 · adapt/C · SC-COLOR: The off-black body-text preference does not forbid readable pure black.
+- **SP-MINI-030** · L29 · adapt/C · SC-COLOR: Use muted secondary gray only when its rendered text contrast remains adequate.
+- **SP-MINI-031** · L29 · adapt/C · SC-TYPE: Treat 1.6 body leading as a legibility-oriented recipe, not a universally correct line-height.
+- **SP-MINI-032** · L32 · adapt/C · SC-COLOR: Use color for deliberate semantic meaning or restrained accents in this preset.
+- **SP-MINI-033** · L33 · adapt/C · SC-COLOR: The white/bone/off-white canvas options are preset alternatives, not a universal background law.
+- **SP-MINI-034** · L34 · adapt/C · SC-COLOR: The white/near-white card surfaces are contextual palette roles rather than mandatory hex values.
+- **SP-MINI-035** · L35 · adapt/C · SC-STRUCTURE: Use the proposed ultra-light gray/translucent border treatment only where boundaries remain meaningful and perceivable.
+- **SP-MINI-036** · L36 · adapt/C · SC-COLOR: The pastel-only accent preference applies to this chosen identity, not to necessary warning/error/data distinctions.
+- **SP-MINI-037** · L37 · adapt/C · SC-COLOR: The paired pale-red fill and darker-red text are palette examples; verify their actual foreground/background contrast before use.
+- **SP-MINI-038** · L38 · adapt/C · SC-COLOR: The paired pale-blue fill and darker-blue text are palette examples; verify their actual foreground/background contrast before use.
+- **SP-MINI-039** · L39 · adapt/C · SC-COLOR: The paired pale-green fill and darker-green text are palette examples; verify their actual foreground/background contrast before use.
+- **SP-MINI-040** · L40 · adapt/C · SC-COLOR: The paired pale-yellow fill and darker-yellow text are palette examples; verify their actual foreground/background contrast before use.
+- **SP-MINI-041** · L44 · adapt/C · SC-STRUCTURE: An asymmetrical CSS grid can organize bento content in this preset; asymmetry is not an obligation when equivalent objects benefit from equality.
+- **SP-MINI-042** · L45 · adapt/C · SC-STRUCTURE: The exact 1px light-gray card border is a preset treatment, not a universal pass condition.
+- **SP-MINI-043** · L46 · adapt/C · SC-STRUCTURE: The 8–12px card radius cap is a recipe; choose a consistent role-based shape system.
+- **SP-MINI-044** · L47 · adapt/C · SC-COMPOSITION: The proposed 24–40px card padding seeks room for content; determine actual spacing from hierarchy and targets.
+- **SP-MINI-045** · L49 · adapt/C · SC-COLOR: The dark-fill/white-label CTA pair is a suggested hierarchy treatment; verify actual contrast and product palette fit.
+- **SP-MINI-046** · L50 · adapt/C · SC-STRUCTURE: The 4–6px action radius is an optional preset shape.
+- **SP-MINI-047** · L50 · adapt/C · SC-STRUCTURE: Shadow-free actions are a restrained style choice, not a general prohibition of meaningful elevation.
+- **SP-MINI-048** · L51 · adapt/C · SC-MOTION: An action may use a restrained hover color change.
+- **SP-MINI-049** · L51 · adapt/C · SC-MOTION: Optional hover scaling is not mandatory and must not obstruct targets or reduced-motion needs.
+- **SP-MINI-050** · L53 · adapt/C · SC-STRUCTURE: Pill geometry is proposed for small badges, explicitly distinct from the preset ban on large pill actions.
+- **SP-MINI-051** · L53 · adapt/C · SC-TYPE: Keep badge text readable despite the proposed small uppercase style.
+- **SP-MINI-052** · L53 · adapt/C · SC-TYPE: Use the proposed expanded badge tracking only if it remains readable at its actual size.
+- **SP-MINI-053** · L54 · adapt/C · SC-COLOR: Apply pastel badge fills only when consistent with actual status meaning and contrast.
+- **SP-MINI-054** · L56 · adapt/C · SC-STRUCTURE: The preset removes enclosing FAQ boxes.
+- **SP-MINI-055** · L56 · adapt/C · SC-STRUCTURE: A single subtle bottom divider can separate items, but a different task-grounded grouping may be better.
+- **SP-MINI-056** · L57 · adapt/C · SC-BEHAVIOR: A clear plus/minus pair can communicate accordion state; preserve real expanded/collapsed semantics.
+- **SP-MINI-057** · L59 · adopt/F · SC-ACCESS: Represent actual keyboard shortcuts with semantic key markup.
+- **SP-MINI-058** · L59 · adapt/C · SC-STRUCTURE: The keycap border, 4px radius and bone fill are decorative recipe parameters, not mandatory browser mechanics.
+- **SP-MINI-059** · L59 · adapt/C · SC-TYPE: Monospaced shortcut glyphs may support the physical-key treatment if readable.
+- **SP-MINI-060** · L61 · adapt/F · SC-TRUTH: OS-style window chrome is only an explicitly illustrative mockup treatment, not proof of an actual running app.
+- **SP-MINI-061** · L61 · adapt/C · SC-STRUCTURE: The white mockup title strip and three gray circles are optional frame styling; a web product need not imitate macOS chrome.
+- **SP-MINI-062** · L64 · adapt/C · SC-MEDIA: Phosphor Bold/Fill or Radix are suggested vocabulary choices, not mandatory installed libraries.
+- **SP-MINI-063** · L64 · adapt/C · SC-MEDIA: Select consistent icon stroke/weight for the real roles instead of mixing arbitrary treatments.
+- **SP-MINI-064** · L65 · adapt/C · SC-MEDIA: A monochrome ink-sketch treatment is optional artwork direction, not permission for crude imitated pictures.
+- **SP-MINI-065** · L65 · adapt/C · SC-MEDIA: A white field and single offset pastel shape are composition choices, not universal illustration requirements.
+- **SP-MINI-066** · L66 · adapt/C · SC-MEDIA: Choose photography of suitable quality and relevance.
+- **SP-MINI-067** · L66 · adapt/C · SC-MEDIA: Warm desaturated grading is an optional identity treatment.
+- **SP-MINI-068** · L66 · adapt/C · SC-MEDIA: A subtle warm-grain overlay needs a material role and readable result.
+- **SP-MINI-069** · L66 · adapt/C · SC-MEDIA: Avoid unrelated oversaturated stock by reflex, not every intentionally saturated photo.
+- **SP-MINI-070** · L66 · adapt/C · SC-MEDIA: A seeded random-photo URL does not prove subject relevance, stable availability or rights; placeholders remain visibly illustrative.
+- **SP-MINI-071** · L67 · adapt/C · SC-MEDIA: Background imagery is optional when it contributes actual composition depth.
+- **SP-MINI-072** · L67 · adapt/C · SC-MEDIA: Low-opacity radial light spots contradict the blanket no-gradient line; treat both as scoped alternatives, not simultaneously enforced law.
+- **SP-MINI-073** · L67 · adapt/C · SC-MEDIA: Minimal line patterns need a subject/material purpose rather than generic technical texture.
+- **SP-MINI-074** · L67 · adapt/C · SC-MEDIA: A calm flat background is not incomplete solely because it lacks image or texture.
+- **SP-MINI-075** · L70 · adapt/C · SC-MOTION: Motion should support quiet task feedback without distracting from the selected restrained identity.
+- **SP-MINI-076** · L71 · adapt/C · SC-MOTION: A gentle entrance is an optional choreography choice, not required for all elements.
+- **SP-MINI-077** · L71 · adapt/C · SC-MOTION: The suggested translate/opacity/600ms/ease parameters are a recipe rather than correctness criteria.
+- **SP-MINI-078** · L71 · adapt/F · SC-MOTION: Content must remain available without the entrance script; opacity-zero defaults cannot hide the page.
+- **SP-MINI-079** · L71 · adapt/C · SC-ENGINEERING: An observer can schedule viewport-related entrances, but a scroll-listener name alone does not prove bad performance.
+- **SP-MINI-080** · L72 · adapt/C · SC-MOTION: A low-strength card-hover shadow may provide feedback, despite earlier shadow restraint.
+- **SP-MINI-081** · L72 · adapt/C · SC-MOTION: The proposed 200ms hover duration is contextual.
+- **SP-MINI-082** · L72 · adapt/C · SC-MOTION: Optional pressed scaling must preserve usable targets and feedback without motion.
+- **SP-MINI-083** · L73 · adapt/C · SC-MOTION: Lists may stagger when the list relationship benefits from it.
+- **SP-MINI-084** · L73 · adapt/C · SC-MOTION: The per-item 80ms delay is a recipe and total latency must be bounded.
+- **SP-MINI-085** · L73 · adapt/C · SC-MOTION: Do not require delayed mounting of every content item; immediate usable content is valid.
+- **SP-MINI-086** · L74 · adapt/C · SC-MOTION: An ambient gradient loop is optional, never mandatory background decoration.
+- **SP-MINI-087** · L74 · adapt/C · SC-MOTION: The proposed single slow 20s-plus/low-opacity motion is not an independent quality threshold.
+- **SP-MINI-088** · L74 · adapt/C · SC-MOTION: Fixed overlay placement is an optional containment strategy, not a universal requirement.
+- **SP-MINI-089** · L74 · adapt/C · SC-MOTION: Avoid attaching decorative ambient effects to scroll containers without measured justification.
+- **SP-MINI-090** · L75 · adapt/C · SC-ENGINEERING: Prefer compositing-friendly movement when it serves the transition.
+- **SP-MINI-091** · L75 · adapt/C · SC-ENGINEERING: Do not interpret transform/opacity-only as a ban on every justified, measured material transition.
+- **SP-MINI-092** · L75 · adapt/C · SC-ENGINEERING: Layout-driving motion needs special performance care rather than casual use.
+- **SP-MINI-093** · L75 · adapt/C · SC-ENGINEERING: Use promotion hints sparingly.
+- **SP-MINI-094** · L75 · adapt/C · SC-ENGINEERING: Limit promotion hints to elements actually being animated.
+- **SP-MINI-095** · L79 · adapt/C · SC-COMPOSITION: Establish grouping and section space deliberately; huge fixed padding is not a mandatory first operation.
+- **SP-MINI-096** · L80 · adapt/C · SC-TYPE: Choose a readable content measure; named max-width utility classes are optional recipe values.
+- **SP-MINI-097** · L81 · adapt/C · SC-DIRECTION: Implement the selected type hierarchy and palette consistently rather than substituting framework defaults.
+- **SP-MINI-098** · L82 · adapt/C · SC-STRUCTURE: The repeat of an exact light-gray border across all elements is a preset convention, not permission to ignore boundary semantics.
+- **SP-MINI-099** · L83 · reject/F · SC-MOTION: A requirement to animate every major block is rejected as a universal obligation; choose motion by task and preserve static readability.
+- **SP-MINI-100** · L84 · adapt/C · SC-MEDIA: A requirement for imagery/gradients/textures on every section is adapted to meaningful media roles; calm flat content is permitted.
+- **SP-MINI-101** · L85 · adapt/C · SC-WORKFLOW: Deliver usable, coherent implementation within the requested scope; premium language and lack of manual adjustment are aspirations, not verified results.
+- **SP-MINI-088.F** · L74 · adapt/F · SC-MOTION: Decorative overlay layers must not intercept meaningful controls or user input.
+
+### skills/soft-skill/SKILL.md (127 occurrences)
+
+- **SP-SOFT-001** · L10 · reject/F · SC-UNSUPPORTED: Do not use an asserted agency price as evidence of visual quality or output value.
+- **SP-SOFT-002** · L10 · adapt/C · SC-DIRECTION: Material depth is an optional identity aim, not a universal sign of quality.
+- **SP-SOFT-003** · L10 · adapt/C · SC-DIRECTION: Cinematic pacing must serve this product rather than every page.
+- **SP-SOFT-004** · L10 · adapt/C · SC-DIRECTION: Micro-interactions are selected by task, not compulsory obsessiveness.
+- **SP-SOFT-005** · L10 · adapt/C · SC-DIRECTION: Fluid motion is a design goal requiring actual runtime verification.
+- **SP-SOFT-006** · L11 · adapt/C · SC-DIRECTION: Explore meaningful alternatives rather than reflexively repeating one template.
+- **SP-SOFT-007** · L11 · adapt/C · SC-DIRECTION: Do not force a different aesthetic merely because another project used the same one.
+- **SP-SOFT-008** · L11 · adapt/C · SC-DIRECTION: Apple/Linear-inspired language is a conditional reference, not a universal premium destination.
+- **SP-SOFT-009** · L14 · adapt/C · SC-DIRECTION: A preset violation is not automatically whole-design failure; evaluate applicable product-sensitive defaults and nonwaivable functional floors.
+- **SP-SOFT-010** · L15 · adapt/C · SC-TYPE: The named common-sans blacklist is contextual, not a universal font-name ban.
+- **SP-SOFT-011** · L15 · reject/F · SC-INTEGRITY: Never assume the proposed premium fonts are installed, accessible or licensed; verify actual availability.
+- **SP-SOFT-012** · L16 · adapt/C · SC-MEDIA: A heavy-stroke named icon family is not inherently invalid.
+- **SP-SOFT-013** · L16 · adapt/C · SC-MEDIA: Ultra-light Phosphor/Remix treatment is a recipe and must remain readable.
+- **SP-SOFT-014** · L17 · adapt/D · SC-STRUCTURE: Avoid reflexive generic gray outlines when they do not express useful containment.
+- **SP-SOFT-015** · L17 · adapt/D · SC-STRUCTURE: Avoid harsh depth decoration in this soft preset; rendered hierarchy determines acceptable strength.
+- **SP-SOFT-016** · L18 · adapt/C · SC-COMPOSITION: A standard edge-attached sticky navbar may suit task organization despite the preset ban.
+- **SP-SOFT-017** · L18 · adapt/C · SC-COMPOSITION: Do not replace real comparable three-column content merely to obey a template blacklist.
+- **SP-SOFT-018** · L18 · adapt/C · SC-COMPOSITION: Large whitespace is optional and cannot obscure tasks or information.
+- **SP-SOFT-019** · L19 · adapt/C · SC-MOTION: Default linear or ease-in-out curves are not universally banned.
+- **SP-SOFT-020** · L19 · adapt/C · SC-MOTION: Immediate state change is sometimes correct; interpolation is not required for every state.
+- **SP-SOFT-021** · L22 · adapt/C · SC-DIRECTION: Choose an intentional vibe/layout combination appropriate to the task.
+- **SP-SOFT-022** · L22 · adapt/C · SC-DIRECTION: An informal dice metaphor may stimulate alternatives but does not prove executed randomness.
+- **SP-SOFT-023** · L22 · adapt/C · SC-DIRECTION: No combination guarantees unique or premium output.
+- **SP-SOFT-024** · L24 · adapt/C · SC-DIRECTION: Choosing one vibe is a coherence aid rather than a universal one-style-only restriction.
+- **SP-SOFT-025** · L25 · adapt/C · SC-COLOR: The near-black substrate is an optional ethereal-glass palette.
+- **SP-SOFT-026** · L25 · adapt/C · SC-COLOR: Purple/emerald radial atmosphere is a selected material recipe, not an automatic technology-category identity.
+- **SP-SOFT-027** · L25 · adapt/C · SC-STRUCTURE: Dark blurred cards and translucent hairlines are optional material styling, subject to contrast and measured cost.
+- **SP-SOFT-028** · L25 · adapt/C · SC-TYPE: A wide geometric display face is an optional glass-world voice.
+- **SP-SOFT-029** · L26 · adapt/C · SC-COLOR: Cream, sage and espresso options are optional editorial-luxury roles, not automatic lifestyle colors.
+- **SP-SOFT-030** · L26 · adapt/C · SC-TYPE: Large variable serif headings need identity and real-copy readability justification.
+- **SP-SOFT-031** · L26 · adapt/C · SC-MEDIA: A low-opacity film-grain layer is optional physical-material styling, not mandatory authenticity.
+- **SP-SOFT-032** · L27 · adapt/C · SC-COLOR: White/silver grounds are optional soft-structuralism palette choices.
+- **SP-SOFT-033** · L27 · adapt/C · SC-TYPE: Bold grotesk display scale should remain proportionate to product information.
+- **SP-SOFT-034** · L27 · adapt/C · SC-STRUCTURE: Airy floating components and diffused shadows are optional material treatment, not proof of health/consumer suitability.
+- **SP-SOFT-035** · L29 · adapt/C · SC-DIRECTION: Selecting one layout archetype is a coherent exploration method, not a ban on task-grounded mixed layouts.
+- **SP-SOFT-036** · L30 · adapt/C · SC-STRUCTURE: Varied masonry-like card spans are optional bento composition, not meaningful content by themselves.
+- **SP-SOFT-037** · L31 · adapt/C · SC-RESPONSIVE: A bento may collapse to one column where that preserves hierarchy.
+- **SP-SOFT-038** · L31 · adapt/C · SC-RESPONSIVE: Keep usable mobile group spacing; gap-6 is a proposed utility, not a universal requirement.
+- **SP-SOFT-039** · L31 · adapt/C · SC-RESPONSIVE: Reset incompatible desktop span rules when adopting the single-column fallback.
+- **SP-SOFT-040** · L32 · adapt/C · SC-STRUCTURE: Overlapping depth layers are optional material composition.
+- **SP-SOFT-041** · L32 · adapt/C · SC-STRUCTURE: Small rotations are optional variation, not required to break a grid.
+- **SP-SOFT-042** · L33 · adapt/D · SC-RESPONSIVE: Remove harmful overlap or rotation at constrained widths; 768px is a preset boundary rather than every product breakpoint.
+- **SP-SOFT-043** · L33 · adapt/C · SC-RESPONSIVE: A vertical stack is one mobile alternative.
+- **SP-SOFT-044** · L33 · adapt/F · SC-RESPONSIVE: Do not permit overlapping layers to steal or conflict with input targets.
+- **SP-SOFT-045** · L34 · adapt/C · SC-COMPOSITION: The large-text/interactive-media split is an optional editorial composition.
+- **SP-SOFT-046** · L34 · adapt/C · SC-COMPOSITION: Horizontal image pills or staggered cards need actual content/action purpose.
+- **SP-SOFT-047** · L35 · adapt/C · SC-RESPONSIVE: Translate a split composition into a usable narrow-width order.
+- **SP-SOFT-048** · L35 · adapt/C · SC-RESPONSIVE: Copy-above-media is a recipe, not mandatory ordering for all tasks.
+- **SP-SOFT-049** · L35 · adapt/C · SC-RESPONSIVE: Preserve horizontal scrolling only when its content and targets remain usable.
+- **SP-SOFT-050** · L37 · adapt/C · SC-RESPONSIVE: Explicitly design narrow-width behavior rather than assuming desktop asymmetry works unchanged.
+- **SP-SOFT-051** · L37 · adapt/C · SC-RESPONSIVE: Full-width with fixed px-4/py-8 below 768px is a preset recipe, not a universal responsive law.
+- **SP-SOFT-052** · L37 · adapt/C · SC-ENGINEERING: Choose a stable mobile viewport-height strategy; dynamic min-height is one option, not a guarantee against every Safari jump.
+- **SP-SOFT-053** · L42 · adapt/C · SC-STRUCTURE: Do not mandate nested enclosures for every premium container.
+- **SP-SOFT-054** · L42 · adapt/C · SC-STRUCTURE: Machined physical appearance is one optional world, not the definition of high quality.
+- **SP-SOFT-055** · L43 · adapt/C · SC-STRUCTURE: The outer-shell subtle fill is optional material styling.
+- **SP-SOFT-056** · L43 · adapt/C · SC-STRUCTURE: The outer hairline/ring needs a useful boundary role.
+- **SP-SOFT-057** · L43 · adapt/C · SC-STRUCTURE: The shell padding is chosen for coherent nesting, not mandatory p-1.5/p-2.
+- **SP-SOFT-058** · L43 · adapt/C · SC-STRUCTURE: The large 2rem outer radius is a recipe, not a global shape rule.
+- **SP-SOFT-059** · L44 · adapt/C · SC-STRUCTURE: An inner surface may distinguish actual scope or material.
+- **SP-SOFT-060** · L44 · adapt/C · SC-STRUCTURE: Inset highlights are optional, not compulsory depth decoration.
+- **SP-SOFT-061** · L44 · adapt/C · SC-STRUCTURE: If concentric rounded shells are used, derive compatible inner radii from actual geometry.
+- **SP-SOFT-062** · L47 · adapt/C · SC-STRUCTURE: Primary actions need not be fully rounded pills.
+- **SP-SOFT-063** · L47 · adapt/C · SC-STRUCTURE: Action padding should suit readable labels and targets instead of mandatory px-6/py-3.
+- **SP-SOFT-064** · L48 · adapt/C · SC-STRUCTURE: A trailing arrow may be plain or enclosed according to actual hierarchy; circular subwrappers are not mandatory.
+- **SP-SOFT-065** · L48 · adapt/F · SC-STRUCTURE: A visual icon enclosure never means an interactive button nested inside another semantic button.
+- **SP-SOFT-066** · L48 · adapt/C · SC-STRUCTURE: Flush icon placement is optional optical alignment, not correctness by utility class.
+- **SP-SOFT-067** · L51 · adapt/C · SC-COMPOSITION: Choose sufficient group/section separation instead of mechanically doubling all padding.
+- **SP-SOFT-068** · L51 · adapt/C · SC-COMPOSITION: The py-24–py-40 span is a recipe, not a universal minimum.
+- **SP-SOFT-069** · L52 · adapt/D · SC-LABEL: Do not require a decorative eyebrow above each major heading; retain only labels adding necessary information.
+- **SP-SOFT-070** · L52 · adapt/C · SC-TYPE: Microscopic uppercase tracked badge type is a recipe and must not compromise functional label reading.
+- **SP-SOFT-071** · L55 · adapt/C · SC-MOTION: Universal spring/mass simulation is not required for all transitions.
+- **SP-SOFT-072** · L55 · adapt/C · SC-MOTION: Custom bezier values are optional choreography parameters rather than a quality test.
+- **SP-SOFT-073** · L55 · adapt/C · SC-MOTION: A blanket ban on ordinary transitions is not adopted.
+- **SP-SOFT-074** · L58 · adapt/C · SC-STRUCTURE: A floating glass pill navbar is optional identity styling and cannot replace familiar usable navigation by default.
+- **SP-SOFT-075** · L59 · adapt/C · SC-MOTION: A hamburger-to-close morph is optional state feedback.
+- **SP-SOFT-076** · L59 · adapt/C · SC-MOTION: If used, rotation/translation needs accurate state, readable target and reduced-motion behavior rather than perfect-X theater.
+- **SP-SOFT-077** · L60 · adapt/C · SC-BEHAVIOR: A full-screen navigation overlay requires actual task justification; it is not mandatory.
+- **SP-SOFT-078** · L60 · adapt/C · SC-STRUCTURE: Heavy glass navigation treatment is optional and must preserve legibility and performance.
+- **SP-SOFT-079** · L61 · adapt/C · SC-MOTION: Navigation links need not enter sequentially from invisible masks.
+- **SP-SOFT-080** · L61 · adapt/C · SC-MOTION: If staggered, bound total delay according to the selected content choreography.
+- **SP-SOFT-081** · L61 · adapt/F · SC-MOTION: The preset translate/opacity timings do not authorize hiding the initial usable menu.
+- **SP-SOFT-082** · L64 · adapt/C · SC-ENGINEERING: A grouped styling utility can coordinate feedback but is not a required framework mechanism.
+- **SP-SOFT-083** · L64 · adapt/C · SC-MOTION: Simple color feedback may be sufficient; do not require kinetic hover for every button.
+- **SP-SOFT-084** · L65 · adapt/C · SC-MOTION: Pressed scale is optional feedback, not a universal physical-click simulation requirement.
+- **SP-SOFT-085** · L66 · adapt/C · SC-MOTION: Diagonal icon movement is optional supporting feedback.
+- **SP-SOFT-086** · L66 · adapt/C · SC-MOTION: Additional icon scaling needs a role rather than automatic kinetic tension.
+- **SP-SOFT-087** · L69 · reject/F · SC-MOTION: Reject the prohibition of static visible content on load.
+- **SP-SOFT-088** · L69 · adapt/C · SC-MOTION: A large fade-up/blur entrance is optional and requires a visible non-motion alternative.
+- **SP-SOFT-089** · L69 · adapt/C · SC-MOTION: The 800ms-plus entrance timing is not a universal minimum.
+- **SP-SOFT-090** · L70 · adapt/C · SC-ENGINEERING: Observers or existing view-entry APIs may schedule an entrance.
+- **SP-SOFT-091** · L70 · adapt/C · SC-ENGINEERING: A scroll listener is not inherently proof of reflow or mobile failure; inspect implementation and measure rather than adopting the causal claim.
+- **SP-SOFT-092** · L73 · adapt/C · SC-ENGINEERING: Prefer inexpensive motion appropriate to the transition.
+- **SP-SOFT-093** · L73 · adapt/C · SC-ENGINEERING: Avoid casual layout-property animation but allow a justified measured implementation.
+- **SP-SOFT-094** · L73 · adapt/C · SC-ENGINEERING: Do not impose transform/opacity as the only possible materials.
+- **SP-SOFT-095** · L73 · adapt/C · SC-ENGINEERING: Use promotion hints only when warranted.
+- **SP-SOFT-096** · L73 · adapt/C · SC-ENGINEERING: Clear or limit promotion hints when active animation ends.
+- **SP-SOFT-097** · L74 · adapt/C · SC-ENGINEERING: Fixed/sticky bounded blur is a containment suggestion.
+- **SP-SOFT-098** · L74 · adapt/C · SC-ENGINEERING: Large scrolling blur requires measured justification, not an unconditional placement blacklist.
+- **SP-SOFT-099** · L74 · adapt/C · SC-ENGINEERING: Do not assert severe frame drops without actual measurements.
+- **SP-SOFT-100** · L75 · adapt/C · SC-MEDIA: Fixed noise layers are an optional material strategy.
+- **SP-SOFT-101** · L75 · adapt/F · SC-MEDIA: Decorative overlays must not intercept pointer input.
+- **SP-SOFT-102** · L75 · adapt/C · SC-MEDIA: The suggested z-50 is not a reason to override the product layer system.
+- **SP-SOFT-103** · L75 · adapt/C · SC-MEDIA: Avoid attaching noise to scrolling content by reflex; measured cases can differ.
+- **SP-SOFT-104** · L76 · adapt/C · SC-ENGINEERING: Define consistent layer roles instead of arbitrary extreme z-index values.
+- **SP-SOFT-105** · L76 · adapt/C · SC-ENGINEERING: Reserve elevated layers for genuine navigation/modal/overlay/tooltip roles, not decorative accidental stacking.
+- **SP-SOFT-106** · L80 · adapt/C · SC-DIRECTION: Choose a product-grounded vibe/layout before implementation; silent thought or randomness language is not executed evidence.
+- **SP-SOFT-107** · L81 · adapt/C · SC-COMPOSITION: Establish chosen spacing and hierarchy deliberately, without mandatory massive type or whitespace.
+- **SP-SOFT-108** · L81 · adapt/C · SC-MEDIA: Background texture is optional and must be tied to a real material or subject.
+- **SP-SOFT-109** · L82 · adapt/C · SC-STRUCTURE: The repeated double-bezel instruction applies only to a deliberately chosen coherent material recipe, never every card/input/grid.
+- **SP-SOFT-110** · L82 · adapt/C · SC-STRUCTURE: Exaggerated squircle size is optional.
+- **SP-SOFT-111** · L83 · adapt/C · SC-MOTION: Use custom timing, navigation stagger and icon physics only when useful; the protocol does not make all three compulsory.
+- **SP-SOFT-112** · L84 · adapt/C · SC-WORKFLOW: Pixel-perfect/flawless output is an aspiration requiring actual verification, not a source-established result.
+- **SP-SOFT-113** · L84 · reject/F · SC-ACCESS: Reject removing basic functional or accessible fallbacks merely to appear non-generic.
+- **SP-SOFT-114** · L88 · adapt/C · SC-DIRECTION: Apply relevant contextual preset defaults, not automatic whole-design failure for font/library/shape/motion names.
+- **SP-SOFT-115** · L89 · adapt/C · SC-DIRECTION: Keep the chosen visual/layout idea coherent; archetype selection is not quality proof.
+- **SP-SOFT-116** · L90 · adapt/C · SC-STRUCTURE: Do not require all containers to use double-bezel styling; scope it to a justified material treatment.
+- **SP-SOFT-117** · L91 · adapt/C · SC-STRUCTURE: The trailing circular-icon wrapper is optional visual treatment, not a mandatory semantic nested action.
+- **SP-SOFT-118** · L92 · adapt/C · SC-COMPOSITION: A py-24 section minimum is a recipe; operational density and readable hierarchy take precedence.
+- **SP-SOFT-119** · L93 · adapt/C · SC-MOTION: The checklist cannot universally ban linear/ease-in-out or force custom cubic-bezier on every transition.
+- **SP-SOFT-120** · L94 · reject/F · SC-MOTION: Reject required scroll entrances as a condition of delivery; visible static content is valid.
+- **SP-SOFT-121** · L95 · adapt/C · SC-RESPONSIVE: Verify the chosen mobile composition; the single-column/768px/full-width/px-4 checklist is contextual.
+- **SP-SOFT-122** · L96 · adapt/C · SC-ENGINEERING: The transform/opacity-only checklist is not a universal material ban; actual measured performance governs.
+- **SP-SOFT-123** · L97 · adapt/C · SC-ENGINEERING: A fixed/sticky blur restriction is a conservative recipe, not proof all other blur is broken.
+- **SP-SOFT-124** · L98 · reject/F · SC-UNSUPPORTED: Reject the price-of-agency-build impression as a measurable acceptance criterion or cost/quality claim.
+- **SP-SOFT-125** · L79 · adapt/C · SC-WORKFLOW: The source sequence is a proposed construction order, not a mandate to add every named effect or ignore the actual task risk.
+- **SP-SOFT-126** · L87 · adapt/C · SC-WORKFLOW: Review applicable checklist items against the actual result before delivery; a listed intention is not a passed test.
+- **SP-SOFT-080.F** · L61 · adapt/F · SC-MOTION: Stagger choreography must preserve keyboard and action access.
+
+### skills/brutalist-skill/SKILL.md (96 occurrences)
+
+- **SP-BRUT-001** · L10 · adapt/C · SC-DIRECTION: Choose industrial print/terminal identity only when appropriate to the audience and surface.
+- **SP-BRUT-002** · L10 · adapt/C · SC-DIRECTION: Rigid structure is a selected visual language, not a universal work layout.
+- **SP-BRUT-003** · L10 · adapt/C · SC-DIRECTION: Strong type-scale/weight contrast is a deliberate hierarchy recipe.
+- **SP-BRUT-004** · L10 · adapt/C · SC-DIRECTION: Utilitarian color roles remain distinguishable and readable.
+- **SP-BRUT-005** · L10 · adapt/C · SC-DIRECTION: Analog degradation is optional media treatment, not an authenticity proof.
+- **SP-BRUT-006** · L10 · adapt/C · SC-DIRECTION: High data density must serve actual data tasks.
+- **SP-BRUT-007** · L10 · adapt/C · SC-DIRECTION: Do not discard familiar controls merely to imitate a mechanical artifact.
+- **SP-BRUT-008** · L13 · adapt/C · SC-DIRECTION: Selecting one of the two archetypes can maintain coherence.
+- **SP-BRUT-009** · L13 · adapt/C · SC-DIRECTION: A categorical ban on mixing or alternating their grammar is contextual, not a universal design-system law.
+- **SP-BRUT-010** · L17 · adapt/C · SC-COLOR: The print archetype uses a light paper-like substrate by choice.
+- **SP-BRUT-011** · L17 · adapt/C · SC-COLOR: Primary red may act as its accent or alert role, but must not blur distinct semantic states.
+- **SP-BRUT-012** · L17 · adapt/C · SC-TYPE: Heavy sans display type is an optional print-world voice.
+- **SP-BRUT-013** · L17 · adapt/F · SC-TYPE: Viewport-bleeding letters or numbers must not clip required copy or targets.
+- **SP-BRUT-014** · L17 · adapt/C · SC-STRUCTURE: Visible structural divisions can support the chosen print grammar.
+- **SP-BRUT-015** · L17 · adapt/C · SC-COMPOSITION: Asymmetric negative space is an optional focal composition, not required everywhere.
+- **SP-BRUT-016** · L21 · adapt/C · SC-COLOR: Dark-only presentation belongs to the terminal preset; user and use-scene needs can require another theme.
+- **SP-BRUT-017** · L21 · adapt/C · SC-COMPOSITION: High-density tables are appropriate only when the visitor actually needs dense tabular information.
+- **SP-BRUT-018** · L21 · adapt/C · SC-TYPE: Monospaced dominance is a terminal-world recipe, not proof of technical credibility.
+- **SP-BRUT-019** · L21 · adapt/C · SC-MEDIA: ASCII brackets/crosshairs are optional framing that must communicate rather than costume the screen.
+- **SP-BRUT-020** · L21 · adapt/C · SC-MEDIA: Phosphor glow is optional simulated material.
+- **SP-BRUT-021** · L21 · adapt/C · SC-MEDIA: Scanlines are an optional visual treatment.
+- **SP-BRUT-022** · L21 · adapt/C · SC-MEDIA: Low-bit rendering is an optional image treatment.
+- **SP-BRUT-023** · L24 · adapt/C · SC-TYPE: Typography may be the leading compositional material in this preset.
+- **SP-BRUT-024** · L24 · adapt/C · SC-TYPE: Vary type scale, weight and spacing deliberately rather than forcing extreme contrast regardless of content.
+- **SP-BRUT-025** · L24 · adapt/C · SC-MEDIA: Imagery may play a supporting role in this type-led preset.
+- **SP-BRUT-026** · L27 · adapt/C · SC-TYPE: Heavy neo-grotesk is the proposed macro-heading category rather than a universal required font class.
+- **SP-BRUT-027** · L28 · adapt/C · SC-TYPE: The named heavy-face pool, including Inter and Roboto Flex, is optional and explicitly contradicts another preset’s blacklist; availability/rights/readability win.
+- **SP-BRUT-028** · L30 · adapt/C · SC-TYPE: Large fluid display scales are a recipe; the suggested clamp range must fit actual copy, viewport and task hierarchy.
+- **SP-BRUT-029** · L31 · adapt/C · SC-TYPE: Very negative tracking may create the selected block-like lettering only if glyphs remain distinguishable; the -0.03 to -0.06em range is not a floor.
+- **SP-BRUT-030** · L32 · adapt/C · SC-TYPE: The proposed compressed 0.85–0.95 heading leading requires real glyph/wrap checks and is not universally readable.
+- **SP-BRUT-031** · L33 · adapt/C · SC-TYPE: Uppercase macro headings are a scoped print/terminal voice, not a universal casing rule.
+- **SP-BRUT-032** · L36 · adapt/C · SC-TYPE: Monospace or technical sans can distinguish genuine telemetry/data roles.
+- **SP-BRUT-033** · L37 · adapt/C · SC-TYPE: The JetBrains/IBM Plex/Space Mono/VT323/Courier pool is an optional specimen list, not guaranteed installed typography.
+- **SP-BRUT-034** · L39 · adapt/F · SC-TYPE: The fixed 10–14px microtype recipe cannot make required navigation or functional data illegible or unscalable.
+- **SP-BRUT-035** · L40 · adapt/C · SC-TYPE: Expanded 0.05–0.1em microtype tracking is a material recipe and must preserve actual reading.
+- **SP-BRUT-036** · L41 · adapt/C · SC-TYPE: The proposed 1.2–1.4 microtype leading is chosen by real font/content rather than mandatory compression.
+- **SP-BRUT-037** · L42 · adapt/C · SC-TYPE: Uppercase metadata is optional role styling.
+- **SP-BRUT-038** · L42 · adapt/C · SC-TYPE: Uppercase navigation must preserve familiar readable labels.
+- **SP-BRUT-039** · L42 · adapt/F · SC-TYPE: Unit IDs/coordinates can retain their authentic casing and format; style cannot alter meaningful identifiers.
+- **SP-BRUT-040** · L45 · adapt/C · SC-TYPE: High-contrast serif can provide a deliberately limited counterpoint in this industrial identity.
+- **SP-BRUT-041** · L46 · adapt/C · SC-TYPE: Playfair/Garamond/Times are optional serif specimens, not exclusions against other suitable faces.
+- **SP-BRUT-042** · L47 · adapt/C · SC-TYPE: Use the contrasting serif sparingly according to actual hierarchy rather than mandatory extreme restriction.
+- **SP-BRUT-043** · L47 · adapt/C · SC-MEDIA: Halftone or one-bit treatment is optional material contrast, not required degradation of every serif instance.
+- **SP-BRUT-044** · L50 · adapt/C · SC-COLOR: The no-gradient doctrine is scoped to the selected industrial material language.
+- **SP-BRUT-045** · L50 · adapt/C · SC-COLOR: A physical/primitive-display palette is an optional metaphor, not a universal product color system.
+- **SP-BRUT-046** · L50 · adapt/C · SC-STRUCTURE: The ban on soft shadows is a style recipe rather than a global depth prohibition.
+- **SP-BRUT-047** · L50 · adapt/C · SC-STRUCTURE: The ban on translucency is contextual and does not override a useful clear platform affordance.
+- **SP-BRUT-048** · L52 · adapt/C · SC-COLOR: Choose a coherent substrate family for this direction.
+- **SP-BRUT-049** · L52 · adapt/C · SC-COLOR: A blanket ban on light/dark surfaces or themes is not adopted when semantics, use scene or user control requires them.
+- **SP-BRUT-050** · L55 · adapt/C · SC-COLOR: The two paper-like background values are optional print-substrate samples.
+- **SP-BRUT-051** · L56 · adapt/C · SC-COLOR: The carbon-like dark foreground range is an optional print-text role and must pass actual contrast.
+- **SP-BRUT-052** · L57 · adapt/C · SC-COLOR: Hazard red is the proposed print accent.
+- **SP-BRUT-053** · L57 · adapt/C · SC-COLOR: A red-only accent rule cannot erase actual state/data distinctions.
+- **SP-BRUT-054** · L57 · adapt/C · SC-COLOR: Strike-through, structural emphasis and key-data emphasis each require true information meaning, not arbitrary red decoration.
+- **SP-BRUT-055** · L60 · adapt/C · SC-COLOR: The near-black values are proposed terminal substrates.
+- **SP-BRUT-056** · L60 · adapt/C · SC-COLOR: Pure black is not universally forbidden; actual ambient/use-scene and contrast govern.
+- **SP-BRUT-057** · L61 · adapt/C · SC-COLOR: The white-phosphor foreground is optional terminal styling and needs actual contrast verification.
+- **SP-BRUT-058** · L62 · adapt/C · SC-COLOR: The red accent carries the chosen terminal-world role; same-palette continuity is not permission to merge distinct statuses.
+- **SP-BRUT-059** · L63 · adapt/C · SC-COLOR: Terminal green is an optional status/readout accent.
+- **SP-BRUT-060** · L63 · adapt/C · SC-COLOR: Restricting green to one element is a preset quota, not a universal semantic-color rule.
+- **SP-BRUT-061** · L63 · adapt/C · SC-COLOR: Do not use terminal-green body text solely as a technical costume.
+- **SP-BRUT-062** · L63 · adapt/C · SC-COLOR: Omit the accent if it has no actual purpose.
+- **SP-BRUT-063** · L66 · adapt/C · SC-COMPOSITION: Visible compartmentalization may express industrial structure, but abandoning usable padding is not a task requirement.
+- **SP-BRUT-064** · L68 · adapt/C · SC-STRUCTURE: Grid tracks can organize genuine relationships in the selected blueprint grammar.
+- **SP-BRUT-065** · L68 · adapt/C · SC-STRUCTURE: A ban on every floating element is contextual; standard popovers and overlays must still work.
+- **SP-BRUT-066** · L69 · adapt/C · SC-STRUCTURE: Visible 1–2px zone borders are optional grouping treatment.
+- **SP-BRUT-067** · L69 · adapt/C · SC-STRUCTURE: Full-width dividers are optional separators, not mandatory ornament.
+- **SP-BRUT-068** · L70 · adapt/C · SC-COMPOSITION: Dense related metadata can contrast with calm display space where actual information supports the rhythm.
+- **SP-BRUT-069** · L70 · adapt/C · SC-COMPOSITION: Do not force extreme alternation merely to imitate an industrial manual.
+- **SP-BRUT-070** · L71 · adapt/C · SC-STRUCTURE: Zero-radius geometry is a chosen preset, not a ban on every functional rounded control.
+- **SP-BRUT-071** · L74 · adapt/D · SC-BEHAVIOR: Do not replace familiar usable controls with industrial graphic art solely to express the world.
+- **SP-BRUT-072** · L76 · adapt/C · SC-MEDIA: ASCII framing is optional symbology and must not replace semantic data/control labeling.
+- **SP-BRUT-073** · L77 · adapt/C · SC-MEDIA: Bracketed framing is an example of the optional ASCII vocabulary, not required syntax for actual data.
+- **SP-BRUT-074** · L78 · adapt/C · SC-MEDIA: Repeated directional slash/arrow characters are optional visual syntax, not a substitute for usable navigation or icons.
+- **SP-BRUT-075** · L79 · reject/F · SC-TRUTH: Reject arbitrary use of registered/trademark/copyright indicators that implies an unverified legal status; authentic notices remain and visibly fictional artwork does not become product proof.
+- **SP-BRUT-076** · L80 · adapt/C · SC-MEDIA: Crosshairs should support a genuine grid/measurement or selected material purpose.
+- **SP-BRUT-077** · L80 · adapt/C · SC-MEDIA: Barcode-like lines are optional texture.
+- **SP-BRUT-078** · L80 · adapt/C · SC-MEDIA: Warning stripes need a coherent material or actual warning purpose.
+- **SP-BRUT-079** · L80 · reject/F · SC-TRUTH: Reject randomized revision/unit telemetry presented as active mechanical processes; an explicitly illustrative fictional interface may be labeled as such.
+- **SP-BRUT-080** · L83 · adapt/C · SC-MEDIA: Analog degradation is an optional material treatment, not required on all content or proof of physical authenticity.
+- **SP-BRUT-081** · L85 · adapt/C · SC-MEDIA: Halftone/dithering may transform actual image tones when appropriate.
+- **SP-BRUT-082** · L85 · adapt/F · SC-MEDIA: Applying dithering to type must not reduce required legibility.
+- **SP-BRUT-083** · L85 · adapt/C · SC-MEDIA: Preprocessing, blend overlays and vector dot patterns are alternative implementation methods, not mandatory simultaneous effects.
+- **SP-BRUT-084** · L86 · adapt/C · SC-MEDIA: A repeating stripe gradient can express a deliberately chosen CRT surface, despite other presets banning stripes; preserve actual readability and cost.
+- **SP-BRUT-085** · L87 · adapt/C · SC-MEDIA: Global low-opacity noise is optional identity treatment, not compulsory anti-digital texture.
+- **SP-BRUT-086** · L87 · adapt/C · SC-MEDIA: Uniform noise application across appearance themes is an aesthetic recipe.
+- **SP-BRUT-087** · L90 · adapt/C · SC-STRUCTURE: A 1px grid gap with contrasting parent/children is one divider technique, not mathematical proof of design quality.
+- **SP-BRUT-088** · L90 · adapt/C · SC-STRUCTURE: Choose the method according to real grouping and maintainable rendering rather than forbidding standard borders.
+- **SP-BRUT-089** · L91 · adopt/F · SC-ACCESS: Use data/sample/key/output/description-list semantics only where the actual content role matches them.
+- **SP-BRUT-090** · L92 · adapt/C · SC-TYPE: Fluid clamp scales may keep macro typography within a usable responsive range.
+- **SP-BRUT-091** · L92 · adapt/C · SC-TYPE: A ban on clamp for all non-macro roles is not adopted; stable readable sizing governs.
+- **SP-BRUT-021.F** · L21 · adapt/F · SC-MEDIA: Scanlines must not reduce required text/content readability.
+- **SP-BRUT-022.F** · L21 · adapt/F · SC-MEDIA: Low-bit rendering must not degrade required functional text.
+- **SP-BRUT-025.F** · L24 · adapt/F · SC-MEDIA: Preserve actual task-critical product subject matter; decorative imagery is not mandatory.
+- **SP-BRUT-077.F** · L80 · adapt/F · SC-MEDIA: Barcode-like texture must not falsely imply a real encoded identifier.
+- **SP-BRUT-086.F** · L87 · adapt/F · SC-MEDIA: Noise must not obscure required content.
+
+### skills/redesign-skill/SKILL.md (189 occurrences)
+
+- **SP-RED-001** · L12 · adapt/C · SC-WORKFLOW: Inspect the actual framework before changing UI.
+- **SP-RED-002** · L12 · adapt/C · SC-WORKFLOW: Identify the existing styling method.
+- **SP-RED-003** · L12 · adapt/C · SC-WORKFLOW: Understand current component/layout patterns before choosing replacements.
+- **SP-RED-004** · L13 · adapt/C · SC-WORKFLOW: Diagnose actual generic mismatches rather than assuming every pattern is defective.
+- **SP-RED-005** · L13 · adapt/C · SC-WORKFLOW: Identify weak hierarchy and composition from observed implementation.
+- **SP-RED-006** · L13 · adapt/C · SC-WORKFLOW: Enumerate missing relevant states before choosing a fix.
+- **SP-RED-007** · L14 · adapt/C · SC-DIRECTION: Apply targeted improvements in a refinement request.
+- **SP-RED-008** · L14 · adapt/C · SC-DIRECTION: Do not silently replace the entire implementation in a scoped polish request.
+- **SP-RED-009** · L14 · adapt/C · SC-DIRECTION: An explicitly authorized full redesign can replace visual identity while preserving product invariants.
+- **SP-RED-010** · L22 · adapt/C · SC-TYPE: Choose a typeface for genuine product character rather than automatically replacing every browser default or Inter.
+- **SP-RED-011** · L22 · adapt/C · SC-TYPE: The named sans pool is optional, with actual installation and rights checked.
+- **SP-RED-012** · L22 · adapt/C · SC-TYPE: An editorial serif-heading/sans-body pairing is optional and must match the real identity.
+- **SP-RED-013** · L23 · adapt/C · SC-TYPE: Give headlines appropriate presence without automatic scale inflation.
+- **SP-RED-014** · L23 · adapt/C · SC-TYPE: Adjust heading tracking for actual letterforms rather than compulsory compression.
+- **SP-RED-015** · L23 · adapt/C · SC-TYPE: Adjust heading leading without clipping or reducing readable hierarchy.
+- **SP-RED-016** · L23 · adapt/C · SC-TYPE: Heavy heading weight is an optional voice, not universal emphasis.
+- **SP-RED-017** · L24 · adapt/C · SC-TYPE: Set a readable paragraph measure; about 65 characters is a contextual starting point.
+- **SP-RED-018** · L24 · adapt/C · SC-TYPE: Choose body leading for actual font, copy and use scene.
+- **SP-RED-019** · L25 · adapt/C · SC-TYPE: Use medium/semibold weights when they create needed roles; a two-weight system is not automatically defective.
+- **SP-RED-020** · L26 · adapt/C · SC-TYPE: Align comparable numeric data with tabular figures or an appropriate mono face when scanning benefits; proportional numerals remain suitable outside data comparison.
+- **SP-RED-021** · L27 · adapt/C · SC-TYPE: Negative display tracking is an optional optical adjustment.
+- **SP-RED-022** · L27 · adapt/C · SC-TYPE: Positive label/small-cap tracking is optional and must preserve reading.
+- **SP-RED-023** · L28 · adapt/C · SC-TYPE: Avoid reflexively styling all subheads in uppercase; choose casing/italics appropriate to meaning and locale.
+- **SP-RED-024** · L29 · adapt/C · SC-TYPE: Correct distracting orphan wraps with actual content and layout; balance/pretty wrapping is one method, not a guarantee.
+- **SP-RED-025** · L33 · adapt/C · SC-COLOR: Off-black or tinted dark is a suggested palette choice, not a universal ban on pure-black surfaces.
+- **SP-RED-026** · L34 · adapt/C · SC-COLOR: Avoid oversaturation that undermines hierarchy or reading; the 80% threshold is a recipe, not a universal limit.
+- **SP-RED-027** · L35 · adapt/C · SC-COLOR: Maintain coherent accent roles rather than arbitrary color changes; one-accent doctrine cannot erase state or data-series meaning.
+- **SP-RED-028** · L36 · adapt/C · SC-COLOR: Use a deliberate neutral palette; purposeful warm/cool contrast is permitted when it serves real roles.
+- **SP-RED-029** · L37 · adapt/C · SC-COLOR: Do not reflexively give every technology product purple/blue gradients; use a grounded palette rather than globally banning those hues.
+- **SP-RED-030** · L38 · adapt/C · SC-STRUCTURE: Choose shadow color/strength consistent with the selected material and background rather than default box-shadow decoration.
+- **SP-RED-031** · L38 · adapt/C · SC-STRUCTURE: Tinted shadows are an optional treatment, not a ban on every neutral shadow.
+- **SP-RED-032** · L39 · adapt/C · SC-MEDIA: Do not require noise or grain merely because a flat surface is considered sterile; texture needs product/material purpose.
+- **SP-RED-033** · L40 · adapt/C · SC-MEDIA: Radial, mesh or noisy gradients are optional alternatives, not automatic improvements to a deliberate linear gradient.
+- **SP-RED-034** · L41 · adapt/C · SC-STRUCTURE: Keep lighting/elevation cues coherent where the chosen material implies a light source.
+- **SP-RED-035** · L42 · adapt/C · SC-COLOR: Avoid unexplained section-to-section theme flips.
+- **SP-RED-036** · L42 · adapt/C · SC-COLOR: A whole-page single-tone requirement is contextual; a grounded contrast section or theme switch may remain.
+- **SP-RED-037** · L42 · adapt/C · SC-COLOR: A darker same-palette surface is one possible distinction, not mandatory treatment.
+- **SP-RED-038** · L43 · adapt/C · SC-MEDIA: Do not add background media solely to avoid calm flat sections.
+- **SP-RED-039** · L43 · adapt/C · SC-MEDIA: Use relevant quality imagery if it contributes actual focus or material meaning.
+- **SP-RED-040** · L43 · adapt/C · SC-MEDIA: Blur/overlay/mask/pattern/gradient are alternative treatments with readability and performance constraints.
+- **SP-RED-041** · L43 · adapt/C · SC-MEDIA: A seeded random image is visibly illustrative, not proof of subject relevance, permission or stable availability.
+- **SP-RED-042** · L43 · adapt/C · SC-MEDIA: Low-opacity full-width media is optional, not an obligation for hero/features/CTA.
+- **SP-RED-043** · L47 · adapt/C · SC-COMPOSITION: Avoid automatic centering of every unrelated message; asymmetry is optional when it improves hierarchy.
+- **SP-RED-044** · L47 · adapt/C · SC-COMPOSITION: Offset margins, varied ratios and left-aligned headers are alternatives, not a replacement template.
+- **SP-RED-045** · L48 · adapt/C · SC-STRUCTURE: An equal three-card feature row is a contextual generic-default flag, not a universal defect.
+- **SP-RED-046** · L48 · adapt/C · SC-STRUCTURE: Zigzag, asymmetric grids, horizontal scroll and masonry are optional alternatives chosen for actual content.
+- **SP-RED-047** · L49 · adapt/C · SC-ENGINEERING: Choose viewport height/min-height behavior that handles actual mobile browser chrome; 100dvh is one remedy, not complete Safari proof.
+- **SP-RED-048** · L50 · adapt/C · SC-ENGINEERING: Use maintainable grid or flex structures appropriate to the content instead of brittle percentage calculations; CSS Grid is a suggestion, not a universal ban on flex math.
+- **SP-RED-049** · L51 · adapt/C · SC-COMPOSITION: Constrain reading/layout width where needed to avoid accidental wide-screen stretching.
+- **SP-RED-050** · L51 · adapt/C · SC-COMPOSITION: The 1200–1440px centered container is a recipe rather than a universal maximum.
+- **SP-RED-051** · L52 · adapt/C · SC-STRUCTURE: Do not force equal heights merely to hide content variation; genuinely comparable cards may benefit from equalized dimensions.
+- **SP-RED-052** · L52 · adapt/C · SC-STRUCTURE: Variable heights or masonry are alternatives, not mandatory upgrades.
+- **SP-RED-053** · L53 · adapt/C · SC-STRUCTURE: Use role-based radius logic rather than arbitrary one-value repetition; uniform radius can still be coherent.
+- **SP-RED-054** · L53 · adapt/C · SC-STRUCTURE: Compatible tighter inner/softer outer radii are optional material geometry.
+- **SP-RED-055** · L54 · adapt/C · SC-STRUCTURE: Do not require overlap/depth everywhere; layer content only where it expresses real relationships.
+- **SP-RED-056** · L54 · adapt/C · SC-COMPOSITION: Negative margins are an optional composition technique.
+- **SP-RED-057** · L55 · adapt/C · SC-COMPOSITION: Use optical section balance; asymmetric top/bottom padding is optional, not proof equal padding is broken.
+- **SP-RED-058** · L56 · adapt/C · SC-BEHAVIOR: Choose familiar navigation organization by real work needs rather than always using or always rejecting a left sidebar.
+- **SP-RED-059** · L56 · adapt/C · SC-BEHAVIOR: Top navigation, command menus and collapsible panels are alternatives requiring task and keyboard verification.
+- **SP-RED-060** · L57 · adapt/C · SC-COMPOSITION: Provide sufficient grouping space without mechanically doubling it.
+- **SP-RED-061** · L57 · adapt/C · SC-COMPOSITION: Density follows visitor tasks; marketing can also contain appropriate dense factual information.
+- **SP-RED-062** · L58 · adapt/C · SC-COMPOSITION: Align comparable card actions when that improves scanning across variable content.
+- **SP-RED-063** · L58 · adapt/C · SC-COMPOSITION: Bottom pinning is an optional alignment technique, not an obligation for unrelated cards.
+- **SP-RED-064** · L59 · adapt/C · SC-COMPOSITION: Align comparable pricing/features so true differences are easy to scan.
+- **SP-RED-065** · L59 · adapt/C · SC-COMPOSITION: Consistent upper spacing or reserved title/price area are possible methods, not mandatory fixed heights.
+- **SP-RED-066** · L60 · adapt/C · SC-COMPOSITION: Align equivalent titles, descriptions, prices and actions in adjacent comparison structures; unrelated blocks need not share every baseline.
+- **SP-RED-067** · L61 · adapt/C · SC-COMPOSITION: Check perceived alignment rather than relying only on box mathematics.
+- **SP-RED-068** · L61 · adapt/C · SC-COMPOSITION: Small pixel nudges may solve actual optical imbalance but are not mandatory corrections.
+- **SP-RED-069** · L65 · adapt/C · SC-BEHAVIOR: Provide appropriate hover feedback on hover-capable action surfaces.
+- **SP-RED-070** · L65 · adapt/C · SC-MOTION: Color shift, scaling or translation are optional feedback techniques, not required kinetic treatment.
+- **SP-RED-071** · L66 · adapt/C · SC-BEHAVIOR: Provide perceivable pressed/active feedback when relevant to the input action.
+- **SP-RED-072** · L66 · adapt/C · SC-MOTION: Scale/translation is optional physical-feedback styling and needs a non-motion path.
+- **SP-RED-073** · L67 · adapt/C · SC-MOTION: Do not force a 200–300ms animated interpolation on all controls; some immediate state changes are appropriate.
+- **SP-RED-074** · L68 · adopt/F · SC-ACCESS: Maintain a visible keyboard focus indicator.
+- **SP-RED-075** · L69 · adapt/F · SC-BEHAVIOR: Show honest relevant loading state rather than a silent wait.
+- **SP-RED-076** · L69 · adapt/C · SC-STRUCTURE: A layout-shaped skeleton is one loading choice; a circular spinner is not globally banned.
+- **SP-RED-077** · L70 · adapt/F · SC-BEHAVIOR: Give empty views an understandable next step rather than blank unexplained space.
+- **SP-RED-078** · L70 · adapt/F · SC-BEHAVIOR: A getting-started composition applies to first use, not every no-results/permission/error emptiness.
+- **SP-RED-079** · L71 · adapt/F · SC-BEHAVIOR: Provide clear contextual form errors and recovery.
+- **SP-RED-080** · L71 · adapt/F · SC-BEHAVIOR: Avoid blocking alert dialogs for routine inline errors; urgent protected-focus cases require their own justification.
+- **SP-RED-081** · L72 · adapt/F · SC-BEHAVIOR: Actions link to real destinations or accurately communicate unavailable state.
+- **SP-RED-082** · L72 · adapt/F · SC-BEHAVIOR: A decorative hash destination cannot pretend to be a working action.
+- **SP-RED-083** · L73 · adapt/F · SC-BEHAVIOR: Expose the current navigation location with perceivable state, not cosmetic ambiguity.
+- **SP-RED-084** · L74 · adapt/C · SC-MOTION: Smooth anchor scrolling is optional; preserve standard navigation and reduced-motion preferences.
+- **SP-RED-085** · L75 · adapt/C · SC-ENGINEERING: Avoid casual layout-driving animation and prefer appropriate compositing techniques.
+- **SP-RED-086** · L75 · adapt/C · SC-ENGINEERING: Transform/opacity do not guarantee GPU acceleration or smooth runtime; measure the actual target implementation.
+- **SP-RED-087** · L79 · reject/F · SC-TRUTH: Do not replace truthful or visibly fictional names with invented people presented as real merely to appear realistic.
+- **SP-RED-088** · L79 · adapt/C · SC-COPY: Illustrative sample names can be locale-appropriate and varied when their fictional status is visible; an authentic common name remains authentic.
+- **SP-RED-089** · L80 · reject/F · SC-TRUTH: Reject inventing irregular percentages, prices or contact data to appear real.
+- **SP-RED-090** · L80 · reject/F · SC-TRUTH: Do not alter authentic round numbers to satisfy a realism style rule.
+- **SP-RED-091** · L81 · reject/F · SC-TRUTH: Reject believable invented customer/company identity presented as factual; clearly fictional demo identity is a separate permitted use.
+- **SP-RED-092** · L82 · adapt/D · SC-COPY: Remove source-listed generic hype when it conveys no specific product value.
+- **SP-RED-093** · L82 · adapt/D · SC-COPY: Prefer plain precise language, without forbidding necessary technical terms or factual quotations.
+- **SP-RED-094** · L83 · adapt/C · SC-COPY: Restrain loud success-message punctuation by context; exclamation marks are not universally forbidden.
+- **SP-RED-095** · L84 · adapt/D · SC-COPY: Explain the failure and next step directly rather than using cute error theater.
+- **SP-RED-096** · L85 · adapt/C · SC-COPY: Use clear actor/action wording when it aids recovery; passive voice can remain in accurate locale, legal or quoted text.
+- **SP-RED-097** · L86 · reject/F · SC-TRUTH: Reject randomized publication dates used to create a false impression of real content.
+- **SP-RED-098** · L87 · adapt/F · SC-TRUTH: Use authentic individual imagery when representing actual people; do not assign unrelated stock faces as real users.
+- **SP-RED-099** · L87 · adapt/C · SC-MEDIA: Visibly fictional sample personas can have distinct images; duplicate avatars may be legitimate anonymity or shared organization treatment.
+- **SP-RED-100** · L88 · adapt/C · SC-COPY: Replace unfinished placeholder copy with truthful draft content or clearly labeled samples appropriate to the actual task.
+- **SP-RED-101** · L89 · adapt/C · SC-COPY: Choose consistent locale-appropriate casing; sentence case is a default, not a universal ban on title case.
+- **SP-RED-102** · L93 · adapt/D · SC-STRUCTURE: Remove gratuitously redundant border/shadow/background enclosure.
+- **SP-RED-103** · L93 · adapt/D · SC-STRUCTURE: Use containment or elevation when it expresses actual hierarchy, not because every item must be a card.
+- **SP-RED-104** · L94 · adapt/C · SC-BEHAVIOR: Choose primary/secondary/tertiary treatments by actual distinct action priority instead of reflexively pairing filled and ghost buttons.
+- **SP-RED-105** · L95 · adapt/C · SC-LABEL: New/beta status needs actual meaning and suitable readable form; squares/flags/plain text are optional alternatives to pills.
+- **SP-RED-106** · L96 · adapt/C · SC-BEHAVIOR: Choose FAQ access by the information task; accordion, searchable help and inline/list formats are alternatives rather than a ban on accordions.
+- **SP-RED-107** · L97 · adapt/C · SC-BEHAVIOR: Do not automatically use a three-card testimonial carousel with dots; real quotes, access and consent determine presentation.
+- **SP-RED-108** · L97 · adapt/C · SC-MEDIA: Masonry, authentic embedded posts or a controlled rotating quote are optional formats, not source-provided endorsement evidence.
+- **SP-RED-109** · L98 · adapt/C · SC-COMPOSITION: Make any genuine recommended pricing tier clear without relying solely on extra tower height.
+- **SP-RED-110** · L98 · adapt/C · SC-COMPOSITION: Three-column pricing can remain useful for real comparable tiers.
+- **SP-RED-111** · L99 · adapt/D · SC-BEHAVIOR: Avoid reflexive modal interruption for simple tasks; choose inline/panel/expansion alternatives when they better preserve context.
+- **SP-RED-112** · L100 · adapt/C · SC-STRUCTURE: Avatar geometry is a contextual shape choice; circles need not be replaced merely for novelty.
+- **SP-RED-113** · L101 · adapt/C · SC-BEHAVIOR: Theme controls can use system preference or explicit settings when appropriate.
+- **SP-RED-114** · L101 · adapt/C · SC-BEHAVIOR: A familiar sun/moon switch is not inherently generic failure; provide clear accessible state and choice.
+- **SP-RED-115** · L102 · adapt/C · SC-BEHAVIOR: Keep footer navigation focused on actual destinations and applicable authentic legal material rather than decorative link abundance.
+- **SP-RED-116** · L102 · adapt/C · SC-BEHAVIOR: Four columns are not universally forbidden when content requires them.
+- **SP-RED-117** · L106 · adapt/C · SC-MEDIA: Do not switch away from Lucide/Feather solely because they are common.
+- **SP-RED-118** · L106 · adapt/C · SC-MEDIA: Phosphor/Heroicons/authored sets are alternatives requiring coherent weight and actual availability.
+- **SP-RED-119** · L107 · adapt/C · SC-MEDIA: Choose meaningful icon metaphors; a common rocket/shield can be accurate, and a less obvious replacement is not automatically clearer.
+- **SP-RED-120** · L108 · adapt/C · SC-MEDIA: Keep icon stroke treatment coherent across comparable roles rather than mixing arbitrary visual weights.
+- **SP-RED-121** · L109 · adapt/C · SC-MEDIA: Provide appropriate recognizable page/app identification such as a favicon where the surface supports it; a new mark is not automatically authorized.
+- **SP-RED-122** · L110 · adapt/F · SC-TRUTH: Do not imply unrelated stock models are actual team members.
+- **SP-RED-123** · L110 · adapt/C · SC-MEDIA: Use authentic approved team images or honestly illustrative consistent artwork; candid/illustrated style does not independently prove rights or truth.
+- **SP-RED-124** · L114 · adopt/F · SC-ACCESS: Use semantic page/landmark elements matching actual content and navigation roles.
+- **SP-RED-125** · L115 · adapt/C · SC-ENGINEERING: Use the project’s styling conventions consistently; justified dynamic inline styles are not universally forbidden.
+- **SP-RED-126** · L116 · adapt/C · SC-RESPONSIVE: Use flexible sizing where fixed widths cause overflow or inflexibility; not every pixel dimension is a defect.
+- **SP-RED-127** · L117 · adopt/F · SC-ACCESS: Give meaningful images informative alternative text.
+- **SP-RED-128** · L117 · adopt/F · SC-ACCESS: Generic alt text does not communicate actual meaningful content.
+- **SP-RED-129** · L117 · adopt/F · SC-ACCESS: Decorative images may intentionally use empty alternative text; the meaningful-image requirement does not ban that.
+- **SP-RED-130** · L118 · adapt/C · SC-ENGINEERING: Use a role-based layer system instead of unexplained arbitrary extreme z-index values.
+- **SP-RED-131** · L119 · adapt/C · SC-ENGINEERING: Remove task-owned stale debug/dead artifacts when appropriate; preserve legitimate explanatory comments and unrelated user work.
+- **SP-RED-132** · L120 · adopt/F · SC-INTEGRITY: Verify imports against real installed dependencies; instruction text cannot establish a package exists.
+- **SP-RED-133** · L121 · adapt/C · SC-COPY: Use truthful appropriate page title/description metadata.
+- **SP-RED-134** · L121 · adapt/C · SC-COPY: Social preview/image metadata applies when the page is meant to be shared; no fake product claim or invented asset is added for completeness.
+- **SP-RED-135** · L125 · adapt/F · SC-TRUTH: Link authentic applicable privacy/terms material; do not invent legal policies simply to fill a footer.
+- **SP-RED-136** · L126 · adapt/F · SC-BEHAVIOR: Provide safe return or continuation through relevant flows without forcing a redundant back button on every page.
+- **SP-RED-137** · L127 · adapt/F · SC-BEHAVIOR: Recover usefully from a missing route; branded custom styling is secondary to clear next actions.
+- **SP-RED-138** · L128 · adapt/F · SC-BEHAVIOR: Validate required fields and formats with clear client recovery.
+- **SP-RED-139** · L128 · adapt/F · SC-BEHAVIOR: Client validation is not trusted server enforcement for actual writes; preserve a real backend validation boundary.
+- **SP-RED-140** · L129 · adopt/F · SC-ACCESS: Provide a usable keyboard skip mechanism where repetitive chrome requires it.
+- **SP-RED-141** · L129 · adopt/F · SC-ACCESS: A visually hidden skip link must become discoverable on focus, not remain inaccessible.
+- **SP-RED-142** · L130 · adapt/F · SC-TRUTH: Consent behavior is conditional on actual tracking and applicable requirements, not a decorative global banner.
+- **SP-RED-143** · L130 · adapt/F · SC-TRUTH: No UI design instruction proves legal compliance.
+- **SP-RED-144** · L137 · adapt/C · SC-MOTION: Variable-weight/width animation is optional expressive typography, with real readability and measured cost.
+- **SP-RED-145** · L138 · adapt/C · SC-MOTION: Outline-to-fill type is optional feedback or focal choreography, not a required upgrade.
+- **SP-RED-146** · L139 · adapt/C · SC-MEDIA: Image/video-filled typography is optional media composition.
+- **SP-RED-147** · L142 · adapt/C · SC-COMPOSITION: Intentional off-grid overlap/bleed may support a chosen concept.
+- **SP-RED-148** · L142 · adapt/C · SC-COMPOSITION: Random-looking offsets are optional stimuli, not proof of executed randomness or better composition.
+- **SP-RED-149** · L143 · adapt/C · SC-COMPOSITION: Use negative space to establish focus when useful; maximizing whitespace is not universally appropriate.
+- **SP-RED-150** · L144 · adapt/C · SC-MOTION: Pinned stacking is optional narrative choreography.
+- **SP-RED-151** · L145 · adapt/C · SC-MOTION: Opposing split scroll is an optional composition technique.
+- **SP-RED-152** · L148 · adapt/D · SC-MOTION: Do not adopt scroll decoupling/inertia as a default cinematic upgrade; native scroll and user control take precedence.
+- **SP-RED-153** · L149 · adapt/C · SC-MOTION: Staggered movement/opacity can express a real list relationship with bounded latency.
+- **SP-RED-154** · L149 · adapt/D · SC-MOTION: Reject the universal instruction to avoid mounting everything at once; visible immediate content is valid.
+- **SP-RED-155** · L150 · adapt/C · SC-MOTION: Spring behavior is optional cause/feedback styling, not mandatory on every interactive element.
+- **SP-RED-156** · L150 · adapt/C · SC-MOTION: Linear easing can be appropriate; replacing it is not automatically more natural.
+- **SP-RED-157** · L151 · adapt/C · SC-MOTION: Masks/wipes/draw-on reveals may follow meaningful scroll relationships.
+- **SP-RED-158** · L154 · adapt/C · SC-STRUCTURE: An inner border is an optional glass edge cue.
+- **SP-RED-159** · L154 · adapt/C · SC-STRUCTURE: An inset highlight is an optional refraction cue.
+- **SP-RED-160** · L154 · adapt/C · SC-STRUCTURE: Adding more glass layers is not intrinsically a better material system.
+- **SP-RED-161** · L155 · adapt/C · SC-MOTION: Pointer-following border illumination is optional and needs useful focus hierarchy, input alternatives and measured cost.
+- **SP-RED-162** · L156 · adapt/C · SC-MEDIA: A fixed grain layer is optional material treatment, not necessary to make a digital page authentic.
+- **SP-RED-163** · L156 · adapt/F · SC-MEDIA: Decorative overlays must not intercept pointer input.
+- **SP-RED-164** · L157 · adapt/C · SC-STRUCTURE: Background-tinted shadows are optional coherent material treatment, not a ban on all neutral shadows.
+- **SP-RED-165** · L161 · adapt/C · SC-WORKFLOW: The proposed visual-impact/risk ordering is a heuristic, not measured proof of maximum benefit or minimum regression.
+- **SP-RED-166** · L163 · adapt/C · SC-TYPE: A font swap can be considered, but installation/rights/copy layout make it neither automatically lowest-risk nor obligatory first.
+- **SP-RED-167** · L164 · adapt/C · SC-COLOR: Resolve actual palette clashes and inappropriate saturation before arbitrary novelty.
+- **SP-RED-168** · L165 · adapt/C · SC-BEHAVIOR: Provide meaningful hover/pressed feedback where applicable rather than effects merely to feel alive.
+- **SP-RED-169** · L166 · adapt/C · SC-COMPOSITION: Verify grid/content measure and consistent grouping space in the real layout.
+- **SP-RED-170** · L167 · adapt/C · SC-DIRECTION: Replace an actually harmful generic component only when the alternative better serves the task; novelty alone is not an upgrade.
+- **SP-RED-171** · L168 · adapt/F · SC-BEHAVIOR: Relevant loading, empty and error states are functional responsibilities, not optional finishing decoration.
+- **SP-RED-172** · L169 · adapt/C · SC-TYPE: Refine actual type hierarchy and spacing without equating premium styling with completion.
+- **SP-RED-173** · L173 · adapt/C · SC-ENGINEERING: Preserve the existing framework/styling stack for this scoped refinement unless the user separately authorizes migration.
+- **SP-RED-174** · L174 · adopt/F · SC-BEHAVIOR: Preserve existing required functionality.
+- **SP-RED-175** · L174 · adapt/C · SC-WORKFLOW: Run affected checks after a coherent change batch; a test instruction is not an executed result.
+- **SP-RED-176** · L175 · adopt/F · SC-INTEGRITY: Inspect actual dependency files before importing a new library.
+- **SP-RED-177** · L176 · adapt/C · SC-ENGINEERING: Confirm the installed Tailwind version before applying version-specific configuration changes.
+- **SP-RED-178** · L177 · adapt/C · SC-ENGINEERING: A frameworkless project may use its existing vanilla CSS rather than inventing a new framework dependency.
+- **SP-RED-179** · L178 · adapt/C · SC-WORKFLOW: Keep changes reviewable and focused.
+- **SP-RED-180** · L178 · adapt/C · SC-WORKFLOW: Prefer targeted changes for refinement while respecting an explicitly requested full redesign scope.
+- **SP-RED-181** · L10 · adapt/C · SC-WORKFLOW: Inspect then diagnose before a scoped repair; adapt the staged sequence proportionately rather than treating ceremony as evidence.
+- **SP-RED-182** · L20 · adapt/C · SC-WORKFLOW: Check and correct real applicable typography problems, not every named pattern regardless of product fit.
+- **SP-RED-183** · L134 · adapt/C · SC-DIRECTION: Upgrade techniques are optional candidates chosen for actual product benefit, not compulsory replacements for standard usable UI.
+- **SP-RED-056.F** · L54 · adapt/F · SC-COMPOSITION: Overlap must not obscure required content or input targets.
+- **SP-RED-146.F** · L139 · adapt/F · SC-MEDIA: Image/video-filled typography must preserve legible semantic text.
+- **SP-RED-147.F** · L142 · adapt/F · SC-COMPOSITION: Off-grid overlap/bleed must not clip required information or targets.
+- **SP-RED-150.F** · L144 · adapt/F · SC-MOTION: Pinned stacking must preserve scrolling control, required content and reduced-motion access.
+- **SP-RED-151.F** · L145 · adapt/F · SC-MOTION: Split scroll must preserve navigation and task order; respect applicable reduced-motion/user-control requirements.
+- **SP-RED-157.F** · L151 · adapt/F · SC-MOTION: Reveals must preserve visible fallback and accessible semantic content.
+
+## Accountability and limits
+
+JSON preserves commit, full source/line hashes, exact loci, original disposition rationale, per-line context/structural/duplicate exclusions, policy and original53 purpose links. No blanket file atom or whole-file exemption. Links are not detector equivalence. All four sources were enumerated manually; no regex is semantic proof. External assets, tool availability, current official docs, rights and rendered/runtime success are not established. This shard does not certify all40 Taste files or R9 completion.
+
+Adaptation-added `.F` safeguards (except source-explicit MINI-088.F pointer noninterception) are local Prismora floors applied to source recipes, not asserted literal upstream injunctions. Their provenance role is explicit in JSON.

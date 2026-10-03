@@ -1,0 +1,6 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Prismora local inspection configuration",
+ "type":"object","required":["schema_version","environment","surface_contracts"],
+ "properties":{"schema_version":{"const":2},"environment":{"type":"object","required":["boundary","base_url"],"properties":{"boundary":{"enum":["local-fixture","local-mock","local-readonly"]},"base_url":{"type":["string","null"]}}},"surface_contracts":{"type":"array","items":{"type":"object","required":["id","status"],"properties":{"id":{"type":"string","minLength":1},"status":{"enum":["observed","proposed","unknown"]}}}},"widths":{"type":"array","items":{"type":"integer","minimum":200,"maximum":3840}},"allowed_scopes":{"type":"array","items":{"enum":["project"]}},"exclusions":{"type":"array","items":{"type":"string"}}}
+}

@@ -1,1 +1,39 @@
-{"name":"prismora-browser-tools","version":"0.1.0","private":true,"type":"module","scripts":{"test:browser":"node --test tests/browser/*.test.mjs"},"devDependencies":{"@playwright/test":"1.62.1","@axe-core/playwright":"4.13.0"}}
+{
+  "name": "prismora",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:browser": "node --test tests/browser/*.test.mjs",
+    "test:v02": "node --test tests/v02/*.test.mjs"
+  },
+  "bin": {
+    "prismora": "bin/prismora.mjs"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "runtime",
+    "skills",
+    "scripts/*.py",
+    "scripts/browser/*.mjs",
+    "src/**/*.py",
+    "schemas",
+    "templates",
+    "assets",
+    "docs",
+    "modes.json",
+    ".codex-plugin",
+    ".agents/plugins",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md"
+  ],
+  "dependencies": {
+    "@playwright/test": "1.62.1",
+    "@axe-core/playwright": "4.13.0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "case": "O2R",
+  "arm": "baseline",
+  "phase": "frozen-first-output",
+  "harness_version": "process-group-stop-and-byte-snapshot-v2",
+  "snapshot_path": "frozen/index.html",
+  "model": {
+    "requested": "gpt-5.6-sol",
+    "reported": "per-call CLI selection; no hidden backend identity inferred"
+  },
+  "exit_code": 0,
+  "turn_completed": true,
+  "duration_seconds": 183.92,
+  "timeout": null,
+  "guidance_manifest": [],
+  "brief_sha256": "e7b23e11ae6a1555f7d65c17a2f1e96f7787d84ec2e085779f6f72c1b559969f",
+  "prompt_sha256": "5df3eadefae1e003962adf4d390acc7bea5eb52551affe57a66de842d87def63",
+  "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "index_sha256": "1bb65ba4400b07942a858adc648e344320c130097cd1bc9c5b8916d09aeb7fb5",
+  "tool_calls": 3,
+  "usage": [
+    {
+      "input_tokens": 140521,
+      "cached_input_tokens": 121472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 7104,
+      "reasoning_output_tokens": 287
+    }
+  ],
+  "limits": [
+    "Guidance-only not full upstream engine.",
+    "N=1/case/arm; no statistical/global ranking.",
+    "No browser proof during generation; actual QA follows.",
+    "Raw host events retained privately in scratch, not published."
+  ]
+}

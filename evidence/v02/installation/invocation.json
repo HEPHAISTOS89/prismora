@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "plugin_version": "0.2.0",
+  "requested_model": "gpt-5.6-sol",
+  "reported_identity": "per-call CLI selection, not independent backend identity",
+  "exit_code": 0,
+  "turn_completed": true,
+  "timeout": false,
+  "elapsed_seconds": 51.76,
+  "installed_skill_reads_exit_zero": true,
+  "reads": [
+    {
+      "path": "skills/prismora/SKILL.md",
+      "observed_read_commands": 1,
+      "exit_zero": true
+    },
+    {
+      "path": "skills/prismora-brief/SKILL.md",
+      "observed_read_commands": 1,
+      "exit_zero": true
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/index.json",
+      "observed_read_commands": 1,
+      "exit_zero": true
+    }
+  ],
+  "claims_browser_execution": false,
+  "automatic_skill_discovery_in_model_context": false,
+  "source_files": [
+    {
+      "path": "skills/prismora/SKILL.md",
+      "sha256": "1dcc9535182593556f5a132db0967bd19339f1796fa2f4fe75f7c0a2f85095c9"
+    },
+    {
+      "path": "skills/prismora-brief/SKILL.md",
+      "sha256": "52148e58b12ce80c5b89d5dbac7764a14663ab51286e34a98a71c6963f92c899"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/index.json",
+      "sha256": "e4c16d739064dc9f972cdc4b0f02215d9d2784afa0111121585de51f1f9c12f1"
+    }
+  ],
+  "response_sha256": "cec489211fd452358b935db6e24f526307d07e82701cb3548df07f2e4eff146c",
+  "limits": [
+    "Explicit installed-path reads after supported plugin invocation; no implicit selection claimed.",
+    "Read-only forward contract test, not generated UI/browser or performance certification.",
+    "Raw host/provider events kept in private scratch, not published."
+  ]
+}

@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Écluse — File créateurs</title>
+  <style>
+    :root {
+      --ink: #17211f;
+      --muted: #65706d;
+      --paper: #f4f1e9;
+      --panel: #fffdf7;
+      --line: #d7d2c7;
+      --teal: #176c66;
+      --teal-soft: #dbe9e5;
+      --copper: #a34f2d;
+      --copper-soft: #f1dfd3;
+      --amber: #8a6417;
+      --amber-soft: #f3e7bd;
+      --violet: #625483;
+      --violet-soft: #e7e1f0;
+      --shadow: 0 18px 50px rgba(29, 40, 36, .08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { margin: 0; min-width: 280px; }
+    button, input, select { font: inherit; }
+    button, select { cursor: pointer; }
+    button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+      outline: 3px solid #0b77d0;
+      outline-offset: 3px;
+    }
+
+    .shell { max-width: 1480px; margin: auto; padding: 0 34px 42px; }
+    header {
+      min-height: 116px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--ink);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-mark { width: 39px; height: 39px; position: relative; border: 1px solid var(--ink); border-radius: 50%; }
+    .brand-mark::before, .brand-mark::after { content: ""; position: absolute; background: var(--ink); }
+    .brand-mark::before { width: 1px; height: 47px; left: 18px; top: -5px; transform: rotate(32deg); }
+    .brand-mark::after { width: 9px; height: 9px; border-radius: 50%; right: -3px; top: 5px; background: var(--copper); }
+    .brand strong { display: block; font-size: 18px; letter-spacing: -.03em; }
+    .brand small { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
+    .fixture-flag { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); text-align: right; }
+    .fixture-flag::before { content: ""; width: 8px; height: 8px; background: var(--copper); border-radius: 50%; flex: 0 0 auto; }
+
+    .intro { padding: 43px 0 31px; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 24px; }
+    h1 { margin: 0; max-width: 760px; font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 68px); line-height: .98; letter-spacing: -.055em; }
+    h1 span { color: var(--teal); }
+    .snapshot { text-align: right; padding-bottom: 3px; }
+    .snapshot strong { display: block; font-size: 28px; letter-spacing: -.04em; }
+    .snapshot span { color: var(--muted); font-size: 12px; }
+
+    .toolbar { display: grid; grid-template-columns: minmax(220px, 1fr) auto; gap: 12px; margin-bottom: 16px; }
+    .search-wrap { position: relative; }
+    .search-wrap label { position: absolute; left: 16px; top: 10px; color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
+    #search { width: 100%; height: 62px; padding: 25px 48px 8px 16px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); background: var(--panel); }
+    #clearSearch { position: absolute; right: 10px; top: 13px; width: 36px; height: 36px; border: 0; background: transparent; border-radius: 50%; color: var(--muted); font-size: 20px; display: none; }
+    .filters { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
+    .filter { border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); padding: 10px 14px; }
+    .filter[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: white; }
+
+    .workspace { display: grid; grid-template-columns: minmax(500px, 1.12fr) minmax(390px, .88fr); gap: 16px; align-items: start; }
+    .queue, .detail { border: 1px solid var(--line); background: rgba(255, 253, 247, .78); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .section-head { min-height: 62px; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .section-head h2 { margin: 0; font-size: 13px; text-transform: uppercase; letter-spacing: .12em; }
+    .section-head span { color: var(--muted); font-size: 12px; }
+    .records { list-style: none; margin: 0; padding: 0; }
+    .record { border-bottom: 1px solid var(--line); }
+    .record:last-child { border-bottom: 0; }
+    .record-btn { position: relative; width: 100%; border: 0; padding: 21px 20px 20px 25px; display: grid; grid-template-columns: 106px 1fr auto; gap: 16px; align-items: center; text-align: left; background: transparent; color: var(--ink); }
+    .record-btn::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: transparent; }
+    .record-btn:hover { background: #fffdf7; }
+    .record-btn[aria-current="true"] { background: #fffdf7; }
+    .record-btn[aria-current="true"]::before { background: var(--teal); }
+    .ref { color: var(--muted); font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; }
+    .status { display: inline-flex; width: max-content; margin-top: 7px; padding: 4px 8px; border-radius: 4px; font-size: 10px; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; }
+    .status.pending { color: var(--amber); background: var(--amber-soft); }
+    .status.ready { color: var(--teal); background: var(--teal-soft); }
+    .status.processing { color: var(--violet); background: var(--violet-soft); }
+    .status.blocked { color: var(--copper); background: var(--copper-soft); }
+    .who strong { display: block; font-size: 17px; letter-spacing: -.02em; }
+    .who span { display: block; color: var(--muted); font-size: 12px; margin-top: 5px; }
+    .amount { font: 400 19px Georgia, serif; white-space: nowrap; }
+    .local-dot { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--teal); vertical-align: 2px; }
+
+    .empty { display: none; padding: 58px 25px; text-align: center; }
+    .empty strong { display: block; font: 400 26px Georgia, serif; }
+    .empty p { color: var(--muted); margin: 9px auto 20px; max-width: 330px; font-size: 13px; line-height: 1.5; }
+    .secondary { border: 1px solid var(--ink); border-radius: 9px; padding: 10px 14px; background: transparent; color: var(--ink); }
+
+    .detail { position: sticky; top: 16px; background: var(--ink); color: #f9f6ee; border-color: var(--ink); }
+    .detail .section-head { border-color: #40504c; }
+    .detail .section-head span { color: #aab5b1; }
+    .detail-body { padding: 29px 30px 27px; }
+    .detail-topline { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .detail-id { color: #aab5b1; font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; }
+    .detail-body h3 { margin: 20px 0 8px; font: 400 clamp(31px, 3vw, 45px)/1 Georgia, serif; letter-spacing: -.04em; }
+    .detail-amount { color: #aab5b1; font-size: 14px; }
+    .signal { margin: 31px 0 0; padding: 21px 0; border-top: 1px solid #40504c; border-bottom: 1px solid #40504c; display: grid; grid-template-columns: 34px 1fr; gap: 14px; }
+    .signal-mark { width: 29px; height: 29px; border-radius: 50%; display: grid; place-items: center; background: var(--copper); font-weight: 700; }
+    .signal h4 { margin: 0 0 5px; font-size: 13px; }
+    .signal p { margin: 0; color: #c5cecb; font-size: 13px; line-height: 1.45; }
+    .next { margin: 24px 0 22px; }
+    .eyebrow { display: block; margin-bottom: 8px; color: #8fa19c; text-transform: uppercase; letter-spacing: .11em; font-size: 10px; font-weight: 700; }
+    .next p { margin: 0; font-size: 15px; line-height: 1.5; }
+    .action { width: 100%; min-height: 52px; padding: 12px 18px; border: 1px solid #eee8dd; border-radius: 10px; background: #eee8dd; color: var(--ink); font-weight: 700; }
+    .action:hover { background: white; }
+    .action.selected { background: transparent; color: #eee8dd; }
+    .action:disabled { cursor: not-allowed; opacity: .55; }
+    .action-note { margin: 10px 0 0; color: #8fa19c; font-size: 11px; line-height: 1.45; }
+    .mobile-close { display: none; }
+    .toast { position: fixed; z-index: 10; bottom: 22px; left: 50%; transform: translate(-50%, 20px); padding: 12px 18px; background: white; color: var(--ink); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); font-size: 13px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    footer { display: flex; justify-content: space-between; gap: 20px; padding: 24px 3px 0; color: var(--muted); font-size: 11px; }
+
+    @media (max-width: 840px) {
+      .shell { padding-inline: 18px; }
+      .workspace { grid-template-columns: 1fr; }
+      .detail { position: static; }
+      .intro { padding-top: 33px; }
+      .record-btn { grid-template-columns: 95px 1fr auto; }
+    }
+    @media (max-width: 560px) {
+      .shell { padding: 0 12px 26px; }
+      header { min-height: 85px; }
+      .brand small { display: none; }
+      .fixture-flag { max-width: 135px; }
+      .intro { display: block; padding: 31px 4px 25px; }
+      h1 { font-size: 42px; }
+      .snapshot { text-align: left; display: flex; align-items: baseline; gap: 7px; margin-top: 17px; }
+      .snapshot strong { font-size: 20px; }
+      .toolbar { display: block; }
+      .filters { margin-top: 10px; overflow-x: auto; flex-wrap: nowrap; padding: 2px 1px 5px; }
+      .filter { white-space: nowrap; }
+      .workspace { gap: 12px; }
+      .record-btn { grid-template-columns: 75px minmax(0, 1fr); gap: 10px; padding: 18px 13px 18px 18px; }
+      .amount { grid-column: 2; font-size: 16px; margin-top: -3px; }
+      .who strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .detail-body { padding: 24px 20px; }
+      .detail-body h3 { font-size: 35px; }
+      footer { display: block; line-height: 1.5; }
+      footer span { display: block; }
+    }
+    @media (max-width: 340px) {
+      .brand-mark { width: 34px; height: 34px; }
+      .brand-mark::before { left: 16px; height: 41px; }
+      .fixture-flag { max-width: 115px; font-size: 10px; }
+      h1 { font-size: 37px; }
+      .record-btn { grid-template-columns: 67px minmax(0, 1fr); }
+      .status { font-size: 9px; padding-inline: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand" aria-label="Écluse, espace opérateur">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span><strong>Écluse</strong><small>Espace opérateur</small></span>
+      </div>
+      <div class="fixture-flag">Données fictives · prototype local</div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <h1 id="page-title">Ce qui demande<br><span>votre attention.</span></h1>
+        <div class="snapshot" aria-label="Résumé de la file"><strong id="attentionCount">2</strong><span>blocages à traiter</span></div>
+      </section>
+
+      <section aria-label="Outils de la file">
+        <div class="toolbar">
+          <div class="search-wrap">
+            <label for="search">Rechercher un dossier</label>
+            <input id="search" type="search" autocomplete="off" placeholder="Nom ou référence…">
+            <button id="clearSearch" type="button" aria-label="Effacer la recherche">×</button>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrer par état">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">Tous · 4</button>
+            <button class="filter" type="button" data-filter="attention" aria-pressed="false">À traiter · 2</button>
+            <button class="filter" type="button" data-filter="ready" aria-pressed="false">Prêt · 1</button>
+            <button class="filter" type="button" data-filter="processing" aria-pressed="false">En cours · 1</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="workspace">
+        <section class="queue" aria-labelledby="queue-title">
+          <div class="section-head"><h2 id="queue-title">File active</h2><span id="resultCount" aria-live="polite">4 dossiers</span></div>
+          <ul class="records" id="records"></ul>
+          <div class="empty" id="emptyState">
+            <strong>Aucun dossier ici.</strong>
+            <p>Modifiez la recherche ou revenez à l’ensemble de la file.</p>
+            <button class="secondary" id="resetFilters" type="button">Réinitialiser les filtres</button>
+          </div>
+        </section>
+
+        <aside class="detail" aria-labelledby="detail-name">
+          <div class="section-head"><h2>Dossier sélectionné</h2><span id="selectionLabel">1 sur 4</span></div>
+          <div class="detail-body">
+            <div class="detail-topline">
+              <span class="detail-id" id="detail-id"></span>
+              <span class="status" id="detail-status"></span>
+            </div>
+            <h3 id="detail-name"></h3>
+            <div class="detail-amount" id="detail-amount"></div>
+            <div class="signal">
+              <div class="signal-mark" id="signal-mark" aria-hidden="true">!</div>
+              <div><h4 id="signal-title"></h4><p id="signal-copy"></p></div>
+            </div>
+            <div class="next"><span class="eyebrow">Prochaine action permise</span><p id="next-copy"></p></div>
+            <button class="action" id="localAction" type="button"></button>
+            <p class="action-note" id="action-note"></p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <span>4 enregistrements synthétiques fournis · aucune transaction réelle</span>
+      <span>État local uniquement · aucune synchronisation</span>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const records = [
+      { id: 'CR-01', name: 'Atelier Nord', status: 'pending', label: 'En attente', amount: 240, blocker: 'Document manquant', detail: 'Le dossier ne peut pas avancer tant que la pièce attendue n’est pas disponible.', next: 'Contacter Atelier Nord pour demander le document manquant.' },
+      { id: 'CR-02', name: 'Studio Lune', status: 'ready', label: 'Prêt', amount: 180, blocker: 'Documents complets', detail: 'Les documents requis sont présents. Aucun blocage n’est signalé dans cette simulation.', next: 'Ajouter le dossier à votre sélection locale de préparation.' },
+      { id: 'CR-03', name: 'Collectif Rivage', status: 'processing', label: 'En cours', amount: 95, blocker: 'Simulation locale', detail: 'Le traitement est simulé localement. Aucune progression serveur n’existe.', next: 'Consulter l’état sans intervenir et attendre la fin de la simulation.' },
+      { id: 'CR-04', name: 'Camille Demo', status: 'blocked', label: 'Bloqué', amount: 320, blocker: 'Examen d’identité requis', detail: 'Une revue d’identité est nécessaire. Ce prototype ne permet ni de la valider ni de lever le blocage.', next: 'Transmettre le dossier au canal de revue d’identité prévu par votre procédure.' }
+    ];
+
+    let selectedId = 'CR-01';
+    let activeFilter = 'all';
+    let preparedId = null;
+    const list = document.querySelector('#records');
+    const search = document.querySelector('#search');
+    const clearSearch = document.querySelector('#clearSearch');
+    const empty = document.querySelector('#emptyState');
+    const detail = document.querySelector('.detail');
+    const statusDescriptions = {
+      pending: 'En attente d’un élément externe',
+      ready: 'Complet et disponible pour préparation',
+      processing: 'Traitement simulé en cours',
+      blocked: 'Action suspendue jusqu’à revue'
+    };
+
+    function visibleRecords() {
+      const term = search.value.trim().toLocaleLowerCase('fr');
+      return records.filter(record => {
+        const filterMatch = activeFilter === 'all' || record.status === activeFilter || (activeFilter === 'attention' && ['pending', 'blocked'].includes(record.status));
+        return filterMatch && (`${record.id} ${record.name}`).toLocaleLowerCase('fr').includes(term);
+      });
+    }
+
+    function renderList() {
+      const visible = visibleRecords();
+      list.innerHTML = '';
+      visible.forEach(record => {
+        const item = document.createElement('li');
+        item.className = 'record';
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'record-btn';
+        button.dataset.id = record.id;
+        button.setAttribute('aria-current', String(record.id === selectedId));
+        button.setAttribute('aria-label', `${record.id}, ${record.name}, ${record.label}, ${record.amount} euros`);
+        button.innerHTML = `<span><span class="ref">${record.id}</span><span class="status ${record.status}">${record.label}</span></span><span class="who"><strong>${record.name}${preparedId === record.id ? '<i class="local-dot" title="Sélection locale"></i>' : ''}</strong><span>${statusDescriptions[record.status]}</span></span><span class="amount">${record.amount} EUR</span>`;
+        button.addEventListener('click', () => selectRecord(record.id));
+        item.append(button);
+        list.append(item);
+      });
+      const n = visible.length;
+      document.querySelector('#resultCount').textContent = `${n} dossier${n > 1 ? 's' : ''}`;
+      empty.style.display = n ? 'none' : 'block';
+      list.hidden = !n;
+      if (n && !visible.some(r => r.id === selectedId)) selectRecord(visible[0].id, false);
+      document.querySelector('#selectionLabel').textContent = n ? `${Math.max(1, visible.findIndex(r => r.id === selectedId) + 1)} sur ${n}` : 'Aucun résultat';
+      detail.hidden = !n;
+    }
+
+    function selectRecord(id, rerender = true) {
+      selectedId = id;
+      const record = records.find(r => r.id === id);
+      document.querySelector('#detail-id').textContent = record.id;
+      document.querySelector('#detail-name').textContent = record.name;
+      document.querySelector('#detail-amount').textContent = `${record.amount} EUR · montant fictif`;
+      const status = document.querySelector('#detail-status');
+      status.className = `status ${record.status}`;
+      status.textContent = record.label;
+      document.querySelector('#signal-title').textContent = record.blocker;
+      document.querySelector('#signal-copy').textContent = record.detail;
+      document.querySelector('#next-copy').textContent = record.next;
+      const mark = document.querySelector('#signal-mark');
+      mark.textContent = record.status === 'ready' ? '✓' : record.status === 'processing' ? '…' : '!';
+      mark.style.background = record.status === 'ready' ? 'var(--teal)' : record.status === 'processing' ? 'var(--violet)' : record.status === 'pending' ? 'var(--amber)' : 'var(--copper)';
+      const action = document.querySelector('#localAction');
+      const note = document.querySelector('#action-note');
+      action.disabled = record.status !== 'ready';
+      action.classList.toggle('selected', preparedId === record.id);
+      if (record.status === 'ready') {
+        action.textContent = preparedId === record.id ? 'Retirer de ma sélection locale' : 'Ajouter à ma sélection locale';
+        note.textContent = 'Action réversible dans cette page. Aucun paiement n’est lancé et aucun statut réel ne change.';
+      } else {
+        action.textContent = record.status === 'processing' ? 'Aucune action pendant le traitement' : 'Action indisponible tant que le blocage persiste';
+        note.textContent = 'Le prototype affiche le blocage sans le supprimer ni prétendre agir sur un système réel.';
+      }
+      if (rerender) renderList();
+    }
+
+    function showToast(message) {
+      const toast = document.querySelector('#toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+      window.clearTimeout(showToast.timer);
+      showToast.timer = window.setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter;
+      document.querySelectorAll('.filter').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      renderList();
+    }));
+    search.addEventListener('input', () => { clearSearch.style.display = search.value ? 'block' : 'none'; renderList(); });
+    clearSearch.addEventListener('click', () => { search.value = ''; clearSearch.style.display = 'none'; search.focus(); renderList(); });
+    document.querySelector('#resetFilters').addEventListener('click', () => {
+      search.value = ''; clearSearch.style.display = 'none'; activeFilter = 'all';
+      document.querySelectorAll('.filter').forEach(item => item.setAttribute('aria-pressed', String(item.dataset.filter === 'all')));
+      renderList(); search.focus();
+    });
+    document.querySelector('#localAction').addEventListener('click', () => {
+      if (selectedId !== 'CR-02') return;
+      preparedId = preparedId === selectedId ? null : selectedId;
+      selectRecord(selectedId);
+      showToast(preparedId ? 'Studio Lune ajouté à la sélection locale.' : 'Studio Lune retiré de la sélection locale.');
+    });
+
+    selectRecord(selectedId);
+  </script>
+</body>
+</html>

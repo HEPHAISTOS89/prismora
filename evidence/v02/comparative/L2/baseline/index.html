@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Flowmind, un aperçu local pour retrouver un rythme de concentration plus calme.">
+  <title>Flowmind — Revenir à l’essentiel</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f2f3ee;
+      --muted: #aeb5ac;
+      --dim: #777f78;
+      --night: #0b0e0d;
+      --panel: #131816;
+      --line: rgba(231, 239, 232, .14);
+      --mint: #9de2c4;
+      --mint-strong: #b8f2d8;
+      --copper: #d89a6a;
+      --error: #ffb4a6;
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 280px;
+      background:
+        radial-gradient(circle at 70% 6%, rgba(33, 109, 83, .13), transparent 27rem),
+        var(--night);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+
+    a { color: inherit; }
+    button, input { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid var(--mint); outline-offset: 4px; }
+    .skip-link {
+      position: fixed; z-index: 30; left: 1rem; top: 1rem; transform: translateY(-180%);
+      background: var(--ink); color: var(--night); padding: .75rem 1rem; border-radius: .5rem;
+    }
+    .skip-link:focus { transform: none; }
+
+    .shell { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      border-bottom: 1px solid transparent;
+      background: rgba(11, 14, 13, .84); backdrop-filter: blur(14px);
+    }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; font-weight: 720; letter-spacing: -.03em; }
+    .brand-mark { width: 18px; height: 18px; border: 1px solid var(--mint); border-radius: 50%; position: relative; }
+    .brand-mark::after { content: ""; position: absolute; inset: 4px; border-radius: inherit; background: var(--mint); }
+    nav ul { list-style: none; display: flex; align-items: center; gap: 1.6rem; margin: 0; padding: 0; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .9rem; }
+    nav a:hover { color: var(--ink); }
+    .nav-cta { border: 1px solid var(--line); padding: .66rem 1rem; border-radius: 999px; }
+
+    main { overflow: hidden; }
+    .hero { min-height: calc(100svh - 78px); display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 3rem; padding-block: 5rem; }
+    .eyebrow { margin: 0 0 1.25rem; color: var(--mint); font-size: .74rem; text-transform: uppercase; letter-spacing: .18em; font-weight: 700; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 750px; margin-bottom: 1.5rem; font-size: clamp(3.5rem, 7vw, 7rem); line-height: .89; letter-spacing: -.075em; font-weight: 610; }
+    h1 em { color: var(--mint); font-family: Georgia, serif; font-weight: 400; }
+    .hero-copy { max-width: 560px; color: var(--muted); font-size: clamp(1.05rem, 1.6vw, 1.25rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2.1rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .8rem 1.25rem; border: 1px solid transparent; border-radius: 999px; background: var(--mint); color: #0a2118; font-weight: 750; text-decoration: none; cursor: pointer; }
+    .button:hover { background: var(--mint-strong); }
+    .button.secondary { background: transparent; color: var(--ink); border-color: var(--line); }
+    .button.secondary:hover { border-color: var(--muted); background: rgba(255,255,255,.035); }
+
+    .visual { position: relative; min-height: 620px; display: grid; place-items: center; }
+    .halo { position: absolute; width: min(92%, 520px); aspect-ratio: 1; border: 1px solid var(--line); border-radius: 50%; animation: breathe 8s ease-in-out infinite; }
+    .halo::before, .halo::after { content: ""; position: absolute; inset: 12%; border: inherit; border-radius: inherit; }
+    .halo::after { inset: 25%; }
+    .art { width: min(100%, 530px); height: auto; filter: saturate(.8) contrast(1.05); animation: float 7s ease-in-out infinite; }
+    .micro-note { position: absolute; right: 0; bottom: 12%; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: rgba(11,14,13,.8); color: var(--muted); font-size: .78rem; }
+
+    .section { padding-block: 8rem; border-top: 1px solid var(--line); scroll-margin-top: 78px; }
+    .section-head { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 4rem; align-items: end; }
+    h2 { margin-bottom: 0; font-size: clamp(2.5rem, 5vw, 5rem); line-height: .98; letter-spacing: -.055em; font-weight: 590; }
+    .section-head p { max-width: 480px; margin: 0; color: var(--muted); justify-self: end; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
+    .step { min-height: 260px; padding: 2rem 2rem 2rem 0; }
+    .step + .step { padding-left: 2rem; border-left: 1px solid var(--line); }
+    .step span { display: block; color: var(--copper); font: italic 1.25rem Georgia, serif; margin-bottom: 4rem; }
+    .step h3 { font-size: 1.15rem; }
+    .step p { color: var(--muted); font-size: .94rem; }
+
+    .session-layout { display: grid; grid-template-columns: .7fr 1.3fr; gap: 2rem; align-items: stretch; }
+    .session-copy { padding: 2rem 2rem 2rem 0; }
+    .session-copy p { color: var(--muted); max-width: 380px; }
+    .session-card { position: relative; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(25,33,29,.95), rgba(14,18,16,.95)); padding: clamp(1.4rem, 4vw, 3rem); overflow: hidden; }
+    .session-card::before { content: ""; position: absolute; width: 250px; height: 250px; border-radius: 50%; background: rgba(63, 170, 128, .12); filter: blur(30px); right: -70px; top: -100px; }
+    .session-top { position: relative; display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .82rem; }
+    .status { display: inline-flex; align-items: center; gap: .5rem; color: var(--ink); }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--dim); }
+    .is-running .status-dot { background: var(--mint); box-shadow: 0 0 0 5px rgba(157,226,196,.1); }
+    .timer { position: relative; margin: clamp(2rem, 8vw, 5.5rem) 0 3rem; font-size: clamp(4.4rem, 12vw, 9rem); line-height: .8; letter-spacing: -.075em; font-variant-numeric: tabular-nums; }
+    .timer-controls { position: relative; display: flex; flex-wrap: wrap; gap: .75rem; }
+    .timer-controls button { min-width: 120px; }
+    .timer-note { position: relative; margin: 1.5rem 0 0; color: var(--dim); font-size: .78rem; }
+
+    .ritual { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .ritual article { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; }
+    .ritual article:nth-child(even) { margin-left: 2rem; }
+    .ritual small { color: var(--copper); }
+    .ritual h3 { margin: 2rem 0 .5rem; font-size: 1.25rem; }
+    .ritual p { color: var(--muted); }
+
+    .join { text-align: center; padding-bottom: 9rem; }
+    .join h2 { max-width: 850px; margin-inline: auto; }
+    .join > p { max-width: 570px; margin: 1.5rem auto 2.5rem; color: var(--muted); }
+    form { max-width: 580px; margin-inline: auto; text-align: left; }
+    label { display: block; margin-bottom: .6rem; color: var(--muted); font-size: .85rem; }
+    .field-row { display: flex; gap: .7rem; }
+    input[type="email"] { min-width: 0; flex: 1; min-height: 54px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); padding: .8rem 1.25rem; }
+    input[type="email"]::placeholder { color: var(--dim); }
+    input[aria-invalid="true"] { border-color: var(--error); }
+    .form-message { min-height: 1.5em; margin: .75rem .7rem 0; color: var(--muted); font-size: .85rem; }
+    .form-message.error { color: var(--error); }
+    .form-message.success { color: var(--mint); }
+
+    footer { border-top: 1px solid var(--line); }
+    .footer-inner { min-height: 110px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; color: var(--dim); font-size: .82rem; }
+    .motion-toggle { border: 0; border-bottom: 1px solid var(--dim); background: transparent; color: var(--muted); padding: .25rem 0; cursor: pointer; }
+
+    @keyframes float { 50% { transform: translateY(-14px) rotate(1deg); } }
+    @keyframes breathe { 50% { transform: scale(1.04); opacity: .62; } }
+    .motion-paused *, .motion-paused *::before, .motion-paused *::after { animation-play-state: paused !important; }
+
+    @media (max-width: 800px) {
+      .shell { width: min(100% - 32px, 620px); }
+      nav li:not(:last-child) { display: none; }
+      .hero { grid-template-columns: 1fr; padding-block: 4rem; }
+      .visual { min-height: 430px; margin-top: -1rem; }
+      .section { padding-block: 5.5rem; }
+      .section-head, .session-layout { grid-template-columns: 1fr; }
+      .section-head p { justify-self: start; }
+      .steps { grid-template-columns: 1fr; }
+      .step { min-height: auto; padding: 1.7rem 0; }
+      .step + .step { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+      .step span { margin-bottom: 2rem; }
+      .session-copy { padding: 0; }
+      .timer { margin-block: 4rem 3rem; }
+    }
+
+    @media (max-width: 420px) {
+      .shell { width: calc(100% - 24px); }
+      .nav { min-height: 68px; }
+      .nav-cta { padding: .6rem .8rem; }
+      h1 { font-size: clamp(3.1rem, 17vw, 4.2rem); }
+      .hero { min-height: auto; padding-top: 3rem; }
+      .visual { min-height: 340px; }
+      .micro-note { bottom: 5%; }
+      .ritual { grid-template-columns: 1fr; }
+      .ritual article:nth-child(even) { margin-left: 0; }
+      .field-row { flex-direction: column; }
+      .field-row .button { width: 100%; }
+      .timer-controls .button { flex: 1; min-width: 100px; }
+      .footer-inner { padding-block: 1.4rem; align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header>
+    <div class="shell nav">
+      <a class="brand" href="#accueil" aria-label="Flowmind, accueil"><span class="brand-mark" aria-hidden="true"></span>Flowmind</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#methode">La méthode</a></li>
+          <li><a href="#session">Session</a></li>
+          <li><a href="#rituel">Le rituel</a></li>
+          <li><a class="nav-cta" href="#essayer">Découvrir</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="shell hero" id="accueil" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Un espace pour l’attention</p>
+        <h1 id="hero-title">Moins de bruit.<br><em>Plus d’élan.</em></h1>
+        <p class="hero-copy">Flowmind réunit intention, temps de concentration et pause dans un rythme simple — pour savoir quoi faire, maintenant.</p>
+        <div class="actions">
+          <a class="button" href="#essayer">Essayer l’aperçu</a>
+          <a class="button secondary" href="#session">Voir une session</a>
+        </div>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="halo"></div>
+        <img class="art" src="optical-prism-v1.png" alt="" width="700" height="700">
+        <span class="micro-note">Une chose à la fois</span>
+      </div>
+    </section>
+
+    <section class="section" id="methode" aria-labelledby="methode-title">
+      <div class="shell">
+        <div class="section-head">
+          <h2 id="methode-title">Un chemin net vers l’action.</h2>
+          <p>Pas de tableau à remplir pour remplir un tableau. Flowmind organise une courte séquence : choisir, se concentrer, puis fermer la boucle.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><span>01</span><h3>Choisir l’essentiel</h3><p>Formulez une intention claire et assez petite pour commencer sans négocier avec vous-même.</p></article>
+          <article class="step"><span>02</span><h3>Protéger le moment</h3><p>Lancez un temps dédié. Le minuteur reste lisible, sans statistiques inventées ni sollicitations.</p></article>
+          <article class="step"><span>03</span><h3>Faire une vraie pause</h3><p>Arrêtez, respirez, puis décidez consciemment de la suite au lieu d’enchaîner par automatisme.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="session" aria-labelledby="session-title">
+      <div class="shell session-layout">
+        <div class="session-copy">
+          <p class="eyebrow">Aperçu interactif</p>
+          <h2 id="session-title">Prenez cinq minutes.</h2>
+          <p>Testez un cycle local et réversible. Il continue dans cet onglet seulement, sans enregistrer aucune donnée.</p>
+        </div>
+        <div class="session-card" id="session-card">
+          <div class="session-top">
+            <span>Session courte</span>
+            <span class="status" aria-live="polite"><span class="status-dot" aria-hidden="true"></span><span id="status-text">Prête</span></span>
+          </div>
+          <div class="timer" id="timer" role="timer" aria-label="Temps restant">05:00</div>
+          <div class="timer-controls">
+            <button class="button" type="button" id="start-pause">Démarrer</button>
+            <button class="button secondary" type="button" id="reset">Réinitialiser</button>
+          </div>
+          <p class="timer-note">Aucune progression simulée : le décompte reflète uniquement cette session.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rituel" aria-labelledby="rituel-title">
+      <div class="shell">
+        <div class="section-head">
+          <h2 id="rituel-title">La concentration est un rythme.</h2>
+          <p>Un cadre léger pour entrer dans le travail, y rester sans tension inutile, et en sortir proprement.</p>
+        </div>
+        <div class="ritual">
+          <article><small>Avant</small><h3>Nommer l’intention</h3><p>Une phrase concrète réduit le flou : « terminer l’introduction » plutôt que « avancer ».</p></article>
+          <article><small>Pendant</small><h3>Garder le cap visible</h3><p>Le temps restant et l’action choisie suffisent. Le reste peut attendre.</p></article>
+          <article><small>Après</small><h3>Marquer la transition</h3><p>Une fin explicite aide à faire une pause sans conserver la tâche en arrière-plan.</p></article>
+          <article><small>Ensuite</small><h3>Choisir de nouveau</h3><p>Repartir, ajuster ou s’arrêter devient une décision, pas une inertie.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section join" id="essayer" aria-labelledby="join-title">
+      <div class="shell">
+        <p class="eyebrow">Aperçu local</p>
+        <h2 id="join-title">Faites un peu de place à ce qui compte.</h2>
+        <p>Saisissez votre adresse pour tester l’état de confirmation de cette maquette. Rien ne sera envoyé ni enregistré.</p>
+        <form id="preview-form" novalidate>
+          <label for="email">Adresse e-mail</label>
+          <div class="field-row">
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="vous@exemple.fr" aria-describedby="form-message" required>
+            <button class="button" type="submit">Continuer</button>
+          </div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite">Aucun envoi réel dans cet aperçu.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>Flowmind — concept de concentration calme.</span>
+      <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Mettre les animations en pause</button>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const DURATION = 5 * 60;
+      const timer = document.querySelector('#timer');
+      const card = document.querySelector('#session-card');
+      const startPause = document.querySelector('#start-pause');
+      const reset = document.querySelector('#reset');
+      const statusText = document.querySelector('#status-text');
+      let remaining = DURATION;
+      let intervalId = null;
+      let running = false;
+
+      const render = () => {
+        const minutes = Math.floor(remaining / 60).toString().padStart(2, '0');
+        const seconds = (remaining % 60).toString().padStart(2, '0');
+        timer.textContent = `${minutes}:${seconds}`;
+        document.title = running ? `${minutes}:${seconds} — Flowmind` : 'Flowmind — Revenir à l’essentiel';
+      };
+
+      const setState = (state) => {
+        running = state === 'running';
+        card.classList.toggle('is-running', running);
+        startPause.textContent = running ? 'Pause' : (remaining < DURATION && remaining > 0 ? 'Reprendre' : 'Démarrer');
+        statusText.textContent = state === 'running' ? 'En cours' : state === 'paused' ? 'En pause' : state === 'done' ? 'Terminée' : 'Prête';
+      };
+
+      const stopInterval = () => {
+        if (intervalId !== null) window.clearInterval(intervalId);
+        intervalId = null;
+      };
+
+      startPause.addEventListener('click', () => {
+        if (running) {
+          stopInterval();
+          setState('paused');
+          render();
+          return;
+        }
+        if (remaining === 0) remaining = DURATION;
+        setState('running');
+        render();
+        intervalId = window.setInterval(() => {
+          remaining = Math.max(0, remaining - 1);
+          render();
+          if (remaining === 0) {
+            stopInterval();
+            setState('done');
+            render();
+          }
+        }, 1000);
+      });
+
+      reset.addEventListener('click', () => {
+        stopInterval();
+        remaining = DURATION;
+        setState('ready');
+        render();
+      });
+
+      const form = document.querySelector('#preview-form');
+      const email = document.querySelector('#email');
+      const message = document.querySelector('#form-message');
+
+      const showMessage = (text, type) => {
+        message.textContent = text;
+        message.className = `form-message ${type}`;
+      };
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        email.setAttribute('aria-invalid', 'false');
+        if (!email.value.trim()) {
+          email.setAttribute('aria-invalid', 'true');
+          showMessage('Saisissez une adresse e-mail pour continuer.', 'error');
+          email.focus();
+          return;
+        }
+        if (!email.validity.valid) {
+          email.setAttribute('aria-invalid', 'true');
+          showMessage('Cette adresse semble incomplète. Exemple : vous@exemple.fr', 'error');
+          email.focus();
+          return;
+        }
+        showMessage('Aperçu local confirmé — aucune inscription ni donnée envoyée.', 'success');
+      });
+
+      email.addEventListener('input', () => {
+        if (email.getAttribute('aria-invalid') === 'true') {
+          email.setAttribute('aria-invalid', 'false');
+          showMessage('Vous pouvez corriger l’adresse puis réessayer.', '');
+        }
+      });
+
+      const motionToggle = document.querySelector('#motion-toggle');
+      motionToggle.addEventListener('click', () => {
+        const paused = document.body.classList.toggle('motion-paused');
+        motionToggle.setAttribute('aria-pressed', String(paused));
+        motionToggle.textContent = paused ? 'Relancer les animations' : 'Mettre les animations en pause';
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

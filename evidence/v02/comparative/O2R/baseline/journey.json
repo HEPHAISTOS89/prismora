@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "kind": "common-outcome-browser-journey",
+  "case": "O2R",
+  "arm": "baseline",
+  "source_sha256": "1bb65ba4400b07942a858adc648e344320c130097cd1bc9c5b8916d09aeb7fb5",
+  "generation_turn_completed": true,
+  "generation_exit_code": 0,
+  "created_at": "2026-10-03T12:34:34.952Z",
+  "boundary": "isolated-local-synthetic",
+  "widths": [
+    {
+      "width": 1440,
+      "reduced_motion": "reduce",
+      "events": [
+        {
+          "name": "filter ready",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-02",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter pending",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-01",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter blocked",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-04",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter processing",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-03",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "search nonexistent fixture",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "recover empty results",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect blocked fixture",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "toggle local reversible marker",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "undo local reversible marker",
+          "status": "performed",
+          "body_changed": true
+        }
+      ],
+      "assertions": [
+        {
+          "name": "visible local/synthetic boundary",
+          "status": "passed"
+        },
+        {
+          "name": "four supplied records initially visible",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect ready supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect pending supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect blocked supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect processing supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "empty search and explicit recovery restore full queue",
+          "status": "passed"
+        },
+        {
+          "name": "local reversible action preserves identity blocker and amount",
+          "status": "passed"
+        }
+      ],
+      "failures": []
+    },
+    {
+      "width": 390,
+      "reduced_motion": "reduce",
+      "events": [
+        {
+          "name": "filter ready",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-02",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter pending",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-01",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter blocked",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-04",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter processing",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-03",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "search nonexistent fixture",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "recover empty results",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect blocked fixture",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "toggle local reversible marker",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "undo local reversible marker",
+          "status": "performed",
+          "body_changed": true
+        }
+      ],
+      "assertions": [
+        {
+          "name": "visible local/synthetic boundary",
+          "status": "passed"
+        },
+        {
+          "name": "four supplied records initially visible",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect ready supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect pending supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect blocked supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect processing supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "empty search and explicit recovery restore full queue",
+          "status": "passed"
+        },
+        {
+          "name": "local reversible action preserves identity blocker and amount",
+          "status": "passed"
+        }
+      ],
+      "failures": []
+    },
+    {
+      "width": 320,
+      "reduced_motion": "reduce",
+      "events": [
+        {
+          "name": "filter ready",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-02",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter pending",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-01",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter blocked",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-04",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "filter processing",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect CR-03",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "search nonexistent fixture",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "recover empty results",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "inspect blocked fixture",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "toggle local reversible marker",
+          "status": "performed",
+          "body_changed": true
+        },
+        {
+          "name": "undo local reversible marker",
+          "status": "performed",
+          "body_changed": true
+        }
+      ],
+      "assertions": [
+        {
+          "name": "visible local/synthetic boundary",
+          "status": "passed"
+        },
+        {
+          "name": "four supplied records initially visible",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect ready supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect pending supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect blocked supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "filter and inspect processing supplied record",
+          "status": "passed"
+        },
+        {
+          "name": "empty search and explicit recovery restore full queue",
+          "status": "passed"
+        },
+        {
+          "name": "local reversible action preserves identity blocker and amount",
+          "status": "passed"
+        }
+      ],
+      "failures": []
+    }
+  ],
+  "limits": [
+    "Fixture interactions, not backend/payment/enrollment proof.",
+    "N1 guidance-only; model output may be incomplete when generation timed out.",
+    "Assertions and screenshots are task-specific, not complete usability/accessibility/creative-quality proof."
+  ],
+  "status": "passed"
+}
