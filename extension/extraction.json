@@ -1,0 +1,11 @@
+{
+  "upstream": "https://github.com/pbakaus/impeccable",
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "license": "Apache-2.0",
+  "source_sha256": "aed2977c33016bfa2582afea1915f32c5d6494b1d1f378f78af383c69f0c4635",
+  "derivation": "Exact source seams with explicit namespaced exports and initialization guard; no rule changes or Rust compilation",
+  "files": {
+    "core.js": "28b22770b648546bafbc092ce2b091e0d540c5d61715d48614124075218847cc",
+    "snapshot.js": "a1a5808ce3b7eadf62dde71c64fc131c4c47dc50a3b87886cf89078c2399af0e"
+  }
+}

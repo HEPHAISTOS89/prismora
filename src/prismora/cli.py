@@ -234,11 +234,12 @@ def main(argv=None):
             for ancestor in [out,*out.absolute().parents]:
                 if ancestor.is_symlink(): raise ValueError('symlink archive path rejected')
             files=[]
-            for name in ('skills','references','src','scripts','docs','.codex-plugin','.agents/plugins','examples','assets','bin','runtime','schemas','templates'):
+            for name in ('skills','references','src','scripts','docs','.codex-plugin','.agents/plugins','examples','assets','bin','runtime','schemas','templates','vendor','extension'):
                 d=repo/name
                 if d.is_symlink(): raise ValueError('symlink package directory rejected')
                 if not d.is_dir(): continue
                 for p in d.rglob('*'):
+                    if any(v in {'node_modules','.next','.prismora','.git','dist','build','test-results','playwright-report','__pycache__'} for v in p.relative_to(d).parts): continue
                     if p.is_symlink(): raise ValueError('symlink in package rejected')
                     if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc':
                         files.append(p)

@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "status": "mapped-observed-id",
+  "framework": "react-jsx",
+  "file": "app/controls.jsx",
+  "id": "increment",
+  "line": 3,
+  "start": 228,
+  "end": 334,
+  "sha256": "25d25264917868f4b0e4a33a31693ec6a9fc363abd6a67915383338de4801a80",
+  "jsx": "<button id=\"increment\" type=\"button\" onClick={()=>setCount(count+1)} style={{padding:12}}>Add one</button>",
+  "limitations": [
+    "Literal source ID, not React internal ownership reconstruction. Repeated rendered instances must be rejected by the rendered selector."
+  ],
+  "render": {
+    "url": "http://127.0.0.1:4318/",
+    "id_count": 1
+  },
+  "limits": [
+    "Unique literal authored/source ID and rendered count verified. This is not React internal owner or route dependency reconstruction."
+  ]
+}

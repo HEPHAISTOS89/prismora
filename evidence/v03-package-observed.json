@@ -1,0 +1,15 @@
+{
+  "status": "observed-pass",
+  "payload_files": 130,
+  "licensed_extraction": "pinned hashes match",
+  "private_generated_data": "not included",
+  "production_permissions": [
+    "activeTab",
+    "scripting",
+    "offscreen"
+  ],
+  "limits": [
+    "Local package dry-run, not install/host dispatch or publication",
+    "No claim other-platform native binaries executed"
+  ]
+}

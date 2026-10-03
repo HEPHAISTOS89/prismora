@@ -1,0 +1,16 @@
+{
+  "framework": "vue",
+  "status": "observed-pass",
+  "claims": [
+    "Actual compiler bundled and hydrated",
+    "Click/keyboard handler after safe acceptance",
+    "Required validation, synthetic failure and recovery",
+    "Discard and invalid-handler proposal preserve original",
+    "Stale source refusal",
+    "Route links and mobile overflow"
+  ],
+  "limits": [
+    "Reloaded compiled bundle after acceptance, not framework HMR or integrated live variant UI",
+    "Literal ID association, not automatic framework internal ownership"
+  ]
+}

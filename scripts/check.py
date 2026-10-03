@@ -55,7 +55,7 @@ def main():
  if args.structure_only:print(json.dumps({'structure':'pass','test_execution':'not-requested','aesthetic_quality':'not-evaluated'}));return 0
  if not list((ROOT/'tests').glob('test_*.py')) or not list((ROOT/'tests/browser').glob('*.test.mjs')):
   print('Missing regression suite: resource ZIP supports --structure-only, source repo required for full tests',file=sys.stderr);return 1
- commands=[[sys.executable,'-m','unittest','discover','-s','tests','-p','test_*.py'],['npm','run','test:browser'],['npm','run','test:v02']]
+ commands=[[sys.executable,'-m','unittest','discover','-s','tests','-p','test_*.py'],['npm','run','test:browser'],['npm','run','test:v02'],['npm','run','test:v03'],['npm','run','test:framework']]
  for cmd in commands:
   try:result=subprocess.run(cmd,cwd=ROOT,timeout=120)
   except (OSError,subprocess.TimeoutExpired) as exc:print(str(exc),file=sys.stderr);return 1

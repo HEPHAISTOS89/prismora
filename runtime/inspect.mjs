@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import {inventorySources} from './project.mjs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { chromium } from '@playwright/test';
@@ -9,12 +10,13 @@ const SKIP = new Set(['node_modules','.git','.prismora','dist','build','coverage
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 async function inventory(project, exclude) {
   const root = await fs.realpath(project), files = [], exclusions = [];
+  const authoredExclusions=new Set(inventorySources({project}).exclusions.filter(x=>!x.includes('*')&&!x.includes(' ')));
   let bytes = 0, entries = 0, truncated = false;
   async function walk(dir) {
     for (const entry of (await fs.readdir(dir, {withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))) {
       if (++entries > 10000) { truncated=true; return; }
       const full = path.join(dir,entry.name), rel = path.relative(root,full).split(path.sep).join('/');
-      if (full === exclude || entry.isSymbolicLink() || entry.name.startsWith('.env') || SKIP.has(entry.name)) { exclusions.push(rel); continue; }
+      if (entry.name.startsWith('.next')||authoredExclusions.has(rel)||full === exclude || entry.isSymbolicLink() || entry.name.startsWith('.env') || SKIP.has(entry.name)) { exclusions.push(rel); continue; }
       if (entry.isDirectory()) await walk(full);
       else if (entry.isFile() && EXT.test(entry.name)) {
         const stat = await fs.stat(full);

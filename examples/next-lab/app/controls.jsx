@@ -1,0 +1,3 @@
+'use client';
+import {useState} from 'react';
+export default function Controls(){const [count,setCount]=useState(0);const [name,setName]=useState('');const [status,setStatus]=useState('');return <section><h2>Client controls</h2><button id="increment" type="button" onClick={()=>setCount(count+1)} style={{padding:12}}>Add one</button><output aria-label="Count">{count}</output><form onSubmit={e=>{e.preventDefault();setStatus(name==='fail'?'Synthetic error. Edit the name and retry.':'Saved synthetic entry: '+name)}}><label htmlFor="entry-name">Entry name</label><input id="entry-name" required value={name} onChange={e=>setName(e.target.value)}/><button id="save-entry" type="submit">Save entry</button><p role="status">{status}</p></form></section>}

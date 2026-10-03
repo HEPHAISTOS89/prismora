@@ -1,5 +1,5 @@
 # Source acknowledgments
-Prismora's implementation and instructions are original synthesis. No upstream skill text, runtime code, datasets, fonts, sponsor images or example assets have been vendored.
+Prismora's implementation and instructions are original synthesis. No upstream skill text, fonts, sponsor images or example artwork are vendored. The licensed executable detector bundle/registry and pinned native-release metadata below are explicit exceptions; Prismora retains its own knowledge corpus and product data.
 
 Research sources: pbakaus/impeccable; Leonxlnx/taste-skill; nextlevelbuilder/ui-ux-pro-max-skill; PGraeff/frontend-design-pro-agent-skill; selected web/image/browser scopes in anthropics/skills, openai/skills and openai/plugins. Exact pinned commits, local license evidence, exclusions and adopt/adapt/reject decisions are in `research` and `docs/SOURCES-AND-LICENSES.md`.
 

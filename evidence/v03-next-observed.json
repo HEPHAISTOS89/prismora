@@ -1,0 +1,17 @@
+{
+  "status": "observed-pass",
+  "framework_version": "16.3.8",
+  "claims": [
+    "client form validation",
+    "error/recovery",
+    "server/client AST mapping",
+    "handler-change refusal",
+    "client Fast Refresh with preserved state",
+    "server rendered refresh",
+    "stale-source refusal",
+    "route navigation",
+    "keyboard activation",
+    "390px no horizontal overflow"
+  ],
+  "guidance_status": "emitted-not-confirmed-host-received"
+}

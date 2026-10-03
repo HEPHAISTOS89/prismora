@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "status": "observed-stable-capture",
+  "capture_id": "bf3fc012-659d-497b-83a9-b823e2925482",
+  "render": "private disposable fixture capture; removed after verification",
+  "url": "ephemeral synthetic localhost fixture",
+  "viewport": {
+    "width": 480,
+    "height": 320,
+    "device_scale_factor": 1,
+    "color_scheme": "light",
+    "reduced_motion": "reduce",
+    "screenshot_animations": "disabled"
+  },
+  "sources": [
+    {
+      "target": "fixture.html",
+      "sha256": "1032a85437dee9e3e139d6bac28defdaa2aac4c0d3ea65ffd1e5c4ee4b26b7eb"
+    }
+  ],
+  "stable_pixel_sha256": "c87cbc8718e4a1a7206c1629dd0c193b02af8c657e8903a421300de221e7e103",
+  "browser_version": "151.0.7922.34",
+  "metric": {
+    "schema_version": 3,
+    "kind": "pixel-fidelity",
+    "reference_sha256": "c87cbc8718e4a1a7206c1629dd0c193b02af8c657e8903a421300de221e7e103",
+    "render_sha256": "c87cbc8718e4a1a7206c1629dd0c193b02af8c657e8903a421300de221e7e103",
+    "dimensions": {
+      "width": 480,
+      "height": 320
+    },
+    "regions": [
+      {
+        "id": "heading",
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 100,
+        "ssim_luma_8x8": 1,
+        "mean_absolute_channel_error": 0,
+        "changed_pixel_fraction": 0
+      }
+    ],
+    "limitations": [
+      "Pixel correspondence only; not a quality score, accessibility or functional proof.",
+      "Font antialiasing, time, content and OS must be controlled. SSIM uses nonoverlapping 8x8 luminance windows with population variance, white alpha compositing and pixel-weighted mean; not upstream metric parity. No alignment or font matching."
+    ]
+  },
+  "limits": [
+    "Animations are disabled by the screenshot API; this controlled capture is not an unmodified animated state.",
+    "Two equal screenshot hashes establish sampled pixel stability, not a universal animation-free page.",
+    "Source revisions cover explicitly declared files only; omitted dependencies remain unknown.",
+    "Synthetic local initial state, not authenticated production, mobile touch behavior or design approval."
+  ]
+}

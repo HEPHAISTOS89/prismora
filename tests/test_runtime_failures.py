@@ -16,3 +16,10 @@ class FailClosedTests(unittest.TestCase):
    def fail(source,dest,**kwargs):(Path(dest)/'partial').write_text('partial');raise OSError('injected copy failure')
    with patch.object(runtime.shutil,'copytree',side_effect=fail):self.assertEqual(runtime.main(['--repo',str(repo),'install','--target',str(target)]),1)
    self.assertFalse((target/'prismora').exists());self.assertEqual((keep/'do-not-touch').read_text(),'user file')
+ def test_resource_zip_excludes_generated_dependencies_and_includes_licensed_engine(self):
+  import zipfile
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d).resolve();repo=root/'repo';(repo/'examples/lab/node_modules').mkdir(parents=True);(repo/'examples/lab/.next').mkdir();(repo/'examples/lab/node_modules/secret.js').write_text('generated');(repo/'examples/lab/.next/generated.js').write_text('generated');(repo/'examples/lab/page.jsx').write_text('authored');(repo/'vendor/impeccable').mkdir(parents=True);(repo/'vendor/impeccable/LICENSE').write_text('Apache2 license fixture');(repo/'extension').mkdir();(repo/'extension/manifest.json').write_text('{}');out=root/'resources.zip'
+   self.assertEqual(runtime.main(['--repo',str(repo),'package','--out',str(out)]),0)
+   with zipfile.ZipFile(out) as z:
+    self.assertIn('vendor/impeccable/LICENSE',z.namelist());self.assertIn('extension/manifest.json',z.namelist());self.assertIn('examples/lab/page.jsx',z.namelist());self.assertFalse(any('node_modules' in p or '.next' in p for p in z.namelist()))

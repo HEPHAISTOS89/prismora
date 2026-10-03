@@ -6,7 +6,9 @@
   "scripts": {
     "test:browser": "node --test tests/browser/*.test.mjs",
     "test:v02": "node --test tests/v02/*.test.mjs",
-    "test:v03": "node --test tests/v03/*.test.mjs"
+    "test:v03": "node --test tests/v03/*.test.mjs",
+    "test:next": "node --test tests/framework/next.test.mjs",
+    "test:framework": "node --test tests/framework/*.test.mjs"
   },
   "bin": {
     "prismora": "bin/prismora.mjs"
@@ -37,8 +39,16 @@
   ],
   "dependencies": {
     "@axe-core/playwright": "4.13.0",
+    "@babel/parser": "7.28.5",
     "@playwright/test": "1.62.1",
+    "@vue/compiler-dom": "3.5.26",
+    "@vue/compiler-sfc": "3.5.26",
     "parse5": "8.0.0",
-    "pngjs": "7.0.0"
+    "pngjs": "7.0.0",
+    "svelte": "5.57.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "vue": "3.5.26"
   }
 }

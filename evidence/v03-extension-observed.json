@@ -1,0 +1,14 @@
+{
+  "status": "observed-pass",
+  "claims": [
+    "MV3 service worker loaded in isolated profile",
+    "offscreen shared WASM actual positive detection",
+    "strict page CSP unchanged",
+    "external URL refused",
+    "raw snapshot not sent to model or saved in report"
+  ],
+  "limitations": [
+    "Test-only localhost host permission enables deterministic runtime exercise. User-toolbar activeTab grant/click not exercised; production manifest has no host_permissions.",
+    "Input attributes redacted; document markup omitted. Visual-image contrast and Firefox unsupported."
+  ]
+}

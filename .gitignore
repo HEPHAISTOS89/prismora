@@ -18,3 +18,10 @@ dist/
 .prismora/feedback-state.json
 
 .prismora/engine/
+
+.prismora/framework/
+.next/
+
+.prismora/fidelity/
+
+work/
