@@ -1,0 +1,37 @@
+{
+  "status": "observed-native-host-delivery",
+  "host": "codex-cli0.147.0",
+  "claims": [
+    "Normal hook trust reviewed/approved for exactly two disposable project hooks; no bypass flag",
+    "Actual PreToolUse apply_patch invocation emitted bounded guidance containing synthetic marker",
+    "Model final message reproduced marker absent from task prompt; no shell/file-read action in filtered event record",
+    "Actual PostToolUse invoked after completed source edit; no candidate in clean fixture so empty feedback expected"
+  ],
+  "hook_receipts": [
+    {
+      "event": "PreToolUse",
+      "tool": "apply_patch",
+      "input_type": "object",
+      "session": "01a103de-bae2-7f01-93ac-14d8077b568b",
+      "emitted": true,
+      "has_marker": true
+    },
+    {
+      "event": "PostToolUse",
+      "tool": "apply_patch",
+      "input_type": "object",
+      "session": "01a103de-bae2-7f01-93ac-14d8077b568b",
+      "emitted": false,
+      "has_marker": false
+    }
+  ],
+  "model_final": "Patched `synthetic.html`.\n\n`HOST_GUIDANCE_RECEIPT_CEDAR_48217`",
+  "source_sha256": "33af59c04e6b46af352b58527aee44e40de0728b1a266cba2c90bf1d03dac1b4",
+  "limits": [
+    "Single host/version/fixture and selected context, not all rules/providers or model understanding",
+    "Failed previous attempts preserved privately; unsupported desktop model alias, omitted trust config and missing patch context repaired",
+    "Initial interactive trust review inherited ambient MCP configuration and attempted startup refreshes that failed; no service actions requested. Actual final model run ignored user config and loaded only project trust metadata",
+    "Native CLI warned global skill descriptions exceeded context budget. Targeted hook delivery succeeded independently of blanket skill metadata",
+    "Project trust metadata stored through normal host UI; no global hook definitions or authentication changed explicitly"
+  ]
+}

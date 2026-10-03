@@ -34,7 +34,7 @@ async function inspect(tab){
   if(captured)await chrome.scripting.executeScript({target:{tabId:tab.id},func:()=>{window.PrismoraLocalRevision?.observer.disconnect();delete window.PrismoraLocalRevision;delete window.PrismoraLocalCapture;}}).catch(()=>{});
  }
 }
-globalThis.prismoraInspectLocal=tab=>{const run=chain.then(()=>inspect(tab));chain=run.catch(()=>{});return run;};
+globalThis.prismoraInspectLocal=tab=>{const run=chain.then(()=>inspect(tab)).catch(async e=>{globalThis.prismoraLastScan={tabId:tab.id,status:'error',error:String(e.message).slice(0,200)};await chrome.action.setBadgeText({tabId:tab.id,text:'!'}).catch(()=>{});await chrome.action.setTitle({tabId:tab.id,title:'Inspection unavailable; retry on a stable local preview'}).catch(()=>{});throw e;});chain=run.catch(()=>{});return run;};
 chrome.action.onClicked.addListener(tab=>globalThis.prismoraInspectLocal(tab).catch(async e=>{globalThis.prismoraLastScan={tabId:tab.id,status:'error',error:e.message};await chrome.action.setBadgeText({tabId:tab.id,text:'!'});await chrome.action.setTitle({tabId:tab.id,title:'Inspection unavailable: '+e.message});}));
 
 chrome.runtime.onMessage.addListener((message,sender,respond)=>{if(message.target!=='prismora-background'||message.action!=='inspect')return false;chrome.tabs.get(message.tabId).then(tab=>globalThis.prismoraInspectLocal(tab)).then(respond).catch(e=>respond({status:'error',error:e.message}));return true;});

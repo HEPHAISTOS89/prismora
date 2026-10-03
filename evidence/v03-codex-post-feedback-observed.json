@@ -1,0 +1,36 @@
+{
+  "status": "observed-native-post-edit-feedback",
+  "host": "codex-cli0.147.0",
+  "session": "01a103e5-f427-7e60-86ad-2ba8c0c73aa8",
+  "fixture": "synthetic local button with deliberate positive tabindex",
+  "hook_receipts": [
+    {
+      "event": "PreToolUse",
+      "tool": "apply_patch",
+      "input_type": "object",
+      "session": "01a103e5-f427-7e60-86ad-2ba8c0c73aa8",
+      "emitted": true,
+      "has_marker": true
+    },
+    {
+      "event": "PostToolUse",
+      "tool": "apply_patch",
+      "input_type": "object",
+      "session": "01a103e5-f427-7e60-86ad-2ba8c0c73aa8",
+      "emitted": true,
+      "has_marker": false
+    }
+  ],
+  "model_final": "`prismora-positive-tabindex`: \u201cPositive tabindex changes keyboard reading order; verify and remove unless a documented exception is required.\u201d",
+  "source_sha256": "7ded2fa7d3bfe3e66717f78a9993f30efcd2ed33764f74dc73b6336c4b777c89",
+  "claims": [
+    "Actual completed apply_patch introduced deliberate synthetic defect",
+    "PostToolUse emitted feedback",
+    "Model final reproduced rule identifier and explanation absent from task prompt; no shell action in filtered event stream"
+  ],
+  "limits": [
+    "Single host/version/fixture; receipt does not prove automatic repair or design quality",
+    "Global skill descriptions exceeded context budget; targeted hook context still received",
+    "Same explicitly approved project hook trust only; user config ignored, no global hook definitions or authentication changed"
+  ]
+}

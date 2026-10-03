@@ -1,0 +1,47 @@
+{
+  "status": "observed-scan-after-native-gesture",
+  "manifest_host_permissions": "none",
+  "scan": {
+    "tabId": 1713227784,
+    "status": "observed",
+    "unknownStyleProps": [],
+    "findings": [
+      {
+        "selector": "div.card.border > div.card.border",
+        "tagName": "div",
+        "rect": {
+          "x": 99,
+          "y": 187.1171875,
+          "width": 1082,
+          "height": 83.5,
+          "top": 187.1171875,
+          "right": 1181,
+          "bottom": 270.6171875,
+          "left": 99
+        },
+        "isPageLevel": false,
+        "isHidden": false,
+        "findings": [
+          {
+            "type": "nested-cards",
+            "category": "slop",
+            "severity": "warning",
+            "advisory": false,
+            "detail": "Card inside card",
+            "ignoreValue": "",
+            "name": "Nested cards",
+            "description": "Cards inside cards create visual noise and excessive depth. Flatten the hierarchy — use spacing, typography, and dividers instead of nesting containers."
+          }
+        ]
+      }
+    ],
+    "pageLevel": [],
+    "limits": [
+      "Redacted local snapshot; markup-only and visual-image contrast not complete. No model delivery."
+    ]
+  },
+  "limits": [
+    "Native UI action separately observed by CUA; this file alone cannot prove user gesture",
+    "Synthetic local strict-CSP fixture; not all providers or production pages"
+  ]
+}
