@@ -24,3 +24,6 @@ Provide actual changed surfaces, screenshots where helpful, observed journeys, l
 
 ## Preserve invariants in a refonte
 Keep authorized URLs/deep links, analytics semantics, consent, accessibility, data provenance, brand constraints and working business/auth contracts. Change them only if the user authorizes that scope. Separate surface improvement from backend migration. Before a large visual batch, state what survives and which structural design decisions change.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode redesign` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).

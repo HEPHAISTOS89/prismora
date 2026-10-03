@@ -24,3 +24,6 @@ Record provider/tool result, requested/reported identity, prompt/provenance (no 
 If native generation fails, keep the task honest: show the failure and either use an already-authorized alternate medium or report the capability blocker. Do not replace a requested raster with a CSS placeholder and call generation done.
 
 Read [asset planning](references/asset-plan.md) for layer and integration examples.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode assets` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).

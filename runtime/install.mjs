@@ -4,7 +4,7 @@ import os from 'node:os';
 import crypto from 'node:crypto';
 import {withExclusiveLock} from './lock.mjs';
 const hash = b => crypto.createHash('sha256').update(b).digest('hex');
-const payload = ['docs','README.md','bin','package.json','runtime','scripts','schemas','templates','src','assets','modes.json','LICENSE','THIRD_PARTY_NOTICES.md'];
+const payload = ['docs','README.md','bin','package.json','runtime','scripts','schemas','templates','src','assets','modes.json','LICENSE','THIRD_PARTY_NOTICES.md','vendor','extension'];
 function roots({project,scope='project',home=os.homedir()}) {
   if (!['project','global'].includes(scope)) throw Error('Scope must be project or global.');
   if (scope==='project' && !project) throw Error('Project path is required.');

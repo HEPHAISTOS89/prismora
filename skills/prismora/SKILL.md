@@ -11,6 +11,11 @@ The design-language shorthand is `/prismora <mode> <target>`. Codex's supported 
 
 Before choosing tools, identify available browser/computer-use, source access, image generation, local runners and test environments. Use actual host tool documentation. A missing capability is a concrete limitation, not permission to invent a tool or switch silently to a paid API. The runtime CLI routes/resources/validates; it does not call an AI model or magically complete a design.
 
+## Targeted runtime bridge (development branch)
+When this payload includes `runtime/context.mjs`, use `node <package-root>/bin/prismora.mjs context --project <actual-project> --target <source-file> --mode <operation>` before the relevant source work. Resolve a real source target; do not guess DOM ownership from class names. The output assembles product/design documents and operation-routed rule candidates. Conditional rules keep their scopes; reject dispositions do not become instructions. Deferred domains and candidate pages are explicit. Fetch relevant continuation pages before claiming coverage; do not claim every candidate was received/applied merely because page 0 emitted. Large candidate sets are a routing limitation to report, not permission to hide omissions or consume unlimited context.
+
+The `detect` CLI combines original source candidates with the optional native engine, or executes a licensed pinned shared WASM detector on an unauthenticated local render. `engine-fetch` is an explicit verified project-local download; detection and hooks never auto-install it. Published native release and browser bundle are separately pinned; parity is not asserted. Findings need context/reproduction. `hook-manifest` prints an opt-in configuration; it neither activates hooks nor proves host receipt. Never overwrite existing hook manifests or install an extension/global hook as a side effect. `live` currently supports static HTML only; JSX/Vue/Svelte are explicitly unsupported. Source mapping must remain unknown when undeclared/ambiguous/stale. `fidelity` measures pixel drift, not aesthetic quality or function.
+
 ## Mode routing
 | Request | Skill to read |
 |---|---|

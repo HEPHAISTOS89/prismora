@@ -30,3 +30,6 @@ Read [interaction contracts](references/interaction-contracts.md) when the corre
 
 ## Versioned runtime support
 When the actual Node package is available, use `audit --project … --url … --out …` for explainable initial-state inspection and `verify --project … --plan … --out …` for declared local journeys. Inspect the CLI help first. Plans require observable expectations and declared `coverage_ids`; configured read-only boundaries must not be upgraded silently. Preserve failed runs and rerun repairs into new output directories. `coverage` checks current bounded source/artifact hashes; it is not report authentication, aesthetic certification or proof of undeclared states. Technical findings and contextual hypotheses stay separate.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode audit` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).

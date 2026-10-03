@@ -12,3 +12,9 @@ playwright-report/
 test-results/
 dist/
 *.log
+# Targeted runtime private transient state (never commit capability tokens)
+.prismora/context/
+.prismora/live/
+.prismora/feedback-state.json
+
+.prismora/engine/

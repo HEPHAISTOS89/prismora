@@ -27,3 +27,6 @@ Return a compact reference analysis with URLs and observed principles, selected 
 Find an idea that belongs to this product and can connect composition, content, imagery and motion: a concept spine, not a decorative theme pasted over every section. A quieter second-read detail can reward attention without compromising first-read clarity. Explain why the motif belongs here; do not randomly force novelty, add animation points, or fabricate a preflight computation. A familiar pattern used deliberately may beat a more unusual one that confuses the task.
 
 Distinguish a documented official design system from an aesthetic resemblance. A web approximation of a native material is an approximation, not an invented official web SDK. Inspect current package/docs when the technical claim matters.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode explore` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).

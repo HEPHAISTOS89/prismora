@@ -48,3 +48,6 @@ npm run test:browser
 ```
 
 No automatic production actions, hooks, model/API calls or dependency execution from upstream repositories. Preserve the existing project stack and other installed plugins. Tests and documentation explicitly separate local fixtures from live integrations.
+
+## Targeted runtime development branch
+The additional context/detection/feedback/live/fidelity commands are experimental source work, not a released upgrade. See [implemented boundaries and outstanding integrations](docs/v03/RUNTIME.md) before enabling any hook or extension. Run `npm run test:v03` for the new bounded runtime checks. No global hooks, extension installation or public release is implicit.

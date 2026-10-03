@@ -13,3 +13,6 @@ Trace from control to state/handler/service when functional; from DOM/computed l
 Apply the smallest coherent correction. Shared tokens/components need affected-route regression checks. Visual changes must be re-rendered in the failing viewport/state. Functional changes need the original action and its recovery/inverse path. Backend-sensitive defects may require safe integration evidence; mocked success cannot resolve a live backend claim.
 
 A repair is proven only by the relevant observed retest; changed code or passing unrelated tests are insufficient. Track residual issues and exact blocked proof, then continue authorized useful work. Do not suppress errors, weaken tests or globalize accessibility exemptions merely to make results green.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode repair` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).

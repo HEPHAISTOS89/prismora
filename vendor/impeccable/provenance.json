@@ -1,0 +1,13 @@
+{
+  "upstream": "https://github.com/pbakaus/impeccable",
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "license": "Apache-2.0",
+  "files": {
+    "LICENSE": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
+    "detector.js": "aed2977c33016bfa2582afea1915f32c5d6494b1d1f378f78af383c69f0c4635",
+    "rules.json": "8ba1b09c715882ccf2b08d75e6d946e22ad34a8fba6e8cd3ce475a88ffbb0c79",
+    "NOTICE.md": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb"
+  },
+  "scope": "Unmodified generated shared WASM detector browser bundle and registry; not the full upstream engine or skill.",
+  "review": "Generated bundle header and browser-bundle source/exports inspected; license and notice preserved; opaque generated WASM not independently audited."
+}

@@ -32,3 +32,6 @@ Choose transformations: navigation becomes disclosure, columns reorder with mean
 Read the screen at first glance, then inspect details. Is the dominant element the intended one? Do unrelated sections repeat the same pattern? Is typographic contrast perceptible without shouting? Does the visual identity survive mobile? Is polish concealing a broken task? Record concrete fixes and check with the browser skill. Aesthetic judgment must reference the actual rendered state, not a regex count.
 
 Read [technical craft](references/technical-craft.md) when the corresponding decisions need deeper guidance.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode polish` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).

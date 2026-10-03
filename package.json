@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "test:browser": "node --test tests/browser/*.test.mjs",
-    "test:v02": "node --test tests/v02/*.test.mjs"
+    "test:v02": "node --test tests/v02/*.test.mjs",
+    "test:v03": "node --test tests/v03/*.test.mjs"
   },
   "bin": {
     "prismora": "bin/prismora.mjs"
@@ -30,10 +31,14 @@
     ".agents/plugins",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
-    "README.md"
+    "README.md",
+    "vendor",
+    "extension"
   ],
   "dependencies": {
+    "@axe-core/playwright": "4.13.0",
     "@playwright/test": "1.62.1",
-    "@axe-core/playwright": "4.13.0"
+    "parse5": "8.0.0",
+    "pngjs": "7.0.0"
   }
 }

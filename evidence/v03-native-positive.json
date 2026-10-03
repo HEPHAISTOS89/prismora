@@ -1,0 +1,30 @@
+{
+  "status": "executed",
+  "version": "0.1.11",
+  "findings": [
+    {
+      "antipattern": "gradient-text",
+      "name": "Gradient text",
+      "description": "Gradient text is decorative rather than meaningful — a common AI tell, especially on headings and metrics. Use solid colors for text.",
+      "severity": "warning",
+      "category": "slop",
+      "file": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/outputs/prismora/tests/v03/fixtures/native-positive.html",
+      "line": 0,
+      "snippet": "background-clip: text + gradient"
+    },
+    {
+      "antipattern": "gradient-text",
+      "name": "Gradient text",
+      "description": "Gradient text is decorative rather than meaningful — a common AI tell, especially on headings and metrics. Use solid colors for text.",
+      "severity": "warning",
+      "category": "slop",
+      "file": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/outputs/prismora/tests/v03/fixtures/native-positive.html",
+      "line": 0,
+      "snippet": "background-clip: text + gradient"
+    }
+  ],
+  "limitations": [
+    "Native release and browser bundle have separate pinned versions; parity is not asserted.",
+    "Upstream candidates require rendered/contextual verification."
+  ]
+}

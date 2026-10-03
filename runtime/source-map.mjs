@@ -1,0 +1,4 @@
+/** Explicit instrumentation maps only. No guessing source ownership from CSS class names. */
+import fs from 'node:fs';
+import {hash,inside} from './paths.mjs';
+export function resolveSource({project,selector,entries}){const matches=entries.filter(e=>e.selector===selector);if(matches.length!==1)return {status:'unknown',reason:'No unique declared mapping'};const entry=matches[0];try{const p=inside(project,entry.file);if(!Number.isInteger(entry.line)||entry.line<1||entry.line>fs.readFileSync(p,'utf8').split('\n').length)return {status:'unknown',reason:'Invalid source line'};if(hash(fs.readFileSync(p))!==entry.sha256)return {status:'stale',reason:'Source changed since mapping was recorded'};return {status:'mapped-declared',file:entry.file,line:entry.line,sha256:entry.sha256,limitation:'Declared instrumented association; not automatic framework source-map reconstruction.'};}catch{return {status:'unknown',reason:'Source unavailable or outside project'};}}

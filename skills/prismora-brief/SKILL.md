@@ -26,3 +26,6 @@ Could this brief describe ten unrelated products unchanged? Does it invent featu
 Output a compact working interpretation, scope/invariants and observable acceptance conditions. It is a basis for creative choice, not a bureaucratic approval document.
 
 Read [surface contracts](references/surface-contracts.md) when the corresponding decisions need deeper guidance.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode init` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).

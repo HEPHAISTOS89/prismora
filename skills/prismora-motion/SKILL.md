@@ -24,3 +24,6 @@ Respect `prefers-reduced-motion` from the start, not after first animation. Remo
 Use the browser to exercise the trigger and inverse. Inspect post-interaction/dense state, narrow viewport and reduced-motion setting. Measure animation positions/state changes when useful and inspect artifacts, focus loss, clipping and console errors. Screenshots alone cannot establish fluidity or reversibility; DOM time samples alone cannot establish aesthetic quality. Record both relevant types of evidence.
 
 Read [motion recipes](references/recipes.md) when the corresponding decisions need deeper guidance.
+
+## Targeted runtime context
+When the actual payload includes `runtime/context.mjs` and a real source target is known, invoke `context --project <project> --target <file> --mode animate` through its `bin/prismora.mjs` before relevant changes. Preserve rule scopes and dispositions; report explicit pending pages/deferred domains instead of claiming full receipt. This is operation-based candidate routing, not proof of semantic relevance or model obedience. Do not guess DOM ownership; missing source mapping remains unknown. See the main [runtime bridge](../prismora/SKILL.md).
