@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "stage": "post-pilot repair demonstration, not rescored first output",
+  "boundary": "local-fixture",
+  "records": [
+    {
+      "width": 1440,
+      "source": "examples/flowmind-pilot-repaired.html",
+      "sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0",
+      "passed": 12,
+      "failed": [],
+      "axeViolations": 0,
+      "axeIncomplete": 2,
+      "errors": [],
+      "network": [
+        {
+          "method": "GET",
+          "path": "/examples/flowmind-pilot-repaired.html",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/assets/optical-prism-v1.png",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/examples/flowmind-pilot-repaired.html",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/assets/optical-prism-v1.png",
+          "queryKeys": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "source": "examples/flowmind-pilot-repaired.html",
+      "sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0",
+      "passed": 12,
+      "failed": [],
+      "axeViolations": 0,
+      "axeIncomplete": 2,
+      "errors": [],
+      "network": [
+        {
+          "method": "GET",
+          "path": "/examples/flowmind-pilot-repaired.html",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/assets/optical-prism-v1.png",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/examples/flowmind-pilot-repaired.html",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/assets/optical-prism-v1.png",
+          "queryKeys": []
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "source": "examples/flowmind-pilot-repaired.html",
+      "sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0",
+      "passed": 12,
+      "failed": [],
+      "axeViolations": 0,
+      "axeIncomplete": 2,
+      "errors": [],
+      "network": [
+        {
+          "method": "GET",
+          "path": "/examples/flowmind-pilot-repaired.html",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/assets/optical-prism-v1.png",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/examples/flowmind-pilot-repaired.html",
+          "queryKeys": []
+        },
+        {
+          "method": "GET",
+          "path": "/assets/optical-prism-v1.png",
+          "queryKeys": []
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Not a new comparative replicate or proof of general effectiveness",
+    "Automated accessibility incomplete results retained; no certification",
+    "No live focus/waitlist/account/backend",
+    "Timer completion at5minutes not exercised; start/pause/reset and real decrement are"
+  ]
+}

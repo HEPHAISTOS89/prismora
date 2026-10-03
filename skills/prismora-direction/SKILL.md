@@ -6,6 +6,9 @@ description: "Design and refine web composition, typography, color/material syst
 # Visual direction is a system of relationships
 Work from product intent and actual content. Find one coherent expression with deliberate hierarchy and a recognizable visual idea. Avoid interchangeable assembly, but do not ban cards, gradients, Inter, system fonts, rounded corners, badges or symmetry universally. Their appropriateness is contextual.
 
+## Combined anti-slop floor
+For a substantial creation, redesign or rendered quality audit, read [the combined anti-slop floor](references/anti-slop.md). It combines source-backed Impeccable and Taste exclusions into hard integrity/function refusals, strong visual defaults and conditional preferences. Do not deliver a triggered visual default unchanged merely by saying "intentional" or "premium": recompose it or support a local product-specific exception in the actual render. Do not treat a font name, hex or card count alone as proof of slop. Small bounded fixes use only applicable rules, not a mandatory full-catalog review.
+
 ## Composition
 Decide primary focus and subordinate content before fine spacing. Establish a grid, container behavior, alignment anchors, repeated spacing relationships, density and section rhythm. A hero's image/text balance should reflect what explains the product. A backoffice's record density should reflect repeated work. Match information complexity with appropriate grouping, not a card for every sentence.
 

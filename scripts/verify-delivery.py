@@ -42,6 +42,8 @@ def installation():
  for record in s['files']:
   insist(sha(ROOT/record['path'])==record['sha256']==sha(cache/record['path']),'Installed skill stale: '+record['path'])
  invocation=load(ROOT/'evidence/installation/invocation.json');insist(invocation['exit_code']==0 and invocation['turn_completed'] and invocation['installed_skill_reads_exit_zero'],'No real Codex installed-skill forward execution')
+ for record in invocation['source_files']:
+  insist(sha(ROOT/record['path'])==record['sha256'],'Installed-skill forward evidence stale: '+record['path'])
  insist(invocation['automatic_skill_discovery_in_model_context'] is False,'Do not disguise observed skill-budget warning')
  return {'plugin_version':version,'host_discovered_skills':9,'explicit_installed_skill_forward_test':'passed','slash_alias':'design-language shorthand, not custom host command','model_visible_skill_budget':'overloaded; explicit installed-path fallback used'}
 

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "kind": "actual-browser-observations",
+  "boundary": "local-fixture",
+  "arm": "prismora",
+  "results": [
+    {
+      "viewport": 1440,
+      "status": 200,
+      "horizontalOverflow": false,
+      "errors": [],
+      "external": [],
+      "requests": [
+        {
+          "path": "/prismora/index.html",
+          "method": "GET"
+        },
+        {
+          "path": "/prismora/optical-prism-v1.png",
+          "method": "GET"
+        }
+      ],
+      "axeViolations": 1,
+      "axeIncomplete": 2,
+      "reducedMotion": {
+        "matches": true,
+        "activeAnimations": []
+      }
+    },
+    {
+      "viewport": 390,
+      "status": 200,
+      "horizontalOverflow": false,
+      "errors": [],
+      "external": [],
+      "requests": [
+        {
+          "path": "/prismora/index.html",
+          "method": "GET"
+        },
+        {
+          "path": "/prismora/optical-prism-v1.png",
+          "method": "GET"
+        }
+      ],
+      "axeViolations": 1,
+      "axeIncomplete": 2,
+      "reducedMotion": {
+        "matches": true,
+        "activeAnimations": []
+      }
+    },
+    {
+      "viewport": 320,
+      "status": 200,
+      "horizontalOverflow": false,
+      "errors": [],
+      "external": [],
+      "requests": [
+        {
+          "path": "/prismora/index.html",
+          "method": "GET"
+        },
+        {
+          "path": "/prismora/optical-prism-v1.png",
+          "method": "GET"
+        }
+      ],
+      "axeViolations": 1,
+      "axeIncomplete": 2,
+      "reducedMotion": {
+        "matches": true,
+        "activeAnimations": []
+      }
+    }
+  ],
+  "limits": [
+    "Initial states only; no user journey from these captures",
+    "Automated axe is not full accessibility",
+    "Screenshot and geometry are not aesthetic quality verdicts"
+  ]
+}

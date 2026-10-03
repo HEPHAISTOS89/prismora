@@ -1,0 +1,103 @@
+{
+  "title": "Flowmind | Retrouver le fil",
+  "language": "fr",
+  "bodyText": "Aller au contenu\nFlowmind\nVoir l'aperçu\n\nUNE CHOSE À LA FOIS\n\nRetrouvez le fil.\n\nChoisissez l'essentiel, entrez dans une session calme, puis terminez l'esprit plus clair.\n\nVoir l'aperçu\nTester une session\nVotre attention n'est pas cassée.\nElle a simplement besoin de moins de directions.\nMoins de pression.\nPlus de présence.\n\nFlowmind imagine un cadre discret pour préparer, vivre et fermer chaque temps de concentration.\n\n01\nUne intention visible\n\nÉcrivez ce qui compte maintenant. Le reste peut attendre sans disparaître.\n\n02\nUn temps choisi\n\nAdaptez la durée à votre énergie, pas à une règle arbitraire.\n\n03\nUne vraie fin\n\nNotez la prochaine action et libérez votre attention.\n\nEssayez le calme maintenant.\n\nCe minuteur fonctionne dans cette page. Rien n'est enregistré ni envoyé.\n\nSession de concentration\n5 minutes\n05:00\n5 min\n15 min\n25 min\nCommencer\nRéinitialiser\n\nPrêt quand vous l'êtes.\n\nUn rituel simple pour avancer.\nNommer\n\nFormulez un résultat concret pour la session.\n\nProtéger\n\nChoisissez une durée et mettez les sollicitations à distance.\n\nClore\n\nCapturez la suite avant de revenir au reste de votre journée.\n\nSuivez l'idée, sans fausse promesse.\n\nFlowmind est un concept en prévisualisation locale, pas un service lancé.\n\nAdresse e-mail\nValider localement\n\nAucune donnée ne quitte cette page et aucune inscription réelle n'est créée.\n\nFlowmind est une exploration fictive de la concentration calme.\n\nRetour en haut",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Retrouvez le fil."
+    },
+    {
+      "tag": "H2",
+      "text": "Moins de pression.Plus de présence."
+    },
+    {
+      "tag": "H3",
+      "text": "Une intention visible"
+    },
+    {
+      "tag": "H3",
+      "text": "Un temps choisi"
+    },
+    {
+      "tag": "H3",
+      "text": "Une vraie fin"
+    },
+    {
+      "tag": "H2",
+      "text": "Essayez le calme maintenant."
+    },
+    {
+      "tag": "H2",
+      "text": "Un rituel simple pour avancer."
+    },
+    {
+      "tag": "H3",
+      "text": "Nommer"
+    },
+    {
+      "tag": "H3",
+      "text": "Protéger"
+    },
+    {
+      "tag": "H3",
+      "text": "Clore"
+    },
+    {
+      "tag": "H2",
+      "text": "Suivez l'idée, sans fausse promesse."
+    }
+  ],
+  "form": [
+    {
+      "tag": "INPUT",
+      "id": "email",
+      "type": "email",
+      "name": "email",
+      "required": true,
+      "label": [
+        "Adresse e-mail"
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "targetTag": "DIV",
+      "targetId": "",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 750,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "both",
+        "iterationStart": 0,
+        "iterations": 1,
+        "activeDuration": 750,
+        "currentIteration": 0,
+        "endTime": 750,
+        "localTime": 750,
+        "progress": 1
+      }
+    },
+    {
+      "targetTag": "DIV",
+      "targetId": "",
+      "timing": {
+        "delay": 80,
+        "direction": "normal",
+        "duration": 900,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "both",
+        "iterationStart": 0,
+        "iterations": 1,
+        "activeDuration": 900,
+        "currentIteration": 0,
+        "endTime": 980,
+        "localTime": 980,
+        "progress": 1
+      }
+    }
+  ]
+}

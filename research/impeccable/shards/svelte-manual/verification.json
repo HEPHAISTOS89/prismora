@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-10-03T06:44:04.505575+00:00",
+  "manifest_files": 4,
+  "notes_files": 4,
+  "all_manifest_blob_and_git_hash_object_matches": true,
+  "all_byte_line_counts_match": true,
+  "sha256_computed_for_every_file": true,
+  "full_ranges_cover_every_line": true,
+  "json_parse": "pass",
+  "upstream_runtime_or_tests": "NOT_RUN",
+  "limitations": [
+    "Caller validations, bridges, source_verification and postchecks referenced but outside assigned sources.",
+    "Static inspection establishes local code flow, not runtime exploit or integration safety.",
+    "No compile, browser, data-persistence or journey assertions executed."
+  ]
+}

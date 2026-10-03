@@ -1,0 +1,1156 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "assignment": "tests-b",
+  "source_root": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/work/audit-impeccable/source",
+  "files": [
+    {
+      "path": "tests/bundle-signing.test.mjs",
+      "blob": "6db8c667a7f09cdf0539882e40e642e5f63e6d2f",
+      "sha256": "c8ab610670b48026e5cdb1357f7dbe2a9fe4da73c4e990068b0cf3cdba9a30dd",
+      "bytes": 4162,
+      "lines": 85,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/ci-test-plan.test.mjs",
+      "blob": "670c135fba9d974e2cd0697e1d536de7447b24f6",
+      "sha256": "6b1d33bc97dd1aeb724e4c9e5e0274bbfd7c811f2531b4da128946abc575bce7",
+      "bytes": 5995,
+      "lines": 151,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/component-review-bundle.test.js",
+      "blob": "0945637d183ec53d0ffeccd5fba8626ba31cc9b4",
+      "sha256": "07870506429b1d48eabb7bea7836966c433b92bed441c1caa1d5d76b78947c95",
+      "bytes": 502,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/cursor-plugin.test.mjs",
+      "blob": "e9fe143b39b9b01029c58251c233427a944d5864",
+      "sha256": "b664244eae5b599ff88913fadfefa8bc21d5827261e6beb41cd81696c198e7b1",
+      "bytes": 7431,
+      "lines": 118,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/extension-build.test.mjs",
+      "blob": "bb13de7a520c0936821f949cdb822b337748ac41",
+      "sha256": "7c3c8d2165a06efa39bf0d389ff0f7ccbb7d019ad422a6a69f1b19742b6b7d49",
+      "bytes": 2427,
+      "lines": 56,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/astro-vite7/files/astro.config.mjs",
+      "blob": "fa5bcb799899a52f5b45a08f46e1b1681ff0879d",
+      "sha256": "86c3ec2f7b73a11ef5a1799560ab28652e8846ecc16a4c99a5c66f49c0cef168",
+      "bytes": 113,
+      "lines": 5,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/astro-vite7/files/src/layouts/Layout.astro",
+      "blob": "1c5b88e85e679d8e7cbd57e62ecebbb2dd840037",
+      "sha256": "7f3faca0347166dfd659a785a02915cf1568a3addc5435d8779e4eea408b08be",
+      "bytes": 187,
+      "lines": 13,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/astro-vite7/gitignore.txt",
+      "blob": "84856e9883424f2528a48731fa6b8d0eaec062d6",
+      "sha256": "7dad66f77a00be32a42dadc53df927cad7dca557210104be312406ca63689925",
+      "bytes": 46,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/astro/files/src/layouts/Layout.astro",
+      "blob": "3253ff876f7e638627f3d47420c68173502a38eb",
+      "sha256": "3179c0771b74818259c095372585150cb3429fa909129097e7b3baf76aedf99c",
+      "bytes": 228,
+      "lines": 14,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/monorepo-nested-vite/files/PRODUCT.md",
+      "blob": "86564cc0b3d049145af4b99d086fff405238e0e3",
+      "sha256": "a3e0c575b2e4bff2a097a00777c3c5281fae5d6bb66711656b08149672f7067d",
+      "bytes": 636,
+      "lines": 24,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/src/main.jsx",
+      "blob": "f2baba28342a2b0568c61aa67fb634cce71f18bf",
+      "sha256": "83aeeea6ff5cc0f3a1cec8cf09da3c191c6461585579c64f7e642609f9fe7b32",
+      "bytes": 235,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/src/styles.css",
+      "blob": "10606269d526a469743ba5190a9fb2497caecb8f",
+      "sha256": "7813414a249946b8d80cfafbcdd9203d61b218fe86460cf2c4ed08ae357374e2",
+      "bytes": 843,
+      "lines": 13,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/vite.config.js",
+      "blob": "dd5cfa6f0e54d65bd8fbf769b0e8affc86ce6eba",
+      "sha256": "4d4eae52de2cb8328305aba66d480f1d562b5f794fa940982c052ad893579e1b",
+      "bytes": 199,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/multipage-with-generator/files/dist/docs/one.html",
+      "blob": "95549168ec489d9fb11d87713ece0fed1c0ca043",
+      "sha256": "cb5fadbaf90e927617935ebf29ff5fbf6dc3389981617f3a7559fb133cb93db0",
+      "bytes": 207,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/multipage-with-generator/files/src/template.js",
+      "blob": "2e9f66b564ba810945a8f277844b3a20375a57eb",
+      "sha256": "1f423228fecbe08ae263b85c5ffccf2284b2aa54bd23c8a95d34479ca56aba4f",
+      "bytes": 359,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-app-router/gitignore.txt",
+      "blob": "068ae18182fdb25fb50b063f824896fbc0dfcba4",
+      "sha256": "844c3f268953df10dd80977cd55f00346339a4d5eb21261f9621298b6dabae4b",
+      "bytes": 50,
+      "lines": 5,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-app/files/app/page.tsx",
+      "blob": "6604e62df72173286f4053bde98b63c03a320e8d",
+      "sha256": "e2b687b03c22d1f95c6dc1b14325b3dabd0e48076b5d0f37d47527a050b1f468",
+      "bytes": 406,
+      "lines": 12,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-app/gitignore.txt",
+      "blob": "7c8ed2342957a37562ea7168aa2f11e84b7c2ffc",
+      "sha256": "5a8d555ee4ad794d02fba42c46aefa95213ff6c0bfa9abc7e0eade01e4477297",
+      "bytes": 26,
+      "lines": 3,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-inline-csp/files/app/layout.tsx",
+      "blob": "880cf6d387b15bdba22b27a9993860286df4c38c",
+      "sha256": "51371c8613cafc6453ed1a1432201e8d4360d471d28e51b890fe8ef3b6965462",
+      "bytes": 388,
+      "lines": 19,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-proxy-csp/files/proxy.ts",
+      "blob": "fe03376fb46c3bc2c19b4f59510dd8ecfbcc824e",
+      "sha256": "458da27425687861f63578af19aad2618264e97bfab48167d5ef78fe3a940d00",
+      "bytes": 322,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-turborepo/expected-after-patch.ts",
+      "blob": "53a3f92f196fda42f51994eb126f4ca22e29364c",
+      "sha256": "e7476d15c990113b8f0ce3aa7d3f66ecb20a110fe27eeec1282f63fb679bf3f7",
+      "bytes": 1302,
+      "lines": 48,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-turborepo/files/apps/web/app/layout.tsx",
+      "blob": "a91f7d80a3efd974d7edcb0f3281067502ca6041",
+      "sha256": "e10707aa9e35632e39a27b8370c457b76065ffb1666009016da4b9dab8020546",
+      "bytes": 377,
+      "lines": 19,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-turborepo/files/apps/web/next.config.ts",
+      "blob": "f6a6faca3183d772325d16e924b17adcc4f051f9",
+      "sha256": "311cb4903d2c20784ffd5562fe566a75ae6576d50e175f955ca60c70c5f47698",
+      "bytes": 842,
+      "lines": 39,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-turborepo/files/packages/shared/src/next-config/index.ts",
+      "blob": "6a6e92bc3b0325f3b9384b9281b74080371ea97e",
+      "sha256": "6586d8fcafc94f173a12862ee59a95a88a14382192552d64ada7da5464ac5e2c",
+      "bytes": 8057,
+      "lines": 287,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nextjs-turborepo/gitignore.txt",
+      "blob": "635e1e30326a85715d5e75230e9dc5c2cdf48371",
+      "sha256": "97fcb7cc4f5cff73ca23daa4e7a419788b5dc21d299b138b242bc75300e70bcf",
+      "bytes": 34,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nuxt-vite7/files/app.vue",
+      "blob": "80fbb63be1e13b3e7593c0e91cd92e5828da899b",
+      "sha256": "3245c44ccac2dbce5c0c0202a7e21e7481a6893ae078b024772cbf9a57fcccac",
+      "bytes": 160,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/nuxt-vite7/files/nuxt.config.ts",
+      "blob": "e00a9dc6e003a4188d406681e5f63d6da0bbdb71",
+      "sha256": "9bdf5664572acb12d034b6fc08cd4d09292872581a8cfe87212ef28ca9f0a764",
+      "bytes": 84,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/sveltekit-csp/expected-after-patch.js",
+      "blob": "a69b4d5435d51d1ce52966f492e81527c6befaae",
+      "sha256": "43ae120c210e210be85e563cefbd0b4dfe39b344bf8adf0257a9e0403c3be859",
+      "bytes": 1006,
+      "lines": 32,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/sveltekit-csp/files/src/app.html",
+      "blob": "163818e02c0408c584aac7e145439927cf87cb1a",
+      "sha256": "35dedcfac0cffd6a910da49ad664f604e8c2bd3cbddf515a87cf5d02285711d8",
+      "bytes": 264,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/tanstack-router-vite/files/index.html",
+      "blob": "56d3ff84b9e676a073a402e3cc43291925d453c6",
+      "sha256": "ca74928994f7e16ae705ce187a0fb78f50c99526b04f6f55ef9fca3248b55cfe",
+      "bytes": 242,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/tanstack-router-vite/files/src/routes/About.jsx",
+      "blob": "ae4c31e1520962ca63602659767251bc1fa2ca11",
+      "sha256": "da9a0fad02b2fa166846cd258cc64119b63c6dd286011affdff967e6b83cddba",
+      "bytes": 241,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/tanstack-router-vite/files/src/styles.css",
+      "blob": "7d2c6e91f8eff8173a66182c1725f1da1e0c1ba7",
+      "sha256": "8833eed9b04388d71daa9be6622e61059deff89adfe9dbad422a42a5c182a37d",
+      "bytes": 290,
+      "lines": 6,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/tanstack-start/files/src/router.tsx",
+      "blob": "9cd82647623a01b4cebecd9b2573223af8eafd59",
+      "sha256": "50c6c3151360efe48972d10065cf883dd34a424448d3b32f9eb386953fb17421",
+      "bytes": 342,
+      "lines": 12,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/tanstack-start/files/vite.config.js",
+      "blob": "6479cd32ee4b35e2c92a39bb3bd7b8a5fdb4ad7d",
+      "sha256": "2c202e067b813df85491821875f82e2033c5791c3469e95c7295e34c0db7ad7c",
+      "bytes": 261,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite-react/gitignore.txt",
+      "blob": "3ff38cc06ffdeeba7e4aea30cfe19dbdcc6728a2",
+      "sha256": "f99ead27b34cbc6756d707e7e7ee7340eb9a71e02dfec2b40d5fb848dd3f4d4f",
+      "bytes": 27,
+      "lines": 3,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-https/files/index.html",
+      "blob": "8773d07d410656121d3c34d1b2815faffc819590",
+      "sha256": "85647b180deed01f2a212a6f47c789cc8faa6b5d16ebd0482f70054e07059418",
+      "bytes": 232,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-https/files/src/App.jsx",
+      "blob": "337be8c4050d3afed3322a612d2bed00b71c6ab6",
+      "sha256": "9d2452cea717fc27d1d1c1938de3c42436d747097de5d9127ada716a1f5faa59",
+      "bytes": 455,
+      "lines": 12,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-https/files/vite.config.js",
+      "blob": "e6505b96146754e7323a158f9d15c62e1cea26e9",
+      "sha256": "bd4f8471dbcee7e594e28b6cd6a49a7a6e551993b4c83eee135428d909596641",
+      "bytes": 249,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-base-path/files/src/styles.css",
+      "blob": "c16eeacc12eca1f0dd198395c67ffd7aecb31018",
+      "sha256": "9c578cd3c3f10d54ff8268af9d7c3758f69bbb9879acd279d3276d9f8b095874",
+      "bytes": 142,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-base-path/files/vite.config.js",
+      "blob": "057287d069cd6a009716b34f32d14ffd478e68b0",
+      "sha256": "df3e8bc2a6c0c457002b1f6ea823bcd0673d44e76434ee1bb03e5c86106d48e5",
+      "bytes": 205,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-csp-meta/files/index.html",
+      "blob": "900caaef976c8e772b6ab0f6dee8a1f0c657ee5d",
+      "sha256": "9119d6f810a5aaff17329d03bfa9c421b8397f2b046d642fd6e92458bcddd045",
+      "bytes": 465,
+      "lines": 15,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-css-modules/files/index.html",
+      "blob": "295a4447930db1c5c5573d3259b73b6081fd584f",
+      "sha256": "619d58c54d6d75af3d872a9d0456202bca7acd611d37061f1c7530999579b7f7",
+      "bytes": 238,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-css-modules/files/src/App.jsx",
+      "blob": "1043047e38d270f9cf8757fa244e8bf1f1351593",
+      "sha256": "527c604f2e2ae3bdad02f34e34af6f9bcc562555cbdc506ad3e5b1e48ac09f7e",
+      "bytes": 613,
+      "lines": 14,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-css-modules/files/src/App.module.css",
+      "blob": "dfe1cef455c011861adbfc1846908ef907aa570a",
+      "sha256": "ccfc7ca7aa611bfda040d5166f44fa93770ed5d6ab53c62f2cdf9e2cae5d0277",
+      "bytes": 299,
+      "lines": 5,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-css-modules/files/src/main.jsx",
+      "blob": "6dab183dea2c31a135a473e20dd13b5e94307f9b",
+      "sha256": "7b158ded9d259a8a7372d97ab173e955e0ff25143c3c5eb51da01ddaa5c04e47",
+      "bytes": 212,
+      "lines": 9,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-insert/files/index.html",
+      "blob": "d81098c9443549a33b16b29b7fb1ec25cf3ef89a",
+      "sha256": "9f4a8cc8ef0b8a32e46614235e28d854dc54f31c4d06a6f0979990fcbfd75323",
+      "bytes": 232,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-insert/files/src/App.jsx",
+      "blob": "536af8f0e26a900c93ab6cc9908307925271619a",
+      "sha256": "400fc3af3bbd2e124633823fb33cdaa88c9a2fe5d7da3947a9fd4fd0edd9ddf6",
+      "bytes": 663,
+      "lines": 16,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-insert/files/src/styles.css",
+      "blob": "c3bac0ccf63f1b0b0ec081f86513881d64aee1b2",
+      "sha256": "2bb387827a958a8c6ce906b8f7a43f7c5e5b7483a61718340e228117327f9f73",
+      "bytes": 506,
+      "lines": 15,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-mapped-list/files/src/App.jsx",
+      "blob": "11c34befc1f873d14e4fd9c45ae9c05fcfafcf25",
+      "sha256": "c9ce3e585356357e60768fa0342a006aacf698fc59aa20c253280cf81a64e6ee",
+      "bytes": 565,
+      "lines": 21,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-mapped-list/files/src/styles.css",
+      "blob": "d0b6e81e5210f67b6d3a19946ba447a5dec09f89",
+      "sha256": "b4ce19b01ff650e9c6ea7f5458ea58546854bf2666535a1a225fc448bc623069",
+      "bytes": 329,
+      "lines": 6,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-modal/files/index.html",
+      "blob": "6d2fa5ebed3ab378901221e50e65b63dcd00646a",
+      "sha256": "9cde4b9db24b360846340e910494b37d0376a67c1917dfe15a48ef16886c1cd6",
+      "bytes": 232,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-modal/files/src/App.jsx",
+      "blob": "d7b89f1c80ab5baed5fdc73c8395383342838e23",
+      "sha256": "553aa8c2e76afb70a1fb7f91576a5d446f59a01d26b7a18cd10f4b871d70ab91",
+      "bytes": 735,
+      "lines": 24,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-modal/files/src/styles.css",
+      "blob": "338b7f75ff949a96516bc9b57395749bd4f01196",
+      "sha256": "82bd0dd9ff67ac5cd7710d66383059c39c4e4f25daa5c0191637198fd2322a7a",
+      "bytes": 421,
+      "lines": 7,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-plain/files/src/App.jsx",
+      "blob": "1385c17f078f792c70226572c4d26f8c73e081e0",
+      "sha256": "04914ee3b299721f1eb2f14f72f2158c8b9dcf305507d2fb008faa22a25709e1",
+      "bytes": 3499,
+      "lines": 89,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-plain/files/src/styles.css",
+      "blob": "d1404010f564a7035fb98522c8cf30a7bfb97bbd",
+      "sha256": "d0e0e1cee88d3ba8888b442b009b00415a858024ebdebbfade57d0dfdbe9ea0a",
+      "bytes": 1269,
+      "lines": 18,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-radix-dialog/files/src/App.jsx",
+      "blob": "5641ca32d940726b30ecf6aa4ee5a34158b38cd0",
+      "sha256": "a0e6473b13c37a094b3efb24cd2c804545be64dfe1e7c330fd8989d6b0aa9f56",
+      "bytes": 1142,
+      "lines": 30,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-radix-dialog/files/src/styles.css",
+      "blob": "ad34ced7b85153a860b287072ea2eb7f6be3a1b9",
+      "sha256": "dd4034d286c28fd02af02352698630c44b3c5c0534c94568c0a05c1c3901f149",
+      "bytes": 660,
+      "lines": 36,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-router-spa/files/index.html",
+      "blob": "9773bc9f232ed9eba681bffe9decc1cd45f1eee7",
+      "sha256": "bbd5f5cc6283b6902a1d8b9dd9ddf41113ac74ebcd8d416b1568ea137b3f70ff",
+      "bytes": 239,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-tabs/files/index.html",
+      "blob": "cb6757446d982cbcd395a7e2c992a6cf6ef71ca6",
+      "sha256": "4ea390473881367ff5692cc096ef637c41d94d4b6d829e4187d9fce94d97eec2",
+      "bytes": 231,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-tailwindv3/files/src/App.jsx",
+      "blob": "25247c6f447f2e6643b05d50f5b7307fd298714c",
+      "sha256": "5f4819782ddc89364760fa8f81f1bf0e83e1762e633773f3b128b49610ae55c9",
+      "bytes": 510,
+      "lines": 12,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-tailwindv4/files/index.html",
+      "blob": "b9d8c2f2c5cc56cc93c87154cf9db82a7bd46892",
+      "sha256": "60f99efd4eb9cc2d133a2430fd43fe13b40fa8eb2f72fd270ed00aaa1ed8e14f",
+      "bytes": 238,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-tailwindv4/files/src/styles.css",
+      "blob": "f1d8c73cdcf9eaacb01fec99963ad78d591305ae",
+      "sha256": "42070e0b45bb201b2b838a52aaaa6e965f964e0b542d97f1fe517fe59c4b75a8",
+      "bytes": 23,
+      "lines": 1,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-tailwindv4/files/vite.config.js",
+      "blob": "75e84866d87ebe14fcd9ffbaef58fbb707f5f206",
+      "sha256": "626cd24fb0d3779a5cce0981bbb596e71c863d09030ca60c0ecf232e1e3d7ec5",
+      "bytes": 248,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-ts/files/src/App.tsx",
+      "blob": "ce7e508e785b09937a3c8a5c79fcca351487f7d0",
+      "sha256": "12c16195bd94240b5b57eead6026ca5f9b02af69da0c5a5252a4e86fa1edf7df",
+      "bytes": 417,
+      "lines": 12,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-ts/files/src/main.tsx",
+      "blob": "cf91907e6969fdc396c7f0d276099abac29f01c0",
+      "sha256": "055735c1f2a805ceeca8a1376b884c7a8ae1b9d69ad42753b2d23b4e277bfebb",
+      "bytes": 232,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/index.html",
+      "blob": "0f8dc5d2dda18dc7041b4312ad2ff31f2daef5f4",
+      "sha256": "937269f4db1877f81957ae43fe9788c7dd9d1df18a787149e0ca0b6e032f0fc6",
+      "bytes": 248,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/src/styles.css",
+      "blob": "6174d696a95437ff9f960d4568ed7f301cde7eb3",
+      "sha256": "8c0beb630e4342ac92b96681d0802945cbc98ea891f56f909ca9b61594282d66",
+      "bytes": 273,
+      "lines": 5,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-unocss/files/src/main.jsx",
+      "blob": "77c5dc8654d3d89c7f15e32b164ced45ca5f6183",
+      "sha256": "83c9e94ece34ee395ba0e5d0e548bfdad0322397772b5930dcab99501fd5f24d",
+      "bytes": 238,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/index.html",
+      "blob": "61b1b20bde1d2c23dd53207bd67607e9d848d463",
+      "sha256": "79726fbfcdf4f7ba618d1102cd6869e0c484b2a9d18e99aa98828010f327a141",
+      "bytes": 242,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/src/App.jsx",
+      "blob": "37aa66c810e764b1af6eb4e5cf8fc299d8affa92",
+      "sha256": "b4a69238fe6c85af77121af5a0c923f8b5e8f37a8a3e1194442f523147003cc7",
+      "bytes": 563,
+      "lines": 14,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/src/styles.css.js",
+      "blob": "64386687c6163dfe9371ffb796bfcf8d8b950d22",
+      "sha256": "a36cc4d915657acc831fe42bae5abe293674f1287d3f5dc99cedaed21913a66d",
+      "bytes": 489,
+      "lines": 20,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/vite.config.js",
+      "blob": "5469db8db0695efe237ce8c937ff61506bd7bbae",
+      "sha256": "4d5476317334914a509532f851e80cf3b4b104e0ad4b23645b6f75b9fedb8162",
+      "bytes": 281,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/routes/+layout.svelte",
+      "blob": "6466f5d07e9d46f10298194d01fd860d5af019d7",
+      "sha256": "03401ebbb72389c1bf7cfca474f53a35019ac623dad19d394365f1c80eff5188",
+      "bytes": 74,
+      "lines": 5,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/routes/+page.svelte",
+      "blob": "ad4cb43fdf40185ca51d1fadc2b593b694e71715",
+      "sha256": "fc47f4c258b7d135a53d252c702960f262b334b6e1a0cc2e5449414754bdd511",
+      "bytes": 3730,
+      "lines": 155,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/vite.config.js",
+      "blob": "05feadbc1dfa865815fbeeaf33923f1acd351d98",
+      "sha256": "8e7359ffc949b8adc1b707d0b6f573e2bf5c6438118abe2264d4fec9d5e8c40c",
+      "bytes": 198,
+      "lines": 7,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/framework-fixtures/vite8-sveltekit/files/src/app.html",
+      "blob": "d4c1b17c635bb55086ad65c2bb85bfaa79845f79",
+      "sha256": "d96b96b85c593336565b0a6de7f613b66289d5c7393f8f23c43f60225a042d9f",
+      "bytes": 269,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/launcher-download.test.mjs",
+      "blob": "0f0621f4fff6f90f86dba6a40332c607f6415972",
+      "sha256": "58a4e445a5f95c5c7cb34d84b3f9b94ee4036d7bff5d32ef837588bb8856ee11",
+      "bytes": 12482,
+      "lines": 226,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/lib/engine-bin.mjs",
+      "blob": "6216c7d2db98ff82ad64c6b32b0bc88541994dbd",
+      "sha256": "d1130af6b3b3c757b244a80870e1a4350630c2565a32d6dc2d8c90e94a06960d",
+      "bytes": 1848,
+      "lines": 46,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/lib/utils.test.js",
+      "blob": "93ac0a67c48caafaf0371d391ada32eae1047f62",
+      "sha256": "c01342555b94eb2a5626072e4e070d08b586f60c1bf4e5dbfd31e17f3ad37cca",
+      "bytes": 23673,
+      "lines": 705,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-agent-target.test.mjs",
+      "blob": "8a39df39d908c063d5363ea269d0d6e850bd9712",
+      "sha256": "4a851fae5f508f64067ad28cb1245baab3c22e6f6ef17d7ad304040d493b71fb",
+      "bytes": 55836,
+      "lines": 1176,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-boot-fastpath.test.mjs",
+      "blob": "9dcaa1ec77ee9a2ca39213049c172f640575c526",
+      "sha256": "92e0534104ed20316877e296a46c58b083323b01939133136353164d86877872",
+      "bytes": 5127,
+      "lines": 94,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-e2e-accept-cleanup-regression.test.mjs",
+      "blob": "343b2723fd099acc3ad55c7efbb238e76d182240",
+      "sha256": "f26b729b0845ddbf0f1dcdd9cdd460e283e6aaec50f4bca1509f8ef755eaf71f",
+      "bytes": 11011,
+      "lines": 305,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-e2e-cli-options.test.mjs",
+      "blob": "31136d6da0f3346ae185de66fe28b09e5193b174",
+      "sha256": "0492035d27e3925d6d96f436f1bedfa1879766711bd253891823b1365b51d11c",
+      "bytes": 1552,
+      "lines": 44,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-e2e-llm-agent.test.mjs",
+      "blob": "1ca6b7747c0e7b0dee4fbe80ef73e5c241a534d2",
+      "sha256": "0a28892276efedec0c8873517f481104c6b8c56924fcd33935552faf96ee7afd",
+      "bytes": 57345,
+      "lines": 1804,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-e2e-steer-agent.test.mjs",
+      "blob": "c531d9b54a246c3c5183139192d06cce16330ee0",
+      "sha256": "d05932ac39c2be09cd18ac908b481a50d20d8c46418af0c9b01713e9218b4ce8",
+      "bytes": 3168,
+      "lines": 95,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-e2e.test.mjs",
+      "blob": "51ecd6d4affc3d0dada705049dfd97082ee2074d",
+      "sha256": "38a53e1df8b0c0952eb016997e1c1603b14ef36f3d585e969d54e2358ae1e15d",
+      "bytes": 110075,
+      "lines": 2503,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-e2e/cli-options.mjs",
+      "blob": "af3cbb220ca329b38f89724002048c9b13328744",
+      "sha256": "7fa8ab9f514277cf00716b63744522f67e113f01f7a3ec54307d161887a6aaa1",
+      "bytes": 887,
+      "lines": 23,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-e2e/session.mjs",
+      "blob": "be82a7fb38f1c81914c5ad064f8e3cfa5aedbf31",
+      "sha256": "5193baa14412980e35d851f418923390b49e04f64457fd8ae7f5ef85e402db41",
+      "bytes": 20265,
+      "lines": 509,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-reference.test.mjs",
+      "blob": "3e397135a798a8dff0fadc7bb705da19dcc0c01f",
+      "sha256": "c4d968236a19edc274b178b2d75e6f65f98d87b74f1e3b9c4789b180b1c55fee",
+      "bytes": 10523,
+      "lines": 196,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-server-leak.test.mjs",
+      "blob": "97cd763595102c6c3af223b6bdaef6adc93da0f4",
+      "sha256": "94fd80a17346714bd352f66c03da746821a2fa6af01439439aec703d9334e5f3",
+      "bytes": 12281,
+      "lines": 302,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/live-svelte-adapter-deepseek.test.mjs",
+      "blob": "7ec030a1742ff356f12b862091f285d054447fe6",
+      "sha256": "995dd4755388ff608bc4c8606c01073fdb1d28790df8707848b55f85c06c5eb6",
+      "bytes": 34674,
+      "lines": 870,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/new-work-e2e.test.mjs",
+      "blob": "3da10c7466440bb7617c93ebfc1ec8887c806535",
+      "sha256": "f41ea0892fc276d3e6804292f8985bf0240343644fbc3ba9554cd1cdbe01c9c9",
+      "bytes": 55912,
+      "lines": 1107,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle.test.mjs",
+      "blob": "7c6d14340d6e5889a83b474e10a51e150d694f08",
+      "sha256": "e3ddbc48701198614e64ed4584828dea86e75675211fcbd0d680a13494bac0f8",
+      "bytes": 1835,
+      "lines": 41,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/comp-responsive/index.html",
+      "blob": "e2ad9f57f410cdc820d95574107fdafad1022372",
+      "sha256": "c1ae890fef441c9072c27ef4297e144f98ad1eca7ecacfc0d3859e71ff9c1824",
+      "bytes": 74,
+      "lines": 1,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-adaptive/App.tsx",
+      "blob": "7e36c610fcd515548507b201e61e1f52c64c8f88",
+      "sha256": "c0ae2073735aadc8932dbdd5eea3ec6f2e75e94d3895031bcb9ae2a5e05f1317",
+      "bytes": 100,
+      "lines": 2,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-bad-platform/PRODUCT.md",
+      "blob": "67600c464bdb05689a86a5b61b462ad2d40e0df1",
+      "sha256": "96ba281a38a0de6f0748d5935225dd553f9dbeb96465f496641525dc3beba965",
+      "bytes": 170,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-bad-platform/pubspec.yaml",
+      "blob": "ad2d81ef237cb4b2f7847d7ee65352966421dfb0",
+      "sha256": "6cd9988d2a86e016e61251d16d7d77c02afa74b0675191e0843fae0b3f8744e5",
+      "bytes": 44,
+      "lines": 3,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-csp-append-arrays/packages/core/src/security.ts",
+      "blob": "00f3e6c7ca4c0c0aa92680a8bcc26e5e3caa8166",
+      "sha256": "9b401624d2e9929437574d0bb4e46791aee629585d0cccf6b0dda5ffdd26d18e",
+      "bytes": 134,
+      "lines": 3,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-csp-append-string/next.config.mjs",
+      "blob": "2cb58dfa9187fd797d9a4a06d640fd5c555047d5",
+      "sha256": "a772fdc56a4b92c3b4c8107f735b6e86c13b521dab3ae8881a5c6820771329e8",
+      "bytes": 211,
+      "lines": 6,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-csp-append-string/src/layout.astro",
+      "blob": "aa0664a908f5909b2d30bd0b49b5636b423a4178",
+      "sha256": "43913d578959c4675680d2f2f9e06abadecc50fea7b69c63d659c7bd12afe9ff",
+      "bytes": 112,
+      "lines": 1,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-csp-meta/src/layouts/Base.astro",
+      "blob": "4cbfaa53a0f14147ffd3cac2f119b749dd0ac7bf",
+      "sha256": "6297bf3debd4fb802e74201d5ad2c29332b41e43a1428dc5ede40c8ceeb76aa3",
+      "bytes": 120,
+      "lines": 1,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-full/.impeccable/surfaces/src-pages-index-astro.md",
+      "blob": "5429aba234e60f5b3ee3d8a3c0fb1ef8a908021f",
+      "sha256": "5b66095a0364e7b7fe9e1791f16899e58d3da0c05797e7b597c341ea92179ecd",
+      "bytes": 236,
+      "lines": 14,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-full/DESIGN.md",
+      "blob": "06ff469ef75247c4fa3b53602defb60c33cad003",
+      "sha256": "6328e55a27ebbd5887db7615ac3c012e3adf6bb969a1536caf9e695f6edec8b3",
+      "bytes": 730,
+      "lines": 40,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-full/src/components/Hero.astro",
+      "blob": "530cb6bb5335a2d59c7e94a33b64ec438031dadd",
+      "sha256": "cca902939f1fa099f2c419aa555db9e30d21fe081f95b9598f2f960105f1f6ef",
+      "bytes": 168,
+      "lines": 1,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-legacy/.impeccable/surfaces/src-old-astro.md",
+      "blob": "356d9b0901c3d0bd381a0972e6ad36985af45bbe",
+      "sha256": "376b9ade5efac1218ebd2ae2fd1404cc518ddd4f0c990ec15e9701e455f05500",
+      "bytes": 130,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-legacy/PRODUCT.md",
+      "blob": "9e2b0395c966ffb2e0317ffab4d4d8f774979e37",
+      "sha256": "fefcb78d648e2f32b0b8d8b352160c0be226bb8d8b66fd40a2c68f4e0401bafd",
+      "bytes": 85,
+      "lines": 12,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-legacy/src/App.tsx",
+      "blob": "b92030ab3b7eca40147425f09ce57d1dc0548ddd",
+      "sha256": "2ef6aa1a29b71cfc99d83be19dc97ec8cef0fc8636a8ab706a652b6ecd253b52",
+      "bytes": 661,
+      "lines": 18,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-monorepo/apps/a/PRODUCT.md",
+      "blob": "a34de705a4bf4a02c9bf8b2a2d0e9dd439f0c4e9",
+      "sha256": "717b79067190e30544d1a5182a0c1b901c45dd3b41c4bbc3aafd44f56e853baf",
+      "bytes": 100,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md",
+      "blob": "5502476132bbe0c55a7783ed716b2332ce33a148",
+      "sha256": "fe49e5b9a0ed134b613531d65011351b986d0ddeb3c8021f644b24bd21d38547",
+      "bytes": 46,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md",
+      "blob": "85c84418d3254c04a93409afff4e39abe9850a5b",
+      "sha256": "4cde685f70c2851d74b5521cefec477756e332e8f3974da53c7a59f858a2a484",
+      "bytes": 73,
+      "lines": 5,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-signals/.gitignore",
+      "blob": "86a6275dae74029097951bfc7a22da4ec7a2b4c9",
+      "sha256": "294cfe0be42e38a4946c369cf93bfcf3b3003671b75ccdb75e46eaa5e0c7cd15",
+      "bytes": 26,
+      "lines": 2,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/ctx-signals/index.html",
+      "blob": "5eac818912d139c85dbeb5d5b587ee5a719c7e21",
+      "sha256": "03c87043f4274963666f0f6a34e72e0c0e76abc40d9528feba691430ef69beff",
+      "bytes": 1051,
+      "lines": 21,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/detect-config/DESIGN.md",
+      "blob": "169147ae8e3840097a2e17d8bad62fb65fa092ab",
+      "sha256": "4ad7c7984718ec9a144222a56513fe94e5290ce33d100de704d8756565b0ea60",
+      "bytes": 196,
+      "lines": 11,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/detect-extensions/app/views/first.html.erb",
+      "blob": "96fef070436c678e6c7b617c7f90046fdbcfe520",
+      "sha256": "63b319e9e786619ed8f47dc218fe122a5826be92a6da7080b320758cde573139",
+      "bytes": 115,
+      "lines": 1,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/hook-project/.claude/skills/impeccable/.gitkeep",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/hook-project/src/components/Card.tsx",
+      "blob": "62a279f92f26f3ad0478991007120005db94eabe",
+      "sha256": "a0ac9c59b73587c0664ddd57c40989fab0cc60af2790b33d771aeb656e288360",
+      "bytes": 347,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/hook-project/src/components/Clean.tsx",
+      "blob": "4af9b1e07a49b7d165322b25ecfc99b8920b1854",
+      "sha256": "f8ce97629314489368752002909d9f2d1dd8d0efa7515d6655f98e984176f7e0",
+      "bytes": 94,
+      "lines": 3,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-astro/src/pages/index.astro",
+      "blob": "f3a102400e9183713c001008bcdf00de472c0f51",
+      "sha256": "f258be7e82ceee6ab1ff7a6a44afbea7b096b23b8f49c0197cb4cbee818059bd",
+      "bytes": 415,
+      "lines": 13,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-html/dist/generated.html",
+      "blob": "afb40ff95e092db844c088737c18aa6d2e34abf1",
+      "sha256": "8eef02be206f60ea15eb8e230ee349013b318378225d1a24bf7a910e2ab2b83e",
+      "bytes": 142,
+      "lines": 7,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-html/index.html",
+      "blob": "96a9587afc7e1908f4c117d32429be0bf8c21a48",
+      "sha256": "b111f6e3da978cec031db076ce5d178661124d6ceea2c88d532a1b4bf73bd8d6",
+      "bytes": 718,
+      "lines": 25,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-monorepo/website/vite.config.js",
+      "blob": "56f7628070385d4d234e42cf0ac9fe0f1fecc3ad",
+      "sha256": "d1bf20324809996534f30069114a1c15784969e2f090cb36f871d688dde2ca9f",
+      "bytes": 133,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-next/app/page.tsx",
+      "blob": "1b05c4ccdc23a005eccdf03522593fb427942322",
+      "sha256": "a977f9c2d20d88782e8c99580b857962c1cf5b283ec8ef4348eb999f4f627b47",
+      "bytes": 207,
+      "lines": 8,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-nuxt/app.vue",
+      "blob": "59161c4a92242d0b6af696cd4b9ce3781ae20dd8",
+      "sha256": "ba4f209b46298c01c76c6678f3fa9edbb75753320d9643c7ff8430dbef0eca5d",
+      "bytes": 151,
+      "lines": 10,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-nuxt/nuxt.config.ts",
+      "blob": "ba7a0f27ef578656d30b1fe8567d47da740c0210",
+      "sha256": "8374c7f63670a1ea67c8921099d41835e7af4a26aecf322709ee0e750ce6c88f",
+      "bytes": 104,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-sveltekit/src/routes/+page.svelte",
+      "blob": "1cfa774952edf95d4c9a582d5f0c2ca775fc81dd",
+      "sha256": "460ea3e70c179af4ca3ac355bc788db3ef3858d2d08440b3ca283d47b23bc686",
+      "bytes": 768,
+      "lines": 27,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-sveltekit/svelte.config.js",
+      "blob": "2604dcccc22012df5a6e33711ca89435a3ea191d",
+      "sha256": "10429440b50b178edbbcaf57983f8ef9bc7747c46f188a3ad14c35489b50a06f",
+      "bytes": 95,
+      "lines": 3,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-vite/src/Panel.tsx",
+      "blob": "64cb784d04f4f190b49ee6e56956881870016674",
+      "sha256": "9ec730f307213ab64481d9b4bb5cc0956c245cb62378fd4be297262743951d0e",
+      "bytes": 344,
+      "lines": 12,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/oracle/workspaces/live-vite/src/main.jsx",
+      "blob": "b5c8e04ad6a43d09de1883cd2ccee405ca15089b",
+      "sha256": "80ee52efe216f3e9fa32095b42b62ebb832b2495765124d0c13b6cb5f38f8814",
+      "bytes": 138,
+      "lines": 4,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/plugin-paths.test.js",
+      "blob": "df94c59f6e5f91549e1349234f8ec75cacadd45d",
+      "sha256": "d04c90e78fb107b88521636c7fdf71117ce03b8f8b3a31bb98b19e280811b993",
+      "bytes": 16459,
+      "lines": 374,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/process-group.test.mjs",
+      "blob": "09b1d16d3d7fb0dd117c53b0fdc3d7e68bd5f830",
+      "sha256": "65452e13457b3f74c02f565dae43d342d806d206747fb695390b3d4ada4d5a19",
+      "bytes": 7097,
+      "lines": 200,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/publish-platform-packages.test.mjs",
+      "blob": "22e1848ccb3d9f1dd7b02892330bf994cd6973e5",
+      "sha256": "a2002706691df5330b58e56257fc819845ff874b64faaf23130140d0fc9184ca",
+      "bytes": 4673,
+      "lines": 113,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/readme-gitignore.test.mjs",
+      "blob": "b7dacfd2edf8917b100158770eb992c2ba77c9d6",
+      "sha256": "6f54bd9006f910583c7c5e656cbde8c9b466265df0cf855e0bec4af0f65dc1f8",
+      "bytes": 1914,
+      "lines": 52,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/release-engine-workflow.test.js",
+      "blob": "d85d4ceafd3a1c2dbdd213c1c06c0536ac36a7a7",
+      "sha256": "da17f1a2703b83b19987568defb1a1dcc923297c3441166974d67ff44d06058a",
+      "bytes": 4143,
+      "lines": 72,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/release.test.mjs",
+      "blob": "3e249d4f795e1f55909e3cc16bb8b0fa008eadd2",
+      "sha256": "b03dbac6ba0e4b85ceea234a1e6801e92a763d15a4ad759969c5a23582f66a73",
+      "bytes": 14190,
+      "lines": 319,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/root-commands-sync.test.js",
+      "blob": "389607e15642157c1d44265cdc691c8a334e2d41",
+      "sha256": "ae76034706932bd0130818b4969fa5f4ae01c70a8b38847b9c92502bd51284cd",
+      "bytes": 3368,
+      "lines": 73,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/skill-behavior-harness.test.mjs",
+      "blob": "781702d356b93a9d22f32c69b4644053e618ee02",
+      "sha256": "5d04dcc2650a843343f40200f386a1180b06f04b9f955e7fb92bb3d49d667363",
+      "bytes": 27363,
+      "lines": 443,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/skill-behavior/harness.mjs",
+      "blob": "aa24cc5b9bdc20b6c70984e7fd793d1bfed84412",
+      "sha256": "ccee4725cd37b871947e0285bf6d14a4324dc7c464e6bb680bda688ae27db98a",
+      "bytes": 25290,
+      "lines": 528,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/skill-behavior/providers.mjs",
+      "blob": "9d31e4acf433dad8f6b7da4ca091bc35b0e4a481",
+      "sha256": "a765cb00d96541c3ce92a4cc89a061bfb7aa8424de963bed6eda63bb5977e259",
+      "bytes": 5554,
+      "lines": 138,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/skill-workflow/browser.mjs",
+      "blob": "08644fc9591f88e4c15b46eb76442a4dcd34ec80",
+      "sha256": "18165aab5b9484f404f44f93e71bc40c267b5101eb67cda7b46abdd48547d6a8",
+      "bytes": 7024,
+      "lines": 131,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/skill-workflow/finish-handoff.test.mjs",
+      "blob": "e13b222ce0e41ffc2f7fa12953384b5c5c90f5f5",
+      "sha256": "395c089b78ea28112394e6f367e7365478e5eaedcbac593cee66c0e1a38414c2",
+      "bytes": 7686,
+      "lines": 93,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/skill-workflow/source-hash.mjs",
+      "blob": "528aa8ba9f4aab5053e55a1e21f154084e7b75cd",
+      "sha256": "345563810f6cdfd1a0ccc2e30bd90bb3765236ed10a73f335c68531b0b9a9874",
+      "bytes": 976,
+      "lines": 22,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/validate-plugin-manifest.test.js",
+      "blob": "559ae19b78f40de271cd9918075d9cae6ca0c1c6",
+      "sha256": "ac4ce6b8245142ebe2562fcb58dd64abef8a7bc1cd1d434007c824feee0c2f64",
+      "bytes": 7997,
+      "lines": 194,
+      "review_status": "unread"
+    },
+    {
+      "path": "tests/workflow-security.test.js",
+      "blob": "14e95f695a2382413f8f1fe61b630e58e9ae0fe5",
+      "sha256": "d45c1a837e8ca24a74ceac1b37fc19fd1a4633089afe089aed8be59ccdfce8dd",
+      "bytes": 1481,
+      "lines": 35,
+      "review_status": "unread"
+    }
+  ],
+  "summary": {
+    "unique_files": 143,
+    "bytes": 622344,
+    "lines": 14929
+  }
+}

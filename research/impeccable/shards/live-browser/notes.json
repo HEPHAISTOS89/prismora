@@ -1,0 +1,364 @@
+{
+  "skill/scripts/live-browser.js": {
+    "path": "skill/scripts/live-browser.js",
+    "note": "Handwritten classic browser IIFE coordinating local helper SSE + POST, DOM targeting/annotations/inline edit staging, multi-variant preview/HMR-safe acceptance and recovery, optional detector and DESIGN.md sidecar viewer. Fully semantically read in visible ranges; no execution.",
+    "sections": [
+      {
+        "range": [
+          1,
+          260
+        ],
+        "note": "Injected classic IIFE with double-init guard, token/port/app-root and mandatory DOM/session globals. Vocabulary/UI contracts arrive serialized, not imports. Local browser state versus durable helper journal are deliberately separate."
+      },
+      {
+        "range": [
+          261,
+          750
+        ],
+        "note": "Rendered element highlight/tooltip and fixed annotation overlay. Pointer pins and SVG strokes are element-local coordinates. Drag threshold and double-click deletion, editable comments, capture annotations and clear control; not a general semantic browser journey executor."
+      },
+      {
+        "range": [
+          751,
+          1750
+        ],
+        "note": "Context extraction includes DOM HTML/text, classes, computed layout/type/colors/CSS vars, parent hints and anchors; edit-only runtime attrs stripped, not privacy sanitization. Bar placement and selected/configure action/count/voice/Go controls. Conditional and missing anchors use fallback positioning."
+      },
+      {
+        "range": [
+          1751,
+          2750
+        ],
+        "note": "Insertion lane resolves flex/grid flow axis, sibling gaps/edge hover, before/after anchor, a resizable placeholder and intended bounds. Dimensions clamped and snapshots persisted. Creation needs actual prompt/comments/strokes rather than an empty request."
+      },
+      {
+        "range": [
+          2751,
+          3750
+        ],
+        "note": "State/cursor style injection avoids SSR attribute mutation; configure/generating/cycling bar, parameters/tune range/steps/toggle bindings and stylesheet visibility. Inline editing pure text leaves and wrapped mixed-content nodes; original drafts retained for cancel."
+      },
+      {
+        "range": [
+          3751,
+          4750
+        ],
+        "note": "Manual edits carry leaf/container/source hints, nearby editable texts and strict restoration refs. Save stages local-helper buffer, does not commit source; Apply async/SSE progress/retry/rollback with persisted apply context, TTL, repair decision and truthful applied count."
+      },
+      {
+        "range": [
+          4751,
+          5500
+        ],
+        "note": "Shadow-root interaction proxies/edit badges and focus mechanics. Original/live anchor matching, manifest import candidates, runtime loading, preview props and handwritten CSS-scoping support. Dynamic source preview is distinct from static source ownership."
+      },
+      {
+        "range": [
+          5501,
+          6500
+        ],
+        "note": "Svelte/Vue component preview mount/hydration from live DOM contracts; mounted acknowledgments only after actual mount. Retryable persistent error card, bounded missing-anchor observer and source retry/orphan recovery; JSX never HTML-parsed/injected."
+      },
+      {
+        "range": [
+          6501,
+          7500
+        ],
+        "note": "Expression/live text mapping, serialized variant selection and rollback if mounting fails. Variant styles replace SSR attribute changes. All mapped wrappers handled on discard. Scroll lock gates gestures. Agent targeting validates ambiguity/index and uses per-tab leases, busy/no-match roll-call and rescue/late-mount retries."
+      },
+      {
+        "range": [
+          7501,
+          8500
+        ],
+        "note": "Agent target renews lease before Go and attaches target identity to durable generation. SSE switch handles phase monotonicity, publication, manual apply and source/component delivery differently. Late accept failures retained separately from optimistic UI teardown. Creation gate serializes generate/steer before checkpoints; unknown/served sessions abandoned. Keyboard and pointer picking/configure flows. Screenshot and font setup starts here."
+      },
+      {
+        "range": [
+          8501,
+          9500
+        ],
+        "note": "Capture embeds fonts and background/painted ancestor crop, uploads only annotated screenshots; plain generation dispatches first and screenshot is loader-only to avoid reference fixation. WebGL ink-wash halftone/bitmap fallback, async epoch prevents late loader resurrection; reduced-motion static time still uses RAF. Accept durability versus source promotion/carbonize separated; HMR ownership prohibits eager structural mutation, grace/reload/static snapshot fallback. Metadata persistence starts."
+      },
+      {
+        "range": [
+          9501,
+          10500
+        ],
+        "note": "Same-path/app-root guarded local resume and constrained durable-server adoption, completion recovery on reconnect, handled-session ledger, per-session delayed cleanup/reload observers with newer-interaction revision fence and retry budgets. Persistent state includes pageSearch/pageHash. Global bar/state and theme palette contracts start."
+      },
+      {
+        "range": [
+          10501,
+          11500
+        ],
+        "note": "Steer chat queued versus disconnected versus stalled language, locking/timeouts/error restores, aggressively recovered autofocus with host editable/selection guards, speech recognition secure-context/browser availability and cloud-error copy. Voice end can auto-submit. Steer sends full location.href unlike generation pathname; focus/ring and reduced-motion processing chrome."
+      },
+      {
+        "range": [
+          11501,
+          12500
+        ],
+        "note": "Global bar focus-visible styling, controls and pending manual edit dock. Detect script and waiver resolver setup; scan IDs stale results filtered, wildcard postMessage no source/origin validation. Teardown disconnects many resources, but registered steer guard/debug closures and design host require audit before reuse. Shadow DESIGN.md panel starts."
+      },
+      {
+        "range": [
+          12501,
+          13510
+        ],
+        "note": "Neutral shadow DESIGN.md viewer merges canonical parsed frontmatter with sidecar richer metadata/components/narrative, stale/empty/basic distinction. Swatches/type/radii/shadows and grouped snippets in nested shadow roots; component HTML/CSS inserted unsanitized. Minimal Markdown escapes HTML but does not validate link URL schemes. CSSsafe is limited character filtering. Init wires scouts, handlers and SSE; no source build or journey quality guarantee."
+      }
+    ],
+    "risks": [
+      {
+        "id": "LB-01",
+        "severity": "high-if-untrusted-input",
+        "ranges": [
+          [
+            13130,
+            13185
+          ],
+          [
+            13302,
+            13307
+          ],
+          [
+            13418,
+            13434
+          ]
+        ],
+        "finding": "Design sidecar component HTML/CSS becomes live DOM via innerHTML inside shadow roots. Shadow DOM is styling isolation, not an execution/network sandbox. inlineMd reinserts href without scheme allowlist; cssSafe does not constrain CSS grammar or network URLs.",
+        "status": "observed source sink; exploit not executed",
+        "action": "Do not reuse raw preview rendering with untrusted model/repository snippets. Use sandboxed origin/CSP and validated URL scheme/CSS or explicitly trusted inert curated snippets."
+      },
+      {
+        "id": "LB-02",
+        "severity": "high-privacy-boundary",
+        "ranges": [
+          [
+            751,
+            1750
+          ],
+          [
+            9501,
+            10500
+          ],
+          [
+            10501,
+            11500
+          ]
+        ],
+        "finding": "Context includes selected outerHTML/text and adjacent editable copy. Steer sends location.href; local session retains pageSearch/pageHash. Token lives in helper URL queries. Screenshot fonts fetch remote styles/font files, and SpeechRecognition may contact a cloud service. No comprehensive redaction or permitted-origin policy observed in this file.",
+        "status": "observed browser data flows; server authorization/retention policy outside shard",
+        "action": "Keep explicit private-local scope, redact credentials/PII/query/hash, exclude input values, gate all remote fetch/speech usage and review helper security separately."
+      },
+      {
+        "id": "LB-03",
+        "severity": "medium",
+        "ranges": [
+          [
+            12066,
+            12109
+          ],
+          [
+            12197,
+            12228
+          ]
+        ],
+        "finding": "Detect messages accepted by source string/scanId only, not e.source===window or e.origin. postMessage uses wildcard target. loadDetectScript sets loaded before load with no onerror retry. Spoofed diagnostic feedback or script failure can leave misleading detector state.",
+        "status": "source-derived failure hypothesis; not runtime reproduced",
+        "action": "Version/schema validate, bind same window/origin and show failed scan distinctly from zero findings; retry script loading on failure."
+      },
+      {
+        "id": "LB-04",
+        "severity": "medium-accessibility",
+        "ranges": [
+          [
+            2751,
+            3750
+          ],
+          [
+            4751,
+            5500
+          ],
+          [
+            10501,
+            11500
+          ],
+          [
+            12501,
+            13510
+          ],
+          [
+            4688,
+            4693
+          ]
+        ],
+        "finding": "Some cycle dots/toggle/copy swatches are clickable non-semantic elements; inline edit explicitly strips focus outline; tune/design closed panels rely on opacity/transform/pointer-events instead of inert. Design tabs lack tab semantics and accordions do not expose aria-expanded. Toast lacks live-region semantics. Active chat may recover focus and collide with ordinary host navigation. Global buttons have focus-visible styles, so this is inconsistent, not uniformly absent.",
+        "status": "source-observed semantics; tab/focus behavior not tested",
+        "action": "Use native buttons/labels/inert, roving tabs, expanded/controls state, announced async messages and non-stealing focus. Test full keyboard journeys and 320px chrome before adoption."
+      },
+      {
+        "id": "LB-05",
+        "severity": "medium-maintenance",
+        "ranges": [
+          [
+            6501,
+            7500
+          ],
+          [
+            7501,
+            8500
+          ],
+          [
+            11501,
+            12500
+          ]
+        ],
+        "finding": "Large handwritten shared-closure state machine, multiple timers/MutationObservers/RAF with framework DOM ownership dependencies. Teardown leaves steer guard/debug global flags and document listeners and does not visibly dispose designHost; permanent guards prevent a new instance from attaching fresh closure listeners after re-init. Reduced-motion shader fixes time but continues RAF.",
+        "status": "source-derived lifecycle/performance risk; no reload/re-init benchmark executed",
+        "action": "Adopt narrowly scoped state/epoch patterns, not the 13.5k-line overlay. Every resource needs disposable ownership; static reduced motion should stop drawing after one frame."
+      },
+      {
+        "id": "LB-06",
+        "severity": "medium-preview-fidelity",
+        "ranges": [
+          [
+            4751,
+            6500
+          ],
+          [
+            8501,
+            10500
+          ]
+        ],
+        "finding": "Preview prop contract reconstructs data from rendered DOM and handler defaults may be no-ops. Accepted preview clones can lose event listeners until authoritative source refresh. Original matching and accepted-selector cleanup use tag/classes/text heuristics and broad same-selector tests. HMR-aware guards mitigate races but do not prove application interaction parity.",
+        "status": "observed design-preview contract; production correctness unknown",
+        "action": "Require live source-backed journeys after accept, data/handler contracts explicit, and do not treat preview mounted or helper accept durability as full implementation verified."
+      },
+      {
+        "id": "LB-07",
+        "severity": "medium-trust",
+        "ranges": [
+          [
+            8501,
+            9500
+          ],
+          [
+            10501,
+            11500
+          ]
+        ],
+        "finding": "Plain requests deliberately withhold screenshot from model; capture is loader presentation. Annotated capture may fail yet generation still proceeds. Voice natural termination auto-submits generation/steer. Durably accepted intent frees picker before source promotion, using hedged late error copy.",
+        "status": "observed product tradeoff, not inherently a defect",
+        "action": "Keep semantic evidence status explicit: screenshot missing, dispatched, mounted, accepted intent, source committed and journey verified are separate. Voice input should not imply consent for out-of-scope mutations."
+      }
+    ],
+    "adopt": [
+      "Monotonic phases and actual-mount acknowledgments; missing/stale evidence not pass.",
+      "Serialize session creation before checkpoints, namespace app/route/session, fence stale timers with interaction revision/epoch.",
+      "Separate staged copy edits, actual verified counts, async progress, persistent repair errors, explicit rollback decision.",
+      "Respect framework DOM ownership; source is authoritative, preview is not product correctness.",
+      "Conservative ambiguity/multi-wrapper matching and durable-session recovery with retry budgets."
+    ],
+    "adapt": [
+      "Browser DOM/context capture with privacy/origin/size policy and real semantic journey evidence.",
+      "Compiled adapter previews only with explicit data/handler fidelity and integration tests.",
+      "Contextual reference annotations and parameter comparisons, not fixed gold overlay/three mandatory variants.",
+      "Token/sidecar viewer in sandboxed isolated document with validation and accessible controls."
+    ],
+    "reject": [
+      "Blind full overlay transplant, source-writes/custom helper orchestration as prerequisite to Prismora local skills.",
+      "Shadow DOM as trust sandbox; raw untrusted snippet rendering.",
+      "Heuristic zero detector result or attractive preview as end-to-end quality certificate.",
+      "Global focus-stealing and unattended speech/remote data flows."
+    ]
+  },
+  "tests/live-browser-source.test.mjs": {
+    "path": "tests/live-browser-source.test.mjs",
+    "note": "Node source-contract tests mostly regex/substrings over live-browser.js; selected extracted functions evaluated in node VM/new Function. Complete 1–1185 read; not executed. Six async capture outcomes from annotated/plain x created/failed/superseded loops plus direct structural contracts.",
+    "sections": [
+      {
+        "range": [
+          1,
+          590
+        ],
+        "note": "Generation creation-before-checkpoint sequencing, anchor match count, foreground poll state, plain/annotated screenshot order. Rich staged copy edit refs/count/progress/repair/cancel semantics. Opt-in throw on non-OK accept/discard HTTP, optimistic accept+carbonize state and deferred framework ownership cleanup/recovery."
+      },
+      {
+        "range": [
+          591,
+          1185
+        ],
+        "note": "Resume-is-arrival finalizes CYCLING/knobs/publication, all mapped wrappers release on discard, shader epoch race and loader teardown, centralized populated wrapper lookup, new-interaction recovery fence. Agent lane visibility/origin/edit badge, target leases/replays/busy/no-match/adoption scopes, JSX orphan evidence and source-only final done fallback."
+      }
+    ],
+    "risks": [
+      "Regex existence matches formatting, nearby comments or intended shape; does not exercise complete browser state machine or asynchronous HMR behavior.",
+      "VM tests stub capture/creation/fetch and run function excerpts only; pass would not establish real browser security/accessibility, source commit, generated design superiority or reduced-motion efficiency.",
+      "Promise.withResolvers requires compatible Node runtime; no runtime compatibility tested in this read-only shard."
+    ],
+    "adopt": [
+      "Specific regression invariants with issue/failure explanation and negative guards for forbidden JSX structural operations.",
+      "Failure/superseded paths tested, not just happy paths; actual applied counts not original optimistic count."
+    ],
+    "adapt": [
+      "Replace/buttress source regex guards with executable component/browser integration fixtures and semantic observable results."
+    ],
+    "reject": [
+      "Treating unexecuted definitions or hypothetical source-contract pass as Chrome journey proof."
+    ]
+  },
+  "tests/live-browser-ignores.test.mjs": {
+    "path": "tests/live-browser-ignores.test.mjs",
+    "note": "Complete 1–336 read; 24 declared Node tests evaluate separate resolver script in same VM realm to permit deepEqual of arrays. That resolver implementation is outside this four-file shard; tests establish intended contracts only, not verified implementation execution.",
+    "sections": [
+      {
+        "range": [
+          1,
+          336
+        ],
+        "note": "Versioned global API, malformed config/rules/values dropping, canonicalization/dedup, scoped versus unscoped wildcard, roots/index directory mapping, suffix glob and brace/? behavior, literal regex metacharacters, single file syntax, disjoint-root conservative ambiguity/common-ancestor roots, served pageFiles disambiguation, file skips and framework source paths not accidentally matched to route URLs."
+      }
+    ],
+    "risks": [
+      "Path/URL-to-source identity is inferential; pageFiles ambiguity resolved conservative (finding shown). Framework source waivers cannot necessarily address route URL; must be explicit.",
+      "VM/global API tests do not cover injected live message authenticity or browser scan quality. Exceptions intentionally degrade unfiltered scan, not verified waiver correctness."
+    ],
+    "adopt": [
+      "Conservative ambiguous mapping and no borrowing unrelated ignore entry prefixes.",
+      "Malformed strings not spread as rule arrays; unscoped wildcard rejected; explicit roots/pageFiles provenance."
+    ],
+    "adapt": [
+      "Prismora contextual waivers should have rationale/scope and measured diagnostics distinct from taste; do not copy upstream taste bans."
+    ],
+    "reject": [
+      "Suppressing findings by ambiguous source identity or unconditional wildcard taste waiver."
+    ]
+  },
+  "tests/live-browser-session.test.mjs": {
+    "path": "tests/live-browser-session.test.mjs",
+    "note": "Complete 1–51 read; two Node VM tests of separate session-state helper with synchronous shared in-memory key/value storage. They exercise desired two-instance checkpoint revision reconciliation and preserving ahead revision on stale save. Helper implementation outside shard. Not executed.",
+    "sections": [
+      {
+        "range": [
+          1,
+          51
+        ],
+        "note": "First instance saves session and advances1/2; second revision reads persisted ahead state and produces3. Second behind instance saving same session preserves2 rather than resetting counter."
+      }
+    ],
+    "risks": [
+      "Sequential same-process memory storage is not simultaneous cross-tab atomic read-modify-write proof. No malformed localStorage, quota/private-mode, handled IDs, route/project collisions or reload/HMR coverage here."
+    ],
+    "adopt": [
+      "Stale instance must read durable revision before issuing or saving checkpoint."
+    ],
+    "adapt": [
+      "If uniqueness/concurrent durability needed use helper-owned monotonic journal/version-domain instead of assuming localStorage atomic counter."
+    ],
+    "reject": [
+      "Claiming two unit test definitions establish distributed linearizability or browser resume correctness."
+    ]
+  }
+}

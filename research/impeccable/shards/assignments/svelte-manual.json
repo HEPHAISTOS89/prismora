@@ -1,0 +1,39 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "paths": [
+    {
+      "path": "crates/live/src/svelte_ast.rs",
+      "blob": "ae11e0dfaadfa0dba393309b003fad9219b807ad",
+      "bytes": 57629,
+      "lines": 1669,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/live/src/svelte_component.rs",
+      "blob": "cc83f74c4e717af1155feae02dcb29b484cb8790",
+      "bytes": 66186,
+      "lines": 1886,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/live/src/manual_edits/apply.rs",
+      "blob": "73d69a8919a81cd376a59ecb6d67524c1a7381d6",
+      "bytes": 63476,
+      "lines": 1834,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/live/src/manual_edits/commit.rs",
+      "blob": "25e9853b97edfbe36fba80741f3a89caa59f93b7",
+      "bytes": 80046,
+      "lines": 2273,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    }
+  ],
+  "owned_output": "shards/svelte-manual",
+  "note": "Reserved disjoint unread source; no upstream execution, no central inventory edit."
+}

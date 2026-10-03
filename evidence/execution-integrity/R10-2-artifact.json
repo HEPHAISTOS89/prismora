@@ -1,0 +1,12 @@
+{
+  "id": "ev-cf6cdee8c0064ca3",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.729886+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R10",
+  "path": "research/visual-exclusions/verification.json",
+  "sha256": "c4c20adc812da854824757c4afac175ce54fc973d6fcbb4652ff251ce5b7cb87",
+  "bytes": 506,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

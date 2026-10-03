@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "browser-interaction-log",
+  "boundary": "local-fixture",
+  "arm": "impeccable",
+  "viewport": 390,
+  "steps": [
+    {
+      "id": "initial",
+      "executed": true,
+      "status": "fail",
+      "action": "Load actual local page",
+      "expected": "Visible page, real form, no horizontal page overflow",
+      "observation": "expect(received).toBe(expected) // Object.is equality\n\nExpected: false\nReceived: true",
+      "artifact_paths": [
+        "initial.json",
+        "initial.png"
+      ]
+    },
+    {
+      "id": "session-start",
+      "executed": true,
+      "status": "pass",
+      "action": "Click session start",
+      "expected": "Visible session state changes to pause/end control",
+      "observation": "Actual button changed to Mettre en pause",
+      "artifact_paths": [
+        "session-start.json",
+        "session-start.png"
+      ]
+    },
+    {
+      "id": "session-pause",
+      "executed": true,
+      "status": "pass",
+      "action": "Click same control again",
+      "expected": "Session pause/start state returns",
+      "observation": "Paused session can be resumed: Reprendre",
+      "artifact_paths": [
+        "session-pause.json",
+        "session-pause.png"
+      ]
+    },
+    {
+      "id": "empty-email",
+      "executed": true,
+      "status": "pass",
+      "action": "Submit empty actual form",
+      "expected": "No success; invalid field and useful error or native validation",
+      "observation": "Email remains invalid; invalid submit does not complete.",
+      "artifact_paths": [
+        "empty-email.json",
+        "empty-email.png"
+      ]
+    },
+    {
+      "id": "invalid-email",
+      "executed": true,
+      "status": "pass",
+      "action": "Fill invalid value and click submit",
+      "expected": "Form rejects with recoverable invalid state",
+      "observation": "Actual invalid input rejected; field available for correction.",
+      "artifact_paths": [
+        "invalid-email.json",
+        "invalid-email.png"
+      ]
+    },
+    {
+      "id": "valid-email",
+      "executed": true,
+      "status": "pass",
+      "action": "Correct email and submit",
+      "expected": "Visible confirmation explicitly remains local preview, not real enrollment",
+      "observation": "05:00 | Session en pause. Le temps vous attend. | Démo réussie : rien n’a été envoyé. Flowmind reste une prévisualisation locale.",
+      "artifact_paths": [
+        "valid-email.json",
+        "valid-email.png"
+      ]
+    },
+    {
+      "id": "post-form-layout",
+      "executed": true,
+      "status": "fail",
+      "action": "Inspect actual populated form state",
+      "expected": "No horizontal overflow after error/success",
+      "observation": "expect(received).toBe(expected) // Object.is equality\n\nExpected: false\nReceived: true",
+      "artifact_paths": [
+        "post-form-layout.json",
+        "post-form-layout.png"
+      ]
+    },
+    {
+      "id": "section-navigation",
+      "executed": true,
+      "status": "pass",
+      "action": "Click each real internal section link",
+      "expected": "Existing target reached and relevant URL fragment/target becomes visible",
+      "observation": "[{\"name\":\"Flowmind\",\"target\":\"#main\",\"observed\":\"actual click reached existing target in viewport\",\"fragment\":\"#main\"},{\"name\":\"L’approche\",\"target\":\"#approche\",\"observed\":\"not presented at this viewport; not pointer-tested\"},{\"name\":\"Une session\",\"target\":\"#session\",\"observed\":\"not presented at this viewport; not pointer-tested\"},{\"name\":\"Voir la prévisualisation\",\"target\":\"#preview\",\"observed\":\"actual click reached existing target in viewport\",\"fragment\":\"#preview\"},{\"name\":\"Découvrir le concept →\",\"target\":\"#preview\",\"observed\":\"actual click reached existing target in viewport\",\"fragment\":\"#preview\"},{\"name\":\"Essayer une session\",\"target\":\"#session\",\"observed\":\"actual click reached existing target in viewport\",\"fragment\":\"#session\"}]",
+      "artifact_paths": [
+        "section-navigation.json",
+        "section-navigation.png"
+      ]
+    },
+    {
+      "id": "keyboard-tab",
+      "executed": true,
+      "status": "pass",
+      "action": "Press Tab after navigation",
+      "expected": "Focus reaches an actual visible non-inert control",
+      "observation": "{\"tag\":\"BUTTON\",\"name\":\"Reprendre\",\"visible\":true,\"inert\":false}",
+      "artifact_paths": [
+        "keyboard-tab.json",
+        "keyboard-tab.png"
+      ]
+    },
+    {
+      "id": "reduced-motion",
+      "executed": true,
+      "status": "pass",
+      "action": "Enable reduce preference",
+      "expected": "No active long/persistent decorative animations",
+      "observation": "[]",
+      "artifact_paths": [
+        "reduced-motion.json",
+        "reduced-motion.png"
+      ]
+    }
+  ],
+  "network": [],
+  "errors": [],
+  "limits": [
+    "Assertions are intentionally narrow; inspect exact observations, not a complete state-space/a11y/creative certificate",
+    "Native validation checked via actual form action; no browser-native bubble screenshot proof",
+    "No live waitlist/backend/identity proof"
+  ]
+}

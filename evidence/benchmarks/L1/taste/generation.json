@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "arm": "taste",
+  "exit_code": 124,
+  "duration_seconds": 240.0,
+  "model": "gpt-5.6-sol",
+  "model_scope": "per-call override; ignored user config, auth unchanged",
+  "turn_completed": true,
+  "source_guidance": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/work/audit-taste-skill/source/skills/taste-skill/SKILL.md",
+  "source_guidance_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+  "index_created": true,
+  "index_sha256": "360ea51fa8532876dff7d6139e152c985c725a966eed8c6efa651af9982657fb",
+  "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "tool_calls": 7,
+  "limits": [
+    "Guidance-only, one model/replicate; no full upstream engine",
+    "Generation has no browser proof; independent QA follows",
+    "Elapsed time includes host startup and skill reads"
+  ]
+}

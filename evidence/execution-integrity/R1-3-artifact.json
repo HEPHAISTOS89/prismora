@@ -1,0 +1,12 @@
+{
+  "id": "ev-c471482c964c4a56",
+  "kind": "artifact",
+  "at": "2026-10-03T07:08:54.268809+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R1",
+  "path": "research/impeccable/delivery-manifest.json",
+  "sha256": "60417e8e34cb6cc2fd954a956897c3856000cce648b098fb40618ed2e7a0678f",
+  "bytes": 1362,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

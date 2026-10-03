@@ -1,0 +1,12 @@
+{
+  "id": "ev-da9c6f821fa34ae1",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.822355+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R10",
+  "path": "benchmarks/protocol.json",
+  "sha256": "a26a1083935523c273d365f268de21d138363b67bd17a9a2ac297460d08d4824",
+  "bytes": 4396,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

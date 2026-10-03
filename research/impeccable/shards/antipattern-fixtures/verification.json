@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-10-03T06:32:00.879138+00:00",
+  "manifest_files": 117,
+  "notes_files": 117,
+  "all_manifest_blob_and_git_hash_object_matches": true,
+  "all_byte_line_counts_match": true,
+  "sha256_computed_for_every_file": true,
+  "full_ranges_cover_every_line": true,
+  "json_parse": "pass",
+  "upstream_runtime_or_tests": "NOT_RUN",
+  "limitations": [
+    "Fixture intention is not executed detector oracle.",
+    "Snapshot commit provenance is manifest-based, independently blob-verified, not local Git HEAD.",
+    "No browser rendering, asset availability, CDN/font loading or functional journey proved by this read-only shard."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ev-2ff22a799dbd45ea",
+  "kind": "artifact",
+  "at": "2026-10-03T07:08:54.362471+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R1",
+  "path": "evidence/execution-integrity/audit-integration.json",
+  "sha256": "825d67cfa335dc2ebf61341c633ab6270a0e1ce63aad9b13cc5a546fa9f8bdd8",
+  "bytes": 768,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

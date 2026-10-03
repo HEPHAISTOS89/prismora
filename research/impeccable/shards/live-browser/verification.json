@@ -1,0 +1,11 @@
+{
+  "operation": "read-only local bytes + SHA256 + git hash-object + line count",
+  "manifest_matches": true,
+  "source_checkout_rev_parse": "not a git repository (extracted snapshot)",
+  "file_count": 4,
+  "bytes": 629430,
+  "lines": 15082,
+  "runtime_tests": "NOT_RUN",
+  "generated_bundle": "none among assigned four; live-browser.js is handwritten classic IIFE, not provenance-only excluded bundle",
+  "semantic_reading": "complete with explicit clipped-output rereads"
+}

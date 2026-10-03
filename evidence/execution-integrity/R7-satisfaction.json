@@ -1,0 +1,11 @@
+{
+  "id": "R7",
+  "text": "Install non-destructively and verify supported Codex invocation/discovery; distinguish slash syntax from actual host UI and skill execution",
+  "proof": "command",
+  "optional": false,
+  "status": "satisfied",
+  "evidence": [
+    "ev-143132a3cfb54b57"
+  ],
+  "note": "Final0.1.5 sanitized resource cache replaced own marketplace source; actual forceReload discovery and54file hashes need fresh acceptance; actual24Python/5browser source suites for R3 and9host skills54resource hashes for R7; byte-identical actual main/brief forward execution reused, no implicit or slash proof."
+}

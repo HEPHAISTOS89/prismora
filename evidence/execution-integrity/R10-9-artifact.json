@@ -1,0 +1,12 @@
+{
+  "id": "ev-0af9aefda119434c",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:52.060861+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R10",
+  "path": "evidence/benchmarks/L1/repaired/summary.json",
+  "sha256": "3a3ec6a456e134843eca90accdc89d809302df54addec9626e3d4625fc6f30d8",
+  "bytes": 2938,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

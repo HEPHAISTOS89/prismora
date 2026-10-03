@@ -1,0 +1,26 @@
+{
+  "source_sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0",
+  "tool": "native Codex CUA in-app browser",
+  "actions": [
+    {
+      "action": "fill intention",
+      "value": "Relire une page de mon projet"
+    },
+    {
+      "action": "click duration5min",
+      "observed": "5min pressed, timer05:00"
+    },
+    {
+      "action": "click Commencer",
+      "observed": "Session en cours; Mettre en pause present"
+    },
+    {
+      "action": "click Mettre en pause",
+      "observed": "04:52; Session en pause; Reprendre present"
+    }
+  ],
+  "screenshot": "codex-browser-final.png",
+  "scope": "Supplemental real native-browser use, not extra comparative score or complete five-minute timer completion",
+  "url": "http://127.0.0.1:4281/examples/flowmind-pilot-repaired.html",
+  "backend_mutation": false
+}

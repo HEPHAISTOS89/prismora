@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "kind": "comparative-pilot-summary",
+  "case": "L1",
+  "replicates_per_arm": 1,
+  "model": "gpt-5.6-sol",
+  "stage": "frozen first-output guidance-only comparison",
+  "arms": {
+    "baseline": {
+      "generation": {
+        "schema_version": 1,
+        "arm": "baseline",
+        "exit_code": 0,
+        "duration_seconds": 181.45,
+        "model": "gpt-5.6-sol",
+        "model_scope": "per-call override; ignored user config, auth unchanged",
+        "turn_completed": true,
+        "source_guidance": null,
+        "source_guidance_sha256": null,
+        "index_created": true,
+        "index_sha256": "05f1a84f22babce4980dd43f1fe07cb77d981104bd5d84be13d8b365b957f263",
+        "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+        "tool_calls": 2,
+        "limits": [
+          "Guidance-only, one model/replicate; no full upstream engine",
+          "Generation has no browser proof; independent QA follows",
+          "Elapsed time includes host startup and skill reads"
+        ]
+      },
+      "initial": [
+        {
+          "viewport": 1440,
+          "horizontalOverflow": false,
+          "errors": [],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 390,
+          "horizontalOverflow": true,
+          "errors": [],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 320,
+          "horizontalOverflow": true,
+          "errors": [],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        }
+      ],
+      "steps": {
+        "pass": 30,
+        "fail": 4,
+        "blocked": 0
+      },
+      "base_common_steps": "10per viewport; baseline has4additional mobile-disclosure steps, so total raw pass counts are not an equal-complexity overall score",
+      "runtime_errors_unique": [],
+      "tested_widths": [
+        1440,
+        390,
+        320
+      ],
+      "source_sha256": "05f1a84f22babce4980dd43f1fe07cb77d981104bd5d84be13d8b365b957f263",
+      "first_output_unchanged": true
+    },
+    "impeccable": {
+      "generation": {
+        "schema_version": 1,
+        "arm": "impeccable",
+        "exit_code": 0,
+        "duration_seconds": 229.21,
+        "model": "gpt-5.6-sol",
+        "model_scope": "per-call override; ignored user config, auth unchanged",
+        "turn_completed": true,
+        "source_guidance": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/work/audit-impeccable/source/.agents/skills/impeccable/SKILL.md",
+        "source_guidance_sha256": "37680abf9a8e446619fcd33862718f483d197bf2652f966adca8dc54d2909b9d",
+        "index_created": true,
+        "index_sha256": "9e6ef78879c95b2c5cb413ceba4566a1d4694924331bf43ba5a6b1fb71895d79",
+        "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+        "tool_calls": 4,
+        "limits": [
+          "Guidance-only, one model/replicate; no full upstream engine",
+          "Generation has no browser proof; independent QA follows",
+          "Elapsed time includes host startup and skill reads"
+        ]
+      },
+      "initial": [
+        {
+          "viewport": 1440,
+          "horizontalOverflow": false,
+          "errors": [],
+          "axeViolations": 0,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 390,
+          "horizontalOverflow": true,
+          "errors": [],
+          "axeViolations": 0,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 320,
+          "horizontalOverflow": true,
+          "errors": [],
+          "axeViolations": 0,
+          "axeIncomplete": 2
+        }
+      ],
+      "steps": {
+        "pass": 26,
+        "fail": 4,
+        "blocked": 0
+      },
+      "base_common_steps": "10per viewport; baseline has4additional mobile-disclosure steps, so total raw pass counts are not an equal-complexity overall score",
+      "runtime_errors_unique": [],
+      "tested_widths": [
+        1440,
+        390,
+        320
+      ],
+      "source_sha256": "9e6ef78879c95b2c5cb413ceba4566a1d4694924331bf43ba5a6b1fb71895d79",
+      "first_output_unchanged": true
+    },
+    "taste": {
+      "generation": {
+        "schema_version": 1,
+        "arm": "taste",
+        "exit_code": 124,
+        "duration_seconds": 240.0,
+        "model": "gpt-5.6-sol",
+        "model_scope": "per-call override; ignored user config, auth unchanged",
+        "turn_completed": true,
+        "source_guidance": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/work/audit-taste-skill/source/skills/taste-skill/SKILL.md",
+        "source_guidance_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+        "index_created": true,
+        "index_sha256": "360ea51fa8532876dff7d6139e152c985c725a966eed8c6efa651af9982657fb",
+        "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+        "tool_calls": 7,
+        "limits": [
+          "Guidance-only, one model/replicate; no full upstream engine",
+          "Generation has no browser proof; independent QA follows",
+          "Elapsed time includes host startup and skill reads"
+        ]
+      },
+      "initial": [
+        {
+          "viewport": 1440,
+          "horizontalOverflow": false,
+          "errors": [
+            "Unexpected identifier 'a'"
+          ],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 390,
+          "horizontalOverflow": false,
+          "errors": [
+            "Unexpected identifier 'a'"
+          ],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 320,
+          "horizontalOverflow": false,
+          "errors": [
+            "Unexpected identifier 'a'"
+          ],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        }
+      ],
+      "steps": {
+        "pass": 21,
+        "fail": 6,
+        "blocked": 3
+      },
+      "base_common_steps": "10per viewport; baseline has4additional mobile-disclosure steps, so total raw pass counts are not an equal-complexity overall score",
+      "runtime_errors_unique": [
+        "Unexpected identifier 'a'"
+      ],
+      "tested_widths": [
+        1440,
+        390,
+        320
+      ],
+      "source_sha256": "360ea51fa8532876dff7d6139e152c985c725a966eed8c6efa651af9982657fb",
+      "first_output_unchanged": true
+    },
+    "prismora": {
+      "generation": {
+        "schema_version": 1,
+        "arm": "prismora",
+        "exit_code": 0,
+        "duration_seconds": 69.41,
+        "model": "gpt-5.6-sol",
+        "model_scope": "per-call override; ignored user config, auth unchanged",
+        "turn_completed": true,
+        "source_guidance": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/outputs/prismora/skills/prismora/SKILL.md",
+        "source_guidance_sha256": "307b17855555e923a9c90803bb3c88df0850e375a80c9d0208777612c88038e5",
+        "index_created": true,
+        "index_sha256": "6012bdd5045eb097278302dbb4b1b2bfeda2fa26ac046ca527f19523430f2a78",
+        "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+        "tool_calls": 10,
+        "limits": [
+          "Guidance-only, one model/replicate; no full upstream engine",
+          "Generation has no browser proof; independent QA follows",
+          "Elapsed time includes host startup and skill reads"
+        ]
+      },
+      "initial": [
+        {
+          "viewport": 1440,
+          "horizontalOverflow": false,
+          "errors": [],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 390,
+          "horizontalOverflow": false,
+          "errors": [],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        },
+        {
+          "viewport": 320,
+          "horizontalOverflow": false,
+          "errors": [],
+          "axeViolations": 1,
+          "axeIncomplete": 2
+        }
+      ],
+      "steps": {
+        "pass": 30,
+        "fail": 0,
+        "blocked": 0
+      },
+      "base_common_steps": "10per viewport; baseline has4additional mobile-disclosure steps, so total raw pass counts are not an equal-complexity overall score",
+      "runtime_errors_unique": [],
+      "tested_widths": [
+        1440,
+        390,
+        320
+      ],
+      "source_sha256": "6012bdd5045eb097278302dbb4b1b2bfeda2fa26ac046ca527f19523430f2a78",
+      "first_output_unchanged": true
+    }
+  },
+  "post_pilot_repair": {
+    "schema_version": 1,
+    "stage": "post-pilot repair demonstration, not rescored first output",
+    "boundary": "local-fixture",
+    "records": [
+      {
+        "width": 1440,
+        "source": "examples/flowmind-pilot-repaired.html",
+        "sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0",
+        "passed": 12,
+        "failed": [],
+        "axeViolations": 0,
+        "axeIncomplete": 2,
+        "errors": [],
+        "network": [
+          {
+            "method": "GET",
+            "path": "/examples/flowmind-pilot-repaired.html",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/assets/optical-prism-v1.png",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/examples/flowmind-pilot-repaired.html",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/assets/optical-prism-v1.png",
+            "queryKeys": []
+          }
+        ]
+      },
+      {
+        "width": 390,
+        "source": "examples/flowmind-pilot-repaired.html",
+        "sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0",
+        "passed": 12,
+        "failed": [],
+        "axeViolations": 0,
+        "axeIncomplete": 2,
+        "errors": [],
+        "network": [
+          {
+            "method": "GET",
+            "path": "/examples/flowmind-pilot-repaired.html",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/assets/optical-prism-v1.png",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/examples/flowmind-pilot-repaired.html",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/assets/optical-prism-v1.png",
+            "queryKeys": []
+          }
+        ]
+      },
+      {
+        "width": 320,
+        "source": "examples/flowmind-pilot-repaired.html",
+        "sha256": "cc460c1e3a15e40f164e89720131ed3c22d45b51ff8548233834ec82218b6be0",
+        "passed": 12,
+        "failed": [],
+        "axeViolations": 0,
+        "axeIncomplete": 2,
+        "errors": [],
+        "network": [
+          {
+            "method": "GET",
+            "path": "/examples/flowmind-pilot-repaired.html",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/assets/optical-prism-v1.png",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/examples/flowmind-pilot-repaired.html",
+            "queryKeys": []
+          },
+          {
+            "method": "GET",
+            "path": "/assets/optical-prism-v1.png",
+            "queryKeys": []
+          }
+        ]
+      }
+    ],
+    "limits": [
+      "Not a new comparative replicate or proof of general effectiveness",
+      "Automated accessibility incomplete results retained; no certification",
+      "No live focus/waitlist/account/backend",
+      "Timer completion at5minutes not exercised; start/pause/reset and real decrement are"
+    ]
+  },
+  "limits": [
+    "One task/model/replicate; no universal superiority conclusion",
+    "Same240s process allowance, but source length/startup/ordering and model stochasticity unresolved",
+    "Guidance-only, no full Impeccable engine/private catalogs or tool-rich image/browser generation comparison",
+    "Automated Axe initial-state results are not complete accessibility",
+    "Geometry reports decorative image overflow candidates; no clipped interactive controls observed, impact must be interpreted",
+    "Generated instructions can still miss quality-floor constraints; actual inspection and repair are essential",
+    "Native validation checks do not establish custom server recovery, live backend or all user state combinations"
+  ]
+}

@@ -1,0 +1,2423 @@
+{
+  "crates/comp/tests/fixtures/build_flat.png": {
+    "path": "crates/comp/tests/fixtures/build_flat.png",
+    "blob": "5e4ebd20c519776431e13ac2b0f77e1cb0dbca8f",
+    "sha256": "8efe7297863b2d02ae7186d96e5a17f510c64986f4dc32e9ddd698a5fbb0b470",
+    "bytes": 4749,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 768,
+    "height": 512,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4692
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/build_recolor.png": {
+    "path": "crates/comp/tests/fixtures/build_recolor.png",
+    "blob": "4ddb968d514a0f1b45b572152a350f327ca4c419",
+    "sha256": "e1ce086c1fe3d78410618bee2f1d900689a9c701c9bdd5959fb5ed8e5b321cca",
+    "bytes": 106700,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 768,
+    "height": 512,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 106643
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/build_shift.png": {
+    "path": "crates/comp/tests/fixtures/build_shift.png",
+    "blob": "57e1a3c15e6a79f1cf58a1e8f55766d601d34e86",
+    "sha256": "a45ec3553a37dfcd07ea0cce54114ef7b5b770193c03248f8c6da87e556dda0a",
+    "bytes": 113396,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 768,
+    "height": 512,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 113339
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/comp-copy/detailed-reference.png": {
+    "path": "crates/comp/tests/fixtures/comp-copy/detailed-reference.png",
+    "blob": "6e7c87e001d5a51340ef0fd8d88c32548ff54020",
+    "sha256": "bb5cb9da8fad5bdb807b45a31d0d9f82bbd8aed5916b16f3350475c919d0c76a",
+    "bytes": 613,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 128,
+    "height": 96,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 556
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/comp-copy/detailed-transformed.png": {
+    "path": "crates/comp/tests/fixtures/comp-copy/detailed-transformed.png",
+    "blob": "bd23e8d34b4b053cce73556b197fd0151110604e",
+    "sha256": "3cdb045bf39461624c860a26c3dde789bf9079fe63275c1e417efeb38eba8b8c",
+    "bytes": 18287,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 384,
+    "height": 288,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 18230
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/comp-copy/independent.png": {
+    "path": "crates/comp/tests/fixtures/comp-copy/independent.png",
+    "blob": "421d5debf67075631a8dd0e41149e847ee60e39f",
+    "sha256": "4917b71264b7f995f63c13af8b030f172959ba9fbece94ba5c38b6170a558d80",
+    "bytes": 39824,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 128,
+    "height": 96,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 39767
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/comp-copy/reference.png": {
+    "path": "crates/comp/tests/fixtures/comp-copy/reference.png",
+    "blob": "8515f2323f8363203f1f8cdb9356fa23d0d67dc0",
+    "sha256": "24c698fe4136000136c3ae7a246915c29971b4937d4cf78d2a0bd590135ede84",
+    "bytes": 39885,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 128,
+    "height": 96,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 39828
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/comp-copy/transformed.png": {
+    "path": "crates/comp/tests/fixtures/comp-copy/transformed.png",
+    "blob": "a4b46aea45e820e78d1e51bd8bc103a29b570eb9",
+    "sha256": "3bcc71b20ed3d6f073448e51474250db8fa323e2acfffc5760aa6c5fcf742a06",
+    "bytes": 131633,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 384,
+    "height": 288,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 32768
+      },
+      {
+        "type": "IDAT",
+        "bytes": 32768
+      },
+      {
+        "type": "IDAT",
+        "bytes": 32768
+      },
+      {
+        "type": "IDAT",
+        "bytes": 32768
+      },
+      {
+        "type": "IDAT",
+        "bytes": 456
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/comp.png": {
+    "path": "crates/comp/tests/fixtures/comp.png",
+    "blob": "601d42a499c1a95c6a8c979a8e3b2af2c552e4cd",
+    "sha256": "b4dd0dcead73188eb9a4043e70f9050c8a397182d3dfbad6f4be4f06a6a1db64",
+    "bytes": 113437,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 768,
+    "height": 512,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 113380
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/hero_build_crop.png": {
+    "path": "crates/comp/tests/fixtures/hero_build_crop.png",
+    "blob": "e1aec57a997e05554d47b6f3620357f7cf4eb35b",
+    "sha256": "c408943bf18c05262565abfb9d0483124e687b50fcdbf589d368d1689e30480a",
+    "bytes": 1182,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 616,
+    "height": 82,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1125
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/hero_comp_crop.png": {
+    "path": "crates/comp/tests/fixtures/hero_comp_crop.png",
+    "blob": "a407e68eee40f3009e324b6d097ff5f1888f57fc",
+    "sha256": "d75c4229215e75696f3a0bc263e154e4b6260804b625f234eb2ffa8fd370e35f",
+    "bytes": 1739,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 616,
+    "height": 82,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1682
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/sample.png": {
+    "path": "crates/comp/tests/fixtures/sample.png",
+    "blob": "1c95e0065a16d163b223d4e2e90c285d552dc843",
+    "sha256": "1ac743812d7dfcb0583ee18f50162669b28513e0f46cdaeaddfc03dadd3d66cd",
+    "bytes": 153599,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 384,
+    "height": 256,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 153542
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/text_heavy.png": {
+    "path": "crates/comp/tests/fixtures/text_heavy.png",
+    "blob": "23080975cc4641706d57341266026e5d71bffa52",
+    "sha256": "6ea6d6712a4ff7cc7cf1a962ebb8829052517117702c00d446e6a17399ce843d",
+    "bytes": 3265,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 1192,
+    "height": 82,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 3208
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/text_multi.png": {
+    "path": "crates/comp/tests/fixtures/text_multi.png",
+    "blob": "afc5bca2965555e01f66a4d5d7f48939f0e7032f",
+    "sha256": "2bc72b05087b64db6322fc2cb049d0f97e851c16e2a003647540144ea9dbcfc0",
+    "bytes": 2696,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 700,
+    "height": 200,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 2639
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/text_s4.png": {
+    "path": "crates/comp/tests/fixtures/text_s4.png",
+    "blob": "c6ee3e401c459426b9418087f05bed02860ce697",
+    "sha256": "94dd1a2c68964f28b7d4a873de9e2b6729ce00e0466767d5d9fc77aff1d660fe",
+    "bytes": 1916,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 808,
+    "height": 68,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1859
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "crates/comp/tests/fixtures/text_s6.png": {
+    "path": "crates/comp/tests/fixtures/text_s6.png",
+    "blob": "47b6d43181f71dcb782438beadb9b2ad22ba9af5",
+    "sha256": "001eb72d462ffd7d03384afdd47046fa047ce5bee1c8e70cd085e599bd8bbc07",
+    "bytes": 3249,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 1192,
+    "height": 82,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 3192
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "cursor-plugin/assets/icon.png": {
+    "path": "cursor-plugin/assets/icon.png",
+    "blob": "4008baacca57799aff3392a279c791f5918afb9e",
+    "sha256": "12701efa7bfb5e2f1c3cf5f7b38b427023c1c3ca2725cb297e6f7d05e5f755d9",
+    "bytes": 1602,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 180,
+    "height": 180,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "pHYs",
+        "bytes": 9
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1524
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "extension/icons/icon-128.png": {
+    "path": "extension/icons/icon-128.png",
+    "blob": "3c4ae9d38d0b583a93290b32740572ee93ca4a44",
+    "sha256": "1939b3a61b016a0f49f90a7b91319cbe95b339be1a46a4a44404edb7b43a3d91",
+    "bytes": 1837,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 128,
+    "height": 128,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "pHYs",
+        "bytes": 9
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1759
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "extension/icons/icon-16.png": {
+    "path": "extension/icons/icon-16.png",
+    "blob": "3ddef4bec11cb9f24ea0567dbf3136dc5f5af425",
+    "sha256": "4efa5b08004bc6cf45e840aef2410e17f3289719e8b9d1fbf443268b91ee2d1a",
+    "bytes": 295,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 16,
+    "height": 16,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "pHYs",
+        "bytes": 9
+      },
+      {
+        "type": "IDAT",
+        "bytes": 217
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "extension/icons/icon-32.png": {
+    "path": "extension/icons/icon-32.png",
+    "blob": "9d1e077838ace46c1a4f875329ab89e9302d0ba7",
+    "sha256": "2c47851bd75e81ae0319b8d726291bc4c5415d785f6a0f6081626cfa4e49480a",
+    "bytes": 522,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 32,
+    "height": 32,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "pHYs",
+        "bytes": 9
+      },
+      {
+        "type": "IDAT",
+        "bytes": 444
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "extension/icons/icon-48.png": {
+    "path": "extension/icons/icon-48.png",
+    "blob": "980560787ca30f591161a4ebe5cc2805a310eafb",
+    "sha256": "9612630f0d047c1c237caa04deb68f7a504572b23a4d0812095c1db7d1baabaa",
+    "bytes": 716,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 48,
+    "height": 48,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "pHYs",
+        "bytes": 9
+      },
+      {
+        "type": "IDAT",
+        "bytes": 638
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "extension/icons/promo-small.png": {
+    "path": "extension/icons/promo-small.png",
+    "blob": "aa9f5ee9d3f15067c3b4ba0b7842ddedb0e2034a",
+    "sha256": "fe18b4065238d6e59c0b106b03a246482ef01ab31665e90c53b7ede2e258c0db",
+    "bytes": 30235,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 440,
+    "height": 280,
+    "mode": "RGB",
+    "frames": 1,
+    "alpha": false,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4096
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4096
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4096
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4096
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4096
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4096
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4096
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1404
+      },
+      {
+        "type": "IDAT",
+        "bytes": 6
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "scripts/lib/assets/plugin-icon.png": {
+    "path": "scripts/lib/assets/plugin-icon.png",
+    "blob": "4008baacca57799aff3392a279c791f5918afb9e",
+    "sha256": "12701efa7bfb5e2f1c3cf5f7b38b427023c1c3ca2725cb297e6f7d05e5f755d9",
+    "bytes": 1602,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 180,
+    "height": 180,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "pHYs",
+        "bytes": 9
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1524
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "tests/fixtures/comp-fidelity/sample.png": {
+    "path": "tests/fixtures/comp-fidelity/sample.png",
+    "blob": "1c95e0065a16d163b223d4e2e90c285d552dc843",
+    "sha256": "1ac743812d7dfcb0583ee18f50162669b28513e0f46cdaeaddfc03dadd3d66cd",
+    "bytes": 153599,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 384,
+    "height": 256,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 153542
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "tests/oracle/workspaces/comp-basic/build.png": {
+    "path": "tests/oracle/workspaces/comp-basic/build.png",
+    "blob": "5e4ebd20c519776431e13ac2b0f77e1cb0dbca8f",
+    "sha256": "8efe7297863b2d02ae7186d96e5a17f510c64986f4dc32e9ddd698a5fbb0b470",
+    "bytes": 4749,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 768,
+    "height": 512,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 4692
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "tests/oracle/workspaces/comp-basic/comp.png": {
+    "path": "tests/oracle/workspaces/comp-basic/comp.png",
+    "blob": "601d42a499c1a95c6a8c979a8e3b2af2c552e4cd",
+    "sha256": "b4dd0dcead73188eb9a4043e70f9050c8a397182d3dfbad6f4be4f06a6a1db64",
+    "bytes": 113437,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 768,
+    "height": 512,
+    "mode": "RGBA",
+    "frames": 1,
+    "alpha": true,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 113380
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "tests/oracle/workspaces/comp-responsive/comp.png": {
+    "path": "tests/oracle/workspaces/comp-responsive/comp.png",
+    "blob": "d61c46009d3258d2a14ae128239c0512745e567a",
+    "sha256": "51d6d9222fedeb0ce78cd32c24e19335afaba1fb5bd3f182960203d52bcb1c3c",
+    "bytes": 1427,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 400,
+    "height": 360,
+    "mode": "RGB",
+    "frames": 1,
+    "alpha": false,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1370
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "tests/oracle/workspaces/comp-responsive/desktop-gone.png": {
+    "path": "tests/oracle/workspaces/comp-responsive/desktop-gone.png",
+    "blob": "a271fe7dbdee304bf3723728c790c0ca17566b1d",
+    "sha256": "e2cea10caefd687cae76b1707b3a3d16fd3aa1dce94c3a5126e27703d6e59e25",
+    "bytes": 1405,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 400,
+    "height": 360,
+    "mode": "RGB",
+    "frames": 1,
+    "alpha": false,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1348
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "tests/oracle/workspaces/comp-responsive/desktop-pushed.png": {
+    "path": "tests/oracle/workspaces/comp-responsive/desktop-pushed.png",
+    "blob": "4f59cfbf8a9126508510283089d3bcbb5ad03e49",
+    "sha256": "cce68a64603b85f3b5e91c8b79f1673cd2da19ad4e392cd464306b1bc665763b",
+    "bytes": 1817,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 400,
+    "height": 480,
+    "mode": "RGB",
+    "frames": 1,
+    "alpha": false,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1760
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "tests/oracle/workspaces/comp-responsive/mobile.png": {
+    "path": "tests/oracle/workspaces/comp-responsive/mobile.png",
+    "blob": "d61c46009d3258d2a14ae128239c0512745e567a",
+    "sha256": "51d6d9222fedeb0ce78cd32c24e19335afaba1fb5bd3f182960203d52bcb1c3c",
+    "bytes": 1427,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "PNG",
+    "width": 400,
+    "height": 360,
+    "mode": "RGB",
+    "frames": 1,
+    "alpha": false,
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13
+      },
+      {
+        "type": "IDAT",
+        "bytes": 1370
+      },
+      {
+        "type": "IEND",
+        "bytes": 0
+      }
+    ],
+    "errors": []
+  },
+  "ui/component-review/fonts/albertsans.ttf": {
+    "path": "ui/component-review/fonts/albertsans.ttf",
+    "blob": "aa28110751a034a03ba84a7de12d069c3f652fe7",
+    "sha256": "8fe5d4cf5822d7096d4d17ad781c90f97c745ac13a22be619db74966fba45fda",
+    "bytes": 129000,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "SFNT TrueType",
+    "sfnt_version": 65536,
+    "tables": {
+      "GDEF": {
+        "offset": 43628,
+        "length": 485,
+        "checksum": 3558941075
+      },
+      "GPOS": {
+        "offset": 44116,
+        "length": 5002,
+        "checksum": 1586450661
+      },
+      "GSUB": {
+        "offset": 49120,
+        "length": 1002,
+        "checksum": 2841998159
+      },
+      "HVAR": {
+        "offset": 50124,
+        "length": 1533,
+        "checksum": 4148728300
+      },
+      "OS/2": {
+        "offset": 456,
+        "length": 96,
+        "checksum": 2181056967
+      },
+      "STAT": {
+        "offset": 51660,
+        "length": 184,
+        "checksum": 4176008664
+      },
+      "avar": {
+        "offset": 51844,
+        "length": 46,
+        "checksum": 1008812033
+      },
+      "cmap": {
+        "offset": 2172,
+        "length": 1206,
+        "checksum": 1024822925
+      },
+      "fvar": {
+        "offset": 51892,
+        "length": 126,
+        "checksum": 2434628016
+      },
+      "gasp": {
+        "offset": 43620,
+        "length": 8,
+        "checksum": 16
+      },
+      "glyf": {
+        "offset": 4200,
+        "length": 34762,
+        "checksum": 1516081037
+      },
+      "gvar": {
+        "offset": 52020,
+        "length": 76978,
+        "checksum": 272962503
+      },
+      "head": {
+        "offset": 332,
+        "length": 54,
+        "checksum": 548191565
+      },
+      "hhea": {
+        "offset": 388,
+        "length": 36,
+        "checksum": 140445003
+      },
+      "hmtx": {
+        "offset": 552,
+        "length": 1620,
+        "checksum": 1876511559
+      },
+      "loca": {
+        "offset": 3388,
+        "length": 812,
+        "checksum": 4035449471
+      },
+      "maxp": {
+        "offset": 424,
+        "length": 32,
+        "checksum": 27525283
+      },
+      "name": {
+        "offset": 38964,
+        "length": 2426,
+        "checksum": 2054580043
+      },
+      "post": {
+        "offset": 41392,
+        "length": 2227,
+        "checksum": 1358043966
+      },
+      "prep": {
+        "offset": 3380,
+        "length": 7,
+        "checksum": 1745259653
+      }
+    },
+    "names": [
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 25,
+        "text": "AlbertSansRoman"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 256,
+        "text": "Weight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 257,
+        "text": "Thin"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 258,
+        "text": "ExtraLight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 259,
+        "text": "Light"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 260,
+        "text": "Regular"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 261,
+        "text": "Medium"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 262,
+        "text": "SemiBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 263,
+        "text": "Bold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 264,
+        "text": "ExtraBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 265,
+        "text": "Black"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 266,
+        "text": "AlbertSansRoman-Thin"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 267,
+        "text": "AlbertSansRoman-ExtraLight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 268,
+        "text": "AlbertSansRoman-Light"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 269,
+        "text": "AlbertSansRoman-Regular"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 270,
+        "text": "AlbertSansRoman-Medium"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 271,
+        "text": "AlbertSansRoman-SemiBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 272,
+        "text": "AlbertSansRoman-Bold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 273,
+        "text": "AlbertSansRoman-ExtraBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 274,
+        "text": "AlbertSansRoman-Black"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 275,
+        "text": "Italic"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 276,
+        "text": "Roman"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 0,
+        "text": "Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans)"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 1,
+        "text": "Albert Sans"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 2,
+        "text": "Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 3,
+        "text": "1.025;AFOU;AlbertSans-Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 4,
+        "text": "Albert Sans Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 5,
+        "text": "Version 1.025"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 6,
+        "text": "AlbertSans-Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 8,
+        "text": "a.Foundry"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 9,
+        "text": "Andreas Rasmussen"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 11,
+        "text": "https://www.a-foundry.net"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 12,
+        "text": "https://www.andreasrasmussen.net"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 13,
+        "text": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 14,
+        "text": "https://scripts.sil.org/OFL"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 25,
+        "text": "AlbertSansRoman"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 256,
+        "text": "Weight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 257,
+        "text": "Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 258,
+        "text": "ExtraLight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 259,
+        "text": "Light"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 260,
+        "text": "Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 261,
+        "text": "Medium"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 262,
+        "text": "SemiBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 263,
+        "text": "Bold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 264,
+        "text": "ExtraBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 265,
+        "text": "Black"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 266,
+        "text": "AlbertSansRoman-Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 267,
+        "text": "AlbertSansRoman-ExtraLight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 268,
+        "text": "AlbertSansRoman-Light"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 269,
+        "text": "AlbertSansRoman-Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 270,
+        "text": "AlbertSansRoman-Medium"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 271,
+        "text": "AlbertSansRoman-SemiBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 272,
+        "text": "AlbertSansRoman-Bold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 273,
+        "text": "AlbertSansRoman-ExtraBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 274,
+        "text": "AlbertSansRoman-Black"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 275,
+        "text": "Italic"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 276,
+        "text": "Roman"
+      }
+    ],
+    "errors": []
+  },
+  "ui/component-review/fonts/alumnisans.ttf": {
+    "path": "ui/component-review/fonts/alumnisans.ttf",
+    "blob": "b6ef931f82eff33a3d58f1d96311b80a8239ef14",
+    "sha256": "9255d5201c7aba5bf1bde1e8521f0fee691f0588b83f40db228a5f9bbaacfbc4",
+    "bytes": 135884,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "SFNT TrueType",
+    "sfnt_version": 65536,
+    "tables": {
+      "GDEF": {
+        "offset": 65092,
+        "length": 1283,
+        "checksum": 410093542
+      },
+      "GPOS": {
+        "offset": 66376,
+        "length": 23180,
+        "checksum": 360775780
+      },
+      "GSUB": {
+        "offset": 89556,
+        "length": 5956,
+        "checksum": 1762354638
+      },
+      "HVAR": {
+        "offset": 95512,
+        "length": 2048,
+        "checksum": 2319813015
+      },
+      "OS/2": {
+        "offset": 456,
+        "length": 96,
+        "checksum": 2204519988
+      },
+      "STAT": {
+        "offset": 97560,
+        "length": 184,
+        "checksum": 4176008664
+      },
+      "avar": {
+        "offset": 97744,
+        "length": 50,
+        "checksum": 3238322177
+      },
+      "cmap": {
+        "offset": 4548,
+        "length": 1994,
+        "checksum": 3838865639
+      },
+      "fvar": {
+        "offset": 97796,
+        "length": 126,
+        "checksum": 2414967216
+      },
+      "gasp": {
+        "offset": 65084,
+        "length": 8,
+        "checksum": 16
+      },
+      "glyf": {
+        "offset": 8552,
+        "length": 45136,
+        "checksum": 3299272826
+      },
+      "gvar": {
+        "offset": 97924,
+        "length": 37960,
+        "checksum": 119688863
+      },
+      "head": {
+        "offset": 332,
+        "length": 54,
+        "checksum": 479980679
+      },
+      "hhea": {
+        "offset": 388,
+        "length": 36,
+        "checksum": 111478092
+      },
+      "hmtx": {
+        "offset": 552,
+        "length": 3994,
+        "checksum": 646228425
+      },
+      "loca": {
+        "offset": 6552,
+        "length": 2000,
+        "checksum": 2644036435
+      },
+      "maxp": {
+        "offset": 424,
+        "length": 32,
+        "checksum": 66519244
+      },
+      "name": {
+        "offset": 53688,
+        "length": 2338,
+        "checksum": 2714454051
+      },
+      "post": {
+        "offset": 56028,
+        "length": 9055,
+        "checksum": 2819274731
+      },
+      "prep": {
+        "offset": 6544,
+        "length": 7,
+        "checksum": 1745259653
+      }
+    },
+    "names": [
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 25,
+        "text": "AlumniSansRoman"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 256,
+        "text": "Weight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 257,
+        "text": "Thin"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 258,
+        "text": "ExtraLight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 259,
+        "text": "Light"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 260,
+        "text": "Regular"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 261,
+        "text": "Medium"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 262,
+        "text": "SemiBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 263,
+        "text": "Bold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 264,
+        "text": "ExtraBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 265,
+        "text": "Black"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 266,
+        "text": "AlumniSansRoman-Thin"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 267,
+        "text": "AlumniSansRoman-ExtraLight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 268,
+        "text": "AlumniSansRoman-Light"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 269,
+        "text": "AlumniSansRoman-Regular"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 270,
+        "text": "AlumniSansRoman-Medium"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 271,
+        "text": "AlumniSansRoman-SemiBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 272,
+        "text": "AlumniSansRoman-Bold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 273,
+        "text": "AlumniSansRoman-ExtraBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 274,
+        "text": "AlumniSansRoman-Black"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 275,
+        "text": "Italic"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 276,
+        "text": "Roman"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 0,
+        "text": "Copyright 2015 The Alumni Sans Project Authors (https://github.com/googlefonts/alumni)"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 1,
+        "text": "Alumni Sans Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 2,
+        "text": "Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 3,
+        "text": "1.018;GOOG;AlumniSans-Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 4,
+        "text": "Alumni Sans Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 5,
+        "text": "Version 1.018"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 6,
+        "text": "AlumniSans-Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 8,
+        "text": "Robert E. Leuschke"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 9,
+        "text": "Robert E. Leuschke"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 11,
+        "text": "www.typesetit.com"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 12,
+        "text": "www.typesetit.com"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 13,
+        "text": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 14,
+        "text": "https://scripts.sil.org/OFL"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 16,
+        "text": "Alumni Sans"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 17,
+        "text": "Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 25,
+        "text": "AlumniSansRoman"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 256,
+        "text": "Weight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 257,
+        "text": "Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 258,
+        "text": "ExtraLight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 259,
+        "text": "Light"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 260,
+        "text": "Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 261,
+        "text": "Medium"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 262,
+        "text": "SemiBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 263,
+        "text": "Bold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 264,
+        "text": "ExtraBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 265,
+        "text": "Black"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 266,
+        "text": "AlumniSansRoman-Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 267,
+        "text": "AlumniSansRoman-ExtraLight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 268,
+        "text": "AlumniSansRoman-Light"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 269,
+        "text": "AlumniSansRoman-Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 270,
+        "text": "AlumniSansRoman-Medium"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 271,
+        "text": "AlumniSansRoman-SemiBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 272,
+        "text": "AlumniSansRoman-Bold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 273,
+        "text": "AlumniSansRoman-ExtraBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 274,
+        "text": "AlumniSansRoman-Black"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 275,
+        "text": "Italic"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 276,
+        "text": "Roman"
+      }
+    ],
+    "errors": []
+  },
+  "ui/component-review/fonts/jetbrainsmono.ttf": {
+    "path": "ui/component-review/fonts/jetbrainsmono.ttf",
+    "blob": "aa310be8b717fe3774f9444dd89d5f4101cc6d10",
+    "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda",
+    "bytes": 187208,
+    "inspection": "individual structural binary inspection, not semantic code review or visual approval",
+    "format": "SFNT TrueType",
+    "sfnt_version": 65536,
+    "tables": {
+      "DSIG": {
+        "offset": 187200,
+        "length": 8,
+        "checksum": 1
+      },
+      "GDEF": {
+        "offset": 90684,
+        "length": 476,
+        "checksum": 1899274911
+      },
+      "GPOS": {
+        "offset": 91160,
+        "length": 3662,
+        "checksum": 1108675615
+      },
+      "GSUB": {
+        "offset": 94824,
+        "length": 21644,
+        "checksum": 1208441737
+      },
+      "HVAR": {
+        "offset": 116468,
+        "length": 54,
+        "checksum": 78315571
+      },
+      "OS/2": {
+        "offset": 472,
+        "length": 96,
+        "checksum": 284231297
+      },
+      "STAT": {
+        "offset": 116524,
+        "length": 226,
+        "checksum": 3996644113
+      },
+      "avar": {
+        "offset": 116752,
+        "length": 38,
+        "checksum": 20447233
+      },
+      "cmap": {
+        "offset": 5284,
+        "length": 2626,
+        "checksum": 3914557058
+      },
+      "fvar": {
+        "offset": 116792,
+        "length": 106,
+        "checksum": 2339665109
+      },
+      "gasp": {
+        "offset": 90676,
+        "length": 8,
+        "checksum": 16
+      },
+      "glyf": {
+        "offset": 10280,
+        "length": 65698,
+        "checksum": 3106484184
+      },
+      "gvar": {
+        "offset": 116900,
+        "length": 70298,
+        "checksum": 3596383331
+      },
+      "head": {
+        "offset": 348,
+        "length": 54,
+        "checksum": 345043267
+      },
+      "hhea": {
+        "offset": 404,
+        "length": 36,
+        "checksum": 30016943
+      },
+      "hmtx": {
+        "offset": 568,
+        "length": 4716,
+        "checksum": 872850334
+      },
+      "loca": {
+        "offset": 7920,
+        "length": 2360,
+        "checksum": 1478399873
+      },
+      "maxp": {
+        "offset": 440,
+        "length": 32,
+        "checksum": 85131887
+      },
+      "name": {
+        "offset": 75980,
+        "length": 2352,
+        "checksum": 1231228176
+      },
+      "post": {
+        "offset": 78332,
+        "length": 12343,
+        "checksum": 2520310575
+      },
+      "prep": {
+        "offset": 7912,
+        "length": 7,
+        "checksum": 1745259653
+      }
+    },
+    "names": [
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 25,
+        "text": "JetBrainsMonoRoman"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 256,
+        "text": "Weight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 257,
+        "text": "Thin"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 258,
+        "text": "ExtraLight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 259,
+        "text": "Light"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 260,
+        "text": "Regular"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 261,
+        "text": "Medium"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 262,
+        "text": "Bold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 263,
+        "text": "ExtraBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 264,
+        "text": "JetBrainsMonoRoman-Thin"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 265,
+        "text": "JetBrainsMonoRoman-ExtraLight"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 266,
+        "text": "JetBrainsMonoRoman-Light"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 267,
+        "text": "JetBrainsMonoRoman-Regular"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 268,
+        "text": "JetBrainsMonoRoman-Medium"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 269,
+        "text": "JetBrainsMonoRoman-Bold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 270,
+        "text": "JetBrainsMonoRoman-ExtraBold"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 271,
+        "text": "Italic"
+      },
+      {
+        "platform": 1,
+        "encoding": 0,
+        "language": 0,
+        "id": 272,
+        "text": "Roman"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 0,
+        "text": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 1,
+        "text": "JetBrains Mono"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 2,
+        "text": "Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 3,
+        "text": "2.211;JB;JetBrainsMono-Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 4,
+        "text": "JetBrains Mono Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 5,
+        "text": "Version 2.211"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 6,
+        "text": "JetBrainsMono-Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 7,
+        "text": "JetBrains Mono is a trademark of JetBrains s.r.o."
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 8,
+        "text": "JetBrains"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 9,
+        "text": "Philipp Nurullin, Konstantin Bulenkov"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 11,
+        "text": "https://www.jetbrains.com"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 12,
+        "text": "https://www.jetbrains.com"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 13,
+        "text": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 14,
+        "text": "https://scripts.sil.org/OFL"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 25,
+        "text": "JetBrainsMonoRoman"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 256,
+        "text": "Weight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 257,
+        "text": "Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 258,
+        "text": "ExtraLight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 259,
+        "text": "Light"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 260,
+        "text": "Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 261,
+        "text": "Medium"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 262,
+        "text": "Bold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 263,
+        "text": "ExtraBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 264,
+        "text": "JetBrainsMonoRoman-Thin"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 265,
+        "text": "JetBrainsMonoRoman-ExtraLight"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 266,
+        "text": "JetBrainsMonoRoman-Light"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 267,
+        "text": "JetBrainsMonoRoman-Regular"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 268,
+        "text": "JetBrainsMonoRoman-Medium"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 269,
+        "text": "JetBrainsMonoRoman-Bold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 270,
+        "text": "JetBrainsMonoRoman-ExtraBold"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 271,
+        "text": "Italic"
+      },
+      {
+        "platform": 3,
+        "encoding": 1,
+        "language": 1033,
+        "id": 272,
+        "text": "Roman"
+      }
+    ],
+    "errors": []
+  }
+}

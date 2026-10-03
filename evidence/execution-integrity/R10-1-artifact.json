@@ -1,0 +1,12 @@
+{
+  "id": "ev-9c32c81f497441c7",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.681941+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R10",
+  "path": "research/visual-exclusions/report.md",
+  "sha256": "83ce93d9da9ed6a810a210416da73e91d6635c0ca83ca01373b9fb1612e32238",
+  "bytes": 11803,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

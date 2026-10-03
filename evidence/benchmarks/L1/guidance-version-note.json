@@ -1,0 +1,6 @@
+{
+  "comparison_guidance": "Use each arm generation.json and frozen guidance-snapshot.json, not an assertion of live current source at every later commit.",
+  "subsequent_live_module_changes": "53rule anti-slop catalog wording normalized after pilot; no rule identity, levels or pinned sources changed. Module version0.1.5 is not claimed to have rerun all comparisons.",
+  "first_output_sources": "All four scored HTML candidates unmodified; repaired coordinator variant separately labeled.",
+  "comparative_generalization": "Only L1N1perarm executed; no universal best claim"
+}

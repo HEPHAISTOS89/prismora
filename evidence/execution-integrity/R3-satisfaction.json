@@ -1,0 +1,11 @@
+{
+  "id": "R3",
+  "text": "Implement coherent Codex-first Prismora modes, design knowledge, assets/motion/browser workflows, adapters, scripts, documentation, packaging and regression tests",
+  "proof": "command",
+  "optional": false,
+  "status": "satisfied",
+  "evidence": [
+    "ev-d1a8719dbb9b48da"
+  ],
+  "note": "Final0.1.5 immutable package manifest and README link corrected; current final checks required after version change; actual24Python/5browser source suites for R3 and9host skills54resource hashes for R7; byte-identical actual main/brief forward execution reused, no implicit or slash proof."
+}

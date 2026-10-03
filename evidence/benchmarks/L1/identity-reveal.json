@@ -1,0 +1,14 @@
+{
+  "revealed_after_blind_review_completed": true,
+  "mapping": {
+    "1": "taste",
+    "2": "baseline",
+    "3": "prismora",
+    "4": "impeccable"
+  },
+  "review_sha256": "723d5ceca8feb02f7ffc5fd2239e026a3cdf4a6a38bba73762cfc542d134bb1a",
+  "limits": [
+    "Anonymous evaluator saw only the12PNG capture paths before reporting; not source identities or QA logs",
+    "Model reviewer, not human preference study"
+  ]
+}

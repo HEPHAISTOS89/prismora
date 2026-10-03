@@ -1,0 +1,37 @@
+{
+  "id": "ev-d1a8719dbb9b48da",
+  "kind": "command",
+  "at": "2026-10-03T07:15:08.930476+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "check": "C3",
+  "requirement": "R3",
+  "argv": [
+    "/opt/homebrew/bin/python3.13",
+    "scripts/check.py"
+  ],
+  "outcome": "success",
+  "exit_code": 0,
+  "elapsed_seconds": 4.008007,
+  "watch": [
+    "skills/**",
+    "scripts/**",
+    "tests/**",
+    "package.json",
+    ".codex-plugin/**"
+  ],
+  "snapshot": {
+    "skills/**": null,
+    "scripts/**": null,
+    "tests/**": null,
+    "package.json": "b6f3ef323a43515f280f9b4b52a7b8a946fb74cef756162b7d996e01caeaa8a4",
+    ".codex-plugin/**": null
+  },
+  "inputs_changed": false,
+  "output": "........................\n----------------------------------------------------------------------\nRan 24 tests in 0.059s\n\nOK\n{\n  \"error\": \"injected copy failure\"\n}\n{\n  \"created\": \"/private/var/folders/nq/ffy70v8x1yd6g9znqlhl2yq80000gn/T/tmp45stucve/.prismora/session.json\",\n  \"preserved\": [\n    \"PRODUCT.md\",\n    \"DESIGN.md\"\n  ]\n}\n{\n  \"valid\": false,\n  \"errors\": [\n    \"document must be an object\"\n  ]\n}\n\n> prismora-browser-tools@0.1.0 test:browser\n> node --test tests/browser/*.test.mjs\n\n\u2714 real valid+invalid form, semantic selects, checkbox, reversible menu, mobile, reduced-motion and privacy (1331.661625ms)\n\u2714 broken button actually fails observable expectation with before/after evidence (653.53125ms)\n\u2714 external request is blocked and credentials omitted (563.4485ms)\n\u2714 production, remote origins, arbitrary evaluation and unsupported steps rejected (0.453541ms)\n\u2714 missing observable expectation rejected; screenshot does not claim interaction (531.317334ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 3469.542792\n{\"structure\": \"pass\", \"regression_suites\": \"executed-successfully\", \"aesthetic_quality\": \"not-evaluated\"}\n",
+  "output_sha256": "56439d034630df36994c6415bad02032294abbf384b96ef339815e26c10ba620",
+  "output_bytes": 1195,
+  "truncated": false,
+  "error": "",
+  "reused": false,
+  "limitation": "Process outcome only; relevance of the check and unobserved dependencies require human/model judgment."
+}

@@ -31,6 +31,15 @@ def structure(root:Path)->list[str]:
     target=(p.parent/href.split('#')[0]).resolve();require(target.is_relative_to(root.resolve()),f'link escapes payload: {href}');require(target.is_file(),f'{p.parent.name}: broken link {href}')
   require(implicit==['prismora'],'only the router may invoke implicitly')
   for mode,value in modes.items():require((root/'skills'/value['skill']/'SKILL.md').is_file(),f'{mode}: missing routed skill')
+  catalog=json.loads((root/'skills/prismora-direction/references/anti-slop-rules.json').read_text())['rules']
+  require(len(catalog)==53 and len({r['id'] for r in catalog})==53,'combined anti-slop catalog missing or duplicate rules')
+  require({level:sum(r['level']==level for r in catalog) for level in ('F','D','C')}=={'F':11,'D':28,'C':14},'combined anti-slop severity contract mismatch')
+  for r in catalog:
+   require(all(isinstance(r.get(k),str) and r[k].strip() for k in ('visual_pattern','product_harm','trigger','creative_correction','contextual_exception','required_rendered_or_test_evidence')),'incomplete anti-slop decision: '+r['id'])
+   require(bool(r.get('sources')),'anti-slop rule lacks provenance: '+r['id'])
+   for source in r.get('sources',[]):
+    require(bool(re.fullmatch(r'[a-f0-9]{40}',source.get('commit',''))) and bool(re.fullmatch(r'[a-f0-9]{64}',source.get('file_sha256',''))),'anti-slop source is not pinned: '+r['id'])
+    require(source.get('commit','') in source.get('permalink',''),'anti-slop permalink differs from pin: '+r['id'])
   for p in (root/'skills').rglob('*'):require(not p.is_symlink(),f'symlink in skills: {p}')
  except (OSError,KeyError,ValueError,TypeError) as exc:errors.append(str(exc))
  return errors

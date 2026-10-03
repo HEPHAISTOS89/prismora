@@ -1,0 +1,15 @@
+{
+  "id": "R1",
+  "text": "Audit every tracked Impeccable file with pinned commit, explicit text/binary/generated classification, per-file semantic notes, architecture, licenses and adopt/adapt/reject decisions",
+  "proof": "artifact",
+  "optional": false,
+  "status": "satisfied",
+  "evidence": [
+    "ev-e23119a8477243f8",
+    "ev-51926404869d44f0",
+    "ev-c471482c964c4a56",
+    "ev-ed96d742d8814911",
+    "ev-2ff22a799dbd45ea"
+  ],
+  "note": "3389pinned tracked paths classified;990complete semantic sources1251verified copies1113structural data33structural binaries2explicit generated exceptions; no meaningful backlog. Manifest verified; upstream runtime/test not executed. Compiler factories inspected and exact provider transforms reproduced in scratch only."
+}

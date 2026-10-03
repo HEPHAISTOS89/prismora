@@ -1,0 +1,1885 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "commit_provenance": "Assignment manifest identifies pinned commit; extracted source tar is not a Git checkout. Each canonical source independently matches both Git hash-object and manifest Git blob. No independent HEAD claim.",
+  "method": "All 117 exact files printed in full and semantically read across 14 visible tool batches; no grep substitute or upstream execution. Complete per-file contiguous ranges.",
+  "files": [
+    {
+      "path": "tests/fixtures/antipatterns/astro-inset-shadow-stripe.astro",
+      "sha256": "e35570b39203a4b860ff2251363f66246052448183edc95392748a3826a7aece",
+      "blob": "6f25ec8db8965d14eb6490bae8d2ed98ac53d9ea",
+      "bytes": 6756,
+      "lines": 100,
+      "reviewed_ranges": [
+        [
+          1,
+          100
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/blinking-cursor.html",
+      "sha256": "300e74012c87f9d63c8fa8c5a06468a562505a50a87507361ab678fb9472c68d",
+      "blob": "bb21085f496d4e6d79cb930ca23a0b6e6c040615",
+      "bytes": 3781,
+      "lines": 106,
+      "reviewed_ranges": [
+        [
+          1,
+          106
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/body-text-viewport-edge.html",
+      "sha256": "d0740a294bb639cfa83d7cd639130f600686d531ea244af29a175d0a3cb70b0d",
+      "blob": "f009cad277eff0ab7370ac12e3cd3a0e880eafa5",
+      "bytes": 5928,
+      "lines": 90,
+      "reviewed_ranges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/border-baseline.html",
+      "sha256": "8b1ff197f27ddff4a449fefefb92df1367ec5bbe18e3c32fa8e6873756c645a4",
+      "blob": "2f0d716735aa5a5340966cd7e6c96602f0a3aaec",
+      "bytes": 6285,
+      "lines": 244,
+      "reviewed_ranges": [
+        [
+          1,
+          244
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/buried-raster.html",
+      "sha256": "b2c826c8fac9b2a9dab248249de420530a704319e46adb1d87cdb3adb0003893",
+      "blob": "cbbd5e75d69656c2f9332b343030277d70f7369a",
+      "bytes": 2246,
+      "lines": 39,
+      "reviewed_ranges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/clipped-overflow-container.html",
+      "sha256": "bd414545c8415a64a981d7447993807a3f8645981ef2d94a45753023f6da3524",
+      "blob": "daeab4166a340d4cba596a5e3c56213bc08d7d1c",
+      "bytes": 5425,
+      "lines": 104,
+      "reviewed_ranges": [
+        [
+          1,
+          104
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/codex-grid-1d-pass.html",
+      "sha256": "1e6b8872172da04c8e6157fbe07d47cfa32cf1d226a0ee35c378e75edf4cc9f6",
+      "blob": "f87942f2b88f079d2d08f453be1936eb9c110d52",
+      "bytes": 937,
+      "lines": 21,
+      "reviewed_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/color.html",
+      "sha256": "b63ea0ed867670ca5c8334515043757566cc17ca9256211e92e835c5906186ca",
+      "blob": "b3bc33fca0fa13c38a117a9626c3e8c8c98ed04e",
+      "bytes": 18638,
+      "lines": 292,
+      "reviewed_ranges": [
+        [
+          1,
+          292
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/cramped-padding.html",
+      "sha256": "12e891970687c8eefb735e44465a82e42d70d903e4c93b48f1ad80599a7e79e9",
+      "blob": "8ed420e1fe9d5b94265e3d19af4b5d95438a142a",
+      "bytes": 11506,
+      "lines": 228,
+      "reviewed_ranges": [
+        [
+          1,
+          228
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/cream-palette-tailwind.html",
+      "sha256": "493f080eac2841e7d75f8f9aabbc30cdde6d70333e84886a50c840d126652255",
+      "blob": "f4e36465c245e76b5cdb6eb23992120c7294342b",
+      "bytes": 428,
+      "lines": 11,
+      "reviewed_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/cream-palette.html",
+      "sha256": "d8f233f3404f38d1fcc4fa76e020b471b1c8856c1caff2ec63484875a76bf703",
+      "blob": "97daf029930207a308eddf3a8008cc0f143409d9",
+      "bytes": 562,
+      "lines": 16,
+      "reviewed_ranges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/css-in-prose-should-flag.html",
+      "sha256": "f1544a42fa1a0dc7e4a6da8278f95dfab67ef2039048631eb4a40160b7259f41",
+      "blob": "af69dc8e3f10e08f26203689948f5d2451eb68b9",
+      "bytes": 1428,
+      "lines": 35,
+      "reviewed_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/css-in-prose-should-pass.html",
+      "sha256": "7e2dcaa159604f0854932f3d53824a0578191d18cf0dd59e7ee22772adf8358d",
+      "blob": "96f5282a1381abaeaa9234f749eca4dfb5cb6dcc",
+      "bytes": 2877,
+      "lines": 77,
+      "reviewed_ranges": [
+        [
+          1,
+          77
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/cssinjs-should-flag.tsx",
+      "sha256": "d6eab037ba70be0381f992d29d70cb583caada7f758b10252050de5436114dd2",
+      "blob": "eee8692d6dafd73b63db97d0130fd3f84f15b964",
+      "bytes": 1096,
+      "lines": 44,
+      "reviewed_ranges": [
+        [
+          1,
+          44
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/cssinjs-should-pass.tsx",
+      "sha256": "a98e3f9d4ef8125c99becf8552f48869865c74f88fc1fc322a10007eeb02b3c4",
+      "blob": "bf4f391495a570ee6e8b953df2c1085a54d9ef92",
+      "bytes": 528,
+      "lines": 25,
+      "reviewed_ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/dark-gradient-ground.html",
+      "sha256": "ac75aecc8378e77524790b0b00730d79d40de4f105d7b365c89a80f04aeac9c0",
+      "blob": "5bb8c48d152ec8fcf258c537dc1d060979a8d164",
+      "bytes": 5204,
+      "lines": 126,
+      "reviewed_ranges": [
+        [
+          1,
+          126
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/dark-theme-modern-color.html",
+      "sha256": "b33bcd719080200ad50e2da6eb86eaf8b4aa8b86d6c54f99608ed7ce2d7af60b",
+      "blob": "55b7f35361552e84e469ae9530b1993ce5e75fd9",
+      "bytes": 5354,
+      "lines": 131,
+      "reviewed_ranges": [
+        [
+          1,
+          131
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/design-system.html",
+      "sha256": "b16b785cf35466e0b35d129ea83e3725d25dc120cf90185637f0cfe38f168704",
+      "blob": "189e528e7c71eaa96390d70e7ced5e3d93fb65b8",
+      "bytes": 3291,
+      "lines": 83,
+      "reviewed_ranges": [
+        [
+          1,
+          83
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/edge-flush-cards.html",
+      "sha256": "7e14f7491dff0bbe1a6408f21e5a0fe89d3ea953b20bc37a0491790614b88d97",
+      "blob": "4c67feae0d3bdd8bfa5df549ff4977173f1ac814",
+      "bytes": 3065,
+      "lines": 67,
+      "reviewed_ranges": [
+        [
+          1,
+          67
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/em-dash-entities.html",
+      "sha256": "f49a7c76db65d4afa02d0cc497d6741e8b2955442f9e4dc732fc57f72e27daee",
+      "blob": "eaf8f0c749467097b0d43eb8e634b2c4ea016b72",
+      "bytes": 452,
+      "lines": 17,
+      "reviewed_ranges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/external-styles.css",
+      "sha256": "872ec82a83b08edc22495c8b56ed3953173b5dfd160e3770a3fa90ce1f2934a1",
+      "blob": "99857158808a86efe0be614396d9eeecd5e261bc",
+      "bytes": 1178,
+      "lines": 51,
+      "reviewed_ranges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/extreme-negative-tracking.html",
+      "sha256": "fe9df46df626d4661d2d756d684cd491250a5a8140273aee6b1e614bb2a4372e",
+      "blob": "67bd6b465f39418356f020e559c5f38e00488839",
+      "bytes": 1179,
+      "lines": 29,
+      "reviewed_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/first-viewport-column-overflow.html",
+      "sha256": "285ee614c4066c0b8dc07818e2bcd3de29c58e6c75a07d809a2b0047defb2284",
+      "blob": "e2f8cb53e7ef06eda90879b69f69e786faa61c84",
+      "bytes": 2076,
+      "lines": 55,
+      "reviewed_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/flat-type-hierarchy.html",
+      "sha256": "8374d804f1c097ad6da25862cd156b896d312562e297450deee9de921add9e66",
+      "blob": "fa34418412f197994706ba52386a171931b7ed16",
+      "bytes": 5774,
+      "lines": 129,
+      "reviewed_ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/flush-against-border.html",
+      "sha256": "622c852158a30dd84a31c784381c6d826fb8dd0563f686929bf248abff54017c",
+      "blob": "84640a5272f90034817d6a17761ae7a3c9c45552",
+      "bytes": 17688,
+      "lines": 483,
+      "reviewed_ranges": [
+        [
+          1,
+          483
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/FeatureGrid.tsx",
+      "sha256": "6a5357c22425d59820ab3b509a8a8369d28a543a7de8d2f1bf31fdea29cf99c2",
+      "blob": "7a2bbe084eae4218425ad576c7bb09ce7bcd00c9",
+      "bytes": 1406,
+      "lines": 58,
+      "reviewed_ranges": [
+        [
+          1,
+          58
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/GlobalStyle.tsx",
+      "sha256": "673277a1a0602aca552c030481a9131bb689e34551ed00e8652dcf060d2093e0",
+      "blob": "1bbda6c910f188ba271328f1050733ce07f17af7",
+      "bytes": 324,
+      "lines": 18,
+      "reviewed_ranges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/Hero.tsx",
+      "sha256": "947a535b9ecae031f39d1c6851292ec2c9d43a904b4214254247f253dc8187f2",
+      "blob": "a1139263032945a1af302ae37a6615741d833aff",
+      "bytes": 1358,
+      "lines": 61,
+      "reviewed_ranges": [
+        [
+          1,
+          61
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/Testimonials.tsx",
+      "sha256": "1e36a3ec25109c191ab47c5b445ce8ccc1bb2108314edf5cf86ca58d77cd5ab6",
+      "blob": "60a4fd506e7289ffb74229be272f31e10690bec7",
+      "bytes": 1210,
+      "lines": 53,
+      "reviewed_ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-cssinjs/next.config.js",
+      "sha256": "9f5c80580f9133c22dcca13166700474d60f89cc192c8aa40b91d4878c618321",
+      "blob": "7b09dd40f78df81ea22ac4376e455732c7d6eca3",
+      "bytes": 142,
+      "lines": 8,
+      "reviewed_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-cssinjs/pages/_app.tsx",
+      "sha256": "089f17c93e45d22834ab177ae64222a626d6fcc11b6c3567396f5c24020899aa",
+      "blob": "2e3cb4fc1641875bd61fa86cc8a491fbcda4e18a",
+      "bytes": 618,
+      "lines": 27,
+      "reviewed_ranges": [
+        [
+          1,
+          27
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-cssinjs/pages/index.tsx",
+      "sha256": "42325c28d31325be96f751f38fd711acf3f6fd3aa517d47b9ddfa4de15a3b8ea",
+      "blob": "ec6721b4d0f1f36b0bcb04de4a6c844a7c6509cd",
+      "bytes": 286,
+      "lines": 13,
+      "reviewed_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/app/globals.css",
+      "sha256": "504a879de78ab02673be3543907a2f6f6488c1788f016eeb3e98aab185d7ab68",
+      "blob": "f5804bc9de8f8525b729ef84c01b91088d3194e1",
+      "bytes": 221,
+      "lines": 18,
+      "reviewed_ranges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/app/layout.tsx",
+      "sha256": "66f6deb37845937cf938c6831c3cee3b6d15614262ddfd9fbdc217e5376be6cb",
+      "blob": "fe7b15ec3b4865def97087e8f6fcfeb45ea63764",
+      "bytes": 332,
+      "lines": 19,
+      "reviewed_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/app/page.module.css",
+      "sha256": "e7291180c3f225610f19242b10eac2e94b11b484877970c675ed3eb2ff01a22c",
+      "blob": "e18b425ba50e504cefda117811138f9d03698f56",
+      "bytes": 387,
+      "lines": 25,
+      "reviewed_ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/app/page.tsx",
+      "sha256": "3f639ec781d5c051217a7e70fd0032363a63aaed85755f9088f7bf4bca0ab01e",
+      "blob": "c7709ebe8aa512cfbee94284b3dff7cb2ce62aa9",
+      "bytes": 630,
+      "lines": 19,
+      "reviewed_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/components/Sidebar.module.css",
+      "sha256": "0fb48c44ee2dc54063b9e0fd7392810fc9e3f7f005dfae46734df71bf261c450",
+      "blob": "4a078635b9eab18ef5962575b132202263c36757",
+      "bytes": 573,
+      "lines": 38,
+      "reviewed_ranges": [
+        [
+          1,
+          38
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/components/Sidebar.tsx",
+      "sha256": "72cdb28750e7ebfb3a4cc78d071bf940b4f768e2dcd33488d061584825e2e681",
+      "blob": "672ecaf04d71ae4193bcf128e17f92568d834c7b",
+      "bytes": 627,
+      "lines": 24,
+      "reviewed_ranges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/components/StatsCard.module.css",
+      "sha256": "b8c92da874cc3ecb7263d366b011bce174a1bea2fb0356b32c492a5051e1600a",
+      "blob": "d1d6780c55cc13d6b6f49f5f1f4e9a0af0942293",
+      "bytes": 538,
+      "lines": 34,
+      "reviewed_ranges": [
+        [
+          1,
+          34
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/components/StatsCard.tsx",
+      "sha256": "4a3444fbfdafdffbb4647101f3a1c28f6ada337d504a5c82811bb370df56a480",
+      "blob": "05126fdfb5b09606cfbd1b8c9ffb766f6c77f045",
+      "bytes": 516,
+      "lines": 21,
+      "reviewed_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-modules/next.config.mjs",
+      "sha256": "1e3206cb200e264fdddb4dbb2e4772daebc839fdbc94b78316d74892a0de6fa2",
+      "blob": "4678774e6d606704bce1897a5dab960cd798bf66",
+      "bytes": 92,
+      "lines": 4,
+      "reviewed_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-tailwind/app/globals.css",
+      "sha256": "d23c86ce8b7aa4a60166de86c17cd994d2eaf503f280525a33046ac2a3456144",
+      "blob": "382b44fb8c92e7bc474db4ef5c5f87876d0b2d72",
+      "bytes": 410,
+      "lines": 20,
+      "reviewed_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-tailwind/app/layout.tsx",
+      "sha256": "c01af76b3fff0fc2a0485a8e593f5a5f93fb4c070bb202269bf6cfaead43673d",
+      "blob": "3314e4780a0c8785366fdc3b8499668d163e33f8",
+      "bytes": 473,
+      "lines": 22,
+      "reviewed_ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-tailwind/app/page.tsx",
+      "sha256": "946949eb6246d245d575ec0c85b76c3f250a812f7d4a2173b1c9f99d3385936e",
+      "blob": "cbc5df65191c891c53febfd4be41e65dad789913",
+      "bytes": 2064,
+      "lines": 50,
+      "reviewed_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-tailwind/components/FeatureCard.tsx",
+      "sha256": "2db60738295a5c41611ed74486d0dda617c284444986364534773473f9d36fbf",
+      "blob": "016c28b3f1e85ebaac39a5d79bb8088c1b24989a",
+      "bytes": 507,
+      "lines": 15,
+      "reviewed_ranges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-tailwind/components/PricingCard.tsx",
+      "sha256": "270ea41b52d43b667ae4be404f44c21ad10733752d243f639bb7b0e1d424895d",
+      "blob": "25ee66bb50267ca8917ef5f53e68c95ee166a15c",
+      "bytes": 1139,
+      "lines": 35,
+      "reviewed_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-next-tailwind/tailwind.config.ts",
+      "sha256": "ff9126203edbe510cf53e455cbf66149596ecac259ed5311e06817c6191a6681",
+      "blob": "7e4bd91a03437328466a264489ce47e107635565",
+      "bytes": 498,
+      "lines": 20,
+      "reviewed_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-vite/main.tsx",
+      "sha256": "f19ee0201ec30e788d935d3a7dfb9fbbee1dcc711b121fb1ed8c8ab1e93bef77",
+      "blob": "26f65145edda4f9ab7706b9d2f9f6b9c45da2f65",
+      "bytes": 173,
+      "lines": 9,
+      "reviewed_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/framework-vite/vite.config.ts",
+      "sha256": "aa28a683ea09b1c5a7d826fcc755f0a9c1163fdddf86ec37eb5c061f984163c7",
+      "blob": "eaa85a2e08f3de38e9d2fce3d7091d16bc485fe4",
+      "bytes": 169,
+      "lines": 9,
+      "reviewed_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/gemini-tells.html",
+      "sha256": "53a652fcce86321a299d106f31ea17f581232811af2ff03f5acebceda2773809",
+      "blob": "2d44a4399b789b633d22203a280b43d5389ef91d",
+      "bytes": 1789,
+      "lines": 33,
+      "reviewed_ranges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/glow.html",
+      "sha256": "4df1b9f1fd3bf9d4a0c543e7375e3e562613bd1058e57346daa4a78d678e32ab",
+      "blob": "9d1b0db83aca0822fc1825f325b93e8b2622b282",
+      "bytes": 13832,
+      "lines": 283,
+      "reviewed_ranges": [
+        [
+          1,
+          283
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/gpt-tells.html",
+      "sha256": "a41fc2f13c391a8606c922309383cb77e1555251c73b19761613365fc9652d96",
+      "blob": "fb583adb80433afca0c36daf18c0c37c722ed72a",
+      "bytes": 3221,
+      "lines": 47,
+      "reviewed_ranges": [
+        [
+          1,
+          47
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/heading-rhythm.html",
+      "sha256": "6b4e851521281f0843ef4ac30348b219197f6c0c580ffc3ab7994e1353c8ddaa",
+      "blob": "b09d13bce29fc82af5ff4fb6de06db69b83b5572",
+      "bytes": 3670,
+      "lines": 85,
+      "reviewed_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/hero-eyebrow-chip.html",
+      "sha256": "25c7d23e41e5bc8c815a0725ccc68e5da11b21b90d95de98a4a0d8323433b9d8",
+      "blob": "9a5157e4e6d3f1dafe95b80faea39300a6528d9c",
+      "bytes": 7188,
+      "lines": 202,
+      "reviewed_ranges": [
+        [
+          1,
+          202
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/hook-inline-ignore.html",
+      "sha256": "85715f902e62cbee63da38dcfa4b9161a2b6d84d83ea1b682586df9954578652",
+      "blob": "e5739a4e0f7c4ddc490134daffa4456bfb816224",
+      "bytes": 1897,
+      "lines": 56,
+      "reviewed_ranges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/icon-tile-stack.html",
+      "sha256": "93a8f99d6c7677c4a9d3fa66cdaf1097a70795a272a5d44f0b11dc70fab74058",
+      "blob": "f0e7d4af5b441a50940e9baf15ec77d8fa29acf5",
+      "bytes": 9408,
+      "lines": 247,
+      "reviewed_ranges": [
+        [
+          1,
+          247
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/image-backed-contrast.html",
+      "sha256": "e168a7b4600f690fd0a311e7fbb83100781d2520cd9d116bbc58f12142e2d5de",
+      "blob": "ca3623d42e2df32c72caa098e1686ec25627679c",
+      "bytes": 2376,
+      "lines": 51,
+      "reviewed_ranges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/italic-serif-display.html",
+      "sha256": "09fc083d4729deafd5a90fe674cd7c9fa0e235f86b21295fff48686404aeceac",
+      "blob": "72c16f7b485ecc623218aaa9c4a60274e64b10e8",
+      "bytes": 6703,
+      "lines": 190,
+      "reviewed_ranges": [
+        [
+          1,
+          190
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/jsx-should-flag.jsx",
+      "sha256": "a8c3d58c52ec44f3bce270657099f34e03bc6fc5e1132b5a51928615d285d66d",
+      "blob": "525eef74c333dbcf64a9962869101496afeba5f2",
+      "bytes": 1455,
+      "lines": 56,
+      "reviewed_ranges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/jsx-should-pass.jsx",
+      "sha256": "b5320c9216e4f54e85f922f6151c7c5154bfe73b4dba4cd4bbe97f12070b239f",
+      "blob": "b58305a818432bd6094b833c378d4d3f89fe1d3c",
+      "bytes": 999,
+      "lines": 33,
+      "reviewed_ranges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/kicker-above-heading.html",
+      "sha256": "aa956714c564cce6e262ebeee0906c32e18138ee2ffc04ca2d5dfcd57d423c05",
+      "blob": "6c9f2113bc354780996c9e81d42a05adf875fb17",
+      "bytes": 10388,
+      "lines": 368,
+      "reviewed_ranges": [
+        [
+          1,
+          368
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/layout.html",
+      "sha256": "e9429af1abd69983b6ea14293912080744fd45e43dd9dcd6b74c620c50528a95",
+      "blob": "711f2ea7a8509f46f6abdf2c472774c36dc4621d",
+      "bytes": 6930,
+      "lines": 138,
+      "reviewed_ranges": [
+        [
+          1,
+          138
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/legitimate-borders.html",
+      "sha256": "7e5865c2282027800856bec25e4b51a025cd36332f7c2a4f0806b71b9e5ce6a4",
+      "blob": "558e9398ea47f6fa7f3829da95ca6860e356b09c",
+      "bytes": 6503,
+      "lines": 113,
+      "reviewed_ranges": [
+        [
+          1,
+          113
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/linked-stylesheet.html",
+      "sha256": "b79e90b630fc873002eb57cbe4c5f92dfb0a9f80f022b97d687e8a788ba850ba",
+      "blob": "5be0754418973b8e05134cb10c81666ce10554d2",
+      "bytes": 2590,
+      "lines": 108,
+      "reviewed_ranges": [
+        [
+          1,
+          108
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/linked-url-patterns.css",
+      "sha256": "3a029af1a2fce00b1fb5c68eb386229d6389559b0a4cc7f0fd6d0cd762b468a9",
+      "blob": "c0f7504088071191705b19aa69b7c3e3bdb69cd9",
+      "bytes": 5253,
+      "lines": 192,
+      "reviewed_ranges": [
+        [
+          1,
+          192
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/linked-url-patterns.html",
+      "sha256": "5b329a64206778c3dcc26eca6886932e82c2f0ea59602fda50b5f5ad8a5b95ea",
+      "blob": "eebb3acc528260cf9d0aa8432a9bae8e9f8028e4",
+      "bytes": 1558,
+      "lines": 32,
+      "reviewed_ranges": [
+        [
+          1,
+          32
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/modern-color-borders.html",
+      "sha256": "6ac50cd24c9d4a3379b3704c3062db1a2dccdfbb1b4b9b9ba85a3b7dc9c705ba",
+      "blob": "caced953ad11e2115faf1e8076e61b8cadce4e78",
+      "bytes": 12140,
+      "lines": 335,
+      "reviewed_ranges": [
+        [
+          1,
+          335
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/motion.html",
+      "sha256": "f4d3c421b2b65dc510f3056ec10a92e62345710e4b16c892645dad4d0779bcc5",
+      "blob": "910801abe8471f398b257ceb18fb7efbc07b8a88",
+      "bytes": 7496,
+      "lines": 160,
+      "reviewed_ranges": [
+        [
+          1,
+          160
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/multifile/App.tsx",
+      "sha256": "bdd6ff0f72930397328863ef4301ea1f40a6b0121ceb353a2dbe8d0abf76d1a8",
+      "blob": "41bdf672c7260887dccc9071c70b7aa8f5ccf22a",
+      "bytes": 383,
+      "lines": 14,
+      "reviewed_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/multifile/Card.tsx",
+      "sha256": "61904b0a3bcf196f766be26ba95c4f496aa7296d629f76e9d80a11b6b6b99adc",
+      "blob": "259ac2212f75a6d82ad59824b576daa79f02d214",
+      "bytes": 404,
+      "lines": 16,
+      "reviewed_ranges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/multifile/styles.css",
+      "sha256": "c77b0c9d6a23539e180b950ec54a931f3602fa07097ceb001e63481075ccc15f",
+      "blob": "cb62d076092bc3fe74d6ecdaa4839867c162b183",
+      "bytes": 167,
+      "lines": 9,
+      "reviewed_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/multifile/theme.sass",
+      "sha256": "e2f9c6c7b326943f1b5cfc36456a9d80f480e1935050eadd7c2bd9829e85305a",
+      "blob": "f8611c57ef5cdcc452847a26ee4c1d8d46a20862",
+      "bytes": 85,
+      "lines": 5,
+      "reviewed_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/multifile/theme.scss",
+      "sha256": "3b7f976d302e4491f0a78eb2ed186e0d0d8e4034065566526d5a92c12e333789",
+      "blob": "2f7cab2b27e8f91a17aa7fc3d4c9d5f06d66d761",
+      "bytes": 92,
+      "lines": 6,
+      "reviewed_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/multifile/variables.sass",
+      "sha256": "0600b97e9161c5b18a88fa11c2c90b126f55809a01afdd51e3646d950c412f0a",
+      "blob": "2aba0d8ba8e87c5232392a47049a7b42e8363c6f",
+      "bytes": 47,
+      "lines": 3,
+      "reviewed_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/multifile/variables.scss",
+      "sha256": "97fe13209f98bb9e35238d9bc1904dbbc9d5e5b2ad1f06c3b97ae59736dbc014",
+      "blob": "c8c5ae8d7b9b114a49363033eda86a5fd79261bf",
+      "bytes": 50,
+      "lines": 3,
+      "reviewed_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/named-color-borders.html",
+      "sha256": "e812c91dbb47b5e243271c902f67b4ed3cd6e66af03330ecce0d3729f9236357",
+      "blob": "f3e0e2db7a19c47018741078ac8c5d5f7da20246",
+      "bytes": 5459,
+      "lines": 139,
+      "reviewed_ranges": [
+        [
+          1,
+          139
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/nav-cta-constructions.html",
+      "sha256": "e6003cdea199b8cda0a317e3262bab35d8d69e5a8249a52755cc3528edcf6426",
+      "blob": "281a27dd6ace3a7e8347b3fae85cb1cb94bd5edb",
+      "bytes": 3062,
+      "lines": 73,
+      "reviewed_ranges": [
+        [
+          1,
+          73
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/nonrendered-text.html",
+      "sha256": "46e64eb47245cb8613311c638ef9f410550caa5e33d0d1d58bf6820a8d93a52c",
+      "blob": "a89d225ea914e1f1a86f881d7369ae87afc8e7ba",
+      "bytes": 2737,
+      "lines": 50,
+      "reviewed_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/numbered-section-labels.html",
+      "sha256": "a5c3ace3fdcec17e575084839c296eb3c04e13207347d0ece9e76893bd2f73e4",
+      "blob": "a14495a9c6756a3e3ea4e0cdbc3d76a7e7212360",
+      "bytes": 3701,
+      "lines": 151,
+      "reviewed_ranges": [
+        [
+          1,
+          151
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/numbered-section-markers.html",
+      "sha256": "e323dacfa19324cc6aaf8ddd903ebaa5d0157656f4681e590f9db37e904e26c6",
+      "blob": "bdcecb834f071b141e5b25b357beb556548c23c1",
+      "bytes": 2378,
+      "lines": 84,
+      "reviewed_ranges": [
+        [
+          1,
+          84
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/oklch-neon-text.html",
+      "sha256": "31081efd0038a955775b800f687ab0fdc6470f081578004da800ea66244ef469",
+      "blob": "4e757fc72f491ec4265018b41a6055d2a9fecbc9",
+      "bytes": 1726,
+      "lines": 77,
+      "reviewed_ranges": [
+        [
+          1,
+          77
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/organic-clip-path.html",
+      "sha256": "0453578725d61cf471e5bf5ca269ba7f67579fdc0c5d83968ed8802b8dd35551",
+      "blob": "4d27472b691031ebcbbd124fa85c11f4041b872c",
+      "bytes": 2610,
+      "lines": 42,
+      "reviewed_ranges": [
+        [
+          1,
+          42
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/overlay-positioning.html",
+      "sha256": "5bf61f580ace25867bdc7dbcaaef51f967ff63f5099ada29ed17ca325055a221",
+      "blob": "674030846c2b5413ba7bd7593f7ba15196dd2072",
+      "bytes": 19116,
+      "lines": 525,
+      "reviewed_ranges": [
+        [
+          1,
+          525
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/oversized-h1-browser.html",
+      "sha256": "c54af9c786625a998e67250aeee5ce6107c90655c9490ba236d59f2dfc81dd32",
+      "blob": "a100665b543017c318a749097e2ba8e9c9b02262",
+      "bytes": 803,
+      "lines": 27,
+      "reviewed_ranges": [
+        [
+          1,
+          27
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/oversized-h1.html",
+      "sha256": "e75b939879472956ff6bf20f858992bcd6a3e3e56d0bd2a99c9abfc2fe95e3f0",
+      "blob": "d8e09aa1a89cade52434655d26842f6b72dc15cf",
+      "bytes": 1188,
+      "lines": 29,
+      "reviewed_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/overused-font.html",
+      "sha256": "cbce2396c435030e02637f5acdb719864a0f2dedf75d58a6756da758725931a1",
+      "blob": "2ace348c1bf9fb3eb140296bc94795050a4ad662",
+      "bytes": 3597,
+      "lines": 97,
+      "reviewed_ranges": [
+        [
+          1,
+          97
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/partial-component.html",
+      "sha256": "45e5059cf2e07705bbfe1a7cdc9453cf4807c2adf7fb21940992cf4b6fea86c5",
+      "blob": "03324748b00093aeb2695e048105d4e249494cc3",
+      "bytes": 619,
+      "lines": 11,
+      "reviewed_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/placeholder-contrast.html",
+      "sha256": "034918e48868da740cf51245312e5e6e3fb75294233c0acec4ca417b8fe5aecd",
+      "blob": "a171271add9531cb79a15baa7bf849e6041d3fbc",
+      "bytes": 3729,
+      "lines": 92,
+      "reviewed_ranges": [
+        [
+          1,
+          92
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/pseudo-stripe.css",
+      "sha256": "e9723e53b544466bc24a3c3e42e98c733278637bba23520c994cce9dfa6f37d4",
+      "blob": "91286b50dcfe52072dfb86c422d3c4ca0c8dfb31",
+      "bytes": 2969,
+      "lines": 120,
+      "reviewed_ranges": [
+        [
+          1,
+          120
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/pseudo-stripe.html",
+      "sha256": "31d5e2c858fa4ddcba94cbc99184a331780aaa80f506edf0ef8252b9b0f114f6",
+      "blob": "4cc68994d82409b7a510d3575293d5bf3d57c6b1",
+      "bytes": 2481,
+      "lines": 99,
+      "reviewed_ranges": [
+        [
+          1,
+          99
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/pseudo-stripe.vue",
+      "sha256": "1ca127f59311c69e11a29b7630ae2a73193f7bfd0499384720c28da11566efec",
+      "blob": "a3b53a4ffe8165087ff49bb02c94fce0f9273c78",
+      "bytes": 639,
+      "lines": 29,
+      "reviewed_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/pulsing-dot.html",
+      "sha256": "815a7eacd5199070d48b06f8e55617e4ea860adb27826089e19e52c79fb220bc",
+      "blob": "a6e9f0efe55ed504e9817755cd32f30c570492ec",
+      "bytes": 3221,
+      "lines": 114,
+      "reviewed_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/quality.html",
+      "sha256": "af761c0a75261bf3b454955af8c2d9f1c74726aaa293b6a94aa90d73b23bf408",
+      "blob": "f9cd827c73df0691fc811d3d6f9b16d75548d84e",
+      "bytes": 11043,
+      "lines": 252,
+      "reviewed_ranges": [
+        [
+          1,
+          252
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/radial-spotlight-glow.html",
+      "sha256": "06590d7cfdb8dda6bd69e4bd3cd9ef59a2e9f937bd9cbaadf436b7de9e75e663",
+      "blob": "6c820522cadc607a495e84c71401047c508866c4",
+      "bytes": 4972,
+      "lines": 112,
+      "reviewed_ranges": [
+        [
+          1,
+          112
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/repeated-container-text.html",
+      "sha256": "236a3b393e98e7ce32e27cb9741fbd71473600ae5e57cf9f27c8e618f6205b66",
+      "blob": "fa04b91a6bdbfc31d1a5f7f9cbc091fb25056ec0",
+      "bytes": 4308,
+      "lines": 129,
+      "reviewed_ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/reveal-working.html",
+      "sha256": "790d382fc63aed903fe08fa6e0da0ef378715ca8483786c8e19a52f26b2dc0e8",
+      "blob": "a1f23643a03862c441f9213ba302b781a06b579a",
+      "bytes": 2834,
+      "lines": 62,
+      "reviewed_ranges": [
+        [
+          1,
+          62
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/scoped-ignore.html",
+      "sha256": "349730c979e2cb1fd5c02aa6fee673edf68a6d7b2ea62bef64a4279a8eaf914f",
+      "blob": "20c556ce32be1b58b881a37305e4b868edbf8d6d",
+      "bytes": 4817,
+      "lines": 100,
+      "reviewed_ranges": [
+        [
+          1,
+          100
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/script-error.html",
+      "sha256": "7338e1f5118c1e2ffe4c39af211dd69b43eb5e1144e34cd7a86c0c13cd62a6ae",
+      "blob": "596befb3ae0edb078919007eb0573da7217570b6",
+      "bytes": 2346,
+      "lines": 54,
+      "reviewed_ranges": [
+        [
+          1,
+          54
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/shadowed-form-id.html",
+      "sha256": "810b168f362c66cd2dd313c58b3440b2ffba831a4fd087e372d7301e9714b7d1",
+      "blob": "ccc1cf4736941d79e518d97042bcf044801376ca",
+      "bytes": 2154,
+      "lines": 50,
+      "reviewed_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/shape-assembled-illustration.html",
+      "sha256": "19348dd7751684e883d926a5e90765978f68f5802d9f2831ca3b55e647178987",
+      "blob": "a08193c1f660803e0f95446be64483f2ad3d505c",
+      "bytes": 4285,
+      "lines": 95,
+      "reviewed_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/should-flag.html",
+      "sha256": "c8dfd1dc2d16c61360dacbb68ddc83f580f46571fae4d7caa4391a183872d2d5",
+      "blob": "9ccac8f5144b342320f760f90d0222ecbbbf5b96",
+      "bytes": 4959,
+      "lines": 113,
+      "reviewed_ranges": [
+        [
+          1,
+          113
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/should-pass.html",
+      "sha256": "d5866dfa3ada37ae274bb5fd28b7436751ae36ecafcb99a4e53ad57306f6aaa5",
+      "blob": "6c2f03e83ce89087c87c487c6af1019a1bb42f8b",
+      "bytes": 4384,
+      "lines": 84,
+      "reviewed_ranges": [
+        [
+          1,
+          84
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/svelte-should-flag.svelte",
+      "sha256": "0185bbac16a4a4a532b4a16eba9c8e96cffda4580df8e542462c15b565513167",
+      "blob": "ade40a091f91c6b673031f68e8b4f4d05c23ab05",
+      "bytes": 703,
+      "lines": 33,
+      "reviewed_ranges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/svelte-should-pass.svelte",
+      "sha256": "a139c1369ed0830c2d01458d84a82a5619705c1b17caa4018e4fe23b7ce1a404",
+      "blob": "71db03da95f81d91fd1bd7cb92668468fde73687",
+      "bytes": 400,
+      "lines": 20,
+      "reviewed_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/text-occlusion.html",
+      "sha256": "0c250fe5838f4485968ba6d54e6066072c1547075f26787d68cab5966ad66847",
+      "blob": "772ed47281f04ae8a9520aa414afdb8ac925c1a7",
+      "bytes": 6146,
+      "lines": 115,
+      "reviewed_ranges": [
+        [
+          1,
+          115
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/text-overflow.html",
+      "sha256": "eb315186922af9bc02ae705891b745ae54c3cc9098bc5815700cab396f0fd189",
+      "blob": "21b109a222845ad19fa1b463352b1ce5e33d1d1a",
+      "bytes": 3897,
+      "lines": 72,
+      "reviewed_ranges": [
+        [
+          1,
+          72
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/typography-should-flag.html",
+      "sha256": "6cf79d9ebb9579ceb403ac2fade43194beb2921f554c9545dacee072d3dcb873",
+      "blob": "81ab9b1669b0de01c81dd75bb9105d72616b8de7",
+      "bytes": 1540,
+      "lines": 39,
+      "reviewed_ranges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/typography-should-pass.html",
+      "sha256": "8c1fbfb94e82123cdd7627d4ea6de13e1f124606c3506fb549491242d109dde4",
+      "blob": "09cd5bfcf0e792f3ee8679935ce314083369d84b",
+      "bytes": 1560,
+      "lines": 45,
+      "reviewed_ranges": [
+        [
+          1,
+          45
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/typography.html",
+      "sha256": "a485e354a311400764fabc9f7f6802e26caed5deb46f9d20d9c4b3844ee77b3a",
+      "blob": "f1f827b2bf11838ef67e63c47ed4986688763955",
+      "bytes": 5336,
+      "lines": 192,
+      "reviewed_ranges": [
+        [
+          1,
+          192
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/undersized-ui-text.html",
+      "sha256": "922a3c55c53d04e5d4ec32cfa3fec307b536a1dfe7ec5af15e280fc8b1eec67e",
+      "blob": "b7002960620b3238ba84f3282a8b9ba8ad213a8b",
+      "bytes": 3612,
+      "lines": 96,
+      "reviewed_ranges": [
+        [
+          1,
+          96
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/visual-contrast.html",
+      "sha256": "a05f36e8f8a976447a4021fc8f78c203a6094753c34e0e8127a2edf8d76265e8",
+      "blob": "147292ab3fad910d7893259db03437bbd608c6c5",
+      "bytes": 5630,
+      "lines": 161,
+      "reviewed_ranges": [
+        [
+          1,
+          161
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/vue-should-flag.vue",
+      "sha256": "df7bf0ec9908432c185160b7d5c18d327a686de7b7f26b1252b8e18c1c29b5cf",
+      "blob": "69b20ec34f42410ff1974119d27e909a400cb33d",
+      "bytes": 777,
+      "lines": 36,
+      "reviewed_ranges": [
+        [
+          1,
+          36
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/antipatterns/vue-should-pass.vue",
+      "sha256": "f5b5a8246cab6f31f69734f6ee16a9e11baeaa7a17a527c032ff7466ab6c1408",
+      "blob": "ff226b730227eca6b56cdc6bac38b8d338ca2fec",
+      "bytes": 502,
+      "lines": 23,
+      "reviewed_ranges": [
+        [
+          1,
+          23
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/mode-rules-skill-partial/reference/mode-operate.md",
+      "sha256": "283301b260d16497804e503878ccb40ceb7afa66230c3e5b6c8db214a49a4bef",
+      "blob": "12091c3ecf593ffe2003e90604de67c5bfeae5aa",
+      "bytes": 92,
+      "lines": 5,
+      "reviewed_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/mode-rules-skill/reference/mode-operate.md",
+      "sha256": "5e7e838e3d4b54425e5b35543ee4c44e784f26468337ef4824e5f457e9bb0470",
+      "blob": "cd992c974ca83f759f1f6849dc129dd2235cc61b",
+      "bytes": 306,
+      "lines": 15,
+      "reviewed_ranges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/mode-rules-skill/reference/mode-persuade.md",
+      "sha256": "c2d6d7a8fea13ed7e21d45042b0f4494987f4aae8241ba3327af42bbf7ef2c9c",
+      "blob": "11531098abb6dc2b0cca2eb9e6fe7afec99f01bb",
+      "bytes": 291,
+      "lines": 12,
+      "reviewed_ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    },
+    {
+      "path": "tests/fixtures/mode-rules-skill/reference/mode-read.md",
+      "sha256": "05cf4b1fc13ef6b27a0c93d59f3bea6671bbb23e33a0ffd99cad14d355f23e88",
+      "blob": "48f02b0c4096d84158866e2fa32c049a7b5d09a9",
+      "bytes": 225,
+      "lines": 11,
+      "reviewed_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "generated": false,
+      "runtime_status": "not_executed"
+    }
+  ],
+  "totals": {
+    "files": 117,
+    "bytes": 372153,
+    "lines": 9693
+  },
+  "runtime_status": "not_executed"
+}

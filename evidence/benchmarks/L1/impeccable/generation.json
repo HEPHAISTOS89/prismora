@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "arm": "impeccable",
+  "exit_code": 0,
+  "duration_seconds": 229.21,
+  "model": "gpt-5.6-sol",
+  "model_scope": "per-call override; ignored user config, auth unchanged",
+  "turn_completed": true,
+  "source_guidance": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/work/audit-impeccable/source/.agents/skills/impeccable/SKILL.md",
+  "source_guidance_sha256": "37680abf9a8e446619fcd33862718f483d197bf2652f966adca8dc54d2909b9d",
+  "index_created": true,
+  "index_sha256": "9e6ef78879c95b2c5cb413ceba4566a1d4694924331bf43ba5a6b1fb71895d79",
+  "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "tool_calls": 4,
+  "limits": [
+    "Guidance-only, one model/replicate; no full upstream engine",
+    "Generation has no browser proof; independent QA follows",
+    "Elapsed time includes host startup and skill reads"
+  ]
+}

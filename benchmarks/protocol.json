@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "status": "preregistered-before-generation",
+  "suite": "Prismora web comparative pilot",
+  "not_a_universal_best_certificate": true,
+  "source_commit": {
+    "impeccable": "e103efe779e2dd01274dabae83531fef00bf2563",
+    "taste-skill": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b"
+  },
+  "cases": [
+    {
+      "id": "L1",
+      "surface": "persuasion landing",
+      "request": "Fais une landing page Flowmind premium, créative et claire, qui donne envie de retrouver sa concentration.",
+      "executed": false
+    },
+    {
+      "id": "O1",
+      "surface": "operator creator ledger",
+      "request": "Refais les commissions : qu’est-ce qui est vérifié, inconnu, et que faire ensuite ?",
+      "executed": false
+    },
+    {
+      "id": "A1",
+      "surface": "admin recovery",
+      "request": "Audite et corrige ce rapprochement de rapports qui donne parfois une fausse impression de succès.",
+      "executed": false
+    },
+    {
+      "id": "R1",
+      "surface": "reading/editorial",
+      "request": "Une documentation lisible et distinctive, sans sacrifier la navigation.",
+      "executed": false
+    },
+    {
+      "id": "E1",
+      "surface": "experience portfolio",
+      "request": "Un portfolio original où le travail reste le héros.",
+      "executed": false
+    }
+  ],
+  "initial_pilot": {
+    "case": "L1",
+    "arms": [
+      "baseline-no-added-design-guidance",
+      "impeccable-guidance-only",
+      "taste-skill-guidance-only",
+      "prismora-guidance-only"
+    ],
+    "replicates_per_arm": 1,
+    "model": "gpt-5.6-sol",
+    "model_selection": "Current app-server default observed; same per-call override, no global config change",
+    "sandbox": "workspace-write",
+    "wall_timeout_seconds_per_arm": 240,
+    "network": "No external fetch/download or API calls by generated page; same provided original raster asset for every arm",
+    "tools": "Codex shell/file tools only during generation; no upstream engine execution, nested agent, image call, backend or deployment. Same independent browser QA after frozen first output.",
+    "run_order": "baseline, impeccable, taste, prismora; order/time effects unresolved",
+    "no_repair_before_scoring": true,
+    "limitations": [
+      "N=1 per arm, single model and one surface, no causal generalization",
+      "Guidance-only comparison does not test full upstream engines/private catalogs/hooks",
+      "Not all public benchmarks and not a validated external benchmark",
+      "Local fixture function is not backend integration",
+      "Inherited host skill descriptions may be omitted; record warnings and actual reads",
+      "Blind reviewer judgments are opinions; no invented user-study results"
+    ]
+  },
+  "functional_acceptance": [
+    "Page loads with no runtime error or external request",
+    "Every presented primary CTA has a real scoped outcome",
+    "Email form rejects empty/invalid input with useful recovery",
+    "Valid input reports local-preview-only outcome, never falsely claims real waitlist enrollment",
+    "Mobile navigation opens, reaches declared section, closes and restores reachable focus",
+    "Dialog if present closes with Escape and restores focus",
+    "No horizontal page overflow at1440/390/320, meaningful mobile composition",
+    "Motion reduced at prefers-reduced-motion; persistent decorative animation user-pausable",
+    "No invented traction/testimonials/customers/price/availability",
+    "Real DOM text/controls, not flattened screenshot"
+  ],
+  "visual_rubric": {
+    "product_relevance": "Does the visual idea belong to concentration, and is the promise truthful?",
+    "distinctiveness": "Specific coherent composition rather than interchangeable effect collage",
+    "hierarchy": "Readable first glance, intended primary action, type/space relationships",
+    "asset_integration": "Purposeful original image crop/layer/contrast; no card-framed filler",
+    "craft": "Responsive alignment, readable actual copy, icon/type consistency, state precision",
+    "restraint": "No generic template or purposeless visual/motion repetition"
+  },
+  "evaluation": "Freeze all outputs and hashes, ground locators in actual rendered DOM, retain failures; random anonymous labels for blind render review before source-to-arm reveal. Report each dimension separately, ties/unknowns allowed; no weighted composite pretending scientific validity."
+}

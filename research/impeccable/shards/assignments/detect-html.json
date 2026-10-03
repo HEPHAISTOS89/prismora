@@ -1,0 +1,418 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "paths": [
+    {
+      "path": "crates/detect/Cargo.toml",
+      "blob": "aacb58d02e3ebd0ccd201b29791e8c1ed3f437d4",
+      "bytes": 408,
+      "lines": 14,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/cli.rs",
+      "blob": "500bc694176f5ec334a7ccc2e99542bd6aacbc22",
+      "bytes": 30948,
+      "lines": 850,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/config.rs",
+      "blob": "8b0be6fd614ca7b30e7380b095a62b47850fad0b",
+      "bytes": 37180,
+      "lines": 1180,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/design_system.rs",
+      "blob": "4546fa7e08935bd76bb185a885f91d314b4719ad",
+      "bytes": 90667,
+      "lines": 2530,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/detect_text.rs",
+      "blob": "39e7d5ce76f75d779c9b4ad8ef66c5115a980805",
+      "bytes": 61473,
+      "lines": 1936,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/engines.rs",
+      "blob": "a68da684d1536155aaf4dde9e457ead5173df689",
+      "bytes": 4900,
+      "lines": 125,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/file_system.rs",
+      "blob": "97f9bf0e8737f95b1fbdd32a49acae2eb0630a6c",
+      "bytes": 19845,
+      "lines": 579,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/ignores.rs",
+      "blob": "480563768345d91857f9764dc9dc1bf7916c7ee3",
+      "bytes": 19024,
+      "lines": 567,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/lib.rs",
+      "blob": "5f00eaeedd5a3b37ed6aa4f11a45db2724e16d13",
+      "bytes": 3135,
+      "lines": 80,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/profiler.rs",
+      "blob": "9e806b60570091e53a86d14deac51454447c22b8",
+      "bytes": 7302,
+      "lines": 234,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/regex_matchers.rs",
+      "blob": "68f3ab2e4d731abe289ff0f65c7fcfbbf7f0299a",
+      "bytes": 45813,
+      "lines": 1492,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/skills.rs",
+      "blob": "048cf0992d547293f9537683b6fbe873279a143e",
+      "bytes": 1163,
+      "lines": 30,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/src/util.rs",
+      "blob": "f25affa6410b452f82a50bb7eed956a360a0706c",
+      "bytes": 3210,
+      "lines": 95,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/detect/tests/rule_pack.rs",
+      "blob": "d9e0c9a330aeaf0eff3ee9f3d4a639bd88077193",
+      "bytes": 4031,
+      "lines": 126,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/Cargo.toml",
+      "blob": "3c73434f8ef35534496972f7425e29582283fbff",
+      "bytes": 921,
+      "lines": 32,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/examples/detect_json.rs",
+      "blob": "a482a14c7931801f7c97a9245203da5d7b2f9d38",
+      "bytes": 1456,
+      "lines": 38,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/examples/unsupported_selectors.rs",
+      "blob": "f1f38f645448854f16fb6b74e66ae5ac5fb004e8",
+      "bytes": 642,
+      "lines": 20,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/adapters.rs",
+      "blob": "8371fe0d584080947882dd62c57946493daaa1ec",
+      "bytes": 36020,
+      "lines": 1003,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/background.rs",
+      "blob": "d9b7786b9edc8ba382615c55b98d4785fa10c5dd",
+      "bytes": 11742,
+      "lines": 333,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/build.rs",
+      "blob": "c826c6aa4ea1baaa2e71410b5bbabfed3d58034b",
+      "bytes": 21474,
+      "lines": 533,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/checks_shim.rs",
+      "blob": "862b03c31ad815de953d70b5b93d80003c551624",
+      "bytes": 851,
+      "lines": 19,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/csstree/ast.rs",
+      "blob": "8b9fbdf5ee5d478ffd649d4ac282ef23a664cf46",
+      "bytes": 4376,
+      "lines": 179,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/csstree/generator.rs",
+      "blob": "0d66adc68b9c6c5e730789f8afb4b926e0a02ca3",
+      "bytes": 14699,
+      "lines": 399,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/csstree/mod.rs",
+      "blob": "3955c3407e4b43875df468bde444c29ff7812b66",
+      "bytes": 566,
+      "lines": 15,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/csstree/parser.rs",
+      "blob": "eb460287c9cf8a8638a608e43dbcfb24ac77fb80",
+      "bytes": 47032,
+      "lines": 1395,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/csstree/strings.rs",
+      "blob": "8f8ab11bfe4e9b6cbbf226fc3cb1683f0c75be20",
+      "bytes": 5355,
+      "lines": 177,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/csstree/tokenizer.rs",
+      "blob": "9597cd708758c71f98079807b983b4ac516e8138",
+      "bytes": 30679,
+      "lines": 956,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/defaults.rs",
+      "blob": "5abc3c5c1724884db5901135dbe9ba8b046e6c4a",
+      "bytes": 7316,
+      "lines": 213,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/mod.rs",
+      "blob": "f38ef4b15960854fae7aa457f59d8191a6e608cb",
+      "bytes": 878,
+      "lines": 27,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/rules.rs",
+      "blob": "cdb9a9028f299966226849051e295a55df73e157",
+      "bytes": 19114,
+      "lines": 477,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/shorthand.rs",
+      "blob": "0c975ba39d0af6b862b3a1fbe3000497b7900c3b",
+      "bytes": 13797,
+      "lines": 385,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/values.rs",
+      "blob": "c9e2b0a3ecc409213a776bacbc020071b8bd2311",
+      "bytes": 14496,
+      "lines": 396,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/cascade/vectors.rs",
+      "blob": "e709b0e479c3235f330246439aa2f5f0d1d7b78a",
+      "bytes": 9092,
+      "lines": 294,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/dom.rs",
+      "blob": "94bb881bf021e6066f28bbf4a098c82dd16bce85",
+      "bytes": 21992,
+      "lines": 605,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/engine.rs",
+      "blob": "b2777e4ef1c459267e343ae51715f51e87e2e707",
+      "bytes": 16839,
+      "lines": 400,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/lib.rs",
+      "blob": "54128c4631a719baf0f1fcc483da31a32d8f1c7f",
+      "bytes": 689,
+      "lines": 22,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/page.rs",
+      "blob": "871f294a471b1f63162c88aa9fee089c2e68d88c",
+      "bytes": 16059,
+      "lines": 422,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/profile.rs",
+      "blob": "72985aef510c855e6b4acb098a34b3542476eb8d",
+      "bytes": 3763,
+      "lines": 130,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/quality.rs",
+      "blob": "43bc789064e32c83dafc81b4c7239ba88dcd4179",
+      "bytes": 24440,
+      "lines": 610,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/select.rs",
+      "blob": "31f312db011497b75addd236fe336302148d4ac4",
+      "bytes": 19930,
+      "lines": 577,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/src/static_engine.rs",
+      "blob": "694993a514d4f7276e4c1e36d0f0137f8a3281ad",
+      "bytes": 11751,
+      "lines": 310,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/cascade_units.rs",
+      "blob": "22dbdc61813b5112d48c7cb2c87393a26ecc9671",
+      "bytes": 7934,
+      "lines": 223,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/css_rules.rs",
+      "blob": "cc5a3517f483edbd4c0f8a4daa7341f487ea1e50",
+      "bytes": 3009,
+      "lines": 75,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/fixtures/gen-css-rules.mjs",
+      "blob": "8eca2ca27277f16d83374366ed70f25cb90a95c3",
+      "bytes": 10772,
+      "lines": 188,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/italic_heading.rs",
+      "blob": "90d7ad0f472e951e71e98086c48bf06add83205f",
+      "bytes": 2053,
+      "lines": 34,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/oracle_html.rs",
+      "blob": "b887230f36bd7bc709024810ed461f54745be86a",
+      "bytes": 9283,
+      "lines": 246,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/placeholder_contrast.rs",
+      "blob": "e27169c5aab78a87420ad9c36114787458ad7d85",
+      "bytes": 4043,
+      "lines": 122,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/robustness.rs",
+      "blob": "d983bc8855de0a67ab6fcb96399e6cdc68b6c8a1",
+      "bytes": 3481,
+      "lines": 93,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/rule_pack.rs",
+      "blob": "9f3e51e996e9a0ce4eef103ca0bece7ca75b6d00",
+      "bytes": 4552,
+      "lines": 142,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/unresolved_custom_properties.rs",
+      "blob": "5f95e4e06af5365fb0fb74c035a5c54e0501bde8",
+      "bytes": 5430,
+      "lines": 201,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    },
+    {
+      "path": "crates/html/tests/vectors.rs",
+      "blob": "4c9cde64fc038bc1104b745f0260f67fadf49d0c",
+      "bytes": 7339,
+      "lines": 201,
+      "prior_semantic_review": "none",
+      "review_status": "unread"
+    }
+  ],
+  "count": 51,
+  "bytes": 742964,
+  "lines": 21330,
+  "ownership": "Read only these paths; output only shards/detect-html; do not edit central inventory/report/notes",
+  "method": "Complete semantic text read; reread any clipped output; no upstream runtime invocation"
+}

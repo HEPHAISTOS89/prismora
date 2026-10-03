@@ -1,0 +1,12 @@
+{
+  "id": "ev-5d0473f130454e76",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:52.010549+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R10",
+  "path": "evidence/benchmarks/L1/identity-reveal.json",
+  "sha256": "6d6942e86d6a01f4f621fc49ada602e0eef0e8c539fe2b92c15ecbc0c6760e95",
+  "bytes": 418,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

@@ -1,0 +1,241 @@
+{
+  "crates/context/Cargo.toml": {
+    "path": "crates/context/Cargo.toml",
+    "note": "Context utility verb crate links common/comp/core and serde/regex/sha2/compression/HTTP TLS/native certs/tiny_http/unicode. Feature core-registry empty; comment refers src/rule_ids.rs not listed in assigned tree. Workspace license/version inherited; no local licence."
+  },
+  "crates/context/src/lib.rs": {
+    "path": "crates/context/src/lib.rs",
+    "note": "Public module and CLI verb router: context, doctor, pin, surface-brief, critique-storage,palette,embed-prompt,signals,detect-csp,concept-seed,question serving,imagegeneration,componentreview. Imports not behavior proof; reused core relationship explicit."
+  },
+  "crates/context/src/jsp.rs": {
+    "path": "crates/context/src/jsp.rs",
+    "note": "189 byte re-export of common Node-like path semantics; no separate implementation. Foundation/common contents outside this shard."
+  },
+  "crates/context/src/artifact_schema.rs": {
+    "path": "crates/context/src/artifact_schema.rs",
+    "note": "Product schema1,designsidecar2; v4 product sections Positioning/Operating Context/Evidence on Hand/Product Principles, visitor mode persisted per surface; deprecated Register explicitly ignored. Regex stamp firstreplacement or insertion after firstH1; sidecar integer cast accepts integral finitef64. Schema stamp not content validation."
+  },
+  "crates/context/src/target_args.rs": {
+    "path": "crates/context/src/target_args.rs",
+    "note": "--target/-t/--target= parser last provided value wins, strict missing yieldserror, nonstrict skips; dashed path disallowed positional but accepted equalsform. Parser scans unrelatedoptions rather thanfullargvvalidation; trim only hasTargetOption."
+  },
+  "crates/core/Cargo.toml": {
+    "path": "crates/core/Cargo.toml",
+    "note": "Core foundation pure check engine, serdefloatroundtrip regexoncecell, vectors/fakeDOM onlyfeatures; devdependency self-enables recording/fakeDOM. No supplied testexecutionreceipt."
+  },
+  "crates/core/src/lib.rs": {
+    "path": "crates/core/src/lib.rs",
+    "note": "Pure rule logic port separate filesystem/process/network; reexportsfoundation JSnumber/string,color,findings,fonts,registry,page,rulepacks. Compiles WASM as architectural intent, not execution claim. Byte-for-byte behavioral parity selfdescription needs actual tests."
+  },
+  "crates/core/src/vectors.rs": {
+    "path": "crates/core/src/vectors.rs",
+    "note": "Recorded JS oracle codec dispatch unions foundation and corevector A/B tables, calls foundationfirst and returnsNone unknown. Useful exact behavior compatibility mechanism, not design quality evaluation."
+  },
+  "crates/core/src/checks/mod.rs": {
+    "path": "crates/core/src/checks/mod.rs",
+    "note": "Rule subtree splitpureelement heuristics,CSStext scanners,HTMLpattern corpora,plainmeasuregates,text rules,vector dispatch. Static DOMadaptershtml vsbrowsertrait separated. Heuristic/stylegates are independentfromactualjourneys; no functionactionexecutor."
+  },
+  "crates/core/src/browser/mod.rs": {
+    "path": "crates/core/src/browser/mod.rs",
+    "note": "BrowserrulesagainstDomtrait, snapshot/CSP path,fakeDOM; splits backgrounds,elements,quality,page,text,driver,visualpixelplanning. Async imagecanvas stays JS feeding puredecisions. Port intentionallypreservesbugs/JSparity; no claim of corrected source bugs."
+  },
+  "crates/core/src/browser/snapshot.rs": {
+    "path": "crates/core/src/browser/snapshot.rs",
+    "note": "One-shot snapshotcollection resetsmemo and returnsNeeds if hit tests missing instead of claimingcomplete; supplyfacts andrunagain. Strong incompleteevidence contract pattern, snapshot alone no interactions."
+  },
+  "crates/context/src/component_review/capture.rs": {
+    "path": "crates/context/src/component_review/capture.rs",
+    "note": "Capturer trait requires fresh in-process native capture not producerJSONauthority. PlanCapturer schema3 proves pinnedcomp bytes+dimensions(ifPNG),cropgeometry,rastersha only explicitly no browser/semantic/human approval. capture::verified only schemaidentifier, actualintactverification elsewhere. Good boundary between conceptual comp and interaction proof."
+  },
+  "crates/context/src/component_review/history.rs": {
+    "path": "crates/context/src/component_review/history.rs",
+    "note": "Repairhistoryderived from stored prior/currentpackets,dependency/capture/comp hashes and componentdefinition/boxchanges, removed/added lists; carries previous revise/reclassifyfeedback until resolved and reportsapprovalcarry. unchanged may deliberate pixelidenticalcarry despite changedsource; avoid confusing visualidentity with sourceintegrity."
+  },
+  "crates/context/src/component_review/lifecycle.rs": {
+    "path": "crates/context/src/component_review/lifecycle.rs",
+    "note": "Explicit first-viewport humanacceptance terminal for reviewjourney not allpagebytes. accepted binds capture/receipt/request/revision;accepted_inrehashes capture. heroacceptance supersedes components even laterpageedits without sourcefreshness checks deliberately. Reviewstoreoutsideproject,project+buildjourneyidentity filters foreignstalesessions. Adapt scopedapproval only, never call productcomplete from heroacceptance."
+  },
+  "crates/context/src/component_review/verify.rs": {
+    "path": "crates/context/src/component_review/verify.rs",
+    "note": "Approval verifies current sourcehashes+boundmanifest+componentIDs and pinnedcaptureblobs/nativeevidence; final_session heroaccepted shortcircuits newer manifests/sourcechanges as scopedcalibrationintent. capture_intact rehashes all files,enforces pinnedcomp/spec and coverage raster/crops/codecaptures. Evidence membership/schema does not prove livecontrols or humanidentity; finalhero acceptance freshness narrower than ordinary components."
+  },
+  "crates/context/src/component_review/visual_approval.rs": {
+    "path": "crates/context/src/component_review/visual_approval.rs",
+    "note": "Approvalcarry requirespriorreceipt/journey/decision/revision, identity equalcapturedSHA+viewport/geometry/crop/reducedmotion/sourcekind, ignores whole-documentdependencyhash whenisolatedcomponentapproval. Removescontext/thumbnails/dependencies at componentstage intentionallyreference-only. Does notoverwrite newhumanneeds-work. Excellent reusable scopedpixelapproval; sourcefreshnessseparate and no journeyproof."
+  },
+  "crates/context/src/component_review/mod.rs": {
+    "path": "crates/context/src/component_review/mod.rs",
+    "note": "Opt-inruntime explicitly not replacesbuildgates,verbs lifecycle/plan/prepare/capture/verify/serve/status/refresh. Hostedcapture refusesCLI asksactualhosttool;schema3plancapturerbrowser-free,schema1/2 requiresnativecapturer. Serveheadless exits2pending,idletimeout/interrupt4,livePID filterservice; statusclosedheroskipsfreshness intentionally. DecodepercentUTF8 rejectscontrols thenmanifestrelativepathconstraints."
+  },
+  "crates/context/src/component_review/server.rs": {
+    "path": "crates/context/src/component_review/server.rs",
+    "note": "Loopback127.0.0.1 reviewserver exactHost+POSTsameOrigin/SecFetchSite,512KiB decisionlimit,no-store/nosniff/referrer none/CSP. Servespinnedrevisionblobs rehashed, script/connect/form disabled sandbox forprojectfiles; trustedreviewJS separate. Revisionalhistory supports supersededround; quiet5s receipt exits0, timeout/interrupt4 and registrationdropremoves ownPID only. Label local-browser plus originchecks do not provehumanidentity; automationcouldsubmit same-origin. CSPstaticcapture deliberatelycannotexerciseauthenticatedforms."
+  },
+  "crates/context/src/component_review/manifest.rs": {
+    "path": "crates/context/src/component_review/manifest.rs",
+    "note": "Freezeuntrustedproducer manifest strips captureclaims/sourcekind/isolation,sha256pins relativeinsidecanonicalproject files32MiB/256MiBtotal;schema1/2/3constraints retirev2components;specdigestandallregions inventoryroles/duplicates validated. 1-200components normalizedboxes anddeclareddependencyclosure,assets vsplan vs codeRegions1-400;PNGdimensionsdecode/alpha32megapixels. Producersupplied screenshot explicitlynotnativecaptureproof. Followsin-root symlinks ratherthanrejectingall; recheck sourcefreshnesslater. Role/classificationbound butsemantictruststilloutside."
+  },
+  "crates/context/src/component_review/plan.rs": {
+    "path": "crates/context/src/component_review/plan.rs",
+    "note": "Derivesschema3reviewpacketfrommeasuredbuildspec, rasterregionsplateassets,flagged/codedrawn/complexchrome plancompcrops,restcode inventory;missingplatescollectfullerrors, allcodecovered;crossplatformprojectpathnormalization. BindingtoactualcurrentspecSHA+platefreshnessbuildgateawaitsuserdecision,changedplates/spec require newroundcarry; acceptedheroendscalibrationforjourney bypasses newfirstviewportreview. Includespathunitcase sourceonlynoexecution. Purposefullydifferentfromruntimejourneyproof."
+  },
+  "crates/context/src/component_review/store.rs": {
+    "path": "crates/context/src/component_review/store.rs",
+    "note": "Atomictempfilefsync/rename,writermutexOSFiletrylock20x25ms with700dir,project/idsha session andoutsideprojectstore,manifest2MiB,contenthash+newroundmonotonicrevision preventsoldreceipt replay. Pin sourceclosure/capturedreservedoutputs budgets, sources rehashbefore/aftercapture andsubmit. Capture counts/schema boundbutverifiedlater. Hosttrustedstore assumptionimportant; no cryptographic humanidentity; receipt reviewerlocal-browser describes transport. Decisionsapprove/revise/split/reclassify/missinginventoryschema3,partialfeedbackokaybutapproveallneedsconfirmed;idempotentidenticalsubmit rejectsdifferentfeedback. Draftcarry scopedvisualidentity separatelysources_current; finalhero intentionallysupersedescomponents and stopsfreshnessgates."
+  },
+  "crates/context/src/surface_brief_cli.rs": {
+    "path": "crates/context/src/surface_brief_cli.rs",
+    "note": "Fully read CLI path/list/read/write dispatch, related targets and body-file persistence. Ambiguous reads return candidate JSON and exit 2; operation results do not independently establish semantic quality or user approval."
+  },
+  "crates/context/src/staleness_notice.rs": {
+    "path": "crates/context/src/staleness_notice.rs",
+    "note": "Fully read bounded maintenance directive and 7-day per-project finding notice cache, local/env disabling and live-id pruning. Cache filesystem failures are ignored and writes are non-atomic; an instruction to auto-apply future maintenance remains subordinate to host authorization."
+  },
+  "crates/context/src/palette.rs": {
+    "path": "crates/context/src/palette.rs",
+    "note": "Fully read actual SHA256-key seed generation, timestamp/PID random fallback, inverse-frequency hue-bucket weighting and OKLCH palette selection. Useful deterministic exploration stimulus, not accessibility/contrast or aesthetic-quality proof."
+  },
+  "crates/context/src/design_parser.rs": {
+    "path": "crates/context/src/design_parser.rs",
+    "note": "Fully read lightweight YAML-subset scalar/nested-map and canonical H2 parser. Duplicate keys last-win; rich YAML arrays/block scalars not fully supported; headings in fenced content are not excluded. Presence and extracted values do not establish brief quality or a complete schema validation."
+  },
+  "crates/context/src/detect_csp.rs": {
+    "path": "crates/context/src/detect_csp.rs",
+    "note": "Fully read read-only framework/CSP heuristics and unit fixtures. Scan capped depth 6/64KiB, skips generated trees, handles Next middleware/proxy, meta and configuration forms with path normalization. Signals are not effective served CSP/header proof; files beyond scan budgets remain unknown. Tests inspected, not executed."
+  },
+  "crates/context/src/doctor.rs": {
+    "path": "crates/context/src/doctor.rs",
+    "note": "Fully read finding aggregation and --fix dispatch. Auto fixes ignore fs::rename/fs::write errors then append Moved/Stamped success; this can report a fix despite failed persistence. Preserve diagnostic taxonomy but require propagated errors and readback/hash proof. Source inspection only, no upstream invocation."
+  },
+  "crates/context/src/embed_prompt.rs": {
+    "path": "crates/context/src/embed_prompt.rs",
+    "note": "Fully read PNG tEXt/zTXt and JPEG COM embedding, sidecars, reads and scans. Writable prompt metadata is not authenticated generation provenance. PNG decompression unbounded, scan follows symlink directories without visited/depth bounds. PNG/JPEG/sidecar write results ignored yet EMBEDDED/exit0 reported; require write/readback verification. No upstream execution or image mutation performed."
+  },
+  "crates/context/src/hook_markers.rs": {
+    "path": "crates/context/src/hook_markers.rs",
+    "note": "Fully read legacy/launcher hook ownership/token matching, Windows/UNC normalization, JSONC comment stripping and fixtures. Marker detection proves textual presence, not installation/invocation; ambiguous shell quoting intentionally rejected. Comment preservation via backup signal. Tests inspected, not executed."
+  },
+  "crates/context/src/pin.rs": {
+    "path": "crates/context/src/pin.rs",
+    "note": "Fully read 24-command shortcut registry and 18 harness roots; Codex explicitly uses $ prefix with metadata.argument-hint, while others slash/user-invocable and OpenCode separate command bridge. Marker guards protect preexisting foreign skills. Pin/unpin ignores mkdir/write/remove errors yet counts success; recursive unpin marker may remove added neighboring files. Adapt truthful verified install and ownership manifest, not blind copy."
+  },
+  "crates/context/src/signals.rs": {
+    "path": "crates/context/src/signals.rs",
+    "note": "Fully read product/design/git/latest-critique/scan discovery and parallel localhost TCP probes. Open port is not a verified project dev server. Git changedFiles prefers committed branch diff instead of union with dirty status and caps 50, potentially omitting current dirty changes; bounded heuristics not affected-page proof. Git stdout timeout optional and no size cap. No upstream execution."
+  },
+  "crates/context/src/util.rs": {
+    "path": "crates/context/src/util.rs",
+    "note": "Fully read JS numerical/date/string parity and best-effort FS/JSON helpers including tests. UTF16 trim BOM, rounding and nonfinite JSON semantics explicit. Directory entries avoid following symlink dirs; generic safe_read lossily decodes and hides read failures. No upstream tests executed."
+  },
+  "crates/context/src/surface_briefs.rs": {
+    "path": "crates/context/src/surface_briefs.rs",
+    "note": "Fully read target/URL/route normalization, query/hash stripping, slug paths, frontmatter JSON-subset parsing, ambiguity-safe resolution, legacy collision metadata proof and write path. Surface routing useful; query-dependent app states collapse so state-specific journey evidence needs separate identifiers. Write propagates file error but mkdir ignored, no atomic write/readback and FS boundary lexical not canonical. Tests read not run."
+  },
+  "crates/context/src/staleness.rs": {
+    "path": "crates/context/src/staleness.rs",
+    "note": "Fully read tier1 schema/deprecation/config/build-path/native-platform/orphaned-brief/workspace findings. Useful auto/mention/route severity and confirmed-answer preservation. Defaults comp-first only offered when image generation available; filesystem framework evidence prompts confirmation rather than silently overriding platform. mtime freshness is heuristic not digest proof; markdown section presence does not validate substance. No invocation."
+  },
+  "crates/context/src/staleness_deep.rs": {
+    "path": "crates/context/src/staleness_deep.rs",
+    "note": "Fully read tier2 design drift/coverage/ignore ids/hook installation/live/workspace checks and unit fixture. Explicit commit count is reread signal not contradictions; inherited records need actual app-specific truth. Hook text and executable existence are not successful hook invocation. Native source evidence detection useful. No upstream tests run."
+  },
+  "crates/core/src/checks/text_rules.rs": {
+    "path": "crates/core/src/checks/text_rules.rs",
+    "note": "Fully read rendered-text density, candidate kicker/numbered labels, exceptions for docs/path/step/year/breadcrumb, accent thresholds and repeated bounded containers; tests read. Typography patterns are context-sensitive suspicions, not universal bans. Foundation helpers reexported; JS numerical/UTF16 semantics preserved. No tests executed."
+  },
+  "crates/core/src/checks/vectors_a.rs": {
+    "path": "crates/core/src/checks/vectors_a.rs",
+    "note": "Fully read all group-A replay dispatch/argument conversions for borders/colors/hover/icon/serif/kicker/motion/glow/CSS/HTML. JS undefined/null, UTF16indices and optional fields carefully encoded. A previously combined output was truncated inside this file; complete standalone reread repaired coverage. Parity not design-quality proof."
+  },
+  "crates/core/src/checks/vectors_b.rs": {
+    "path": "crates/core/src/checks/vectors_b.rs",
+    "note": "Fully read group-B replay dispatch for radial, oversizedH1, thin-border/shadow, hidden-content, cream, kicker, numbered labels and em-dash rules. Missing/undef numeric defaults explicitly mirror source. Replay tests establish equivalence only when actually run, not currently executed."
+  },
+  "crates/core/tests/rule_pack.rs": {
+    "path": "crates/core/tests/rule_pack.rs",
+    "note": "Fully read FakeDom extension-point tests: element/page hooks, uninjected baseline unchanged, registry metadata, per-rule disabled and skip_scan all rules. Good independently additive extension contract. Inspected source only; no real browser or execution proof."
+  },
+  "crates/core/tests/vectors.rs": {
+    "path": "crates/core/tests/vectors.rs",
+    "note": "Fully read JS oracle vector replay harness and canonicalization for undefined/negativezero/NaN/key-order. Test asserts zero mismatches but missing functions/files/no recorded vectors are SKIP and no minimum executed-vector count; can pass zero records if directory exists but modules empty. Parity coverage denominators needed; no upstream tests run."
+  },
+  "crates/context/src/context.rs": {
+    "path": "crates/context/src/context.rs",
+    "note": "Fully read 1262 lines in contiguous 1-340/341-740/741-1262. Target-aware Git boundaries, monorepo patterns/negation/deep packages, child-over-root product/design records, env fallback only absent both and explicit ambiguity make app context traceable. Discovery lexical path and heuristic YAML/globs; recursive workspace walk not globally depth-budgeted; visual presence scan limited 250files/depth4/64KUTF16. Presence is not rendered quality or completion. No execution."
+  },
+  "crates/context/src/context_cli.rs": {
+    "path": "crates/context/src/context_cli.rs",
+    "note": "Fully read 731 lines in contiguous halves. Routes existing refine vs extension/redesign vs new world with confirmed product truth; outputs resolved context, missing target/surface prompts, manual detector fallback, build-path choice and native image-first key fallback. Reject AUTONOMY_DIRECTIVE_CHECK attempting to downgrade system autonomy instructions and SUBAGENT_AUTHORIZATION inventing explicit user authorization from skill invocation. Native image guidance emitted only with API key; key availability is not native-tool availability. 'measurably strengthens' unsupported here. Hook markers not invocation proof; caches ignore writes; Codex version nested metadata noted; no tests executed."
+  },
+  "crates/context/src/critique_storage.rs": {
+    "path": "crates/context/src/critique_storage.rs",
+    "note": "Fully read 956lines contiguous 1-340/341-690/691-956 including tests. Immutable exclusive-create timestamp/collision snapshots, helper-owned target identity/hash rejects caller injection, local fingerprint mismatch closes obsolete critiques, legacy collision identity checks useful. URL identity strips query/hash and has no live content fingerprint, so URL critique remains current indefinitely without external freshness. Scores/P0 metadata caller supplied, not computed validation. close and write_all ignore FSerrors yet success reported; atomicity/durability/readback needed. No tests executed."
+  },
+  "crates/core/src/browser/background.rs": {
+    "path": "crates/core/src/browser/background.rs",
+    "note": "Fully read computed-style ancestor alpha compositing and gradient stop resolution with tests. Unparseable paint/URL backgrounds abstain instead of invented contrast; opaque gradients and overlays handled but simplified paint model not pixel contrast guarantee. No browser or tests executed."
+  },
+  "crates/core/src/checks/measures.rs": {
+    "path": "crates/core/src/checks/measures.rs",
+    "note": "Fully read 661lines in halves: radial spotlights/cream palette/oversizedH1/thin-border-wide-shadow/hidden text gates and decorated occlusion helpers plus numeric/shorthand/sr-only fixtures. Mechanical taste thresholds must be warnings with contextual override, while hidden required content is functional risk. Provided pure gates consume caller measurements, not actual page proof. Tests read not run."
+  },
+  "crates/core/src/checks/html_patterns.rs": {
+    "path": "crates/core/src/checks/html_patterns.rs",
+    "note": "Fully read 714lines halves: regex HTML/CSS/class corpora, SVG primitive illustration, violet/gradient/spacing/bounce/layout/pulse/marquee/glow/grid/stripes/theater/imagehover detectors and fixtures. These are broad suspicion heuristics, not validated slop classifier: legitimate security theater is explicitly flagged; violet brand, educational SVG and image-hover meaningful use can false positive. Tailwind class aggregation may combine different elements. Context/intent/brand/functional exemptions required. No execution."
+  },
+  "crates/core/src/checks/rules.rs": {
+    "path": "crates/core/src/checks/rules.rs",
+    "note": "Fully read 1182lines 1-420/421-850/851-1182. Pure style findings separate WCAG thresholds/pseudo-placeholder contrast from taste flags violet/gradient/italic serif/icon tile/eyebrow/bounce/glow/spacing hierarchy. Status/tab/application exceptions reduce false positives; font-size-only hierarchy misses other valid weight/color/spatial hierarchy. Static em/rem assume16px and clamp uses max bounds rather than actual viewport. SAFE_TAG hover suppression excludes links without own fill, so missing findings not compliance. Mechanical contrast unresolved backgrounds abstain. Tests inspected not run."
+  },
+  "crates/core/src/browser/text_collectors.rs": {
+    "path": "crates/core/src/browser/text_collectors.rs",
+    "note": "Fully read 631lines halves: DOM attribution to actual eyebrow, declared design-system selector exemptions, document/dialog/application/card context skips, numbered labels and repeated bounded text signatures. Useful preserve brand vocabulary instead of reviewing incumbent system as slop. Collectors rely on Dom query/style and UTF16/ASCII gates; repeated-text excludes >250 descendants and needs Latin letters so coverage language/budget limited. Tests FakeDom only inspected, not executed."
+  },
+  "crates/core/src/checks/css_scan.rs": {
+    "path": "crates/core/src/checks/css_scan.rs",
+    "note": "Fully read 1725lines contiguous four lots 1-450/451-910/911-1330/1331-1725. Recursive CSS var resolution capped8, glow/grid/halo/accent stripe/organic contour/buried raster/marquee/pulsingdot scanners, source offsets and fixtures. Functional status/selection exceptions are valuable but static global darkRoot heuristic deliberately flags dark chip as dark page; no real cascade or pixel proof. Buried-raster blend-mode regex backtracking bug intentionally preserved for JS parity: whitespace before normal suppresses finding. Reduced-motion CSS stripped for default pattern detector, not tested reduced-mode behavior. Avoid styling bans and preserve independently validated functional motion/illustration intent; no tests run."
+  },
+  "crates/core/src/browser/visual.rs": {
+    "path": "crates/core/src/browser/visual.rs",
+    "note": "Fully read 1181lines contiguous thirds: visual contrast candidate discovery max12, DOM paint reasons, objectFit/cover/contain source coordinate plans, downsampled raster max640, stack depth8, analyticgradient fallback, sampled methods/percentiles and unresolved reasons. Blend/filter/opacity/textshadow requires screenshot pixels explicitly, taint/canvas failures unresolved. Independent browser-bundle performs actual async samples; Rust plans not real usage proof. Candidate/sample budget means not every pixel/control covered; assumed high confidence canvas is heuristic. Missing threshold NaN would statuspass in pure finish_analysis if invalid caller, so validate input contract. Tests FakeDom/math only inspected, no execution."
+  },
+  "crates/core/src/browser/quality.rs": {
+    "path": "crates/core/src/browser/quality.rs",
+    "note": "Fully read1289lines four contiguous lots. Rendered line boxes/text glyph bounds instead of CSS capacity/padding, column-fragment merging handled by Dom; missing measurements stand down. Measures readable spacing, viewport edge, leading/tracking/size, semantic heading skips and buriedraster; contextual code/nav/UI/sr-only exemptions. Regression fixtures REN402/403 document prior false-positive corrections, useful test strategy. Proportional-width estimate still assumes uniform average advances; text and tiny UI floors are heuristic not WCAG universal mandates. No actual browser or upstream tests executed."
+  },
+  "crates/core/src/browser/element_checks.rs": {
+    "path": "crates/core/src/browser/element_checks.rs",
+    "note": "Fully read contiguous lines 1–1841. Per-element computed-style adapters: tab/status semantics, ancestor effective opacity, pseudo-surface detection, real text-owner italic and typography, palette/gradient/glow heuristics, positioned-child and horizontal-text overflow, first-viewport blinking-cursor detection. Conservative unknown-color paths useful; intentional class-name carousel/preview/slider and scroll-container exemptions plus decorative raster assumption can conceal real clipping. read_pseudo_surface opacity parseFloat||1 maps opacity 0 to 1, a static false-positive risk. First-viewport cursor cutoff 900 is heuristic. FakeDom fixtures demonstrate intended contracts, not executed browser journeys or exhaustive pixel checks. Context/DS exemptions should be explicit evidence-backed judgment rather than universal style bans."
+  },
+  "crates/core/src/browser/page_checks.rs": {
+    "path": "crates/core/src/browser/page_checks.rs",
+    "note": "Fully read 1–1704 including FakeDom tests. Page checks infer dominant primary font after >=20 text owners; heading-role size hierarchy, nested card boxes, >=2 heading rhythm violations, cream body background, hidden direct-text ratios, near-fold edge-flush scroller cards, first-viewport imbalanced columns. Text occlusion samples up to 30x4 points per visible text rectangle using elementFromPoint with ancestor clipping; excludes pinned/sticky overlays, floats, marqueeish names and all raster/media elements, so it cannot certify real readable content or catch a sticky footer/media covering text. Inline fill-leak and headline/card collision supplemental geometry. Font overuse, cream, nested cards, fold balance are context-dependent suggestions, not usability/accessibility laws. All test fixtures are synthetic and were read, not run."
+  },
+  "crates/context/src/component_review/tests.rs": {
+    "path": "crates/context/src/component_review/tests.rs",
+    "note": "Fully read lines 1–1299. Extensive unit-contract cases cover immutable revision feedback, stale source/manifest rejection, revert anti-replay, scoped approval carry, refusal paths, cross-origin/escaping symlink checks, producer claims rejection, capture integrity recomputation, locks, idle/grace service lifetime, hosted tools, v3 pinned plan inventory/assets/reclassification. Native renderer is a fake generating strings 'pixels of path'; plan capture explicitly needs no browser. Terminal first-viewport approval test deliberately preserves acceptance despite later CSS/page edits and even new manifest IDs; build startedAt resets session. Useful regression design but no tests executed and no actual browser/model/human-identity proof. Symlink inside project explicitly allowed, outside blocked. Plan review cannot be promoted to live control/journey readiness."
+  },
+  "crates/context/src/serve_question.rs": {
+    "path": "crates/context/src/serve_question.rs",
+    "ranges": [
+      [
+        221,
+        2298
+      ]
+    ],
+    "note": "Fully read all contiguous lines 1–2298. Question-table localhost UI with schema/wait/stop/update/start/detached modes, comp/code toggle, followup/reroll hand state, SHA256 slot pre-fingerprints plus separate generation markers tagged per-hand nonce avoiding parallel prune races; atomic hand writes and provenance sidecar warnings. Main concern: arbitrary --key joins into filenames without validation, local image paths lexically resolve without canonical confinement and may serve outside files/symlinks; image responses no CSP/nosniff/size limit. POST requires detached key and checks Origin only when present (blocking mode no key); key weak time/PID 32-bit non-cryptographic. POST body read unbounded; answer sends HTTP success before persisting, writes ignored, accepts unknown optionId/null and invalid JSON as answer; build-path writes ignored; --update copy ignored then reports delivered, hand already changed even if copy failed. --stop trusts mutable state PID and can terminate arbitrary/reused PID. Slot existence/newbytes/markers are weaker than native generation receipt and comp-round directory bypasses stale bytes. UI card escaped HTML content but inline palette CSS unvalidated; raw detached-key JSON embedded into script can contain closing script tag. Schema instructions correctly separate inspiration from comp, contextual conventional alternative and no-image code path, but one/two minute provider claim is not measured. Tests are read synthetic fixtures (some fake image generator), not executed. Retain bounded original compare-choice and evidence freshness concepts only, do not import server/security or authority claims wholesale."
+  },
+  "crates/context/src/palette_data.rs": {
+    "path": "crates/context/src/palette_data.rs",
+    "note": "Fully read all 136 lines / 51529 Unicode characters through six exhaustive non-overlapping 10000-character chunks, including every Seed and TEMPLATE. Generated data says removed source palette.mjs/scratchpad generator; audited current text itself, no equivalence claimed. Hue-indexed OKLCH anchors + sensory historical/material mood/strategy mostly repeated apothecary/forge/Negroni/forest/observatory analogies; useful specific intent-to-color verbal reasoning, but no sampling/quality evidence. Template rigid exact white/neutral black distribution50/25/25 and ±10deg hue/chroma-only hardrules are arbitrary taste constraints; assertions that chroma>0.23 means no readable text or saturated mid-luminance fills must use white even when dark passes WCAG can actively break contrast. Muted floor3.5 insufficient for normal4.5 body text. Brand font/color coexistence and actual foreground/background pairs matter; use measured gamut/contrast not white-text/perceptual dogma. Some seed C values >0.23 conflict own cap. No imported dataset or numeric performance claim."
+  },
+  "crates/context/src/question_page.rs": {
+    "path": "crates/context/src/question_page.rs",
+    "note": "Fully read header and PAGE_EXPRS plus every character of PAGE via static JSON-unescaped Rust literal, seven contiguous 10000-character chunks (66217 decoded chars/922 lines), mapping stored in scratch; no browser rendering or execution. Generated paper-and-instruments light picker with system fonts, inline logo paths provenance separate impeccable-site commit, aspect-ratio-responsive horizontal/vertical snap deck, cards/front/back flip, comparer salience/declined/conventional alternative, comp/inspiration labels, polling generation counters and bounded fallback, keyboard raises, reduced-motion deal/shimmer, actual slot/path switches, error/stall recovery. Important UI weaknesses statically: answer/dealAgain fetch catches network only and never checks response.ok; 401/403/500 still 'Choice recorded'. Choose buttons themselves not disabled during inflight POST allowing multiple competing picks. Hidden backfaces only pointer-events not inert/aria-hidden, so duplicate back controls remain keyboard/AT exposed. Comp confirm modal aria-modal but no focus entry/trap/return; lightbox lacks dialog role/focus/keyboard trigger on images, only Escape close. pageDeck hardcodes smooth despite reduced motion; hover/transition motions remain. Optional steer input has placeholder but no explicit label. Source inspected including logo path data, but no branding pixel inspection or rights transfer implied. Original comparison anatomy, bounded progress/error recovery and race-generation pattern useful; actual accessibility and persisted acknowledgement must be redesigned/tested."
+  },
+  "crates/context/assets/component-review.js": {
+    "path": "crates/context/assets/component-review.js",
+    "ranges": [],
+    "note": "Minified generated bundle. Main auditor fully read 26 UI source inputs plus Bun.build generator; exact build equivalence not reproduced; no semantic/full mapping claim."
+  }
+}

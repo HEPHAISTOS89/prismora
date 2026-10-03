@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-10-03T07:00:14.115382+00:00",
+  "manifest_files": 143,
+  "notes_files": 143,
+  "all_manifest_sha256_blob_and_git_hash_object_matches": true,
+  "all_byte_line_counts_match": true,
+  "full_ranges_cover_every_line": true,
+  "visible_read_batches": 30,
+  "json_parse": "pass",
+  "upstream_runtime_or_tests": "NOT_RUN",
+  "limitations": [
+    "Inspection proves assertion contracts and fixture contents, not passing tests or actual browser journeys.",
+    "Dependencies/helpers outside assigned manifest are named boundaries, not claimed fully audited here.",
+    "Provider model IDs/defaults are historical source configuration, not current capability or returned model identity.",
+    "Goldens/static regex/prompt presence/synthetic checkpoints do not establish design efficacy or comparative superiority."
+  ]
+}

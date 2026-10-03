@@ -1,0 +1,17 @@
+{
+  "archive": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/outputs/prismora/dist/prismora-0.1.5.zip",
+  "sha256": "291f93b7c0482a551c0c0e0cae07b4f7de4787312ef4e01395f96de04d46366a",
+  "files": 54,
+  "installed_plugin": {
+    "pluginId": "prismora@prismora-private",
+    "name": "prismora",
+    "marketplaceName": "prismora-private",
+    "version": "0.1.5",
+    "installedPath": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5",
+    "authPolicy": "ON_INSTALL"
+  },
+  "sanitized_payload": true,
+  "package_structure_check_exit": 0,
+  "package_structure_check_stdout": "{\"structure\": \"pass\", \"test_execution\": \"not-requested\", \"aesthetic_quality\": \"not-evaluated\"}\n",
+  "scope": "Packaged resources only; full source regression tests separately executed; no research/evidence/dependencies/git in package"
+}

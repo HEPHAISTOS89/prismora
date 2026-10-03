@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ev-7cece6cedd5c44af",
+    "kind": "artifact",
+    "at": "2026-10-03T06:17:18.983410+00:00",
+    "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+    "requirement": "R9",
+    "path": "research/taste-skill/report.md",
+    "sha256": "a2ff30c1f3c7b2c425deed74b337785d76b69943abb8df369fe8d3dd4e73bfc1",
+    "bytes": 15810,
+    "outcome": "observed",
+    "limitation": "File existence and content hash, not usability or visual correctness."
+  },
+  {
+    "id": "ev-b1335520808b439d",
+    "kind": "artifact",
+    "at": "2026-10-03T06:17:19.030158+00:00",
+    "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+    "requirement": "R9",
+    "path": "research/taste-skill/verification.json",
+    "sha256": "4cc713b98731e7241421d1bbd2efc4ff35da5108efdbd608e3df037dbfc37c7b",
+    "bytes": 2410,
+    "outcome": "observed",
+    "limitation": "File existence and content hash, not usability or visual correctness."
+  },
+  {
+    "id": "ev-8b0f3e2242f540ca",
+    "kind": "artifact",
+    "at": "2026-10-03T06:17:19.081078+00:00",
+    "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+    "requirement": "R9",
+    "path": "research/taste-skill/adopt-adapt-reject.json",
+    "sha256": "fcac357acdc7f8cf23564fb5cf069c118fe2d26ee45cd5c6e6d39e899748ed59",
+    "bytes": 8629,
+    "outcome": "observed",
+    "limitation": "File existence and content hash, not usability or visual correctness."
+  },
+  {
+    "id": "R9",
+    "text": "Audit every tracked taste-skill file at pinned commit with full unique text coverage, binary inspection status, local licensing and explicit adopt/adapt/reject decisions; integrate useful mechanisms into Prismora contextually",
+    "proof": "artifact",
+    "optional": false,
+    "status": "satisfied",
+    "evidence": [
+      "ev-7cece6cedd5c44af",
+      "ev-b1335520808b439d",
+      "ev-8b0f3e2242f540ca"
+    ],
+    "note": "66tracked Taste files pinned:40fulltext reads,8SVG XMLreviews,3Floria screenshots viewed,15sponsor rasters explicitly pixel-excluded; licensing and adaptations recorded, fake execution directives rejected. New combined visual exclusion extension remains R10 pending."
+  }
+]

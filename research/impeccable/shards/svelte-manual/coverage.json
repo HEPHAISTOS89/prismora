@@ -1,0 +1,112 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "commit_provenance": "Assignment pinned commit; tar snapshot not Git checkout; all four manifest blobs independently match git hash-object and direct Git blob calculation.",
+  "method": "Each complete source semantically read in visible contiguous sed ranges, 13 calls; no grep substitute, no upstream execution.",
+  "files": [
+    {
+      "path": "crates/live/src/svelte_ast.rs",
+      "bytes": 57629,
+      "lines": 1669,
+      "blob": "ae11e0dfaadfa0dba393309b003fad9219b807ad",
+      "sha256": "4312279bd949a9ab662694f4a2b1dc02182bdadb4e5e886a5a5ed7b727b5d4ea",
+      "reviewed_ranges": [
+        [
+          1,
+          560
+        ],
+        [
+          561,
+          1120
+        ],
+        [
+          1121,
+          1669
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    },
+    {
+      "path": "crates/live/src/svelte_component.rs",
+      "bytes": 66186,
+      "lines": 1886,
+      "blob": "cc83f74c4e717af1155feae02dcb29b484cb8790",
+      "sha256": "a3dcf45216f829a8c1f1b3e6a2715a28b18725e181d96537e4ae0481fafa47f6",
+      "reviewed_ranges": [
+        [
+          1,
+          630
+        ],
+        [
+          631,
+          1260
+        ],
+        [
+          1261,
+          1886
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    },
+    {
+      "path": "crates/live/src/manual_edits/apply.rs",
+      "bytes": 63476,
+      "lines": 1834,
+      "blob": "73d69a8919a81cd376a59ecb6d67524c1a7381d6",
+      "sha256": "9d26813f76fa27d63f13bf5dd50c01970dc7730b362917323761fc5ef2608130",
+      "reviewed_ranges": [
+        [
+          1,
+          615
+        ],
+        [
+          616,
+          1230
+        ],
+        [
+          1231,
+          1834
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    },
+    {
+      "path": "crates/live/src/manual_edits/commit.rs",
+      "bytes": 80046,
+      "lines": 2273,
+      "blob": "25e9853b97edfbe36fba80741f3a89caa59f93b7",
+      "sha256": "a8205b36d1838c85ba8508d52a602cce331d3ad6eaa9ced08c1b460a8907dadc",
+      "reviewed_ranges": [
+        [
+          1,
+          570
+        ],
+        [
+          571,
+          1140
+        ],
+        [
+          1141,
+          1710
+        ],
+        [
+          1711,
+          2273
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    }
+  ],
+  "totals": {
+    "files": 4,
+    "bytes": 267337,
+    "lines": 7662
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "paths": [
+    {
+      "path": "skill/scripts/live-browser.js",
+      "blob": "2b149cbd90cfd4d2392cec740ba8b75e22981ff5",
+      "bytes": 547395,
+      "lines": 13510,
+      "prior_semantic_review": "none"
+    },
+    {
+      "path": "tests/live-browser-source.test.mjs",
+      "blob": "ec3035cf02c2c8b6ef68bf6fff1106d3472f5712",
+      "bytes": 66253,
+      "lines": 1185,
+      "prior_semantic_review": "none"
+    },
+    {
+      "path": "tests/live-browser-ignores.test.mjs",
+      "blob": "46745fa3e9fa4f89b2433b673b94f85d4737300e",
+      "bytes": 13879,
+      "lines": 336,
+      "prior_semantic_review": "none"
+    },
+    {
+      "path": "tests/live-browser-session.test.mjs",
+      "blob": "34a4254fdcc51e34d931e53e3eaca0b0ee1b3d6d",
+      "bytes": 1903,
+      "lines": 51,
+      "prior_semantic_review": "none"
+    }
+  ],
+  "count": 4,
+  "bytes": 629430,
+  "lines": 15082,
+  "boundary": "Read canonical sources only; provider/exactblob copies mapped centrally after notes. JSON corpus and binary fixtures already structurally audited, not runtime tested."
+}

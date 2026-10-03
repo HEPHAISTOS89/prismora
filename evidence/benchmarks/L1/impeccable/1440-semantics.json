@@ -1,0 +1,64 @@
+{
+  "title": "Flowmind — retrouver le fil",
+  "language": "fr",
+  "bodyText": "Aller au contenu\nFlowmind\nL’approche\nUne session\nVoir la prévisualisation\nVotre attention mérite un peu de silence.\n\nFlowmind imagine des sessions de concentration plus calmes : une intention claire, un temps protégé, puis une pause qui remet les idées à leur place.\n\nDécouvrir le concept\n→\nEssayer une session\n\nConcept interactif local — aucune inscription ni donnée envoyée.\n\nProchaine respiration\ndans 24 minutes\n\nRETROUVER LE FIL\n\nMoins de bruit autour. Plus de place dedans.\n\nFlowmind réunit planification légère et minuteur de concentration dans un même rythme. Pas de tableau à remplir pour mériter de commencer : vous choisissez l’essentiel, vous protégez un moment, vous avancez.\n\nUne intention, pas une liste infinie\n\nChaque session commence par ce qui compte maintenant. Le reste peut attendre sans disparaître.\n\nUn temps visible, sans pression\n\nLe minuteur donne un contour à l’effort. Vous gardez la main pour faire une pause ou recommencer.\n\nUne sortie nette\n\nÀ la fin, une respiration et une note courte vous aident à revenir, plutôt qu’à enchaîner par réflexe.\n\nUn espace qui se retire quand vous commencez.\n\nVoici une courte démonstration locale du rythme imaginé pour Flowmind. Lancez, mettez en pause ou réinitialisez : rien n’est sauvegardé.\n\n09:30\nÉbaucher la proposition\n09:55\nRespirer, noter la suite\n10:05\nRelire avec un regard neuf\n\nDÉMO DE 5 MINUTES\n\n05:00\n\nClarifier la prochaine idée importante.\n\nCommencer\nRéinitialiser\n\nPrêt quand vous l’êtes.\n\nUne journée pensée comme une respiration.\n\nTrois gestes simples pour donner à l’attention un cadre, sans transformer votre journée en système à administrer.\n\nChoisir l’essentiel\n\nFormulez une intention suffisamment petite pour commencer maintenant.\n\nHabiter le moment\n\nLaissez le temps s’écouler sans ajouter de nouvelles décisions.\n\nFermer la boucle\n\nNotez la suite, quittez la session, puis revenez à votre journée.\n\nEt si votre prochain projet commençait dans le calme ?\n\nTestez le formulaire de cette maquette. Il confirme uniquement le fonctionnement local de l’interface : aucune adresse n’est transmise ni enregistrée.\n\nAdresse e-mail de démonstration\nTester la demande\n\nPrévisualisation locale seulement — ce formulaire ne crée pas d’inscription.\n\nFlowmind — concept fictif de concentration calme.\n\nPrévisualisation locale, sans service actif.",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Votre attention mérite un peu de silence."
+    },
+    {
+      "tag": "H2",
+      "text": "Moins de bruit autour. Plus de place dedans."
+    },
+    {
+      "tag": "H3",
+      "text": "Une intention, pas une liste infinie"
+    },
+    {
+      "tag": "H3",
+      "text": "Un temps visible, sans pression"
+    },
+    {
+      "tag": "H3",
+      "text": "Une sortie nette"
+    },
+    {
+      "tag": "H2",
+      "text": "Un espace qui se retire quand vous commencez."
+    },
+    {
+      "tag": "H2",
+      "text": "Une journée pensée comme une respiration."
+    },
+    {
+      "tag": "H3",
+      "text": "Choisir l’essentiel"
+    },
+    {
+      "tag": "H3",
+      "text": "Habiter le moment"
+    },
+    {
+      "tag": "H3",
+      "text": "Fermer la boucle"
+    },
+    {
+      "tag": "H2",
+      "text": "Et si votre prochain projet commençait dans le calme ?"
+    }
+  ],
+  "form": [
+    {
+      "tag": "INPUT",
+      "id": "email",
+      "type": "email",
+      "name": "email",
+      "required": true,
+      "label": [
+        "Adresse e-mail de démonstration"
+      ]
+    }
+  ],
+  "animations": []
+}

@@ -1,0 +1,859 @@
+{
+  "crates/detect/Cargo.toml": {
+    "path": "crates/detect/Cargo.toml",
+    "notes": [
+      {
+        "lines": [
+          1,
+          14
+        ],
+        "note": "Detect crate depends common/core plus regex/once_cell and preserving-order float JSON. Workspace license inherited, no local license."
+      }
+    ]
+  },
+  "crates/detect/src/engines.rs": {
+    "path": "crates/detect/src/engines.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          125
+        ],
+        "note": "Dependency inversion HtmlEngine/UrlEngine/SharedBrowser injected by CLI; ScanOptions includes design system, viewport, profiling and optional rule pack. Built-in binary has no extension pack. SharedBrowser eager launch error contract, close manual. Missing engines fail explicitly; Puppeteer text is placeholder. Interface comments single networkidle0 vs multi load+100ms are contracts not actual browser proof."
+      }
+    ]
+  },
+  "crates/detect/src/lib.rs": {
+    "path": "crates/detect/src/lib.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          80
+        ],
+        "note": "Public verb routing detect/ignores/skills and engine seams; target heuristic accepts any flag, slash/backslash/dot/existing path or http URL; not validation. Root usage advertises install/link/update/check but inspect skills module: actual Rust build unimplemented."
+      }
+    ]
+  },
+  "crates/detect/src/skills.rs": {
+    "path": "crates/detect/src/skills.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          30
+        ],
+        "note": "All recognized help/install/link/update/check return exit1 with not-implemented and npx fallback. Unknown commands explicit error. Do not infer installed skills or Codex harness support from ROOT_USAGE."
+      }
+    ]
+  },
+  "crates/detect/src/util.rs": {
+    "path": "crates/detect/src/util.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          95
+        ],
+        "note": "JS ASCII digit/word/boundary and full whitespace semantics; path stat/read/JSON failures swallowed into false/None, lossy UTF8 with BOM preserved. JS stringify arrays comma-join/objects sentinel. line_of_offset counts LF bytes; split_lines retains terminal segment."
+      }
+    ]
+  },
+  "crates/html/src/profile.rs": {
+    "path": "crates/html/src/profile.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          130
+        ],
+        "note": "Optional ProfileSink events via Instant monotonic elapsed; generic step/findings callbacks, IDs dedup preserving order; Vec RefCell sink. Without profile there is no measurement. Timing scan callback does not measure rendered page performance/input latency."
+      }
+    ]
+  },
+  "crates/html/tests/css_rules.rs": {
+    "path": "crates/html/tests/css_rules.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          75
+        ],
+        "note": "Assertions compare entire static CSS rule structure and unwrap strings to generated JS goldens, all cases counted but no nonzero assertion. Source provenance says css-tree3.2.1; fixture generator separate. Tests not run; parity is not correct viewport CSS semantics."
+      }
+    ]
+  },
+  "crates/html/tests/italic_heading.rs": {
+    "path": "crates/html/tests/italic_heading.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          34
+        ],
+        "note": "Unit assertions italic serif display in h1/h2 recursively detects inline emphasis once/heading, exempts small/sans/hidden/normal/body and tests clamp thresholds. Heuristic may penalize legitimate authored italic; no visual product context."
+      }
+    ]
+  },
+  "crates/html/tests/placeholder_contrast.rs": {
+    "path": "crates/html/tests/placeholder_contrast.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          122
+        ],
+        "note": "Unit test targets pale input/textarea placeholders including bare/descendant/sibling pseudo selectors. Fixture check expects >=4 low-contrast flags, excludes filled/UA/high-contrast cases. Environment points fixtures; tests unexecuted. Static placeholders cannot prove actual browser compositing/states."
+      }
+    ]
+  },
+  "crates/html/tests/robustness.rs": {
+    "path": "crates/html/tests/robustness.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          93
+        ],
+        "note": "Tests truncated first12 fixtures with UTF8-safe boundaries, garbage/self-var/unusual chars,800nested and1000wide nodes. Truncated fixtures test skips successfully when directory missing, not full corpus. Assertions primarily no panic not correctness or bounded resources; unexecuted."
+      }
+    ]
+  },
+  "crates/detect/tests/rule_pack.rs": {
+    "path": "crates/detect/tests/rule_pack.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          126
+        ],
+        "note": "RulePack check_text runs after builtins preserving existing order; fixture TODO marker extension serializes with metadata and is waivable inline; tests assert disable toggle. Extension waivers should not exempt Prismora integrity/function gates; these tests are read not run."
+      }
+    ]
+  },
+  "crates/html/Cargo.toml": {
+    "path": "crates/html/Cargo.toml",
+    "notes": [
+      {
+        "lines": [
+          1,
+          32
+        ],
+        "note": "Static HTML crate uses scraper/html5ever/ego-tree,selectors/cssparser,indexmap plus detect/core/common. Vectors feature intended parity replay. Workspace license inherited. Dependency versions observable, no install/run or supply-chain conclusion."
+      }
+    ]
+  },
+  "crates/html/examples/detect_json.rs": {
+    "path": "crates/html/examples/detect_json.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          38
+        ],
+        "note": "CLI example reads one HTML with inline ignores disabled by default and optional text analyzers; JSON findings output explicit IO errors. No design system provided; screenshot/state/browser checks not performed."
+      }
+    ]
+  },
+  "crates/html/examples/unsupported_selectors.rs": {
+    "path": "crates/html/examples/unsupported_selectors.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          20
+        ],
+        "note": "Debugging parity aid lists unsupported selectors from source; unreadable files silently skipped. Useful explicit degraded coverage but not engine success guarantee."
+      }
+    ]
+  },
+  "crates/html/src/cascade/checks_shim.rs": {
+    "path": "crates/html/src/cascade/checks_shim.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          19
+        ],
+        "note": "Ordered custom-property map adapter into previously-audited core resolve_var_refs(depth0) and resolve_length_px. No additional resolver algorithm, inherited limits."
+      }
+    ]
+  },
+  "crates/html/src/cascade/csstree/mod.rs": {
+    "path": "crates/html/src/cascade/csstree/mod.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          15
+        ],
+        "note": "Defines custom css-tree3.2.1 parsing/generation subset used by rule collector, not full browser CSS parser. Raw custom properties not parsed. Modules separate tokenizer/parser/AST/string/generator."
+      }
+    ]
+  },
+  "crates/html/src/cascade/mod.rs": {
+    "path": "crates/html/src/cascade/mod.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          27
+        ],
+        "note": "Plain-data cascade+DOM build separation, jsdom-only buildBorderOverrideMap explicitly not ported. Vector dispatcher feature-gated. Source parity claim requires actual runtime proof, not asserted by this audit."
+      }
+    ]
+  },
+  "crates/html/src/lib.rs": {
+    "path": "crates/html/src/lib.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          22
+        ],
+        "note": "Exports static DOM/cascade/background/page/select/adapters/quality engine and design-system/profile adapter. Header claims byte-for-byte goldens parity; this is upstream claim not evidence of run or rendered accuracy."
+      }
+    ]
+  },
+  "crates/detect/src/profiler.rs": {
+    "path": "crates/detect/src/profiler.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          234
+        ],
+        "note": "Library-only profiling optional per rule/phase; finite normalization and nearest-rank p50/p95, aggregate by engine/phase/rule/target with rounded3ms and stable descending total. No CLI exposure, no UI runtime measurement. Unbounded Vec and linear grouping/dedup can inflate overhead on huge scans; evidence only detector cost."
+      }
+    ]
+  },
+  "crates/html/src/cascade/defaults.rs": {
+    "path": "crates/html/src/cascade/defaults.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          213
+        ],
+        "note": "Static style approximation subset defaults black16px/400 and transparent background; no full browser UA. Visibility inherits correctly, textShadow deliberately does not for dedup. Limited map includes transition timing but not full geometry/layout; contentVisibility default exists yet property map lacks content-visibility, so declarations may not apply via normal mapping. ParseAnyColor precedes narrow namedfallback transparent."
+      }
+    ]
+  },
+  "crates/html/src/cascade/csstree/ast.rs": {
+    "path": "crates/html/src/cascade/csstree/ast.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          179
+        ],
+        "note": "Custom css-tree AST variants for CSS values/selectors/atrules and raw fallback. Important::Other(any) treated truthy for JS parity even hacks, not necessarily actual CSS importance. type_name map support stable serialization; no browser semantics in itself."
+      }
+    ]
+  },
+  "crates/html/tests/cascade_units.rs": {
+    "path": "crates/html/tests/cascade_units.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          223
+        ],
+        "note": "Helper tests assert JS goldens for color normalization narrow named map, priority important over inline, expansion order, malformed style declarations, layer unwrap, var fallback/cycle and fixed rem16px. These codify approximation: legacy !important and layer flattening parity not true browser cascade."
+      }
+    ]
+  },
+  "crates/html/tests/unresolved_custom_properties.rs": {
+    "path": "crates/html/tests/unresolved_custom_properties.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          201
+        ],
+        "note": "Important abstention tests: unreadable stylesheets warn incomplete, unresolved padding/border/outline never treated zero/visible; concrete nested var fallbacks and later overrides still report. Uppercase VAR compatibility tested. Good epistemic rule for Prismora missing data != pass or defect. Tests unexecuted."
+      }
+    ]
+  },
+  "crates/html/tests/rule_pack.rs": {
+    "path": "crates/html/tests/rule_pack.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          142
+        ],
+        "note": "Document extension hook wins text hook avoids duplicate; builtin sequence preserved; pack findings waivable HTML comment globally. DOM hook findings line0 vs text line7; no node capture. Fixture assertions not render tests; waivers require reason/evidence especially F-gates not general skip."
+      }
+    ]
+  },
+  "crates/html/tests/oracle_html.rs": {
+    "path": "crates/html/tests/oracle_html.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          246
+        ],
+        "note": "HTML full finding array JS oracle parity tests plus no-config workspace. Missing oracle directory/golden/workspace successfully skip, absent fixture/invalid JSON skip, and no matched>0 assertion allows zero work pass. Root path masking Windows normalized. Analyzers supplied; inline disabled. Static source tests not pixels, viewport or real journey."
+      }
+    ]
+  },
+  "crates/html/tests/vectors.rs": {
+    "path": "crates/html/tests/vectors.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          201
+        ],
+        "note": "Vector parity canonicalizes f64/signzero/NaN and object key order/undef. Missing overall calls dir panics but missing module dirs become empty; unknown/unrecorded known functions SKIP. Asserts total_fail0 only, no minimum run count, empty corpus passes. No execution here."
+      }
+    ]
+  },
+  "crates/html/tests/fixtures/gen-css-rules.mjs": {
+    "path": "crates/html/tests/fixtures/gen-css-rules.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          188
+        ],
+        "note": "Frozen provenance-only generator requires pre-node-free checkout module and node_modules css-tree. Broad synthetic malformed/nesting/layer/hover/selector/var/unicode values plus recursive tests/skill/cli files. Extracts style regex; output json upstream golden. Current source cannot regenerate locally by design; never ran/imported script."
+      }
+    ]
+  },
+  "crates/html/src/engine.rs": {
+    "path": "crates/html/src/engine.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          400
+        ],
+        "note": "Whole static scan parse DOM, load CSS, approximate cascade,14ordered element passes, design-system merge, full-page-only typography/kicker/numbered/repeat/layout/cream/heading/pattern/text, packhook then inline filter. Fragment skips page/copy/layout checks. All findings reconstructed line0; pattern pseudo strip regex may misidentify complex selectors. scoped data-impeccable-ignore checked regardless inline_ignores_disabled, so --no-config does not disable element scope waivers. No runtime layout/event/journey. warn None silently drops incomplete stylesheet notices. Text hook findings rebuilt metadata and source line lost. Extension hooks preserve builtin order."
+      }
+    ]
+  },
+  "crates/html/src/static_engine.rs": {
+    "path": "crates/html/src/static_engine.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          310
+        ],
+        "note": "Injected adapter wires warnings stderr, profiler, source and static DS hooks and regex text analyzers; builtin rule pack None by default. DS skips hidden/aria-hidden/display-none/visibility-hidden ancestors but not opacity0. Font direct-text only; colors for direct text/background/borders/outline, radii all elements; dedup byfont/rolecolor/radius and line0. Border colors count width even style none, potential false positives; static source declarations not rendered values. Font-size deliberately only source scan because clamp/browser px drift. Do not equate advisory token equality with quality or justified semantic contrast."
+      }
+    ]
+  },
+  "crates/html/src/cascade/build.rs": {
+    "path": "crates/html/src/cascade/build.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          280
+        ],
+        "note": "CSS collection skips http(s)/protocol-relative remote href, strips query/hash, loads local via stdfs with lossyUTF8; gathers ALL style blocks before ALL linked sheets, not original interleaving order. Relative ../ unrestricted and symlink followed; root-relative search upward until package/.git but no explicit project boundary if absent; root-relative ../ removed rather than rejected despite comment. Arbitrary schemes become file paths; warnings once per missing path and optional sink. No network CSS, @import recursion not here. Pseudo markers approximate dash8..80x1..6 chroma>=30/alpha>=.1 and opaque full-cover>=.9 without stacking/context/content validation; use root customprops not element scope. Potential decorative false-positive and surface wrong z-order."
+      },
+      {
+        "lines": [
+          281,
+          533
+        ],
+        "note": "Build cascade splits rest/hover/placeholder stores; unsupported selector recorded only profile then skipped. Inline priority with synthetic orders; before/after bypass ordinary cascade and collect markers. Compute explicit iterative preorder avoids DOM-recursion overflow; inherits customprops and subset values; sequential custom var evaluation and property insertion order approximates browser dependency graph. Minimal UA italic only em/i/cite/dfn/var/address, lacks normal browser heading/table/control UA. Hover only color/background of target, not descendant inheritance/layout; placeholder only color, omits opacity. No media/state/viewport rendering. Imports are not code execution."
+      }
+    ]
+  },
+  "crates/html/src/background.rs": {
+    "path": "crates/html/src/background.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          333
+        ],
+        "note": "Static-only background walk composites alpha ancestor layers, default white if none, unparseable painted color returns unresolved, images usually unresolved and opaque gradient over image can be analyzed. Important potential error: own opaque bg returns before has_gradient_or_url branch, so resolve_background_info may ignore image/gradient painted above its solid color; downstream adapter must compensate. Ignores lowalpha<=.1, opacity/filter/blend/stacking and exact spatial gradient sampling. Gradient alpha with unknown base drops translucent stops but can return remaining opaque subset, not complete background proof. Inline regex takes first background declaration fallback, susceptible cascade mismatch. Radius unknown→0 default may false-negative."
+      }
+    ]
+  },
+  "crates/html/src/dom.rs": {
+    "path": "crates/html/src/dom.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          310
+        ],
+        "note": "html5ever DOM normalized to JS htmlparser2 parity: unwrap implicit html/head/body (regex scans source sans comments), flatten template fragments into ordinary descendants although browser templates inert. Noscript raw with scripting enabled; no actual scripts executed. Known differences attributes lowercased/tbody/adoption/foster/pautoclose/SVG. Query compile cache records unsupported and returns empty to callers, possible silent false-negative. No bounds/capture/events; source regex can find explicit wrapper-looking text in scripts/strings. Element styles stored separately with pseudo/hover/placeholder attachments; static is not live DOM state."
+      },
+      {
+        "lines": [
+          311,
+          605
+        ],
+        "note": "Element wrappers mirror JS; scripts/styles match queries but treated Other childnodes and excluded plain-tag traversal, default style. textContent includes script/style payloads and template contents; raw prose/DS scans can count nonvisible content. direct-text min length uses UTF16; all unsupported queries empty and tracked. Node identity equality/hash only NodeId assumes same doc. Local tests assert fragment roots/templates/not-focus source parity; not executed and not real interaction states."
+      }
+    ]
+  },
+  "crates/html/src/page.rs": {
+    "path": "crates/html/src/page.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          422
+        ],
+        "note": "Page heuristics: overused primary font based on constant blacklist and directtext incl hidden; flat hierarchy actual declared approximate samples size8..200 with ancestry hidden/display/visibility/opacity skips (content-visibility unsupported explicit). Nested-card detection class/rawstyle heuristics, no actual grouping context; preserved JS negative-lookahead whitespace bug treats background: transparent as painted (without space exempt). Skips overlays by class,positioned via raw/class not computed; counts deepest nested only. Repeated text4..48ASCII-alpha >=3 distinct class/tagpath signatures, max250descendants skip, visibility display-only not ancestors/hidden/opacity; multilingual false-negatives and purposeful repeats false-positives. Cream wholebody hex/class triggers without brand/job. Treat as advisory candidates not dogmatic fixes, combine source evidence with rendered component/task."
+      }
+    ]
+  },
+  "crates/html/src/select.rs": {
+    "path": "crates/html/src/select.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          300
+        ],
+        "note": "Selector parser wraps selectors crate to css-select parity: structural pseudos supported; hover/active/visited always false, focus/target/pseudoelements parse error; separate hover preprocess limited elsewhere. Alias checked/selected/disabled based on source attributes not mutated browser state. :is/has nonforgiving unlike browser CSS forgiving context. :contains/icontains nonstandard count source payload; lang ident/string only. Unsupported selector recorded not matched. Cannot verify active/focus, visited, real controls via this static seam."
+      },
+      {
+        "lines": [
+          301,
+          577
+        ],
+        "note": "Matcher source-only: no shadow roots/slots/parts/customstates, dynamic never true, alias cache clones outside RefCell to allow nested calls. Lang simplified nearest ancestor prefix, wildcard only entire*. isEmpty whitespace-only text counts empty (not actual browser CSS definition in all versions); all SVG considered HTML for case parity. Bloom optimization disabled. Contains sees hidden source descendants. Unit tests parse/match semantics and focus rejection only, not executed. Explicit unsupported states should become coverage unknown not pass."
+      }
+    ]
+  },
+  "crates/html/src/cascade/rules.rs": {
+    "path": "crates/html/src/cascade/rules.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          270
+        ],
+        "note": "Cascade priority important>inline>regex-specificity>order, no origin/layer/scope/animation/transitions cascade. Specificity simplistic :where regex nesting, ID/class in attribute/fns may miscount and :is/:not/:has not true max branch. Stylesheet parser port css-tree subset tolerant Raw preserves malformed portions for parity; only media/supports/layer descended WITHOUT condition evaluation; ignores container/import/keyframes/fontface/nestedCSSrules. !ie coerced importance true. Border style added internal expansion preserves unknown VAR for later abstention. DS/copy advisory checks cannot treat approximated computed style as browser truth."
+      },
+      {
+        "lines": [
+          271,
+          477
+        ],
+        "note": "Inline parser naive semicolon/firstcolon splits quoted content/dataURL/comments; !important tail regex not tokenized unlike stylesheet. Malformedstylesheet top parse Err→empty rule list without warning. Collector descends media/supports/layer unconditionally, ignores layerorder/conditions and supported-looking false branches. Hover regex matches textual :hover even attr/escaped/nonstate substrings, stripping not grammar-aware can drop or misapply rules. No browser state simulation; DOM selector errors silent except profile. Recursive atrule walk may overflow pathological nesting despite other iterative tree measures."
+      }
+    ]
+  },
+  "crates/html/src/cascade/values.rs": {
+    "path": "crates/html/src/cascade/values.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          396
+        ],
+        "note": "Quote/depth top-level list/tokens split handles only immediate preceding backslash (not escape parity), tokens parens only; custom variable refs and length shim inherited. Modern border colors intentionally not normalized; extractStaticColor first recognized token with special balanced color-mix, ignores strings/escapes inside mix; unknown unresolved retained. normalize supports inherit only not initial/unset/revert/layers; fontSize relative parent but rem fixed16 from core, lineHeight resolves unitless to absolute losing true inherited multiplier behavior; order may affect em calculations. layer unwrap byte-brace naive (strings/comments counted), named order flattened. These are bounded source heuristics, not real CSS truth."
+      }
+    ]
+  },
+  "crates/html/src/cascade/shorthand.rs": {
+    "path": "crates/html/src/cascade/shorthand.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          385
+        ],
+        "note": "Subset expansion border/outline/padding/margin/font/background/transition/animation. Box >4 tokens truncates to4 rather than invalidating. parseBorder ignores keywordwidth and unitless0, admits negative/%invalid; font regex only units px/rem/em/% and no oblique/variableweight/systemkeyword/full resets. Entire property lowercased including --Custom case-sensitive name => mismatch possible. Background colors before image only; when color present does not reset prior backgroundImage, image no color may retain old color despite CSS shorthand resets. Transition firsttoken heuristic drops names ending s; animation/timing not durations/iterations/reduced-motion. Unknown mapped properties dropped. Do not copy source cascade as correctness verifier."
+      }
+    ]
+  },
+  "crates/html/src/cascade/vectors.rs": {
+    "path": "crates/html/src/cascade/vectors.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          294
+        ],
+        "note": "Feature-gated parity dispatcher16cascade helpers through core JS encode/decode wrappers. Coercion assumes recorded shapes: arrays/objects str_of fallbackempty, customprops only Map, styleonlystring; numeric casts saturate/fractiontruncate vs JS for atypicalargs. No parser/rulecollector dispatch here; separate CSS rules goldens. Missing handler returnsNone; no actual run or complete vector coverage inferred."
+      }
+    ]
+  },
+  "crates/html/src/cascade/csstree/strings.rs": {
+    "path": "crates/html/src/cascade/csstree/strings.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          177
+        ],
+        "note": "String/URL parse decode escapes and CSSOM output quote/controlchar/url escaping, no URL fetch/eval. Inputs chars vector bounded indexes. Potential decode_range terminal backslash branch assigns decoded suffix rather than appending prior text (source34), parity quirk to verify not assume corrected. NUL replacement escaping correct intention; provenance css-tree subset, not HTML/JS sanitizer. No execution."
+      }
+    ]
+  },
+  "crates/html/src/cascade/csstree/generator.rs": {
+    "path": "crates/html/src/cascade/csstree/generator.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          240
+        ],
+        "note": "Custom safe-mode css-tree token pair table determines auto-spaces preserving tokenization; re-tokenizes Raw/operator/selector chunks without internal auto-whitespace. Stateful buffer prevcode; escaped delimiters newline; recursive AST node traversal, not execution. Large table is parity-specific compatibility code not reusable Prismora art judgment or CSS browser authority."
+      },
+      {
+        "lines": [
+          241,
+          399
+        ],
+        "note": "Every AST variant serialized with CSS string/url escaping, important bool/other, canonical nthAn+B and attributeflags. Important raw retained as grammar compatibility. Generator recursive, no explicit depth/resource bound. Not an HTML injection sanitizer, no value execution. Maintains frozencss-tree parity not compositing proof."
+      }
+    ]
+  },
+  "crates/html/src/quality.rs": {
+    "path": "crates/html/src/quality.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          300
+        ],
+        "note": "Static quality explicitly lacks rect-gated line-length/body-edge/cramped spatial checks. Font size walks approximated source units rem16; visually hidden SR class and clipping detection limited because clip props not in staticpropertymap. Nonrenderedtext tests only node tags/head/style display/visibility, not hidden ancestors at this helper. Entire quality skip for IDs claude-/cic- arbitrary user-visible elements can bypass. Buried raster ownopacity<.15 ignores ancestoropacity. Boundary flush heuristic checks declared borders/outline/background, unresolved var abstention. Not actual spacing/overflow/browser visibility."
+      },
+      {
+        "lines": [
+          301,
+          610
+        ],
+        "note": "Source flush heuristic boundary padding<=2 childinsulation>=4 and missingvar child considered insulated prevents false-positive; any one child insulates side globally, can miss other flush text. Type thresholds tightleading<1.3 nonhead>50chars, tinybody<12 and UI<11 (smallprint10), tracking >.05 or <=-.05, caps>30. Broad class exempts mock/code/etc; sourceonly labels counts source visibility and defaultunits, no glyph measurement. Heading sequence traversal includes hidden/template nodes and ignores level scopes; hidden duplicate can spuriously skip. Good issue candidate heuristics, never universal font floor or browser readability proof."
+      }
+    ]
+  },
+  "crates/html/src/adapters.rs": {
+    "path": "crates/html/src/adapters.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          310
+        ],
+        "note": "DOM adapters delegate pure checks core already audited. scopedIgnore ancestors empty/*/rule entirely waives; no reason/expiry/evidence. Tab exemption aria/classactive6ancestors and status live roles context can be mimicked without behavior. Kicker candidates previoussibling h1..h4/roleheading filtered card/dialog/application contexts, text/source sizes/tracking; special h1>=48 tracking>=1.6 exemption. Numbered sectionlabel candidate neighboring DOM text not scene/taskmeaning. Not all variants/pixels and no user action. Semantic role useful but cannot prove live tab/status functionality."
+      },
+      {
+        "lines": [
+          311,
+          650
+        ],
+        "note": "Background risk confirmed in color adapter: final_effective_bg Some(solid) causes no resolve_gradient_stops(513..517), so opaque own/ancestor solid may hide gradient/image compositing and give incorrect contrast. Ancestor opacity only skip<=.02, fractional opacity not composited into text; text_color parse_rgb only after custom(None) assumes cascade normalization; fontWeight bold→parseIntNaN fallback400, clamp fontSize→16. Color skipvisibilityhidden not displaynone. Pseudo opaque surface annotation replaces ownalpha<=.5 regardless stacking/actualtextposition. Placeholder sourcevalue/currenttextarea logic, only declaredcolor no UAopacity. Hover skipalpha text and relies declared color/background no focus. Radial spotlights source width/height parseFloat not pixels. Need real rendered contrast for Prismora gate."
+      },
+      {
+        "lines": [
+          651,
+          1003
+        ],
+        "note": "Icon tile declared dimensions/neighbor no rect; italic serif walker accurately skip ancestry hidden/opacity but still style preference not contextual slop. Hero h1 neighbor roleapplication exemption and generic font clamp resolver. Motion declares classesempty and checks name/property/timing only, no duration/pause/reducedflow or real events. Broken image only missing/empty/#src, no resource fetch/srcset/picture load/dimension; legitimate srcset-only may flag. OversizedH1 rectNone viewport0 sourceonly. Clipped overflow only positioned descendants with escape declared, exempts any scroll or named comparison/preview/carousel etc and all img/svg/canvas/video as decorative regardless substantive job; can miss actual information clipped or normalflow/lineclip. Class/id is not proof of intentional viewport; rootinteractive without text can miss descendant substantive check."
+      }
+    ]
+  },
+  "crates/detect/src/file_system.rs": {
+    "path": "crates/detect/src/file_system.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          300
+        ],
+        "note": "Walker skips build/dist/node_modules/__pycache__/hidden except3frameworkdirs, extension list web languages plusconfigured; symlink dir not recurse but symlink file with scannable suffix included and later read follows outside tree. Root traversal recursive no explicit max depth/files; readdir.flatten drops entry errors despite error hook. Header says OS order but implementation sortsbytes for parity. Import graph regex import/@import/use/forward only within knownfile set; comments/strings can false-match, dynamic/require/alias/scoped outside ignored. Framework fingerprint config ordered next/svelte/nuxt/vite/astro/angular/remix no execution; candidate fact, not identity proof."
+      },
+      {
+        "lines": [
+          301,
+          579
+        ],
+        "note": "Framework config regex firstport evencomments, hugeu32cast truncates u16 probe to different port; no actual project/server ownership validation. Local HTTP fingerprint probe follows absolute http Location to ANY hostname up to20hops, leaves localhost boundary (SSRF/outbound risk if untrustedserver), may accept4xx body/header identity. DNS resolution outside deadline control; 2s deadline but socket timeout remaining computed before connect, bodyVec unbounded until deadline; no length/gzip/resource bound. HTTPS/relative redirects unsupported returnsNone may falsely say notlistening. HTTPdechunk malformed size0truncate and start+size overflow risk. Unit extensions/import only, tests unexecuted. Prismora retain local allowlist through redirects and bounded body/realorigin checks."
+      }
+    ]
+  },
+  "crates/detect/src/ignores.rs": {
+    "path": "crates/detect/src/ignores.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          300
+        ],
+        "note": "Ignore verb CLI shared/local/all mutually exclusive; add/remove rules/files/value reasons scope. Wildcardvalue requires file unless explicit allowunscoped removal; overused-font broad suppression demands --all-values. Reason optional forvalues and parsedbutdiscarded foraddrule; no rule registry validation/review evidence/expiry/userboundary. Lists merged config, ownmutation functions not executed. Useful scopedexception notion but Prismora D needs rendered justifications and F gates not waivable; blanket ignore not design quality."
+      },
+      {
+        "lines": [
+          301,
+          567
+        ],
+        "note": "Value key rulelower+normalizedvalue+sortedfileglobs; optional createdAt/reason persisted, noexpiry or renderfreshness. synthetic extractor roundtrip rejects inert exactvalues; useful correctness filter. remove/clear shared+local performs sequential writes no rollbackatomiccrossscope; errors returns1 after partial mutation possible. addfile ignores extraargs/unknown flags; list ignores scope input. Actual IO errors reported not false success here. This source not executed; Prismora exception registry should use bound surface/contenthash and never blanket suppress function/integrity."
+      }
+    ]
+  },
+  "crates/detect/src/cli.rs": {
+    "path": "crates/detect/src/cli.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          300
+        ],
+        "note": "detect CLI separateprimary/advisory, humanstderr vs JSONstdout, exit0 no primary/1partialoperation/2findings. Advisory neverblocks, scopedfilter later; independent source findings not objectivequalityscore. expandjoinedURL whitespace only when alltokensURL avoids bogus attribution. JSON serializefailure returns[] potential falseempty (unlikely with Finding serializers) not proof. File sourceUTF8 errors nonpermission all mislabeledENOENT; real error lost. Source/static vs URL engines injected; designcontextcache pertarget. Usage claims Puppeteer while currentnative engine likely maps in browser crate (outside shard), comments not runtimetruth."
+      },
+      {
+        "lines": [
+          301,
+          600
+        ],
+        "note": "stdin JSON hook uses tool_input.file_path if exists, arbitrary hostpath read not bounded; otherwise scans rawstdin text, no designcontext for genericstdin. file URL decode path NUL rejection/Posixhost local only but query/hash not stripped; windowsUNC supported. Strict knownscope/viewport syntax but 00 or huge99999 allowed; unknown --flags silently excluded, dangling values become targets. --no-config disablesconfig/inlinecomments/DS but scoped DOMattributes remain. MultipleURLs injectedshared launch then close regardlessresult. Configuration loaded before help. URL/file URLs general allowed, no localhostallowlist in this orchestrator. Scope/advisory filters narrowcoverage and cannot justify globalPASS."
+      },
+      {
+        "lines": [
+          601,
+          850
+        ],
+        "note": "Operationalfailure1 takes precedence overfindings2 good partialhonesty; findings alone emitted, no explicit per-target/checkcoverage manifest. Explicitignoredfile or emptydirectory=>exit0; >50filesTTY abort=>Exit0 not completed. Directory probe automatic in textnonquiet, may followremoteHTTPredirect from priorFS helper. Source filesreadtwice importgraph+scan (TOCTOU freshness unbound), importersbasenames ambiguity. HTTPURLs receive baseoptions/no projectDS; fileURL mappedDS only. Walk reportederrors force1 but silentreaddirentry errors remain. Typedtargetspecialfile neitherdir/file=>silently unscanned0. No visitedstate/journey despite scancompleted. Adopt separate operationalcomplete/coverage/gate outcomes, not CLIexit0 == designPASS."
+      }
+    ]
+  },
+  "crates/detect/src/config.rs": {
+    "path": "crates/detect/src/config.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          310
+        ],
+        "note": "Shared+local config merges legacyhook then detector, unionsrules/files/values/extensions with last scalar design/advisory. Invalid/missing/nonobject JSON conflated silently defaults; write safe_read_json unwrapdefault may overwrite damaged/unreadable config after succeeding write. Write migration strip recognizeddetectorhookkeys, preserves otherroot/unknownfields; create_dir/stdwrite follows symlinks notatomic,nolock/backup. Localgitexclude beforewrite failure swallowed elsewhere. Extensionsread configurable but normalizetowrite omits extensions and DETECTOR_CONFIG_KEYS excludes it; existing detector value preserved. Configsource not executable commands; no execute called."
+      },
+      {
+        "lines": [
+          311,
+          620
+        ],
+        "note": "Ignorevalue normalization trims edgequotes,+→space,collapsews,lowercase; intentionally caseinsensitive/fontURL encoding but conflates meaningfulliteral+ names. DScolorignore equality parses hex3/4/6/8,rgb,hsl channels with boundednonclamped, normalized alpha roundbyte; modern oklch/color-mix/names unsupported here unless rawexact. Entries sanitize files strings/dedup; timestamps/reasons only trim no validation/expiry. All harmlessdata parsing, no model/tool instruction execution; still rawreason untrusted when fed agent."
+      },
+      {
+        "lines": [
+          621,
+          930
+        ],
+        "note": "Glob anchored**/*/?/{a,b} naive bracealternation, malformed patterns ignored; matchesbasename as well asfullpath. Scoped findingfile checks any suffix, can suppress repeated directorynames not strict project-relative identity. ConfigignoreRules blanket; exactvalues only6extractableIDs, wildcard must scoped even manualJSON(no file no match), reasons unconsulted. Filter ignores excludes rules/value but advisoryRules value not applied in function despite readschema. Merge dedup stable previouskeylaterreplace; no freshness. syntheticignore validates extraction capability only not existence of actualfinding or allowedFwaiver."
+      },
+      {
+        "lines": [
+          931,
+          1180
+        ],
+        "note": "Ignoreextractor trusts directextras or regex snippet/fontURL/motion, builtinsdependent text not stable structuredvalues; URI decoder slices str bybyte i+1..i+3 without UTF8boundary guard when encountering %, malformedpercent followed multibyte can panic (static inference source984), only bad%zz tested. Hookconsent source configaccepted/declined last wins not new hostauthorization. Local exclusion marker edits .git/info/exclude best-effort no warning/lock/atomic and may preserveinvalidreadasempty; resolves gitdir external path from .git text. Scopedsource path trust required. Tests globs/colors/normalize/extensionssourceobject enginefield ignored (suffixonly); no upstreamrun."
+      }
+    ]
+  },
+  "crates/detect/src/regex_matchers.rs": {
+    "path": "crates/detect/src/regex_matchers.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          320
+        ],
+        "note": "Custom JS string/template/depth scanner lacks comment/regexliteral AST semantics; same-line tag + ternary-exclusive branches reduce contrast false positives but multiline, dynamic, ancestor cases unsupported. Recursive branch expansion unbounded. Byte indexes require conversions; rounded/safe-element regex context not rendered cascade."
+      },
+      {
+        "lines": [
+          321,
+          640
+        ],
+        "note": "Neutral authored RGB/hex spread<30 ignores alpha; keyword/font blacklist and Tailwind/CSS side/accent/gradient/purple/bounce/layout regex hardcode style priors, not contrast or rendered quality. Font-name denylist broad incl native Arial/Helvetica; contextual role missing; motion detection token-name or overshoot suspicion only."
+      },
+      {
+        "lines": [
+          641,
+          980
+        ],
+        "note": "Transition quote scanner parity handles escaped boundaries; transition-all explicitly exempt to avoid overlap; broken-img source syntactic only empty/no-src, not load and srcset. Matchers sidetab thresholds2-4px and neutral/safe-tag exemptions vary CSS/TW/JS; purple headings/fonts/gradient and overshoot style advisories, cannot infer actual usability. Scope spinner exemption only animate-spin."
+      },
+      {
+        "lines": [
+          981,
+          1250
+        ],
+        "note": "HTML-to-text regex strips scripts/styles/comments/tags but not actual visibility/entities broadly. Spacing heuristic at least10source literals, >60%dominant <=3unique rounds4px, rem16/TW4; good rhythm question not ban consistency. UTF16 parity emdash density language/punctuation advisory. English buzzword stringlist requires evidence/context not universal suppression."
+      },
+      {
+        "lines": [
+          1251,
+          1492
+        ],
+        "note": "Buzzword and aphorism english-only substring/source density; threeconstructs threshold. Glow/halo only firsthit; marquee all. analyzer_rule_id map omits radial-halo/marquee=>analyzer-6/7 labels affecting ignores/extensions unless actualfindings IDs used downstream. Unit tests syntactic parity/scoping/spinner only unexecuted, comments claimed upstream engines executions not audit evidence."
+      }
+    ]
+  },
+  "crates/detect/src/detect_text.rs": {
+    "path": "crates/detect/src/detect_text.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          330
+        ],
+        "note": "TextOptions inlineIgnores default false rust derive; pageanalyzers requirefullpage +empty/html/astro/vue/svelte extensions, JSX/TSX never pagepattern. Handwritten JS/JSX lexical scanner nested tags/fragments/comments/strings/templates/regex with recursiveexpressioncalls no depthbound; Unicode names supported. No AST evaluation/runtime imports."
+      },
+      {
+        "lines": [
+          331,
+          690
+        ],
+        "note": "Significant-char heuristic distinguishes block/object/postfix updates/keyword regex; strips comments preserving newline/UTF16 position, keeps literals/templates. JSX URL exception and parser lexical heuristics not language AST; repeated output rescans can be superlinear. CSS comment regex strips comment-looking sequences inside string too; HTML/CSS blanking preserves script blocks."
+      },
+      {
+        "lines": [
+          691,
+          1030
+        ],
+        "note": "CSS linecomment state machine protects quoted/url/protocol text but extension-dependent; Astro fence lexical scanner assumes every noncomment slash possible regex. Insetstripe chroma inferred color parse or varname whitelist (brand-token naming FP/FN), regexflat rules cannot nested parse; active/current/selected/safe-tag selectors exemptions are syntax evidence not behavior."
+      },
+      {
+        "lines": [
+          1031,
+          1370
+        ],
+        "note": "Insetstripe excludes state/safe selectors and width<=40, lastshadow only, 3..12px oneaxis zero blur/spread chroma; no geometry/paint/cascade actual. Layer split JSlookahead not balanced; extraction style tags Astro/Vue/Svelte only regex startline+1 even inline content can mislocate. Recursive templates no resources bound, malformed returnsNone."
+      },
+      {
+        "lines": [
+          1371,
+          1700
+        ],
+        "note": "styled/css tagged-template regex recognizes narrow aliases no runtime interpolation; CSSinJS extension excludesmjs/cjs. runMatchers CSS±3line joinedcontext can pair distinct rules and matcherindexorigin no adjustedcontextoffset. Comment-strippedsource + rawstyle extraction multiplepasses; sourcegrid plusstyles; flat-type intentionallyremoved fromsource needingrole/render. block.start_line-2 usize underflow possible inline firstlinestyle starts2 actually startline function+1 >=2, CSSinJS later scrutinize."
+      },
+      {
+        "lines": [
+          1701,
+          1936
+        ],
+        "note": "CSSinJS offset safe>=1. DS scan usesRAWcontent (comments may trigger), quadratic dedupe identicalsnippet±2line before pageanalyzers; pageanalyzersRAW mayincludecomment CSS patterns. Rulepack afterdedupe beforeinlinewaiver so no finaldedup and allwaivable. analyzerfallbackID only profilelabels, finding actualID intact. Tests scanners4096siblings regression notruntime/performance/visual, unexecuted."
+      }
+    ]
+  },
+  "crates/detect/src/design_system.rs": {
+    "path": "crates/detect/src/design_system.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          350
+        ],
+        "note": "DESIGN.md prioritycwd/docs/.agents; sidecar .impeccable/design.json>rootDESIGN.json>context. Existence only follows symlinks no trustedpathboundary yet. Declared classselectors prose extraction English negation/headings, maskscode128cap then64accepted; condemnedanywhere losesall; sanctionedclass exemption may suppressstyle misuse evenwithout runtimeproof. Prose parsing not authoritative structuredexceptions."
+      },
+      {
+        "lines": [
+          351,
+          710
+        ],
+        "note": "YAMLsubset nestedmaps+scalars no arrays/anchors/schema errors silentlyskip; quoteescape onepreviousbackslashheuristic; customdoc duplicatekeys lastwins. Fontprimary firstnongeneric literal, skipvar/dynamic; fontstack comma naive. ColorclosenessRGB<=6 ignoresalpha, colorKeyRGBonly; HSLfallback. No trust/codeexecution YAML but readunbounded parseallocations."
+      },
+      {
+        "lines": [
+          711,
+          1080
+        ],
+        "note": "Normalized tokens flattenedallowlists fromfontroles/colors+sidecartonalramps/radius/shadows. RGBkeymergealpha, tolerance6; fonts roleslost; fluidclamp endpoints excluded enforcingfixedscale only. Radiuspercent/vars skipped, negativefiniteaccepted. DESIGN requiredparseablefrontmatter otherwise None evenprose/sidecar exists; staleMD onlymtime>JSON+1s warning flag noidentity/contenthash freshness."
+      },
+      {
+        "lines": [
+          1081,
+          1440
+        ],
+        "note": "DSwalk respectsprojectmarkers and monorepo ownershipnegations/homecanonicalforms, ownDESIGN beforemarker; configprojectRoots overridepkg, recursiveglob** no memo potentiallyexponential. Separate.gitstop only whenboundary encountered; syntaxpaths mostly not canonical target, symlinkfiles/docs still follow. WorkspaceYAML flowcomma split nofullYAML. Cache root notcontentmtime freshness."
+      },
+      {
+        "lines": [
+          1441,
+          1810
+        ],
+        "note": "Cache rootNone included stale withinrun; allowpredicate true forunknown/unparseable/var/lowalpha notprovenpass, must preserveunknown Prismora. Radius0/percent/var/pill>=99 exemptions; fontfluid onlyendpoints notpreferredterm/viewport. Sourcecolor contextheuristic avoidsselectorhash/entity/text but quotedCSS/interpolation limited. Googlefamily delegates unsafeURIdecoder noted config. FindingsignoreValue enables normalized waiver."
+      },
+      {
+        "lines": [
+          1811,
+          2160
+        ],
+        "note": "SourceDSchecks linecontext, onlyleadingcomment skip multiline/inlinecomment notlexicallystripped; colorregex limited notnamed/lab/color(). Frozenallowlists semanticrolelost. MergecanonicalDSkey omitsfile target and dedupsalllocations bytoken, keepsfirstsnippet thenlineonly; RGBalphacollisions and fluidtwoendpointsignorefirst only. Dedupequadratic. Testsdeclaredclassprose inference English only source-unexecuted."
+      },
+      {
+        "lines": [
+          2161,
+          2530
+        ],
+        "note": "Unitfixtures covermonorepo pnpm/npm/yarn/lerna/configpriority/**negative/homecanonical/nestedrepo, fonts/radiusfallback/YAMLquotes. Tempdirhelper destructive remove matchingPIDthread name tests noexecutionauthorized. Tests validate parserintent not codebrowserDSactualfonts/alpha/roles; currentcoverage allfile read no testsrun."
+      }
+    ]
+  },
+  "crates/html/src/cascade/csstree/tokenizer.rs": {
+    "path": "crates/html/src/cascade/csstree/tokenizer.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          330
+        ],
+        "note": "CSS-tree3.2.1 lexicalport unicodechar vsUTF16 claimsboundaryequivalence not testedhere. ASCIIcategory/nonASCIIident, EOF0 conflatesnullchar; escape upto6hex stripswhitespace andinvalidcodepoint UFFFD. Numeric scientifictoken scanning robustlexically; badurl consumesescape plusincrement possiblyskipsfollowingchar parity. No network/eval operations."
+      },
+      {
+        "lines": [
+          331,
+          650
+        ],
+        "note": "Tokenizer numericdims/percentage, quotedvsunquotedURL, badstring/url/comment, CDO/CDC, balancedopenpairs; lexicalserialization noURLfetch. Unclosedquote accepted STRINGtoEOF withnoexplicitfailure; URLmalformationBAD tokenrecovery. Source-length-unbounded allocation upstreamcaller; loopprogress explicit."
+      },
+      {
+        "lines": [
+          651,
+          956
+        ],
+        "note": "TokenStream O(sourcechars) arrays severalusizevectors pluschars; balance precompute iterativehandlesunclosedblocksEOF, cursorclamps/seeks/substrings. No caponinput/tokens though no eval/browser/file. EOFstickyseek can leaveeoftrue afterbackskip if exposed parserrecovery; parity confidence needsadversarialfixtures noexecution."
+      }
+    ]
+  },
+  "crates/html/src/cascade/csstree/parser.rs": {
+    "path": "crates/html/src/cascade/csstree/parser.rs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          350
+        ],
+        "note": "Parser CSS-tree subset parseValue true/customprop false/positionsfalse. At-rulepreludesRAWall consumesnamesblocks only; queryconditions purposelyneverunderstood. Errornooffset/message; parse fallbackseek+balancedRaw can silentlyrecover unsupportedsyntax. Recursivevalues/selectors nested no depthbudget. Preservecalcoperators whitespace, selector descendant semantics not computedbrowser."
+      },
+      {
+        "lines": [
+          351,
+          700
+        ],
+        "note": "Valuesfunctions recurse; expression() keptRaw NEVERJSexecute; varfallbackRaw custompropoptionfalse, URLdecodeonlyno fetch. Missingclosers EOF tolerated, stringsdecoded thenserializer relevantboundarynotHTMLsanitizer. Numericunit splitunicodechar notUTF16. Selectornamespace/class/hash/raw escapes; unicode-range6digitconstraints. Parsinggrammar notacceptance/computedpaint."
+      },
+      {
+        "lines": [
+          701,
+          1050
+        ],
+        "note": "Attrflags anyIDENT parser notfullsemantics; /deep/ and & nesting AST accepted butdownstreamignoresunsupported. :is/where/has/not selectorlist nonforgivingfallback unlikebrowser forgivinglists. UnknownpseudoRaw preserves notsupports. Nthodd/even/an+b/of parsed lexical strictintegers; noDOMstate/sizing computation. Recursionnestedselectorsresourcebound absent."
+      },
+      {
+        "lines": [
+          1051,
+          1395
+        ],
+        "note": "Stylesheetprogressguardblocks zerotokenloops; /*!comments kept; nestedstructures recursive. At-ruleAST mayincludecontainer/scope/starting-style but downstreamrules whitelist skips; nesting onlyleading& consume nestedRule elsedeclaration fallback. Legacyhackedpropertiesaccepted; ImportantOther arbitraryIDENT downstreamtruthy unlikeCSSimportant. ErrorRawrecovery(no positions) hidesunsupportedstates; no testswithinparser itself or run."
+      }
+    ]
+  }
+}

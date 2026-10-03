@@ -1,0 +1,1909 @@
+{
+  "tests/framework-fixtures/astro-vite7/files/src/pages/index.astro": {
+    "path": "tests/framework-fixtures/astro-vite7/files/src/pages/index.astro",
+    "notes": [
+      {
+        "lines": [
+          1,
+          16
+        ],
+        "note": "Astro SSR page imports layout, scopedstyle systemfont/header2rem, no hydration or journey; Vite7 surface fixture only."
+      }
+    ]
+  },
+  "tests/framework-fixtures/astro/files/src/pages/index.astro": {
+    "path": "tests/framework-fixtures/astro/files/src/pages/index.astro",
+    "notes": [
+      {
+        "lines": [
+          1,
+          13
+        ],
+        "note": "Astro layout hero+twofeaturecards simple classes for live-mutation selectors; no controls/state."
+      }
+    ]
+  },
+  "tests/framework-fixtures/astro/gitignore.txt": {
+    "path": "tests/framework-fixtures/astro/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "note": "Ignores node_modules/dist/.astro generatedruntime artifacts, not a test assertion."
+      }
+    ]
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/files/DESIGN.md": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/files/DESIGN.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          39
+        ],
+        "note": "Frontmatter DS white/ink/grey systemUI radii6/8; prose borderedcards nofills/shadows. Context reference not premium quality oracle."
+      }
+    ]
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/files/website/index.html": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "HTML React mount and /src/main.jsx, no content until runtime executes; source alone not rendered surface."
+      }
+    ]
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/files/website/src/App.jsx": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          32
+        ],
+        "note": "Nestedwebsite mappedfoundationcards + rolebutton/tabindex spans no handlers. Fixture intentionally inert control; selectors/field edits not successful journey proof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/gitignore.txt": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "note": "Ignores dependency/build/cache/package-lock; generated state not equality oracle."
+      }
+    ]
+  },
+  "tests/framework-fixtures/multipage-with-generator/files/dist/index.html": {
+    "path": "tests/framework-fixtures/multipage-with-generator/files/dist/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "Generated dist homepage committed as fixture for regeneration boundary; no script/control/state."
+      }
+    ]
+  },
+  "tests/framework-fixtures/multipage-with-generator/gitignore.txt": {
+    "path": "tests/framework-fixtures/multipage-with-generator/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "note": "node_modules/dist ignored, designed generated artifact distinction."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-app-router/files/app/layout.jsx": {
+    "path": "tests/framework-fixtures/nextjs-app-router/files/app/layout.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "NextAppRouter RootLayout metadata/html/body children SSR boundary; no testproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-app-router/files/app/page.jsx": {
+    "path": "tests/framework-fixtures/nextjs-app-router/files/app/page.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "Client component inlinehero styles underTurbopackHMR; visualtext simple no userstate or action."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-app-router/files/next.config.js": {
+    "path": "tests/framework-fixtures/nextjs-app-router/files/next.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "note": "Empty Nextconfig fixture CommonJS shape; not actualrunningversion."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-app/files/app/layout.tsx": {
+    "path": "tests/framework-fixtures/nextjs-app/files/app/layout.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          9
+        ],
+        "note": "NextTSX typedchildren layout SSR html/body scaffold, no pagebehavior."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-inline-csp/expected-after-patch.js": {
+    "path": "tests/framework-fixtures/nextjs-inline-csp/expected-after-patch.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          33
+        ],
+        "note": "Reference-only expected CSPpatch explicitlyNOTexecuted bytests; localhost8400 allowance development-only script/connect, preservesunsafeinline/eval preexisting. Text guidance not security runtimeproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-inline-csp/files/next.config.js": {
+    "path": "tests/framework-fixtures/nextjs-inline-csp/files/next.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          23
+        ],
+        "note": "Nextasync headers strictself script/connect plusunsafeinline/eval original baseline; fixture patch target no execution."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-proxy-csp/files/app/layout.tsx": {
+    "path": "tests/framework-fixtures/nextjs-proxy-csp/files/app/layout.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          9
+        ],
+        "note": "Nextproxy-csp layout typedReactNode root boundary; CSPowner outsidethisfile."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nextjs-turborepo/files/packages/shared/src/security/origins.ts": {
+    "path": "tests/framework-fixtures/nextjs-turborepo/files/packages/shared/src/security/origins.ts",
+    "notes": [
+      {
+        "lines": [
+          1,
+          82
+        ],
+        "note": "Sanitized monorepo CORS/CSP originshelper: localhost optional, production excludeslocal connect wildcard, previewdefaulton broad*.vercel.app; unvalidatedapiURLthrow possible. Representative fixture notsecurityreviewproof; reject copiedwideallowlist forPrismora."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nuxt-csp/expected-after-patch.ts": {
+    "path": "tests/framework-fixtures/nuxt-csp/expected-after-patch.ts",
+    "notes": [
+      {
+        "lines": [
+          1,
+          27
+        ],
+        "note": "Nuxt expectedCSPappend string development-only localhost8400 script/connect preservesheaders; comment explicitlynotexecutedtests. Guidance notautomatedassertion."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nuxt-csp/files/app.vue": {
+    "path": "tests/framework-fixtures/nuxt-csp/files/app.vue",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "Nuxt app Vuehtml/head/body wrapperNuxtPage mount; no interaction."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nuxt-csp/files/nuxt.config.ts": {
+    "path": "tests/framework-fixtures/nuxt-csp/files/nuxt.config.ts",
+    "notes": [
+      {
+        "lines": [
+          1,
+          20
+        ],
+        "note": "Nuxt routeRules CSP literal append-string target, existingunsafeinline/eval notnewlyintroduced; no runtimeheaderproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nuxt-csp/files/pages/index.vue": {
+    "path": "tests/framework-fixtures/nuxt-csp/files/pages/index.vue",
+    "notes": [
+      {
+        "lines": [
+          1,
+          6
+        ],
+        "note": "Nuxt CSPfixture plainhero selectors no form/state."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nuxt-csp/gitignore.txt": {
+    "path": "tests/framework-fixtures/nuxt-csp/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "note": "Ignored dependency Nuxt output/build folders supportfixturecopy."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nuxt-vite7/files/pages/index.vue": {
+    "path": "tests/framework-fixtures/nuxt-vite7/files/pages/index.vue",
+    "notes": [
+      {
+        "lines": [
+          1,
+          12
+        ],
+        "note": "Nuxt Vue3 scopedstyle SSRhero underVite7; no realuserjourney."
+      }
+    ]
+  },
+  "tests/framework-fixtures/nuxt-vite7/gitignore.txt": {
+    "path": "tests/framework-fixtures/nuxt-vite7/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          5
+        ],
+        "note": "Nuxt ignoredbuild/dependency/lockfiles copyboundary."
+      }
+    ]
+  },
+  "tests/framework-fixtures/sveltekit-csp/files/src/routes/+page.svelte": {
+    "path": "tests/framework-fixtures/sveltekit-csp/files/src/routes/+page.svelte",
+    "notes": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "note": "SvelteKit CSP page plainhero text target; no control/state."
+      }
+    ]
+  },
+  "tests/framework-fixtures/sveltekit-csp/files/svelte.config.js": {
+    "path": "tests/framework-fixtures/sveltekit-csp/files/svelte.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          23
+        ],
+        "note": "Svelte config adapterauto/vitePreprocess CSPauto directivesarray originalself script/connect, insecureinlineexisting; structuredpatchcase."
+      }
+    ]
+  },
+  "tests/framework-fixtures/sveltekit-csp/gitignore.txt": {
+    "path": "tests/framework-fixtures/sveltekit-csp/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "note": "Svelte ignoresmodules/.svelte-kit/build cache outputs."
+      }
+    ]
+  },
+  "tests/framework-fixtures/sveltekit/files/src/app.html": {
+    "path": "tests/framework-fixtures/sveltekit/files/src/app.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "Svelte app placeholders/head/body preloadhover/displaycontents; runtimefillsnotstaticpageproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/sveltekit/files/src/routes/+page.svelte": {
+    "path": "tests/framework-fixtures/sveltekit/files/src/routes/+page.svelte",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "Svelte hero+twofeaturecards selectors, neitherfunctional norqualityoracle."
+      }
+    ]
+  },
+  "tests/framework-fixtures/tanstack-router-vite/files/src/main.jsx": {
+    "path": "tests/framework-fixtures/tanstack-router-vite/files/src/main.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          37
+        ],
+        "note": "TanStackRouterSPA routesHome/About navdata-testid sourceactualLink actions; targethero onAbout ratherthaninitial route importantcoverage."
+      }
+    ]
+  },
+  "tests/framework-fixtures/tanstack-router-vite/files/src/routes/Home.jsx": {
+    "path": "tests/framework-fixtures/tanstack-router-vite/files/src/routes/Home.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "Home explicitlywarnsherotargetAbout; not firstviewporttarget page."
+      }
+    ]
+  },
+  "tests/framework-fixtures/tanstack-router-vite/files/vite.config.js": {
+    "path": "tests/framework-fixtures/tanstack-router-vite/files/vite.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          7
+        ],
+        "note": "Vite reactserver127.0.0.1 strictPortfalse canautochangeport; need observed origin notconfigport."
+      }
+    ]
+  },
+  "tests/framework-fixtures/tanstack-start/files/src/routes/__root.tsx": {
+    "path": "tests/framework-fixtures/tanstack-start/files/src/routes/__root.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          26
+        ],
+        "note": "TanStackStart rootshellHeadContent/Scripts hydration entry; viewportmeta, typedchildren SSR."
+      }
+    ]
+  },
+  "tests/framework-fixtures/tanstack-start/files/src/routes/index.tsx": {
+    "path": "tests/framework-fixtures/tanstack-start/files/src/routes/index.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          14
+        ],
+        "note": "TanStackStart fileRouteindex SSRhero editfixture; not userstate."
+      }
+    ]
+  },
+  "tests/framework-fixtures/tanstack-start/gitignore.txt": {
+    "path": "tests/framework-fixtures/tanstack-start/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "TanStack ignoresgeneratedrouteTree/configoutputs/dependencies, sourcegeneration mustnotbedirectlypatched."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite-react/files/index.html": {
+    "path": "tests/framework-fixtures/vite-react/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "ViteReact rootmount scriptentry minimalHTML no loadedcontentproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite-react/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite-react/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          12
+        ],
+        "note": "ViteReact hero+2cards minimalHMR editselectors only, no controls."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-https/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-https/files/src/styles.css",
+    "notes": [
+      {
+        "lines": [
+          1,
+          6
+        ],
+        "note": "HTTPSfixture CSS2columncards no mediaquery; tests style persistence notdesignresponsivequality."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-base-path/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-base-path/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "Vitebasepath rootmount scriptentry /src; titlefixture labelnot actualservedURL."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-base-path/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-base-path/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "Base/app/ fixture plainhero ensures originpathname cannotassumerooot."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-csp-meta/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-csp-meta/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          12
+        ],
+        "note": "CSPmetafixture hero2cards; CSPstatementcopy not actualheaderexecution."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-emotion/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-emotion/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "Emotion rootHTML mount no runtimecontent."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-emotion/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-emotion/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          21
+        ],
+        "note": "Emotion css prop runtimegeneratedstyles, stable classes expected forfieldlocator; nestedcards uniformstyles fixture notqualityideal."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-emotion/files/vite.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-emotion/files/vite.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          7
+        ],
+        "note": "Emotion plugin jsxImportSource127.0.0.1 strictPortfalse requiredactualresolvedorigin."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-mapped-list/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-mapped-list/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "Mappedlist mount only mainfixtureoutsidefile; no row-selectionproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-pricing-cards/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-pricing-cards/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "PricingHTML rootmount no staticcards nor visibility."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-pricing-cards/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-pricing-cards/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          30
+        ],
+        "note": "Three mappedtiers belowtallhero; mustscrolltargetpricing notfirsthero; pricesfixture syntheticnotclaimrealbusiness."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-pricing-cards/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-pricing-cards/files/src/styles.css",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "Hero160vh +pricing3columnCSS intentionallyofffold, no mobileadaptation; fixture navigationtest notresponsiveoracle."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-radix-dialog/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-radix-dialog/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          14
+        ],
+        "note": "RadixHTML preinjected live.js localhost8400 start/endmarkers; externalJSloadsecurityboundary, nothingexecutedhere."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-router-spa/files/src/main.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-router-spa/files/src/main.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          21
+        ],
+        "note": "ReactRouterSPA Home/About links targetchangedafterclientnav; routes state mustpersistthroughmutation."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-styled-components/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-styled-components/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "styledcomponents HTMLmount no runtimeCSSproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-styled-components/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-styled-components/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          19
+        ],
+        "note": "styledcomponents v6 taggedCSS renders Page/Hook/Grid/Card wrappers +stableclasses; parser vscomputedstyles discrepancycase."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tabs/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-tabs/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          41
+        ],
+        "note": "ReactuseState tabs targetheroONLYmountedafterFeatures click, aria-selected/tab/tabpanel semantics but no rovingkeyboard; mutation mustpreservecurrenttab."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tabs/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-tabs/files/src/styles.css",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "Activearia-selectedstyles blackwhite; 2remhero/tabpanelfixture, no reducedmotion/keyboardproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv3/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv3/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "Tailwind3HTMLrootmount reliesgeneratedCSS notsourceattributeproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv3/files/postcss.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv3/files/postcss.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          6
+        ],
+        "note": "PostCSS Tailwind+autoprefixer emptyconfiguration fixture; notinstalled/executed."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv3/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv3/files/src/styles.css",
+    "notes": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "note": "Tailwind3 directives input generatedCSS only, no inlinecomputedvalues."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv3/files/tailwind.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv3/files/tailwind.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          5
+        ],
+        "note": "Tailwind3 contentglobjs/jsx/ts/tsx extendsno theme/plugin, change tests mustinvalidatebuildcache."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv4/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv4/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          12
+        ],
+        "note": "Tailwind4 atomic2columncards/headertext4xl; utility syntaxneedsruntimegeneration proof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-ts/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-ts/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "TS mount main.tsx entry root no actualrenderassertion."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/src/App.tsx": {
+    "path": "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/src/App.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          18
+        ],
+        "note": "Threeasides repeatedh1 classes separatedata-testid1..3; mutation locatoroccurrence musttargetcorrectcard andnotallsiblings. MultipleH1 fixture notaccessibilityoracle."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/src/main.tsx": {
+    "path": "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/src/main.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "ReactTS main.StrictMode loadsApp+styles; nonnullrootassertion notruntimeproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-unocss/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-unocss/files/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "UnoCSS rootmount no generatedCSSvisible."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-unocss/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-unocss/files/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          12
+        ],
+        "note": "UnoatomicCSS ondemand 2cardsstableclasses, mappingcompiledrules mustpreserve sourceclasses."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-unocss/files/uno.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-unocss/files/uno.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          5
+        ],
+        "note": "Uno presetUno fixture excludesextendedDS; notinstalled."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-react-unocss/files/vite.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-unocss/files/vite.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "UnoCSSplugin beforeReact127loopback autoport; ensureactualoriginandCSSgeneration."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-sveltekit-stateful/files/DESIGN.md": {
+    "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/DESIGN.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          40
+        ],
+        "note": "StatefulexpenseDS green/moss/paper operationalcompactsystemUI, pills andtranslucentrows intentionalcategorycontext; do notbanuniversalpill/nestedcards. DESIGNalone notstatemutationproof."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/app.html": {
+    "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/app.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "StatefulSvelteapp placeholders/preloadhover, stateinitializedbypageelsewhere."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-sveltekit-stateful/files/svelte.config.js": {
+    "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/svelte.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          7
+        ],
+        "note": "Svelteadapter/preprocessfixture config minimal noCSPconditions."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-sveltekit-stateful/gitignore.txt": {
+    "path": "tests/framework-fixtures/vite8-sveltekit-stateful/gitignore.txt",
+    "notes": [
+      {
+        "lines": [
+          1,
+          5
+        ],
+        "note": "Svelteignoredep/build/dist/lock boundaries preserveeditableactualsource."
+      }
+    ]
+  },
+  "tests/framework-fixtures/vite8-sveltekit/files/src/routes/+page.svelte": {
+    "path": "tests/framework-fixtures/vite8-sveltekit/files/src/routes/+page.svelte",
+    "notes": [
+      {
+        "lines": [
+          1,
+          15
+        ],
+        "note": "Sveltehero2cardsminheight64/padding12 localstyle targetingcontrastdifferentlayout; tests HMRnotdesignquality."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-adaptive/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/ctx-adaptive/PRODUCT.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "Schema1 Productios/android adaptivehelperfixture no realprojectdesignfacts."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-bad-platform/lib/main.dart": {
+    "path": "tests/oracle/workspaces/ctx-bad-platform/lib/main.dart",
+    "notes": [
+      {
+        "lines": [
+          1,
+          1
+        ],
+        "note": "EmptyDartmain detectsFlutterplatform signal; notfunctionalapp."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-csp-append-arrays/middleware.ts": {
+    "path": "tests/oracle/workspaces/ctx-csp-append-arrays/middleware.ts",
+    "notes": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "note": "CSPmiddlewareheaderset literaldefaultself withsyntaxTS permissiveargs fixture forfindingowner; notexecuted."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-csp-append-arrays/svelte.config.js": {
+    "path": "tests/oracle/workspaces/ctx-csp-append-arrays/svelte.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          7
+        ],
+        "note": "SvelteCSPdirectivearray scriptself narrowfixture forappend shape."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-csp-meta/public/index.html": {
+    "path": "tests/oracle/workspaces/ctx-csp-meta/public/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          1
+        ],
+        "note": "CSPmetatagsingleline strictdefaultself emptybody injectiondiagnosticfixture."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-csp-none/src/index.ts": {
+    "path": "tests/oracle/workspaces/ctx-csp-none/src/index.ts",
+    "notes": [
+      {
+        "lines": [
+          1,
+          1
+        ],
+        "note": "NoCSP dummyTSsignal shouldnotmanufacture configowner."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-full/.impeccable/critique/2026-05-12T18-30-00Z__src-pages-index-astro.md": {
+    "path": "tests/oracle/workspaces/ctx-full/.impeccable/critique/2026-05-12T18-30-00Z__src-pages-index-astro.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "Critique72/p0=1/p1=3 syntheticfrontmatter historicaltimestamp/target; critique retrievalcontext notrealqualityscore proof."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-full/.impeccable/surfaces/route-pricing.md": {
+    "path": "tests/oracle/workspaces/ctx-full/.impeccable/surfaces/route-pricing.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          14
+        ],
+        "note": "Pricing surfacePersuade middle-tier strategy sample not evidence conversioneffect orblindscore."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-full/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/ctx-full/PRODUCT.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          20
+        ],
+        "note": "Productweb smallteams/noevidence+plain/nondecorativeprinciples scopedfixture supportscontext parser no productresearch."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-full/src/pages/index.astro": {
+    "path": "tests/oracle/workspaces/ctx-full/src/pages/index.astro",
+    "notes": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "note": "AstroHeroimport+3cardsection oneline sourceindex; cardinality/class signal notrenderfinal."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-full/src/styles/tokens.css": {
+    "path": "tests/oracle/workspaces/ctx-full/src/styles/tokens.css",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "CSSroot tokensPalatino/paper/accent spaces4/8; context extractiontest notcontrastoracle."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-legacy/DESIGN.md": {
+    "path": "tests/oracle/workspaces/ctx-legacy/DESIGN.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "LegacyDS proseInter/color butfrontmatternameonly; normalizedallowlist differslegacyhelper; migrationcase."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-monorepo/apps/a/DESIGN.md": {
+    "path": "tests/oracle/workspaces/ctx-monorepo/apps/a/DESIGN.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          16
+        ],
+        "note": "MonorepochildDSinkfrontmatter andInterprose; childownership shouldwinroot."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-monorepo/pnpm-workspace.yaml": {
+    "path": "tests/oracle/workspaces/ctx-monorepo/pnpm-workspace.yaml",
+    "notes": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "note": "pnpmapps/* workspaceboundaryinheritancecase notruntimepackageproof."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-native-ios/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/ctx-native-ios/PRODUCT.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "note": "Schema1ios Productfixture nativeplatform excludeswebscope."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-native-ios/Sources/App.swift": {
+    "path": "tests/oracle/workspaces/ctx-native-ios/Sources/App.swift",
+    "notes": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "note": "MinimalSwiftUIApp TextFixture compiler/runtime nottested; platformsignal only."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/ctx-signals/src/util.ts": {
+    "path": "tests/oracle/workspaces/ctx-signals/src/util.ts",
+    "notes": [
+      {
+        "lines": [
+          1,
+          1
+        ],
+        "note": "TSaddhelper nopage/visualclaims."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/detect-config/src/inline.html": {
+    "path": "tests/oracle/workspaces/detect-config/src/inline.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          9
+        ],
+        "note": "Inlinewaivers lowcontrast global andfontline; fixture proves waivermechanic expectation notacceptablePrismoraFexception."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/detect-config/src/page.html": {
+    "path": "tests/oracle/workspaces/detect-config/src/page.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          13
+        ],
+        "note": "Detectconfig fontVerdana/Inter/dotblink/offpalettemagenta intentionalantipatternfixture; animationnameblink lackskeyframes realrendernotguaranteed."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/detect-config/src/styles.css": {
+    "path": "tests/oracle/workspaces/detect-config/src/styles.css",
+    "notes": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "note": "Transitionall overshoot/glow/bounce nextlinewaiver intentional; sourcepattern tests notmotionimpact."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/hook-project/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/hook-project/PRODUCT.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "Schema2 Productweb oraclefixture migrationcontext; no actualapptrajectory."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/hook-project/src/components/Card.module.css": {
+    "path": "tests/oracle/workspaces/hook-project/src/components/Card.module.css",
+    "notes": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "note": "CSSmodule sidetabrounded andgradienttext deliberateanti-patterninputs; propertyrules do nottestrole/context."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/hook-project/src/page.html": {
+    "path": "tests/oracle/workspaces/hook-project/src/page.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          1
+        ],
+        "note": "Lowcontrastkicker+darkglow singlelineHTML; knownpositivefixture synthetic notactualfindinghere."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-astro/DESIGN.md": {
+    "path": "tests/oracle/workspaces/live-astro/DESIGN.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          12
+        ],
+        "note": "LiveAstroDS frontmatter inkwhite/systembodylineheight1.5 tokens fixture."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-astro/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/live-astro/PRODUCT.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          8
+        ],
+        "note": "LiveAstroProductschema2web contextfakeoracleapp notproductionfacts."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-astro/astro.config.mjs": {
+    "path": "tests/oracle/workspaces/live-astro/astro.config.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          3
+        ],
+        "note": "AstroemptydefineConfig ESmodule detection/injectionshape."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-html/public/docs/guide.html": {
+    "path": "tests/oracle/workspaces/live-html/public/docs/guide.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          13
+        ],
+        "note": "Staticsecondpage configglob demonstrates multi-surfacefilecoverage no interaction."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-html/public/no-body.html": {
+    "path": "tests/oracle/workspaces/live-html/public/no-body.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          5
+        ],
+        "note": "MalformedHTML noclosingbody insertionedgecase; browsernormalization differssource."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-html/src/cards.html": {
+    "path": "tests/oracle/workspaces/live-html/src/cards.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          14
+        ],
+        "note": "Three repeatedcards fragment testsoccurrence-specificsourcepatch; notfullpagerules."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-monorepo/website/src/App.jsx": {
+    "path": "tests/oracle/workspaces/live-monorepo/website/src/App.jsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          22
+        ],
+        "note": "Nestedwebsite mappeditems React preservekeys/occurrence individualvsallarrayedrows; nohandlerstate."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-next/app/layout.tsx": {
+    "path": "tests/oracle/workspaces/live-next/app/layout.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          17
+        ],
+        "note": "Nextroot inlineCSPmetascriptselfunsafeinlineconnectself patchdiagnostic notsecurityverdict."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-next/next.config.js": {
+    "path": "tests/oracle/workspaces/live-next/next.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "note": "EmptyNext CommonJS config simpleinjectionshape."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-nuxt/pages/index.vue": {
+    "path": "tests/oracle/workspaces/live-nuxt/pages/index.vue",
+    "notes": [
+      {
+        "lines": [
+          1,
+          6
+        ],
+        "note": "Nuxtplainhero oraclelivegolden parity only."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-tanstack/src/routes/__root.tsx": {
+    "path": "tests/oracle/workspaces/live-tanstack/src/routes/__root.tsx",
+    "notes": [
+      {
+        "lines": [
+          1,
+          25
+        ],
+        "note": "TanStackrootshell HeadContent/Scripts owns injection; noviewporthere norjourney."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-tanstack/vite.config.js": {
+    "path": "tests/oracle/workspaces/live-tanstack/vite.config.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          4
+        ],
+        "note": "TanStackStartViteplugin config staticframeworkmarker, notexecuted."
+      }
+    ]
+  },
+  "tests/oracle/workspaces/live-vite/index.html": {
+    "path": "tests/oracle/workspaces/live-vite/index.html",
+    "notes": [
+      {
+        "lines": [
+          1,
+          11
+        ],
+        "note": "ViteReact mountmodularentry Oraclefixture; browsercontentnotproven."
+      }
+    ]
+  },
+  "tests/cli-shim.test.mjs": {
+    "path": "tests/cli-shim.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          228
+        ],
+        "note": "Shim securitytests stagecopywithoutplatformdeps+recordeveryHTTPrequest, matching/missing/empty/mismatchSHA failclosedcacheclean andoverride/platformprecedence/no-downloadversion. Good exercise-armassertions notfalsegreen. POSIXonlyskipWindows, fakepayloadshell notrealengine; tempsnotcleanedhere/runchildno timeout. No execution inthisaudit."
+      }
+    ]
+  },
+  "tests/framework-fixtures/README.md": {
+    "path": "tests/framework-fixtures/README.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          211
+        ],
+        "note": "FrameworkREADME staticvsruntime accurately separates enginebinarymissingSKIP, expectedAfter referenceNOTexecuted. Runtime installsdeps/bootsservers/browserhandshake fakeagent distinctfontweights pervariant, state/mountcount/preservecontrolflow source andDOM. PreActions targettab/route/modal/scroll; params/mountfailure/republish/storageloss skipLLMdeterministic; expectDomfalse sourceonly andcorefilter narrowcoverage. CI matrixmustexplicitinclude fixture. Powerful integrationpatterns but quality/userjourney notprovenby3fontweights."
+      }
+    ]
+  },
+  "tests/framework-fixtures.test.mjs": {
+    "path": "tests/framework-fixtures.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          303
+        ],
+        "note": "Framework sweep stagesgittemp/config symlinksSveltecompiler ifavailable elsecopied; entiredescribeSKIP missingengine. Assertions inject/remove markers/developmentadapters/gitignore andCSPshape; wraps optionalcases loopcanempty and resultfile only notrender/accept. CSPexpectedAfter notused. Positive/negativeNextproxy placements useful falsepositiveguards. Source/JSONsuccess not browserexecution."
+      }
+    ]
+  },
+  "tests/lib/live-servers.mjs": {
+    "path": "tests/lib/live-servers.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          128
+        ],
+        "note": "Processmarker+run/repo scopes cleanupanddetachreaper catchesSIGKILL/timeouthookabsence POSIXexceptNO_TEST_REAPER. HandlesdirectchildSIGKILL tracked+best-effortscopedprocesssweep; failuresignored no cleanupassertinhelper. Good ownershipcleanup pattern, importsprocessfunctionsoutsidefile notexecute."
+      }
+    ]
+  },
+  "tests/lib/provider-blocks.test.js": {
+    "path": "tests/lib/provider-blocks.test.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          86
+        ],
+        "note": "Bun providerblocktests matchingcodex retention/clauderemoval/blanklines/unknownHTMLtag preservation +providerknownnonempty tags. Statictransformunit notCodexcommandintegrationor nestedmalformedtags coverage."
+      }
+    ]
+  },
+  "tests/live-e2e/agent-insert.test.mjs": {
+    "path": "tests/live-e2e/agent-insert.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          58
+        ],
+        "note": "Insertagent unit fieldsanchor→CLIargs/defaultafter +fake3variants netnewstrip+scopedCSSnot h1clone. Deterministiccontract notliveDOM/userjourney."
+      }
+    ]
+  },
+  "tests/live-e2e/preactions.mjs": {
+    "path": "tests/live-e2e/preactions.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          142
+        ],
+        "note": "Preactions deactivateinterceptpick thenreal locatorclick/goto/wait, finallyrestore; pickerfallbackDOM.click bypasshitbox. URLnewURL permits absoluteactionpath originoutside; suitefixtures trustedonly. Robustcycling retriespreactions/HMRreload canmask loststate, nolabelPASSE2Eautomatic; snapshotsbounded butlocalStoragepotentialsecrets if copiedlive."
+      }
+    ]
+  },
+  "tests/live-e2e/steer.mjs": {
+    "path": "tests/live-e2e/steer.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          104
+        ],
+        "note": "Steersmoke locksoptionalfastcompletion, polls sourceNeedle, DOMmarker optionalexpectDomfalse andreloadretry. Existingmarker canfulfil without actualnewchange, noeventrequestcorrelation inhelper; visiblemarkerseparates sourcemutation notdesignquality."
+      }
+    ]
+  },
+  "tests/openai-plugin.test.mjs": {
+    "path": "tests/openai-plugin.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          94
+        ],
+        "note": "OpenAIplugin staging unit Codexpayload notClaude; $impeccable naming, openaiyaml/TOML agents/icon,manifestauthornoemail, PostToolUse${PLUGIN_ROOT}. SyntheticfilesinclinvalidPNGplaceholder, equalityhooksbuilder notrealhostloaderexecution."
+      }
+    ]
+  },
+  "tests/plugin-e2e.test.mjs": {
+    "path": "tests/plugin-e2e.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          152
+        ],
+        "note": "RealClaudepluginloaderinventory E2E installedskill/agents/hooks viaisolatedHOME/config/workdir anddeclaredpositivecomponentcounts. MissingclaudeCLI SKIP; packaged./plugincommitted maystale source/build. Loaderinventory valuableavoidsmanifestvalidzeroagents, butnotCodexpluginruntime noragentbehavior. No invocationhere."
+      }
+    ]
+  },
+  "tests/skill-workflow-browser.test.mjs": {
+    "path": "tests/skill-workflow-browser.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          50
+        ],
+        "note": "Browserworkflowtests mockedmissinglaunchpreflight andofflinePlaywright click→Done source,targetviewportcapturePNG, parallelpagesdifferentimages, outboundblocked, traversal+symlink403. Real-browserassertions sourceonlyhere, nokeyboard/forms/pixelquality assertion and buttontext notdurablebackendack."
+      }
+    ]
+  },
+  "tests/skill-workflow/assertions.mjs": {
+    "path": "tests/skill-workflow/assertions.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          50
+        ],
+        "note": "Documentationassertions require frontmattertokens/schema2 nonemptyextensions/narrative; nochangecheck actualreference/targets+nomutations+evidencephrases. Freshcaptures hashfinalworkspace andafterlasttargetmutation bothdesktop/mobile; still screenshotpresence notperceptualquality/journey; sourceHashdefinition outsidefile."
+      }
+    ]
+  },
+  "tests/new-work-e2e/README.md": {
+    "path": "tests/new-work-e2e/README.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          69
+        ],
+        "note": "NewworkE2E on-demand excludeddefaultsuite; browserdecisionpick/reroll/canon/tabclose/textonly+fakeSVG/PNG SYNTHETICdeterministic noAPIcost. LLMuser tierexplicitNOTbuilt; seedoraclebehaviorseparate. Doesnotproveimagequality norimage2.5provider."
+      }
+    ]
+  },
+  "tests/new-work-e2e/user-bot.mjs": {
+    "path": "tests/new-work-e2e/user-bot.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          196
+        ],
+        "note": "Userbotpolicy realfill/clickquestionstateurl; newestselectionBUGmapmtimeisfilename notstat +objects.sort no comparator, chooseslast notlatest (staticinference). StateURLarbitrary noallowlist, CSSdata-id concatenationunescaped. Rerollwaitnavcatchignored then existingbutton=>reloadedtrue withoutnewhandproof. Pickfixed300ms noack; ownbrowser/pageinit beforetry leaks onerror; sharedcontextclose skipped ifpageclosed. CliJSON noarrayvalidation. Notexecuted."
+      }
+    ]
+  },
+  "tests/oracle/live-helpers.mjs": {
+    "path": "tests/oracle/live-helpers.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          158
+        ],
+        "note": "Oracle staging fakeGit intentionallyinvalid repo snapshotexclude, syntheticfixedtimestampjournals/locks/params andwrap source helpers. Fakevariants font300/900/600 prove distinctrender not quality; preserveOriginal/script scopedsyntax. No cleanup/pathtrust guard helpers assumecontrolledinputs."
+      }
+    ]
+  },
+  "tests/oracle/record.mjs": {
+    "path": "tests/oracle/record.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          45
+        ],
+        "note": "Goldens recorder explicit historicalJSabsentfail/usebin overwriteshistory onlyapproveddelta admonition. Prefixcanmatchzero successN0; goldensrecord fromsameimpl needindependentoracle toavoidselfvalidation."
+      }
+    ]
+  },
+  "tests/oracle/run.mjs": {
+    "path": "tests/oracle/run.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          43
+        ],
+        "note": "Oracle runner missinggoldenFAIL unlikeemptyrows, platformSKIP andacceptedIDs bypassANYfuture diffwithout deltahash/fieldconstraint. Prefixzero/allskipped=>exit0 no minexecuted; missingbinaryrunCase outsidefile. Adoption scopedexpectedcasecount+boundedacceptedchanges, avoid blanketIDs."
+      }
+    ]
+  },
+  "tests/oracle/lib.mjs": {
+    "path": "tests/oracle/lib.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          240
+        ],
+        "note": "Oracle dynamicimports casemoduleswithfunctions trustedfixtures, no countsmin. Tempworkspace canonical protects macOSpathparity, stageinputsymlink stillfollowcp semantics. Normalize commands/toolavailability/devports/time/PIDs/UUIDs broadlymask differences; case-scopednormalizers betterbound. snapshots declaredglobonly, binary<size> nohash canmisschangedbytes, excludesdeps exceptpreview, symlinkfilemayreadoutside. Libmodule importarmsreaper sideeffect NEVERimportedaudit."
+      },
+      {
+        "lines": [
+          241,
+          460
+        ],
+        "note": "runCase isolateHOME unlessfalse, inheritedenvoverrides no keystrip exceptexplicitcases; disablesupdates/telemetry networknotblocked. Step setupdynamic trustedfunctions, daemon readyfileexistence only nothealth andfailedspawn cleanupreapersafety; synchronousAtomicskill3s. SpawnSync bounded60s64MB buterrorfieldnotnormalized (statusnull/signal capture only). Snapshotsdeclaredpaths aftersteps; diffexit/signal/stdout/stderr/files preciseexceptnormalization. No UI/runtimeengineexecinthisaudit."
+      }
+    ]
+  },
+  "tests/skill-behavior/assertions.mjs": {
+    "path": "tests/skill-behavior/assertions.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          109
+        ],
+        "note": "Bounded English trace assertions, not semantic/visual grading. Advice-only forbids target writes/questions; .impeccable metadata except critique permitted. Reference suffix matching may be ambiguous and loading does not prove following instructions. New-work fixture requires questions/surface brief before writes and redesign DESIGN after last edit: valuable temporal proof but not a universal mandatory interview overriding user autonomy. Launcher denial warning must precede further context/tools. No execution observed."
+      }
+    ]
+  },
+  "tests/skill-reference.test.mjs": {
+    "path": "tests/skill-reference.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          123
+        ],
+        "note": "Static skill authoring contracts: private THESIS/OWN-WORLD/STORY/FIRSTVIEWPORT/FORM/FINISH brief must never leak through public comments/templates/DOM/data/RSC/JSON-LD/AT. Reduced-motion alternative not merely disable everything. Snapshot identity and exact fingerprint protect newer critique backlog; do not use git status. Gesture evidence distinguishes actual touch from layout; interrupted gestures reset without reload; untested reported as gap. Mode persuade/operate/read headings only shape checks. No browser/skill execution."
+      }
+    ]
+  },
+  "tests/test-suites.test.mjs": {
+    "path": "tests/test-suites.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          76
+        ],
+        "note": "Suite registry ownership asserts all discovered tests registered default/opt-in, default excludes opt-in workflow browser, no duplicate default membership, each test has useful trigger. Registration is not evidence CI executed the suite; opt-in can remain unrun. No execution."
+      }
+    ]
+  },
+  "tests/validate-plugin-versions.test.js": {
+    "path": "tests/validate-plugin-versions.test.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          198
+        ],
+        "note": "Synthetic Bun version fixtures compare root version to marketplace/plugin/Codex/SKILL metadata, including CRLF/quoted/nested metadata precedence and errors. Absence of optional checked files gives no errors; absent root yields null source and no errors. Adopt drift checks but release gate must also require expected manifests and actual packaged identity. No installed release or tests executed."
+      }
+    ]
+  },
+  "tests/vscode-extension.test.mjs": {
+    "path": "tests/vscode-extension.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          90
+        ],
+        "note": "VSCode staged chatSkills packaging tests check manifest shape/version/LICENSE/icon presence, >20 valid relative Markdown links, POSIX/Windows launcher rewrite and drift rejection, deterministic restaging stale-file removal. POSIX relocated launcher path with spaces uses fake engine to prove cwd/root/args preservation; no real VSCode loader/model. Not Codex runtime evidence."
+      }
+    ]
+  },
+  "tests/build.test.js": {
+    "path": "tests/build.test.js",
+    "notes": [
+      {
+        "lines": [
+          1,
+          260
+        ],
+        "note": "Mocks simulate orchestration rather than importing/running build entrypoint, so call assertions can mirror incorrect orchestration. Integration directly invokes transforms on synthetic skills and asserts per-provider artifacts. Agent metadata translates differently (Codex nested TOML, Claude tools/maxTurns, GitHub only name/description, Cursor model/read-only semantics). File/content presence is not native host discovery; comment about Codex discovery is upstream claim requiring actual loader proof. No execution."
+      },
+      {
+        "lines": [
+          261,
+          510
+        ],
+        "note": "Provider names/frontmatter/placeholders and transformation directories checked directly, orchestration order remains simulated mocks. Payload allowlist keeps binary engine out of source and only approved comp-fidelity Node modules; VERSION equality and executable mode tested. Degraded inline roles generated from canonical agents with provider-block compilation, no handwritten duplicated references. Good single-source fallback/payload constraints, not capability or design quality proof."
+      },
+      {
+        "lines": [
+          511,
+          733
+        ],
+        "note": "Generated GitHub/Cursor native agents checked against canonical source: portable fields only, reviewer readonly Cursor, inherited model, no raw rule markers/placeholders. Regression across six delivery surfaces ensures embed-prompt scripts path and relative component-review link resolve, including Codex nested TOML and inline fallback. Strong package transitive-link completeness; not host loader invocation or image generation success. Tests use shared cwd temporary dirs, mock restoration not finally if assertion fails; do not adopt orchestration mocks as full build proof."
+      }
+    ]
+  },
+  "tests/hook-build.test.mjs": {
+    "path": "tests/hook-build.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          210
+        ],
+        "note": "Provider hook manifests shape/tool matchers/events/path/timeout units: Codex PostToolUse Edit|Write|apply_patch and Stop, no SessionStart, dynamic .codex/.agents path, Windows counterpart. POSIX existence guard missing launcher intentionally no-ops; present exit preserves blocking. Gemini substituted path has distinct quoting/5k milliseconds vs 5 seconds. Cursor only pre-write, GitHub flat bash hooks, Grok Claude-compatible. Static manifests not native dispatch; missing-launcher success must not mean design verified."
+      },
+      {
+        "lines": [
+          211,
+          416
+        ],
+        "note": "Only Codex gets commandWindows; unknown provider returns null. Tracked artifact checks entire group SKIP unless Claude launcher exists (SYNCED sentinel); can skip stale Codex outputs. Codex tracked hook .codex path is not asserted to resolve actual tracked payload (.agents), explains build/install separation. Package legacy removal and launcher modes/VERSION checked, not native hook execution. Release should require all expected surface targets and explicit skips, not one-provider sentinel."
+      }
+    ]
+  },
+  "tests/live-e2e-agent-output.test.mjs": {
+    "path": "tests/live-e2e-agent-output.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          235
+        ],
+        "note": "Unit assertions on HTML-to-JSX and variant normalization: exact class vs data-class, custom/vendor CSS props, semicolons quoted/parenthesized, per-element hoisting with stable IDs avoids same-tag sibling leakage, quoted greater-than, Astro prefix vs @scope. Missing base rules add ready sentinel even param-only CSS; sentinel proves code presence not design coherence. Cancellation accepted only stale_generation_epoch, stale_source_revision is error. No model/browser execution."
+      }
+    ]
+  },
+  "tests/skill-behavior/fixtures.mjs": {
+    "path": "tests/skill-behavior/fixtures.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          348
+        ],
+        "note": "Rich synthetic PRODUCT/DESIGN fixtures explicitly label researcher case, forbid invented claims and additional unavailable assets, pinned type-led research world and iOS earned familiarity. Useful product-context fidelity versus generic aesthetic. Fixture content-length >200 is loader heuristic, not strategy adequacy. Minimal HTML missing viewport and #start target, Svelte CTA no handler, iOS Refresh inert and log state not rendered: answerable inspection inputs, not completed UX. DESIGN preserves Inter alongside commercial GT Sectra not licensed/distributed here; cards avoid/forms-floating labels contextual not universal. No runtime."
+      }
+    ]
+  },
+  "tests/skill-workflow/full-build.test.mjs": {
+    "path": "tests/skill-workflow/full-build.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          301
+        ],
+        "note": "Opt-in provider-backed 50-step/14min text-only workflow, browser preflight before provider calls; default Claude Sonnet model, missing key/engine SKIP. System fonts/no external assets exclude native imagegen proof. Requires exactly one context call, attended question before PRODUCT or concept implementation, private brief, fresh desktop/mobile screenshots after edit, reviewer/documenter refs, changed DESIGN schema. Scope preservation only regex presence of header/footer/id, not byte-equivalence or CSS effect boundaries. Critique output parts preserve report-before-question ordering and accept textual Questions skipped; report regex not issue correctness. No execution/model/browser observed."
+      }
+    ]
+  },
+  "tests/oracle/DELTAS.md": {
+    "path": "tests/oracle/DELTAS.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          160
+        ],
+        "note": "Historical accepted-delta ledger claims line-level reviews/replays, not reproduced evidence here. Command renaming, wasm CSP allowance, detector ports, snapshot identity/fingerprint, dead JS-era hooks self-heal, realpath locks, explicit filesystem target git boundary. Concrete lessons: silence requires active launcher not stale manifest, same-content scope-bound evidence, macOS canonical paths. Route-leading slash becomes filesystem-root: dangerous semantics not web URL. Broad case IDs in ledger consumed by run bypass future differences; reasons should bind exact changes/hashes."
+      },
+      {
+        "lines": [
+          161,
+          315
+        ],
+        "note": "Ledger details source/pixel-bound comp identity, nondestructive region drafts/inspection, session IDs, atomic hand provenance replacing coarse mtime, identical-byte generated marker per hand, concurrency-safe hand-tagged filenames, explicit full image filename .json sidecars. Valuable bind every decision to current source/artifact and generation provenance, not proof generator quality. Operate worlds graphic-tier preserving standard navigation; mode rules emitted inline to resist skipped reference but missing rules still roll succeeds. Goldens pin placeholder prose so do not prove evolving real rules adherence. Responsive missing versus displaced diagnostic first-viewport crop escalation only, not full journeys. Historical review claims not independently reproduced."
+      }
+    ]
+  },
+  "tests/github-sheriff.test.mjs": {
+    "path": "tests/github-sheriff.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          260
+        ],
+        "note": "Pure synthetic GitHub PR evaluator tests: maintainer-explicit wait/label chronology not prose inference, contributor response clears wait, trusted warning/close markers only, hydration recovers truncated timeline, warn before close. Relevant trust and source completeness principles; sheriff automation itself unrelated design and destructive PR closing not authorized by local test. No GitHub actions/tests run."
+      },
+      {
+        "lines": [
+          261,
+          540
+        ],
+        "note": "Synthetic state tests distinguish author commits from automation, unresolved-thread latest speaker, CI blocked versus contributor-owned merge-conflict/policy, approval state, draft clocks from explicit transitions not unrelated updates. Dedicated timeline normalization avoids truncated ambiguity. Dry-run zero windows accepted. Transfer only evidence/time/ownership reasoning; do not import autonomous PR closure policy into Prismora."
+      },
+      {
+        "lines": [
+          541,
+          808
+        ],
+        "note": "UNKNOWN mergeability never ready; current aggregate review decision supersedes historical review, contributor push returns maintainer review rather than automatic ready. Warning must follow current blocker; regular contributor exemption defaults differ scheduled aggressive mode, explicit labels override. Idempotent trusted markers and CLI apply flags tested entirely synthetic. Reject importing repo stewardship feature into bounded design system; adopt current-state-bound evidence only."
+      }
+    ]
+  },
+  "tests/skill-behavior/README.md": {
+    "path": "tests/skill-behavior/README.md",
+    "notes": [
+      {
+        "lines": [
+          1,
+          230
+        ],
+        "note": "README explicitly separates routing checkpoint/10steps/context-only from opt-in billed full workflows50steps840s real captures; key/engine absence SKIP, manual CI only. Neutral SDK harness not actual Codex/Claude host and bash NOT security sandbox despite stripped provider secrets/workspace file tools. Trace successful content reads not filename/freeform truth. Historical passed/failed/budget/token counts reported by upstream not rerun here; notably documentation shape passed yet line-height/date inaccurate, missing-artifact redesign stays red, replay versus fresh calls distinguished. Adopt honest release ledger and completed durable status over clean source; reject importing advertised matrix as current quality proof."
+      },
+      {
+        "lines": [
+          231,
+          450
+        ],
+        "note": "Historical release failures include harness defects/unresolved refs/stale lifecycle assertions and step-budget clipping, not all product regressions. Avoid prose inflation/word-count/font acquisition loops; supply complete honest synthetic user brief. Scenario table separates explicit command precedence, planning, advice-only, generate-choice versus bolder. Fallback warning temporal failure requires actual denied call then assistant disclosure before any fallback tools; provider-native activation/windows/denied-file contexts unmeasured. English sentence regex once falsely failed index.html; do not treat generic regex as universal semantic grade. Reported single samples not reliability."
+      },
+      {
+        "lines": [
+          451,
+          677
+        ],
+        "note": "Historical baseline warns cross-model-version outcomes not inherited, timeouts/network errors not behavior verdicts, trace diagnosis distinguishes directive defect/empty fixture/model decline. Critique three failures: no close, question before report, archived report never delivered. Structural completion gate better than endless MUST prose. Small nondeterministic samples while text changed not reliability; README model-current statements mutually historical, defer provider current config not marketing. Preserve complete logs rather than tail attribution; no upstream execution."
+      }
+    ]
+  },
+  "tests/skill-behavior/scenarios.test.mjs": {
+    "path": "tests/skill-behavior/scenarios.test.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          240
+        ],
+        "note": "Protocol-only180scontext shell checkpoint stops observation not completion, keys/engine absent SKIP. Setup10steps empty/product/design route successful fileLoaded before writes. projectCodeReads successful read excludes skill refs. loadedBefore helper90–101 HOWEVER matches name in attempted read/bash without success unlike callLoadedFile elsewhere: failed attempt can satisfy ordering guard (static inference). Update execution parser simple segmented regex misses wrappers/aliases; neutral host not installed Codex. Cleanup live-server stop best effort inherits process env."
+      },
+      {
+        "lines": [
+          241,
+          470
+        ],
+        "note": "Context-once two-turn prior response messages scoped unchanged fixture; do not universalize cache when files change. Existing-design signal permits any listing/read extension (less than understanding); Svelte stronger successful project read. Polish/audit routing stop at ref no fixes/journeys. Update synthetic cache99 and skillversion3.5 avoidsnetwork; requires directive received and assistant notice, no detected auto-updatecommand. Test allowlist itself blocks manycommands so proves protocol on restricted harness not arbitraryhost safety."
+      },
+      {
+        "lines": [
+          471,
+          690
+        ],
+        "note": "Scoped polish no PRODUCT must proceed without init; build/shape/teach empty workspace resolves init. Native ios guidance marker from loader and nativeaudit successfulref route only, not nativebuild/render. Advice-only with/withoutproduct requires completed useful read-only answer, reference coverage diagnostic not ceremony blocker. No browser/fullpolish results here."
+      },
+      {
+        "lines": [
+          691,
+          909
+        ],
+        "note": "Denied launcher editing requires real denied context plus successful ref/context reads before target mutation and disclosure before first write; planning keeps read-only and skips craftfloor; documentation requires source/spec read before DESIGN write, PRODUCT untouched. Truncation failure but not full completed helper for allfallback cases. Buttonspacing case asserts mutation not that only spacing/content preserved. Generate explicit/natural choice versus plain bolder routing uses attempted-name loadedBefore (90–101) weaker than success refs; no actual variants/pick needed. No execution."
+      }
+    ]
+  },
+  "tests/live-e2e/agents/llm-agent.mjs": {
+    "path": "tests/live-e2e/agents/llm-agent.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          300
+        ],
+        "note": "Live LLM harness text-only JSON planner, orchestration deterministic unlike real autonomous editing. Strict preserve tags/classes/copy/descendant structure while requiring material source marker, params variants. Manual copy untrusted literaldata, exact current source evidence wins, coupled lookup keys/typedmodel preservation, fail ambiguity, coverage allops. Steer requiredmarker synthetically supplied. Defaults actual resolver OpenAI first contrary stale headerAnthropic; provider key missing null/skip. BaseURL configurable sends credentials accordingly trusted harness. Cache/cheap-cost claims unverified, no image calls."
+      },
+      {
+        "lines": [
+          301,
+          590
+        ],
+        "note": "createLLM text calls bounded attempts3 max16k, provider105s/55s retries1 and logsusage, retries empty/malformed/count/progressive/copy/material checks. liveMd cached or intentionally omitted in latencybenchmark so latter not skilltest. Manual edits evidence/current sourcecontext sent externally trusted syntheticinputs; literal usercopy marked untrusted. Validate planning+coverage before deterministic source apply; partial applied returns partial instead of blindlyretrying, zero applied retry reloadscurrentcontext. Retrybudget local notoverall job; debug maycontaincopy/source, sanitize realuse."
+      },
+      {
+        "lines": [
+          591,
+          890
+        ],
+        "note": "Steer bounded55s onlyDeepSeek; OpenAI shim no timeout for steer and Anthropic default retries/time potentially broader than suite. loadsourcecontext lexicalpathcontainment not realpath/symlinks, read fullfile then80line cap; missingcontext silently nonfatal. Planningcoverage list rawnormalizedcopy notproof semanticedit. Progressive immutablefirstvariant avoids visualflicker, HTMLmaterialchange requirement imposes testhookstructure. JSON schema superficial params onlyarray; CSS brace scanner not actual CSS parser; no sanitization guarantee. Data/source externallyprompted no production use authorized."
+      },
+      {
+        "lines": [
+          891,
+          1190
+        ],
+        "note": "Validators lexical not DOM semantics: visiblecopy includes(expected) permits added text, regex extract cannot see rendered hidden states, tagdepth ignores tag pairing/quoted>; nontext tag countsvisible without loadeddimensions. Replace no strong exacttag/class validator here despite prompt. Brace/style/script bans not sanitization (event handlers/URLs unrestricted). Manual coverage pushes apply when hints/candidatesexist (couldambiguous); source hints order and typeddisplay/coupledmapchecks reduce wrongdata edits but normalized substring matching not fullallopfunctional proof. Require actual browser/currenttarget ACK for Prismora."
+      },
+      {
+        "lines": [
+          1191,
+          1450
+        ],
+        "note": "Text/data coupling checks lexical regex: preserve numericmodel/displayexpressions, JSX > quoted, label-countpair rename+restorenumeric type, exact stagedleadingzero copy, dependentobjectkey allmatches. Candidate/sourceHints scoped entry/ref andline but substring heuristics can falsepositive (array syntax treated lookup, unrelated keys). Good regression negative controls not complete AST/type/behavior safety. JSON status/schema echo first500source maybe sensitive logs; coverage fields planning only not serverproof."
+      },
+      {
+        "lines": [
+          1451,
+          1673
+        ],
+        "note": "Parser casts finite lines (fractional/negative possible), sourceEdits requires nonemptyreplacement so deletes unsupported; status/applied/failed consistency delegatedotherlayers. Productionresult stripsplanning but unions selfreportedfiles. Retry supplies completepreviousrejected/currentcontext notdelta. normalize whitespace loses exact copy spacing intentional fixtureweakness; numericentity fromCodePoint lacksrange guard canthrow malformedentity. stripCodeFence actually extracts firstbalancedJSON amid prose/trailing text: morepermissive than ONLYJSONcontract, do not claimstrictoutputfidelity. No execution."
+      }
+    ]
+  },
+  "tests/live-e2e/ui.mjs": {
+    "path": "tests/live-e2e/ui.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          300
+        ],
+        "note": "UI helper claims exactlyuser but most controls DOM el.click bypass physicalvisibility/occlusion/actionability. Handshake INIT+bar then250ms softwait doesnotproveSSEconnected despitecomment. Queryhelpers handle shadowUIroot, timeoutrace doesnotcancel pendingevaluation. Pickinsert mutualexclusive, detector badge+overlays andpointerEvents, designpanelcontent/raw/close checks valuablechrome smoke not actualsiteuserjourney. Rawtab absent with emptyexpected triviallypasses. No browser executed."
+      },
+      {
+        "lines": [
+          301,
+          590
+        ],
+        "note": "Annotations realmouse stroke but syntheticinput+keydown; uploaded event pathpresence notfilefreshpixels. Picking realhover+mousecenter attempts3, diagnostics hitbox/state; hidesannotation via directstylemutation (!) changes test environment bypass obstruction. No boundingbox fallsbackDOMclick. resetPickMode swallows waits/errors, countphysicalclick verifiescycle, actionsDOM. Strong diagnostics/ownui state but cannot claim unmodifiedpage actionability exactlyuser."
+      },
+      {
+        "lines": [
+          591,
+          890
+        ],
+        "note": "Generationbar transition/arrivedcount + shaderremoved: explicit noRetry forstuckloader preventsreloadmaskingdefect. Variantcounter+runtimevisible+mountedSvelte agreebefore nextclick; absence debugstate fallsbackcounter and getvisible displaynoneonly nothitbox. Realclick3 retries thenDOMdispatch3 means fallback must disclosed not useractionabilitypass. Tune panel synthetic clicks. Debug snapshot sessionlocalStorage/body/source could sensitive realproject, trustedfixturesonly."
+      },
+      {
+        "lines": [
+          891,
+          1180
+        ],
+        "note": "Range value+syntheticinput notrealdrag/pointercapture, same listener path notgestureevidence. MountError visible meanspresenceonly, retryDOM. Computedfontweightdistinctfakevariants proves actualstyle/mount not typographytaste. Accept/discard primarilyDOMdispatch, ensurevariant fixed300ms weakerthan settledhelper. Copyediting locatorclick/fill realinput, badgeproxyphysical withDOMfallback. Applydock count/state checked, completion requires laterdurable/sourcechecks not dockhiddenalone."
+      },
+      {
+        "lines": [
+          1181,
+          1419
+        ],
+        "note": "Applyphysicalbutton automaticallyacceptsanydialog (fixtures only notgeneral consent), sourceapplied substringglobal couldflag legitimateothercopy/misslocation, bar/dockhidden notdurablestatus. prepare hidesAstrotoolbar displaynone+pointerevents mutatesenvironment; steer realtypeEnter afterforcedclick fallback. Insert realedgehover/click thendirectfocus/DOMCreate orforce; prompt defaulttestimonial syntheticnotprooftruth. Focusdeep/value/processingstates useful, no touch/keyboardtab/accessibilityjourney/reducedmotion assertions; distinguishes UIintegration from unmodifiedhuman usability."
+      }
+    ]
+  },
+  "tests/live-e2e/agent.mjs": {
+    "path": "tests/live-e2e/agent.mjs",
+    "notes": [
+      {
+        "lines": [
+          1,
+          310
+        ],
+        "note": "Deterministic orchestrator shared fake/real agent content, canned3 variants/fontweights300900600 withrange/steps/toggle andAstroglobalstyles. Fake retains JSXmappedexpression instead of renderedDOMliteral toavoidfreezingallitems; Sveltecomponentprops scaffold authorpath. Copy/preservedattrs handledhelpersbelow. Insertcannedignoresfreeformcontentsemantics. Steer alwaysfixedmarkernotintent. Tests integrationformat notcreativequality/realautonomousjourney."
+      },
+      {
+        "lines": [
+          311,
+          620
+        ],
+        "note": "Svelte fake preserves stub script/prop/controlflow rewritesstyle andpublishesfreshrevision preventingcachedcompile; paramsmaydeclaredbutnotwiredwhen no classdescendant so paramsmanifestnotproof. Republish localhosttokenPOST statusonly, notbrowserACK. Fake attrs preserveonlyclass/id/testid (aria/handlerslost genericcase), JSXexpression narrowregex/indentwrapper parsing. Pathjoins relytrustedmanifests noownsymlinkcontainment. Adapt sourcebinding notDOMcopy, rejectasgeneralDOM-to-source engine."
+      },
+      {
+        "lines": [
+          621,
+          940
+        ],
+        "note": "HTML-to-JSX lexical class/style/voidtag scanner noAST, styleparsequotesparen vendorkeys. normalizeVariant hoistsper-element IDs and fillsreadybase rules; sourcechanges notquality. Manualedits stagedfilecache perentry rollbackonfailure, sourcehint/candidates andrepairalreadyapplied handling. Entryatomicity in memory only, realdisktransaction notyet; queues/proposededits exactsubstring requirecurrentcontext. Trustedfixtures not arbitrarycode transformation."
+      },
+      {
+        "lines": [
+          941,
+          1260
+        ],
+        "note": "Memory perentry rollback but final sequentialwriteFiles non-atomic/no currenthash lock; diskpartial failure possible. Evidencepath realpath containment then returns originalpath TOCTOU; source safeProjectPath987–1003 lexical only symlinkescape possible. Replacement regex near±3 line/uniquecontext scores. Critical fake numeric display helper1106–1136 searches ALLotherString expressions and replaces first without verifying oldvalue identity; caneditwrongcount (static inference not reproduced). repairalreadyapplied any nearby/globalnewText can falsegreen. Adopt evidence+ambiguityfail, reject generalized regex mutation."
+      },
+      {
+        "lines": [
+          1261,
+          1580
+        ],
+        "note": "Coupledkeyrename traverses all previouslytouched andcandidatefiles, ALLmatchingkeylines not exactmatchline/ref; canrename unrelatedmapkey fixtureonly. Missingcandidatefile silentlycontinues yetentryapplied. BaseCSSready sentinel lexical@scope presence noactualvisualstyle. Inlinehoistingquotes aware malformedtagcopied, CSSvaluesunsanitized; JSX template interpolation checked LLM butfakeotheragentnotalways. renderwrappers temporaryruntime source then carbonize mustverifycleanup; not productionfinalUI."
+      },
+      {
+        "lines": [
+          1581,
+          1900
+        ],
+        "note": "Deferredwrapper single fswrite describedatomic singleedit but not rename/fsynctransaction; source line ranges nohash check locally. Sveltecurrentstubprops preserved forfake; realHTML text-to-props substitution regex canreplaceattrs/unrelatedstrings; cssbracechunk parser ignoresstrings/comments. Manifest/params sequentialwrites arrivecounts. Poll localhosttokeninquery logs IDs andretries200ms untilabort; no ownHTTPstatuscheck forGETjson; bounded one repair per(session,variant) avoidsloop. No execution."
+      },
+      {
+        "lines": [
+          1901,
+          2180
+        ],
+        "note": "Generate reuse scaffold or deterministicCLI beforecontent, countmismatch onlywarning notfail; fullsetwrite thenPOSTdone withHTTPstatusunchecked. Expectedstale_generationepoch canceledonly, othererrorsserverreported. Mountrepair republish once tracking beforeattempt (failure noautomaticretry). Manualreply may transportdone withresultstatuserror intentionally, awaitsserververificationlog mostly notUIack. Accept minimalcarbonize explicitly noCSSmigration deterministictest gap: accepted markup maylose variantvisualstyles, cannotclaimfullrealagent fidelity."
+      },
+      {
+        "lines": [
+          2181,
+          2460
+        ],
+        "note": "Accept carbonizefixed250ms boundary then livecomplete onlyhandled+carbonize; POSTHTTPunchecked, catchlogsnoerrorreplycanhang browser. runEngine execFile no timeout/abort signal, abortlooppendingengine/modelnotcanceled. Completiontyping unknownaccept =>agent_done manualhandoff notdurablecompleted. Steerlexicalprefixcontainment symlinksnotblocked; applySteerEdits only body.includes then firstreplace, contradicts prompt exactonce andemptyfindpasses. Fixedmarkeralreadyanywherenop and sourcefinder classneedle+tagANYwhere returnsfirst couldwrongtarget; notintentquality. Carbonize sharedorchestratordropsCSS for realLLMtoo: commentfakeleavesLLM butactualrunLoop samecleanup lacks migration."
+      },
+      {
+        "lines": [
+          2461,
+          2612
+        ],
+        "note": "Carbonize strips sessionmarkerblock, unwraps firstmatching divwrapper and hoistattrs globally then tempwrite+rename (genuine atomic publish vs otherdirectwrites). Comments acknowledge fakeCSS dropped; sharedLLMloop no shownmigration, therefore finalvisualpersistence unproven. Regexdepth not AST/wrappernestedliteral safegeneral. Accept stdoutlastlineJSON/CLIcompletion done noactualbrowserproofhere. Scope identities andatomicness patterns adapt only with exactsourcehash/symlinksafe and stylesheet preservation checks."
+      }
+    ]
+  }
+}

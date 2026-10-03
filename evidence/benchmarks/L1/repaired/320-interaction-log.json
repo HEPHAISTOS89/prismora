@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "kind": "browser-interaction-log",
+  "viewport": 320,
+  "steps": [
+    {
+      "id": "initial",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Open repaired local prototype",
+      "expected": "Real content, no document overflow or code error",
+      "observation": "Actual repaired page fits viewport and loads without code error.",
+      "artifact_paths": [
+        "320-initial.json"
+      ]
+    },
+    {
+      "id": "intention",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Fill intention input",
+      "expected": "Actual timer context reflects chosen task",
+      "observation": "Chosen task appears in actual session context.",
+      "artifact_paths": [
+        "320-intention.json"
+      ]
+    },
+    {
+      "id": "duration",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click5min",
+      "expected": "Selected duration has pressed state and actual time05:00",
+      "observation": "5-minute state selected and rendered.",
+      "artifact_paths": [
+        "320-duration.json"
+      ]
+    },
+    {
+      "id": "start",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click Commencer",
+      "expected": "Actual countdown runs and pause is available",
+      "observation": "Actual timer decremented after a real interval; pause available.",
+      "artifact_paths": [
+        "320-start.json"
+      ]
+    },
+    {
+      "id": "pause",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click pause",
+      "expected": "Session paused with resume control",
+      "observation": "Paused state and resume control rendered.",
+      "artifact_paths": [
+        "320-pause.json"
+      ]
+    },
+    {
+      "id": "reset",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click reset",
+      "expected": "Clock returns to selected duration and start",
+      "observation": "5-minute state restored.",
+      "artifact_paths": [
+        "320-reset.json"
+      ]
+    },
+    {
+      "id": "note",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Fill optional next action",
+      "expected": "Editable local note remains visible, no server action",
+      "observation": "Actual local textarea contains chosen next action; not a saved backend record.",
+      "artifact_paths": [
+        "320-note.json"
+      ]
+    },
+    {
+      "id": "empty",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Submit empty email",
+      "expected": "Specific error and invalid state",
+      "observation": "Empty-field error gives recovery.",
+      "artifact_paths": [
+        "320-empty.json"
+      ]
+    },
+    {
+      "id": "invalid",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Correct with invalid email",
+      "expected": "Specific format error, still editable",
+      "observation": "Invalid format rejected.",
+      "artifact_paths": [
+        "320-invalid.json"
+      ]
+    },
+    {
+      "id": "valid",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Fill synthetically valid email and submit",
+      "expected": "Truthful local-only outcome",
+      "observation": "No real enrollment claimed; no submit/request query observed.",
+      "artifact_paths": [
+        "320-valid.json"
+      ]
+    },
+    {
+      "id": "reload",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Reload actual page",
+      "expected": "Intention and note really clear, no false persistence",
+      "observation": "Local intention/note empty after reload.",
+      "artifact_paths": [
+        "320-reload.json"
+      ]
+    },
+    {
+      "id": "reduced",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Enable reduced-motion",
+      "expected": "Preference honored with no running decorative animation",
+      "observation": "Reduced-motion preference active; no running animation.",
+      "artifact_paths": [
+        "320-reduced.json"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "method": "GET",
+      "path": "/examples/flowmind-pilot-repaired.html",
+      "queryKeys": []
+    },
+    {
+      "method": "GET",
+      "path": "/assets/optical-prism-v1.png",
+      "queryKeys": []
+    },
+    {
+      "method": "GET",
+      "path": "/examples/flowmind-pilot-repaired.html",
+      "queryKeys": []
+    },
+    {
+      "method": "GET",
+      "path": "/assets/optical-prism-v1.png",
+      "queryKeys": []
+    }
+  ],
+  "errors": []
+}

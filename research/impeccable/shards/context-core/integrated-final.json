@@ -1,0 +1,10 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "fully_reviewed_verified": 57,
+  "newly_integrated": [
+    "crates/context/src/palette_data.rs",
+    "crates/context/src/question_page.rs",
+    "crates/context/src/serve_question.rs"
+  ],
+  "generated_bundle_unverified": "crates/context/assets/component-review.js"
+}

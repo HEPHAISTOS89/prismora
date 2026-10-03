@@ -1,0 +1,12 @@
+{
+  "id": "ev-8e363985d15b4c53",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.867901+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R10",
+  "path": "benchmarks/RESULTS.md",
+  "sha256": "31ed4f7a7f745a630ae7181177fd8e0e1fb0913ff5708d8e05e02f8062959aec",
+  "bytes": 5624,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

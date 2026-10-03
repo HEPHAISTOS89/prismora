@@ -1,0 +1,12 @@
+{
+  "id": "ev-99dc45de344e415c",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.587359+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R8",
+  "path": "evidence/forward-tests/runtime-forward/REPORT.md",
+  "sha256": "03f6b945eaf2f4c31ee742d8985fc16d1cb619a4945c80a9f007181fa5c934b0",
+  "bytes": 4496,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

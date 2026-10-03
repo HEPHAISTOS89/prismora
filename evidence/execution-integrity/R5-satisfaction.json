@@ -1,0 +1,11 @@
+{
+  "id": "R5",
+  "text": "Actually test Prismora on isolated Admin and Creator portal copies: interactive journeys, forms, errors, mobile, rendered component inspection, repairs and exact coverage/limitations; no Production mutation",
+  "proof": "command",
+  "optional": false,
+  "status": "satisfied",
+  "evidence": [
+    "ev-dda5a21d90234398"
+  ],
+  "note": "Recheck current external original and isolated portal checkouts before publication; external state is not covered by literal repository watch paths; actual exit0 evidence; narrow scope and unchanged source snapshots retained"
+}

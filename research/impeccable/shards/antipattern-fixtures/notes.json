@@ -1,0 +1,1289 @@
+{
+  "tests/fixtures/antipatterns/astro-inset-shadow-stripe.astro": {
+    "path": "tests/fixtures/antipatterns/astro-inset-shadow-stripe.astro",
+    "note": "Astro inline style positive colored inset 3–5px single-edge shadows: tokens, hex/named/rgb/OKLCH, trailing inset, optional lengths; negatives neutral/currentColor/state/hairline/wide/blur/artwork/comment. Labels Important/CascadeOverride/ColorFirst under pass reveal known static parser limitations, not aesthetic absolution; no evaluated oracle/assertion in fixture. Useful CSS order/cascade regressions, colored stripe only context-sensitive design warning.",
+    "reviewed_ranges": [
+      [
+        1,
+        100
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/blinking-cursor.html": {
+    "path": "tests/fixtures/antipatterns/blinking-cursor.html",
+    "note": "Hero opacity-stepped block/glyph/underscore blinking intended flag; editable/textbox caret, below-fold, dot/spinner/word/large panel intended pass. Shapes/animation property/viewport/editable roles distinguish decorative terminal trope from real cursor; actual reduced motion/flash impact not asserted. Monospace not inherently slop.",
+    "reviewed_ranges": [
+      [
+        1,
+        106
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/body-text-viewport-edge.html": {
+    "path": "tests/fixtures/antipatterns/body-text-viewport-edge.html",
+    "note": "Documented rendered oracle p/li >40 chars >50%viewport within16px edge, normal flow, transparent own background, outside nav/header; escape full-width paragraph/list positives and padded/short/nav/header negatives. Section-own background example describes paragraph-own background exclusion imprecisely; rendered rect required. Useful readability margin diagnostic, not universal full-bleed prohibition.",
+    "reviewed_ranges": [
+      [
+        1,
+        90
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/border-baseline.html": {
+    "path": "tests/fixtures/antipatterns/border-baseline.html",
+    "note": "Paired colored 3–5px side/top/bottom card stripes vs neutral/thin/uniform/status/tab underline/thick16px compositional bands. Square top/bottom are named flag and described trope but physically in pass column: fixture grouping conflict; use explicit runner oracle, not column alone. Hue/radius/thickness signatures do not prove poor design when semantic severity/state/brand use justified.",
+    "reviewed_ranges": [
+      [
+        1,
+        244
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/buried-raster.html": {
+    "path": "tests/fixtures/antipatterns/buried-raster.html",
+    "note": "Near-opaque .95/.96 wash over URL raster or opacity.04/.05 img/texture intended flags; photo tint.45, texture.6, no-raster, multiply blend negatives. CSSlayer order/opacity raster integration useful cost-versus-visible-value diagnostic. Referenced asset availability and actual pixel visibility not proved; deliberate subtle textures can be valid. No assertions.",
+    "reviewed_ranges": [
+      [
+        1,
+        39
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/clipped-overflow-container.html": {
+    "path": "tests/fixtures/antipatterns/clipped-overflow-container.html",
+    "note": "Positive positioned dropdown/tooltip/flyout needing escape clipped by hidden/clip; negative static,visible,scroll,inside badge/shine/crop/mockup,carousel/next-item/split intentionally clipped. Bounds+semantic need-to-escape useful real defect candidate, but names/shapes not actual click journey and invisible carousel controls need separate accessibility check. No assertion or working open/close behavior.",
+    "reviewed_ranges": [
+      [
+        1,
+        104
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/codex-grid-1d-pass.html": {
+    "path": "tests/fixtures/antipatterns/codex-grid-1d-pass.html",
+    "note": "Three all-negative single-axis gradient rules: dotted5px rule,4px progressrail,80px repeated lines. Intended exclusion differentiates 1D structural treatment from two-axis decorative wallpaper. Being2D does not intrinsically mean slop; no executable oracle here.",
+    "reviewed_ranges": [
+      [
+        1,
+        21
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/color.html": {
+    "path": "tests/fixtures/antipatterns/color.html",
+    "note": "Rich positives/negatives for actual text/background contrast, grayscale-on-chromatic, pureblack/purple/gradient style tells. Important render-faithful regressions: color-mix ingredient is not stop, alpha compositing, currentColor+var known vs unknown abstention, shorthand background:none resets, clipped-text gradient fill not backdrop, URL background unknown, emoji multicolor. Styled links/buttons/chips contrast covered vs plain-link and sub9px exempt (detector pass does NOT mean accessibility pass). Fixed palette taste bans purple/pureblack rejected as universal. fixture labels/comments plus data-test selectors only; actual rule assertions outside shard.",
+    "reviewed_ranges": [
+      [
+        1,
+        292
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/cramped-padding.html": {
+    "path": "tests/fixtures/antipatterns/cramped-padding.html",
+    "note": "Per-axis padding vs fontsize/lineheight containedtext positives2–4px, asymmetric1px vertical/4pxhorizontal,24pxheading8px explicitly currently missed, code2px. Negatives compact badges/inlinecode vs comfortablecard/pre/button/input and proportional large type. Useful scale-aware measured fit not fixed8px taste floor; input unlabelled, buttons inert; no interaction assertions.",
+    "reviewed_ranges": [
+      [
+        1,
+        228
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/cream-palette-tailwind.html": {
+    "path": "tests/fixtures/antipatterns/cream-palette-tailwind.html",
+    "note": "Positive warm offwhite via bg-amber-50 utility class deliberately no runtime CSS, tests class-list fallback. Utility identity only predicts palette; no rendered defect or originality evidence. Reject cream hue as universal slop.",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/cream-palette.html": {
+    "path": "tests/fixtures/antipatterns/cream-palette.html",
+    "note": "Warm#f5efe2 Georgia page asserted generic cream tell; readable60ch1.6 paragraph itself not defect. Narrow static taste signature, not bad design evidence; context/brand and execution matter.",
+    "reviewed_ranges": [
+      [
+        1,
+        16
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/css-in-prose-should-flag.html": {
+    "path": "tests/fixtures/antipatterns/css-in-prose-should-flag.html",
+    "note": "Gradient-clipped purple heading real style block, inline attrs and Tailwind classes positives; carrier scoping contrast with documentation fixture. Useful applied-vs-mentioned distinction; gradient style not intrinsic poor quality. No assertions.",
+    "reviewed_ranges": [
+      [
+        1,
+        35
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/css-in-prose-should-pass.html": {
+    "path": "tests/fixtures/antipatterns/css-in-prose-should-pass.html",
+    "note": "Negative docs/changelog/code/pre/comments merely describing gradient/purple/pulse/stripe CSS and utilities must not flag source scan. Strong useful false-positive exclusion: scan actual styling carriers not rendered prose. Passing here only these detectors, not wholepage palette/type.",
+    "reviewed_ranges": [
+      [
+        1,
+        77
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/cssinjs-should-flag.tsx": {
+    "path": "tests/fixtures/antipatterns/cssinjs-should-flag.tsx",
+    "note": "Styled-components template/member/parenthesized component,Emotion css and objectstyle positives stripe/pureblack/gradient/bounce/layout transition/Inter. Box undefined fixture not compiled; extract syntax carriers rather than assume workingapp. Runtime no assertions, popularfont taste claim not adopted.",
+    "reviewed_ranges": [
+      [
+        1,
+        44
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/cssinjs-should-pass.tsx": {
+    "path": "tests/fixtures/antipatterns/cssinjs-should-pass.tsx",
+    "note": "Karla neutralcards/darkhero,opacity/transform transitions negative CSS-in-JS pair. Scope supported template grammar; no rendered contrast/performance oracle. All declarations not actual components mounted or journey tested.",
+    "reviewed_ranges": [
+      [
+        1,
+        25
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/dark-gradient-ground.html": {
+    "path": "tests/fixtures/antipatterns/dark-gradient-ground.html",
+    "note": "OKLCH/hex gradient transparentbody ground analyticcontrast positives dimdirect/nested and lightink-on-translucentlight; negatives readableink,raisedsolid,darkonfrosted,opacityzero. Missing-image-backed panels expected ABSTAIN not PASS, avoid unknownpixels assumptionwhite or lowergradient. Alpha composition/background actualpaint mandatory.",
+    "reviewed_ranges": [
+      [
+        1,
+        126
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/dark-theme-modern-color.html": {
+    "path": "tests/fixtures/antipatterns/dark-theme-modern-color.html",
+    "note": "Contrastcases OKLCH fractional, srgb,color-mix,P3,LCH,inherit/currentcolor known surfaces; dim/light failures and readable matches. Unknownrec2020 or imageabovegradient must terminate/abstain, not skiptoplayer and inventground. Unknown not accessibilitypass; filenames missingassets. No actual ratios/exec assertion here.",
+    "reviewed_ranges": [
+      [
+        1,
+        131
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/design-system.html": {
+    "path": "tests/fixtures/antipatterns/design-system.html",
+    "note": "Token context consistency cases unsupportedPoppins/hotpink/cyan/teal/radius18/font12.5/googlefontsource versus allow display/generic/relativefont/token/alpha/nearcolor/ramp/zero/pillradius. Explicit injected DESIGN.md prerequisite missing here browser onlyglobal; expected sourcecontext from external harness. Valuable brand-contract drift only when actual agreed tokens known, not Poppins blacklist; alpha exemptions not contrast proof.",
+    "reviewed_ranges": [
+      [
+        1,
+        83
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/edge-flush-cards.html": {
+    "path": "tests/fixtures/antipatterns/edge-flush-cards.html",
+    "note": "Browser-only scrollclip geometry positive620px panel vs600 viewport cards protrude4px with16leftgutter; negatives symmetric, deliberately midcardpeek,plaincontent. Useful asymmetric tiny accidental crop versus intended scrollaffordance; must scroll and measure current clip position. No working oracle assertion.",
+    "reviewed_ranges": [
+      [
+        1,
+        67
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/em-dash-entities.html": {
+    "path": "tests/fixtures/antipatterns/em-dash-entities.html",
+    "note": "Repeated emdash encoded &mdash; prose positive decodeentitycount; copy editing style heuristic only, not evidence AI authorship or unprofessional punctuation.",
+    "reviewed_ranges": [
+      [
+        1,
+        17
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/external-styles.css": {
+    "path": "tests/fixtures/antipatterns/external-styles.css",
+    "note": "Linked CSS stripe/roundedaccent/Inter positives vs neutral/uniform/squaretop negatives. Styles sourcecarrier regression with pairedlinked HTML; squaretop statedpass conflicts newer border-baseline squaretop flag, highlights oracle version drift. Fontpopularity notdefect.",
+    "reviewed_ranges": [
+      [
+        1,
+        51
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/extreme-negative-tracking.html": {
+    "path": "tests/fixtures/antipatterns/extreme-negative-tracking.html",
+    "note": "-0.06/-0.07em and-4px at64px crushing text positives versus optical-0.02em72px andnormal. Useful normalized spacing measurement candidate; actual fontglyph readability/intent require rendering, display can intentionally overlap.",
+    "reviewed_ranges": [
+      [
+        1,
+        29
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/first-viewport-column-overflow.html": {
+    "path": "tests/fixtures/antipatterns/first-viewport-column-overflow.html",
+    "note": "Openingtwo columns right1600filler farpastfold versus shortleft positive; balancedcolumns andsingle1400hero negatives. Strong geometry imbalance clue not universal one-screen rule: editorial sidebar or operational feed may intentionally extend. Viewport/no actualrenderassertion.",
+    "reviewed_ranges": [
+      [
+        1,
+        55
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/flat-type-hierarchy.html": {
+    "path": "tests/fixtures/antipatterns/flat-type-hierarchy.html",
+    "note": "Explicit data-expect/data-case mixed role fontsizecompressed18/16/15/14,21/19/17,repeat representative sizes positives; visibleariahidden counts. Negatives dense session/issue lists, hidden/contentvisibility/unpainted emptycontainers, oneoffchrome notdominant,48/30/22/16 document. Adopt role+usage weighting and paintvsaccessibility distinction, not force marketing display scale on ops; metadata11px still independentreadabilityquestion.",
+    "reviewed_ranges": [
+      [
+        1,
+        129
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/flush-against-border.html": {
+    "path": "tests/fixtures/antipatterns/flush-against-border.html",
+    "note": "Rendered boundary+descendanttext versus directtext cramped rule; positives fullborder/background/outline/oneedge zero inset. Negatives no boundary/toponly adequate,margins orinnershell inset,samebackground child,image-only,marquee/scene child owns textpad. Valuable actual glyph/container geometry and painted boundary instead of padding declaration. No oracle execution and labels11px separate readability.",
+    "reviewed_ranges": [
+      [
+        1,
+        483
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-cssinjs/components/FeatureGrid.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/FeatureGrid.tsx",
+    "note": "styled threecards stripe/purpleglow/bounceemoji/widthtransition/lowgray darksurface plus genericsecurity/performance claims. Source dependency discovery and carrier extraction useful; no keyframes bounce declared, claims dummy, function noactions; no actuallayout oracle.",
+    "reviewed_ranges": [
+      [
+        1,
+        58
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-cssinjs/components/GlobalStyle.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/GlobalStyle.tsx",
+    "note": "createGlobalStyle reset Inter/pureblack/white positives by taste vocabulary. Global declarations require reachable render context; black/Inter alone notwrong; no assertions.",
+    "reviewed_ranges": [
+      [
+        1,
+        18
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-cssinjs/components/Hero.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/Hero.tsx",
+    "note": "Styled hero gradientMontserrat64px,purpleglow CTA/gray subtitle and genericfuturecopy. CTA has nohandler actual inert fixture, no backend; assess copy specificity/contrast/action separately from palette stereotype.",
+    "reviewed_ranges": [
+      [
+        1,
+        61
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-cssinjs/components/Testimonials.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-cssinjs/components/Testimonials.tsx",
+    "note": "Gradienttitle roundedindigo-left quote card and mutedauthor; fabricateddemoquotedpeople explicitly fixture notproof/socialcredibility to reuse. CSScarrier positive pattern, no trustedtestimonials or runtime assertions.",
+    "reviewed_ranges": [
+      [
+        1,
+        53
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-cssinjs/next.config.js": {
+    "path": "tests/fixtures/antipatterns/framework-next-cssinjs/next.config.js",
+    "note": "Compiler styledComponents option module.exports adapterconfig fixture. No visualfault itself; imported-source framework support, no build execution.",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-cssinjs/pages/_app.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-cssinjs/pages/_app.tsx",
+    "note": "Next pages wrapper ThemeProvider +GlobalStyle, declaredtheme colors/fonts butcomponents hardcodemanyvalues. Import closure/token discovery only; theme presence notcoherenceproof.",
+    "reviewed_ranges": [
+      [
+        1,
+        27
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-cssinjs/pages/index.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-cssinjs/pages/index.tsx",
+    "note": "Composes Hero FeatureGrid Testimonials crossfile scan root; no directstyle or ownoracle. Requires followreachableimports, not assume allprojectCSSaffects page.",
+    "reviewed_ranges": [
+      [
+        1,
+        13
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/app/globals.css": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/app/globals.css",
+    "note": "GlobalRoboto pureblack/white andlinkinherit reset fixture carrier; popularfont/black notintrinsicfault, dependsresolvedstyles/rendering.",
+    "reviewed_ranges": [
+      [
+        1,
+        18
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/app/layout.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/app/layout.tsx",
+    "note": "Next App metadata AnalyticsDashboard,globalcssimport/htmlbody Reactchildren adapter fixture; no defect intentionally inside alone.",
+    "reviewed_ranges": [
+      [
+        1,
+        19
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/app/page.module.css": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/app/page.module.css",
+    "note": "Flexsidebar/main32padding,3columncards,no responsive; gradient-clipped28title positive signature. Resolve CSSmodulebindings to actualDOM; no colorscontrast heuristic on invisibletransparentfill.",
+    "reviewed_ranges": [
+      [
+        1,
+        25
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/app/page.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/app/page.tsx",
+    "note": "Dashboard composition Sidebar StatsCard synthetic$48290/users/orderschanges. CSS module reachability and prop/style branch exercise; no live data/persistence/actions, current amounts notclaims.",
+    "reviewed_ranges": [
+      [
+        1,
+        19
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/components/Sidebar.module.css": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/components/Sidebar.module.css",
+    "note": "240wide darksidebar colored3pxrightborder andgray nav; hover increasescontrast. Diagnostic stripe but semanticnav boundary justifiedpossible; smallscreen width+3cols needrealbrowser checks.",
+    "reviewed_ranges": [
+      [
+        1,
+        38
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/components/Sidebar.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/components/Sidebar.tsx",
+    "note": "Maps emoji navhref# allsame placeholder noactualnavigation; useful label/actionjourney defect ifbuiltproduct notfixture. CSSmoduleimport sourcebinding, no assertion.",
+    "reviewed_ranges": [
+      [
+        1,
+        24
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/components/StatsCard.module.css": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/components/StatsCard.module.css",
+    "note": "Stripe4px,purpleglow,widthtransition,Inter number,uppercasemetadata semantic green/redchanges. Taste tells mixed withlegit financial data hierarchy; widthtransition candidateperformance not proven slow.",
+    "reviewed_ranges": [
+      [
+        1,
+        34
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/components/StatsCard.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/components/StatsCard.tsx",
+    "note": "Branch change.startsWith+ selects positive green otherwise negative red; zero/unknown wouldmisclassify beyondsyntheticfixtures. Module/source prop extraction notbusinessruleproof.",
+    "reviewed_ranges": [
+      [
+        1,
+        21
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-modules/next.config.mjs": {
+    "path": "tests/fixtures/antipatterns/framework-next-modules/next.config.mjs",
+    "note": "Empty Next config export; adapter/package boundary only, no visualassertion ordefect.",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-tailwind/app/globals.css": {
+    "path": "tests/fixtures/antipatterns/framework-next-tailwind/app/globals.css",
+    "note": "Tailwind directives/cssvariables globalgraygradientground andInter. Mustresolve cssvars/shorthand ratherthancolortokens aspaint; no fontban adoption.",
+    "reviewed_ranges": [
+      [
+        1,
+        20
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-tailwind/app/layout.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-tailwind/app/layout.tsx",
+    "note": "Next/font/google Inter injection+defaultcreate-next metadata; can flag uneditedmetadata/content specificity ratherthanpopularfont. No fontfetch/build proof.",
+    "reviewed_ranges": [
+      [
+        1,
+        22
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-tailwind/app/page.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-tailwind/app/page.tsx",
+    "note": "Nextstarter copiededitinstruction/fixedbanner plusgradienthead/genericFastScalableSecure features/pricing. Responsiveutility variants important for correcteffectiveviewportscan; marketingclaims synthetic andnojourneys here. Fixtureintendedbadpatterns noassertion.",
+    "reviewed_ranges": [
+      [
+        1,
+        50
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-tailwind/components/FeatureCard.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-tailwind/components/FeatureCard.tsx",
+    "note": "Utility stripe/round/shadow/transitionall,bounceemoji,purpletitle/graybody positives reachablefrompage. UnknownutilityeffectiveCSS withoutbuild; graycontrast ormotion accessibility stronger than genre taste. No handlers/assertions.",
+    "reviewed_ranges": [
+      [
+        1,
+        15
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-tailwind/components/PricingCard.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-next-tailwind/components/PricingCard.tsx",
+    "note": "Conditionalhighlighted black/topstripe versuswhiteborder; gradientpriceandCTA plustransitionall hover-scale. Pricefeatures data props synthetic, GetStarted nohandler andbillingterms absent; detector branchscan doesn'tprove actual pricingflow.",
+    "reviewed_ranges": [
+      [
+        1,
+        35
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-next-tailwind/tailwind.config.ts": {
+    "path": "tests/fixtures/antipatterns/framework-next-tailwind/tailwind.config.ts",
+    "note": "Contentglobs allpages/components/app plusradial/conic background token extensions. Build/scan config notstyle applied; unused extendedvalue shouldnotcount asrenderedpattern.",
+    "reviewed_ranges": [
+      [
+        1,
+        20
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-vite/main.tsx": {
+    "path": "tests/fixtures/antipatterns/framework-vite/main.tsx",
+    "note": "React App withTailwind sideborderindigo rounded fixture; noReactDOMmount shown or CSS utility definitions. Framework/source discovery positive candidate only, no proof actualrender.",
+    "reviewed_ranges": [
+      [
+        1,
+        9
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/framework-vite/vite.config.ts": {
+    "path": "tests/fixtures/antipatterns/framework-vite/vite.config.ts",
+    "note": "Vite React plugin port8080 serveconfig; no visual defect/oracle itself. Do not execute justforanalysis.",
+    "reviewed_ranges": [
+      [
+        1,
+        9
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/gemini-tells.html": {
+    "path": "tests/fixtures/antipatterns/gemini-tells.html",
+    "note": "Imagehover scale1.05 CSS +Tailwind positive; static image andnonimagecardlift negative. Narrow style-signature excludes nonimage; hover zoom legitimate previews/gallery, cannot infermodelauthorship/slop. SVGdata rectangles inline noassetsquality oracle.",
+    "reviewed_ranges": [
+      [
+        1,
+        33
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/glow.html": {
+    "path": "tests/fixtures/antipatterns/glow.html",
+    "note": "Chromatic blurred halos on dark/light/unknown ground positive vs neutral/offset/shadow/smallblur/focusring negatives, OKLCH/HSL/hex/var/textshadow/multishadow. Important analytic exemption: opaquegradient coversimage known vs translucentgradient+image UNKNOWN. Useful effect-role differentiation/background composition, not universal ban onglow especially functional focus/status/art.",
+    "reviewed_ranges": [
+      [
+        1,
+        283
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/gpt-tells.html": {
+    "path": "tests/fixtures/antipatterns/gpt-tells.html",
+    "note": "Hairline+widediffuseshadow,repeatingstripes,2-axis tiledgradients andtheatercopy positives; softlowcontrastborder/offsetspreadshadow,plain/singleaxis/no-tiling/maskpatterns negatives. NestedOKLCH hue notshadowblur critical parserregression. Copywordtheater andwallpaper signature arecontextclues notAI attribution orqualityproof.",
+    "reviewed_ranges": [
+      [
+        1,
+        47
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/heading-rhythm.html": {
+    "path": "tests/fixtures/antipatterns/heading-rhythm.html",
+    "note": "Atleasttwo inverted h2–h4 abovegap0 below40 positives; firstheading/generousabove/near-equal/eyebrowcluster/smallcard<200px/bandedge negatives. Measure proximity tocorrect contentcluster andboundary roles, notjustCSSmargin. No renderassertions, chapterlabelallowed separatelykicker rulecontext.",
+    "reviewed_ranges": [
+      [
+        1,
+        85
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/hero-eyebrow-chip.html": {
+    "path": "tests/fixtures/antipatterns/hero-eyebrow-chip.html",
+    "note": "Uppercase/tracking/smalllabel immediatelyabove88pxhero positives div/span/pill/typedcaps/<60char; negatives untracked/farseparation/bare/h2excluded/24heading/applicationtabpanel. Good proximity+mode exemptions, notcategoricaleyebrowban: category/date/status caninformuser. pass-long-uppercase classname in flag intendedpositive, label notauthoritative alone.",
+    "reviewed_ranges": [
+      [
+        1,
+        202
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/hook-inline-ignore.html": {
+    "path": "tests/fixtures/antipatterns/hook-inline-ignore.html",
+    "note": "Roboto page20listitems deliberatelycomments old inline ignore inert; requireshook.json explicitexceptions. Waiver source policy fixture notfontdefectproof. No evaluated oracle; rule assertoutsidefixture.",
+    "reviewed_ranges": [
+      [
+        1,
+        56
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/icon-tile-stack.html": {
+    "path": "tests/fixtures/antipatterns/icon-tile-stack.html",
+    "note": "32–128px roundedsquarecontainer svg/emoji stackedaboveh3 positives gradient/solid/neutral; negatives circleavatar/16:9thumbnail/side-by-side/noicon/24tiny/200large. Useful redundantgenericicon repetition hypothesis only; square sizes not intrinsicallybad and content-proof specificity moreimportant.",
+    "reviewed_ranges": [
+      [
+        1,
+        247
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/image-backed-contrast.html": {
+    "path": "tests/fixtures/antipatterns/image-backed-contrast.html",
+    "note": "Pixels-required same-originSVG nearwhitebackground whiteinkflag/darkinkpass; fourteen preceding gradientdecoys wouldstarve12candidatecap unless collectorfiltersmodebeforecap. Adopt actualpixelswhenanalyticUNKNOWN and honesttruncation/selectioncoverage; no sampling resultsor ratios executedhere.",
+    "reviewed_ranges": [
+      [
+        1,
+        51
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/italic-serif-display.html": {
+    "path": "tests/fixtures/antipatterns/italic-serif-display.html",
+    "note": ">=48pxitalicserif Fraunces/Recoleta/Playfair/customfallback andinlineem inheritingdisplayscale positive; sansitalic/romanserif/24pullquote/32h2 negatives. Typeface/italicgenre classifier nottastegroundtruth; primary declaredfontmaynotloaded. Keep renderedfontselection/inlinecascade support, reject forbiddingeditorialitalic.",
+    "reviewed_ranges": [
+      [
+        1,
+        190
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/jsx-should-flag.jsx": {
+    "path": "tests/fixtures/antipatterns/jsx-should-flag.jsx",
+    "note": "React utility andJSstyleobject sideborder/blackgradient/purple/Inter/layouttransition plusFramermotion import positives. Componentsnotmounted, framerpresence notperfproof, noactualactions/assertions. JSX requires actualsourcecarrier parser notDOMParser rawsource.",
+    "reviewed_ranges": [
+      [
+        1,
+        56
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/jsx-should-pass.jsx": {
+    "path": "tests/fixtures/antipatterns/jsx-should-pass.jsx",
+    "note": "Negative JSX sample uses uniform rings/shadow-sm, teal icon and tabular stats. Components are defined but not mounted or asserted here. Generic Welcome/build something amazing content illustrates that a rule-negative is not evidence of original content or functional quality.",
+    "reviewed_ranges": [
+      [
+        1,
+        33
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/kicker-above-heading.html": {
+    "path": "tests/fixtures/antipatterns/kicker-above-heading.html",
+    "note": "Paired uppercase/smallcaps tracked kickers above h1/h2/h3/h4/role headings; even one occurrence and subpixel 0.08em tracking intended positive. Negatives distinguish breadcrumbs, categories/dates, article metadata, form labels, captions, legal/chapters, app panel context, navigation, stat labels, sentence-case/untracked caps, intentional opt-out, hero ownership, taxonomy cards, step sequence and aria-hidden mockups. Semantic/mode context matters; navigational labels cannot be universally prohibited.",
+    "reviewed_ranges": [
+      [
+        1,
+        368
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/layout.html": {
+    "path": "tests/fixtures/antipatterns/layout.html",
+    "note": "Nested shadow/radius visual containers two/three levels and nested shadcn cards intended positive; shadcn subcomponents, fields/code/badges/images inside card and pricing siblings negative. Functional containment differs from redundant surface hierarchy. External Tailwind CDN is not executed. Some negative fields lack labels and actions are inert: not an accessibility/functionality oracle.",
+    "reviewed_ranges": [
+      [
+        1,
+        138
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/legitimate-borders.html": {
+    "path": "tests/fixtures/antipatterns/legitimate-borders.html",
+    "note": "Negative structural borders: neutral quote, active sidebar, error field, timeline, code diff, selected tab, table separators, full-border warning. State/error/sequence are legitimate visual functions. Form-label association, outline removal, inert tabs lacking ARIA show negative aesthetic detection is not accessibility or journey PASS.",
+    "reviewed_ranges": [
+      [
+        1,
+        113
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/linked-stylesheet.html": {
+    "path": "tests/fixtures/antipatterns/linked-stylesheet.html",
+    "note": "HTML links external-styles.css, whose effective CSS defines rounded side/top stripe positives and uniform/neutral/square-top negatives. Demonstrates stylesheet/source closure and cascade needed instead of HTML-only regex. Square-top negative conflicts with newer baseline fixture descriptions. Claims computed-only detection are stronger than evidence here; a static importer could resolve this source too.",
+    "reviewed_ranges": [
+      [
+        1,
+        108
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/linked-url-patterns.css": {
+    "path": "tests/fixtures/antipatterns/linked-url-patterns.css",
+    "note": "Reachability/cascade corpus: quoted ::before attribute data and escaped class colons not pseudo syntax; hostless pseudo must retain, absent host exclude. Active media/supports/pseudoclass/container conditions differ from inactive ones. Same-name keyframe latest definition versus layer priority; keyframes referenced from false container allegedly globally available in Chromium (upstream assertion not executed). Linked loops/overshoot/pulse/grid/organic polygon/halo are signals only. Unused transition excluded. Adopt parsed effective rule/animation closure, not regex or declared motion-name verdict.",
+    "reviewed_ranges": [
+      [
+        1,
+        192
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/linked-url-patterns.html": {
+    "path": "tests/fixtures/antipatterns/linked-url-patterns.html",
+    "note": "Live DOM counterpart for linked-url-patterns.css: rendered matching classes, empty decoy, active/inactive pseudoclasses/container sizes, keyframe references. No inline oracle execution. Resolution of linked CSS, condition and actual painting needed; fixed host widths are test inputs, not responsive product examples.",
+    "reviewed_ranges": [
+      [
+        1,
+        32
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/modern-color-borders.html": {
+    "path": "tests/fixtures/antipatterns/modern-color-borders.html",
+    "note": "Twelve declared side-tab positives including oklch/oklab/lab/lch and label-shaped checkbox containers plus var shorthand fallback for jsdom dropping declarations. Fourteen negatives neutral/lowchroma/thin/uniform borders and plain labels; fixture comment says aggregate counts used rather than node IDs. Adopt perceptual normalization/token resolution and parser-limit regression tests. Border style is not categorical slop; an alert or stateful checklist can justify accent, and count-only oracle weakens localization.",
+    "reviewed_ranges": [
+      [
+        1,
+        335
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/motion.html": {
+    "path": "tests/fixtures/antipatterns/motion.html",
+    "note": "Paired bounce/overshoot and width/height/padding/margin/max-height transition positives, smooth transform/opacity/color/shadow and transition:all negatives. Many declarations never receive a trigger here. Intended count/rule oracle stated in comment, actual harness elsewhere. Layout-property animation has potential cost, not measured thrash; grid-template-rows still requires layout and transform is not automatically compositor-safe. transition:all exemption can hide real cost; reduced-motion absent. Treat performance/motion signals as test prompts not quality bans.",
+    "reviewed_ranges": [
+      [
+        1,
+        160
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/multifile/App.tsx": {
+    "path": "tests/fixtures/antipatterns/multifile/App.tsx",
+    "note": "Imports Card and global styles, renders synthetic revenue/users; entry demonstrates recursive dependency closure. No mount or assertion here, declared anti-patterns live in imported files.",
+    "reviewed_ranges": [
+      [
+        1,
+        14
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/multifile/Card.tsx": {
+    "path": "tests/fixtures/antipatterns/multifile/Card.tsx",
+    "note": "Typed reusable component has colored rounded left stripe and purple title; Tailwind utilities require build/resolve. Declared anti-pattern positive component but no autonomous mount/oracle; color/stripe needs role/context rather than universal ban.",
+    "reviewed_ranges": [
+      [
+        1,
+        16
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/multifile/styles.css": {
+    "path": "tests/fixtures/antipatterns/multifile/styles.css",
+    "note": "Imported body uses Inter/pure black; unused highlight references bounce without definition. Source-pattern positives do not prove active animation; font popularity and black not universal defects. Reachability must distinguish imported stylesheet from painted selector/valid keyframes.",
+    "reviewed_ranges": [
+      [
+        1,
+        9
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/multifile/theme.sass": {
+    "path": "tests/fixtures/antipatterns/multifile/theme.sass",
+    "note": "Indented Sass imports variables and declares rounded blue left stripe. Dependency/preprocessor syntax fixture, no importing entry or build included here. Need resolve tokens and source reachability before rendered claims.",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/multifile/theme.scss": {
+    "path": "tests/fixtures/antipatterns/multifile/theme.scss",
+    "note": "SCSS twin imports variables and rounded blue left stripe; preprocessor dependency fixture, source not runtime proof. Adapt import closure and exact token resolution.",
+    "reviewed_ranges": [
+      [
+        1,
+        6
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/multifile/variables.sass": {
+    "path": "tests/fixtures/antipatterns/multifile/variables.sass",
+    "note": "Sass primary/radius/spacing tokens only. No independent visual defect or assertion; dependency for theme.sass, token use is context-dependent.",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/multifile/variables.scss": {
+    "path": "tests/fixtures/antipatterns/multifile/variables.scss",
+    "note": "SCSS primary/radius/spacing tokens only; dependency for theme.scss, not an independent slop finding. No runtime execution.",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/named-color-borders.html": {
+    "path": "tests/fixtures/antipatterns/named-color-borders.html",
+    "note": "Regression #359: named colors whole-token extraction (purple/rebeccapurple/crimson/teal/var orange/inline purple) versus neutral dimgray/gainsboro/black/thin/uniform negatives. Addresses HTML cascade versus CSS regex disagreement. Value resolution robust; categorical colored stripe prohibition remains taste heuristic. Descriptive child text widths sometimes disagree with declaration; unique numeric widths are snippet-oracle scaffolding, not pixel truth.",
+    "reviewed_ranges": [
+      [
+        1,
+        139
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/nav-cta-constructions.html": {
+    "path": "tests/fixtures/antipatterns/nav-cta-constructions.html",
+    "note": "Nine CTA contrast constructions: own colors, specificity overriding own color, variables, gradient stops, negative-z pseudo surface, inheritance overridden by .nav a, alpha over dark header, oklch, raster URL. Tests effective painted surface not class spelling. v6 claimed inheritance actually .nav a wins; v5 stacking needs browser and raster requires image-backed or unknown analysis. Hash href actions no real destination; no journey proof.",
+    "reviewed_ranges": [
+      [
+        1,
+        73
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/nonrendered-text.html": {
+    "path": "tests/fixtures/antipatterns/nonrendered-text.html",
+    "note": "10px root regression #408 excludes title/style/script/JSON-LD/noscript/display:none/visibility:hidden while flagging rendered 10px body and 9px nav. Adopt rendered text filtering and JS-context-specific noscript visibility; jsdom lacks layout, explicit pixels only. Tiny text is a usability signal, not arbitrary string-length guarantee.",
+    "reviewed_ranges": [
+      [
+        1,
+        50
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/numbered-section-labels.html": {
+    "path": "tests/fixtures/antipatterns/numbered-section-labels.html",
+    "note": "Repeated tiny bold mono zero-padded section indices and tracked number-plus-label positive; larger/plain minute metadata, word-first Step, single digit, ordered list, item card and progress nav negative. Supports semantic exemptions, repeated pattern versus useful order. Numbered-section-markers fixture flags article cards that this one exempts: oracle/rule-context drift to reconcile before reuse.",
+    "reviewed_ranges": [
+      [
+        1,
+        151
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/numbered-section-markers.html": {
+    "path": "tests/fixtures/antipatterns/numbered-section-markers.html",
+    "note": "Four zero-padded markers in article cards positive; dates/stat percentages/generated pseudo content/SVG path/script constants negative. DOM text filtering useful; generated numbers visibly painted yet intentionally outside body-copy rule, not general invisible-content rule. Article card positive conflicts with per-card exemption in numbered-section-labels; different rule ownership must be explicit.",
+    "reviewed_ranges": [
+      [
+        1,
+        84
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/oklch-neon-text.html": {
+    "path": "tests/fixtures/antipatterns/oklch-neon-text.html",
+    "note": "Highchroma cyan on dark positive, achromatic/muted cyan on dark and same neon on light negative. Token/perceptual chroma and ground resolution demonstrated. Neon-on-light detector-negative does not establish contrast accessibility; brand/state/domain may justify dark neon. No executable assertions here.",
+    "reviewed_ranges": [
+      [
+        1,
+        77
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/organic-clip-path.html": {
+    "path": "tests/fixtures/antipatterns/organic-clip-path.html",
+    "note": "High-vertex torn arch/blob/path silhouette and inline blob positives, geometric corners/hexagon/arrow/eightpoint chevron/circle/inset/image-alpha mask negatives. Comment calls arch17vertices but actual coordinates18; fixture words not numeric truth. Complexity/primitive classification can detect crude asset substitution, not universally reject organic shapes or imply generated raster is superior; referenced mask availability unknown.",
+    "reviewed_ranges": [
+      [
+        1,
+        42
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/overlay-positioning.html": {
+    "path": "tests/fixtures/antipatterns/overlay-positioning.html",
+    "note": "525-line geometric fixture distributes tiny/cramped/gradient/stripe targets across transformed and nested transforms, closed/open/nested details, sticky scroll containers/fixed footer, overflow clipping, relative/absolute offsets, flex/grid centering, will-change/contain/filter/backdrop contexts, negative margins and combinations. Oracle prose requires aligned overlays, hidden closed/clipped targets absent and tracking scroll. Real rect/clip/coordinate conversions useful; no assertions in file and identity transforms do not test rotated/scaled geometry. Gradient AI label is heuristic not authorship proof. Requires interactive scroll/expand execution, not screenshot-only.",
+    "reviewed_ranges": [
+      [
+        1,
+        525
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/oversized-h1-browser.html": {
+    "path": "tests/fixtures/antipatterns/oversized-h1-browser.html",
+    "note": "Browser companion positive long104px heading versus shorter contained83px heading, differing text/width. Oracle is dominance/occupied viewport rather than font-size alone, but actual wrap/height depends viewport/fonts and unexecuted harness. Both h1 count not semantic product guidance.",
+    "reviewed_ranges": [
+      [
+        1,
+        27
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/oversized-h1.html": {
+    "path": "tests/fixtures/antipatterns/oversized-h1.html",
+    "note": "Static positives long96/80px display headings, negatives short168/120px and long40px. Size+length heuristic permits bold short display; actual wrapping/viewport geometry required. Source copy thresholds aren't universal taste and fixture layout itself narrows columns.",
+    "reviewed_ranges": [
+      [
+        1,
+        29
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/overused-font.html": {
+    "path": "tests/fixtures/antipatterns/overused-font.html",
+    "note": "Inter/Geist/Montserrat/Lato first family intended positives; system shorthand/family/system-ui/Segoe/ui-sans with later Roboto negatives. Font stack lead-vs-fallback parser tests useful; named first font might not be installed/loaded. Reject popular-font=slop and preserve existing brand/language/performance; computed family string not glyph font proof.",
+    "reviewed_ranges": [
+      [
+        1,
+        97
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/partial-component.html": {
+    "path": "tests/fixtures/antipatterns/partial-component.html",
+    "note": "Fragment no doctype/html/head explicitly suppresses page-level flat hierarchy/singlefont but keeps element stripe check. Scope recognition valuable; browser parser wraps fragment into full document, so preserve source/explicit scope metadata. Imported Inter is not intrinsic defect.",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/placeholder-contrast.html": {
+    "path": "tests/fixtures/antipatterns/placeholder-contrast.html",
+    "note": "Pale on white/textarea/translucent on light/nested frosted panel positives; dark/white sufficient combinations and absent/filled/empty placeholder/UA unstyled negative. Adopt pseudo-element style, alpha compositing and visible-empty-state gating. UA-skipped means unmeasured not accessibility pass; all fields lack labels and none exercise input states here. Static filled values are synthetic fixture data only.",
+    "reviewed_ranges": [
+      [
+        1,
+        92
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/pseudo-stripe.css": {
+    "path": "tests/fixtures/antipatterns/pseudo-stripe.css",
+    "note": "Standalone issue394 stripe parser fixture attributes cases through data-case snippets: edge-pinned thin chromatic absolute pseudo bars positive; neutral/wide/static/hairline/hover affordance/floating badge/comment negatives. Unresolved var(--accent) deliberately errs positive, which risks false claims absent token closure. No DOM hosts; source signature only, exact content not actual paint.",
+    "reviewed_ranges": [
+      [
+        1,
+        120
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/pseudo-stripe.html": {
+    "path": "tests/fixtures/antipatterns/pseudo-stripe.html",
+    "note": "Pseudo thin chromatic fullheight left/right positives; divider/timeline neutral, prose blockquote, toggle knob, widepanel and short underline negatives. Several exempt hosts lack position:relative, so actual pseudo geometry may attach another containing block. Need effective host bounds and painted rect; semantic and interaction use are more important than syntax alone.",
+    "reviewed_ranges": [
+      [
+        1,
+        99
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/pseudo-stripe.vue": {
+    "path": "tests/fixtures/antipatterns/pseudo-stripe.vue",
+    "note": "Scoped Vue pseudo stripe positive and neutralhairline negative selector corpus. Template .card has NO data-case attributes, so neither selector matches rendered template: static source-oracle not runtime visual oracle. Critical source-vs-live distinction. No component mounting or compile executed.",
+    "reviewed_ranges": [
+      [
+        1,
+        29
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/pulsing-dot.html": {
+    "path": "tests/fixtures/antipatterns/pulsing-dot.html",
+    "note": "Tiny circular infinite opacity/shadow pulse positives including media-applied recording logo; negatives rotation spinner/name-pulse-but-rotate/large breathing card/finite nudge/squarebadge/large skeleton. Token and keyframe property/iteration closure matters; reduced-motion reset must not erase default state, test both preferences. Inline spans lack display:inline-block so width/height may not paint intended sizes; Tailwind utilities absent compilation. Real status can justify pulse; no authorship verdict.",
+    "reviewed_ranges": [
+      [
+        1,
+        114
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/quality.html": {
+    "path": "tests/fixtures/antipatterns/quality.html",
+    "note": "Browser typography oracle references detect-antipatterns-browser.test.mjs: longmeasure/tightleading/tinybody/justifywithout hyphens/allcapsbody/widetracking/skippedheading positives; 65ch/1.6/16px/hyphens/shortlabels/properheading and tiny mockterminal metadata negatives. SVG fake scroll metrics excluded. Needs actual wrapping and language/font/user zoom. Research/readability claims are unsourced fixture prose, not verified scientific thresholds; hyphens:auto does not guarantee dictionary or eliminate rivers. Mock metadata is readable content depending role, not automatic size exemption.",
+    "reviewed_ranges": [
+      [
+        1,
+        252
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/radial-spotlight-glow.html": {
+    "path": "tests/fixtures/antipatterns/radial-spotlight-glow.html",
+    "note": "Large soft lowalpha chromatic radial washes positives including8digithex; opaque surfaces/smallbadge/avatar/neutrals/richcolors/highalpha other-rule halo/linearwash negatives. Size/alpha/stop classification useful for vocabulary ownership, not intrinsic aesthetic rank. Opaque center negative here may be positive another rule, so detector-level PASS needs aggregation. CSS declaration and explicitsize substitute jsdom layout, not browser paint proof.",
+    "reviewed_ranges": [
+      [
+        1,
+        112
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/repeated-container-text.html": {
+    "path": "tests/fixtures/antipatterns/repeated-container-text.html",
+    "note": "Same status repeated3/4 structurally different slots within one bounded/elevated card positive; table/parallelrows/nav/shortstrings/digits/onepercard/grid/twooccurrences negative. Structural role-and-scope deduplication good; repeated caution/status may be deliberate safety reinforcement and copy token similarity multilingual. No runtime or comprehension evaluation; nav divs aren't working navigation.",
+    "reviewed_ranges": [
+      [
+        1,
+        129
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/reveal-working.html": {
+    "path": "tests/fixtures/antipatterns/reveal-working.html",
+    "note": "Paired healthy IntersectionObserver reveal at scroll, opacity0 to1 transition; smooth root requires instant scanner scroll and settle. Hidden/menu/template/aria-hidden omitted denominator. aria-hidden copy can still visually paint, so semantic exclusion must not equal invisible. Initial screenshot insufficient; scroll sweep useful but restoration/motion/timeouts required. Unexecuted pass intent, no menu opener.",
+    "reviewed_ranges": [
+      [
+        1,
+        62
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/scoped-ignore.html": {
+    "path": "tests/fixtures/antipatterns/scoped-ignore.html",
+    "note": "Exact rule/self/ancestor/deep/comma-list/star waivers negatives; other-rule/sibling/misspelled names positives, uniqueborderwidth snippets. Linked marquee ancestorwaiver and unmatched grid suppression; keyframe-step overshoot preserved pagelevel even unused springy, potentially source-vs-live inconsistency. Adopt scoped documented reasoned waivers plus coverage accounting; wildcard must not hide objective safety/accessibility failures.",
+    "reviewed_ranges": [
+      [
+        1,
+        100
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/script-error.html": {
+    "path": "tests/fixtures/antipatterns/script-error.html",
+    "note": "Broken twin of reveal-working: deliberate unterminated string prevents entire observer block, initialhero looks normal, meaningful belowfold remains opacity0. Concrete parse-error + scroll-and-reveal content invariant stronger than aesthetic signs. Claimed >30% character threshold not independently recomputed here; no runtime executed.",
+    "reviewed_ranges": [
+      [
+        1,
+        54
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/shadowed-form-id.html": {
+    "path": "tests/fixtures/antipatterns/shadowed-form-id.html",
+    "note": "Regression407 product form hidden controls named id/className shadow built-in form properties, intended scan must not throw; getAttribute access robust. Synthetic post/cart/add form should never submit during passive audit; price not realcommerce claim. No actual oracle assertion here; navigation/mutation safety needed.",
+    "reviewed_ranges": [
+      [
+        1,
+        50
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/shape-assembled-illustration.html": {
+    "path": "tests/fixtures/antipatterns/shape-assembled-illustration.html",
+    "note": "Hero robot assembled many filled primitives positive; explicitsmalllogo/icon, datachart labels, stroke technicaldrawing, tiledpattern negative. Useful distinguish asset role/semantic size/drawing complexity, not assume vector inferior or generatedphoto better. Robot implicit defaultwidth versus hugeviewBox not renderedsize guarantee; primitivecount can'tjudge craft/context. Chart data synthetic no source and incompleteaxes, not meaningful product proof.",
+    "reviewed_ranges": [
+      [
+        1,
+        95
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/should-flag.html": {
+    "path": "tests/fixtures/antipatterns/should-flag.html",
+    "note": "Canonical CSS/Tailwind rounded or thick directional accent stripes across left/right/logical inlineend/top/bottom/darkmode positive. ExternalTailwind CDN and browserdetector scripts notexecuted. CSS/CSSutilities consistency and directional coverage useful, but classicAI tell prose is no provenance proof; semanticstate/context exceptions required.",
+    "reviewed_ranges": [
+      [
+        1,
+        113
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/should-pass.html": {
+    "path": "tests/fixtures/antipatterns/should-pass.html",
+    "note": "Uniform/fullborder, shadowonly, hairline/squaretopbottom/thinleft/right, darkfullborder/shadow negatives. Historical squarebottom2px pass conflicts with newer squarestripe baseline policy. All intentionalwellestablished prose is subjective oracle declaration, not usertesting or universal quality.",
+    "reviewed_ranges": [
+      [
+        1,
+        84
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/svelte-should-flag.svelte": {
+    "path": "tests/fixtures/antipatterns/svelte-should-flag.svelte",
+    "note": "Source Svelte props/each with stripe/purple title/bounce utility and Roboto/pureblack/gradientclip, unused animated-item height/elastic declaration. Default empty title/items means paintedcontent differs strongly from source. Needs mounting/data/Tailwind compile and active-selector filtering; names/colors/font heuristics not proof.",
+    "reviewed_ranges": [
+      [
+        1,
+        33
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/svelte-should-pass.svelte": {
+    "path": "tests/fixtures/antipatterns/svelte-should-pass.svelte",
+    "note": "Svelte negative uniformring/spacing/graytitle/Karla-lightground source. Empty defaultdata/unmounted component; detector-negative source not functional/a11y/originality certificate. Brandfont choice shouldn't be dictated by popularity.",
+    "reviewed_ranges": [
+      [
+        1,
+        20
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/text-occlusion.html": {
+    "path": "tests/fixtures/antipatterns/text-occlusion.html",
+    "note": "Opaque cover/inline leaked vertical padding/largeheadlineovercard positives; tightlineboxbleed/texttopofscrim/fixedbar/transparentinteractionlayer/scroll-clippedlines negatives. Paint-order sampling, alpha and clipping intersections stronger than rectintersection alone. Comment admits firstviewport-only textsample; belowfold coverage incomplete. Fixedstatusbar exemption can hide genuine obstruction; opacity0 range invisible but stillinteractive and lackslabel. aria-hidden cover may physically occlude; aria-hidden is not invisible.",
+    "reviewed_ranges": [
+      [
+        1,
+        115
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/text-overflow.html": {
+    "path": "tests/fixtures/antipatterns/text-overflow.html",
+    "note": "Nowrap/longword/inlineowner spill positives; genuine ancestor scroll/precode/wrapping/sr-only clip-path/legacy/tinyoverflow/fullyclipped/hiddenancestor and fitting/wrapping inline negatives. Adopt text-range-to-container rects with actualpaint/scrollaffordance filters. Pre overflow visible still maydamage mobile layout and scrollregions need keyboard discoverability, so this rule PASS isn't journey PASS.",
+    "reviewed_ranges": [
+      [
+        1,
+        72
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/typography-should-flag.html": {
+    "path": "tests/fixtures/antipatterns/typography-should-flag.html",
+    "note": "Loaded externalInter singleface and compact13..18px hierarchy intendedthreepositive detections. Role-size hierarchy useful; singlefont/popularInter cannot imply defect or AI provenance. Externalfont loaded status unverified; no runtime. Claims mostcommonAI default unsourced.",
+    "reviewed_ranges": [
+      [
+        1,
+        39
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/typography-should-pass.html": {
+    "path": "tests/fixtures/antipatterns/typography-should-pass.html",
+    "note": "ExternalNewsreader/Karla pairing and12..48pxscale intendednegative; rolecontrast useful but4:1globalratio andtwofaces don'tguarantee clarity/readability. Novelty/popularity claim unsourced and temporallyunstable. Fontdownload/performance/language coverage untested.",
+    "reviewed_ranges": [
+      [
+        1,
+        45
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/typography.html": {
+    "path": "tests/fixtures/antipatterns/typography.html",
+    "note": "Combined localcolumn elementfaults tightleading/10px/allcaps/tracking/justify and dominantInter globalbanner, pairedNewsreader/Karla rolehierarchy negative. Explicit separation localtarget versus page-level banner helps scope; mixedpage global verdict risks passcolumn contamination. Fontchoice/fontcount aren't categorical gates; no externalrequest executed.",
+    "reviewed_ranges": [
+      [
+        1,
+        192
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/undersized-ui-text.html": {
+    "path": "tests/fixtures/antipatterns/undersized-ui-text.html",
+    "note": "Tiny8..10px nav/category/meta/button/table/caps/footerlink positives; smallprint10/sr-only/supsub/emcomputed12/terminal9/normal12 negatives. Roleweighted effectivefont floor meaningful. Comments alternately describe11px and12px floors: boundary ambiguity to reconcile against detector/tests. Tiny terminal or legal can still be requiredreadable content; blanketexemption inadequate.",
+    "reviewed_ranges": [
+      [
+        1,
+        96
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/visual-contrast.html": {
+    "path": "tests/fixtures/antipatterns/visual-contrast.html",
+    "note": "Pixelsampling declaration positives whiteonlight/darkondark/alphawhiteonpale/mutedonmist, negatives inversecontrast/darkimg/lightSVGunderlays/aria-hidden mockup. Effectivepaintedbackground and alpha/sampling support bettercontrast diagnoses than HTMLtokens. aria-hidden can still visiblypaint inaccessible importantcontent; exemption needs decorative-role justification. Samplingnotexecuted and cannotcertify allpixels/states.",
+    "reviewed_ranges": [
+      [
+        1,
+        161
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/vue-should-flag.vue": {
+    "path": "tests/fixtures/antipatterns/vue-should-flag.vue",
+    "note": "Vue scopedsource stripe/Inter/transparentgradienttitle/bounce utility and unused highlight width/bounce declaration positives. Props unresolved, no mount/Tailwindcompile, inactivehighlight notpainted. Button no handler. Sourcefindings differ from executeddesign; color/fontheuristics contextdependent.",
+    "reviewed_ranges": [
+      [
+        1,
+        36
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/antipatterns/vue-should-pass.vue": {
+    "path": "tests/fixtures/antipatterns/vue-should-pass.vue",
+    "note": "Vue scopednegative uniformring/graytype/tealbutton/Karla-white. Propsunresolved andbuttoninert; detectornegative notfunctional/product quality. No componentruntimeverified.",
+    "reviewed_ranges": [
+      [
+        1,
+        23
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/mode-rules-skill-partial/reference/mode-operate.md": {
+    "path": "tests/fixtures/mode-rules-skill-partial/reference/mode-operate.md",
+    "note": "Five-line parseroracle fixture Directions token but deliberately no Comps section. Tests partial-mode extraction/fallback absence handling, not actual experienceddesigner rules. No skillentrypoint/runtime here.",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/mode-rules-skill/reference/mode-operate.md": {
+    "path": "tests/fixtures/mode-rules-skill/reference/mode-operate.md",
+    "note": "Mode extraction oracle Directions includes nestedH3/subrule retained until nextH2 Comps; separate comp token. Intro explicitlyignored and realrules elsewhere. Useful robustsection parser not inspirationalcontent or fullskill.",
+    "reviewed_ranges": [
+      [
+        1,
+        15
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/mode-rules-skill/reference/mode-persuade.md": {
+    "path": "tests/fixtures/mode-rules-skill/reference/mode-persuade.md",
+    "note": "Persuade+Experience shared parseroracle Directions2tokens andComps1token, introignored. Covers mode-conditioned conceptseed assembly; synthetic placeholders not prescriptive design judgments.",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  },
+  "tests/fixtures/mode-rules-skill/reference/mode-read.md": {
+    "path": "tests/fixtures/mode-rules-skill/reference/mode-read.md",
+    "note": "Readmode parseroracle Directions/Comps separatetokens, introignored. Useful specialized modeknowledge retrieval; fixture isn't realdesignreference nor autonomous execution.",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "oracle_boundary": "Fixture-declared expected behavior; executable assertions belong to separate harness. No upstream runtime executed. Source/negative detector results do not certify functional, accessibility or taste quality."
+  }
+}

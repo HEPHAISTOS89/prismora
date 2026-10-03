@@ -1,0 +1,18 @@
+[
+  {
+    "path": "crates/context/assets/component-review.js",
+    "blob": "12d102b2309e5e27488af30270f92971a15502e4",
+    "bytes": 181398,
+    "category": "generated_browser_asset",
+    "review_status": "generated_build_provenance_unverified",
+    "note": "Generated minified UI bundle: all 26 canonical UI inputs plus Bun.build generator fully read, but bundle not fully read and rebuild equivalence not reproduced; no semantic inheritance. See shards/context-core/coverage.json."
+  },
+  {
+    "path": "crates/live/assets/detect-antipatterns-browser.js",
+    "blob": "303e708f21d8fd0c49528c09ae3b041f6d4f209c",
+    "bytes": 2238694,
+    "category": "generated_browser_asset",
+    "review_status": "generated_container_text_assessed_binary_build_unverified",
+    "note": "All eight exact canonical JS segments, all 1520 generated wasm-bindgen glue lines and assembly gaps fully read; embedded 1558842-byte WASM structurally parsed only. No pinned Rust/WASM rebuild identity or runtime proof. See generated-containers.json."
+  }
+]

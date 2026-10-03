@@ -1,0 +1,79 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "tracked_paths_verified": 3389,
+  "unique_blobs": 2347,
+  "review_counts": {
+    "mapped_to_semantically_reviewed": 1251,
+    "mapped_to_structurally_audited_data": 40,
+    "semantically_reviewed": 990,
+    "structurally_audited_not_semantically_reviewed": 1073,
+    "structurally_audited_binary_not_visual_reviewed": 33,
+    "generated_build_provenance_unverified": 1,
+    "generated_container_text_assessed_binary_build_unverified": 1
+  },
+  "unread_meaningful_paths": [],
+  "generated_exceptions": [
+    {
+      "path": "crates/context/assets/component-review.js",
+      "blob": "12d102b2309e5e27488af30270f92971a15502e4",
+      "bytes": 181398,
+      "category": "generated_browser_asset",
+      "review_status": "generated_build_provenance_unverified",
+      "note": "Generated minified UI bundle: all 26 canonical UI inputs plus Bun.build generator fully read, but bundle not fully read and rebuild equivalence not reproduced; no semantic inheritance. See shards/context-core/coverage.json."
+    },
+    {
+      "path": "crates/live/assets/detect-antipatterns-browser.js",
+      "blob": "303e708f21d8fd0c49528c09ae3b041f6d4f209c",
+      "bytes": 2238694,
+      "category": "generated_browser_asset",
+      "review_status": "generated_container_text_assessed_binary_build_unverified",
+      "note": "All eight exact canonical JS segments, all 1520 generated wasm-bindgen glue lines and assembly gaps fully read; embedded 1558842-byte WASM structurally parsed only. No pinned Rust/WASM rebuild identity or runtime proof. See generated-containers.json."
+    }
+  ],
+  "shards": [
+    {
+      "shard": "antipattern-fixtures",
+      "full_text_identity_range_note_verified": 117,
+      "assigned": 117
+    },
+    {
+      "shard": "context-core",
+      "full_text_identity_range_note_verified": 57,
+      "assigned": 58
+    },
+    {
+      "shard": "detect-html",
+      "full_text_identity_range_note_verified": 51,
+      "assigned": 51
+    },
+    {
+      "shard": "live-browser",
+      "full_text_identity_range_note_verified": 4,
+      "assigned": 4
+    },
+    {
+      "shard": "svelte-manual",
+      "full_text_identity_range_note_verified": 4,
+      "assigned": 4
+    },
+    {
+      "shard": "tests-a",
+      "full_text_identity_range_note_verified": 142,
+      "assigned": 142
+    },
+    {
+      "shard": "tests-b",
+      "full_text_identity_range_note_verified": 143,
+      "assigned": 143
+    }
+  ],
+  "semantic_notes": 990,
+  "status": "source_queue_closed_with_explicit_generated_exceptions",
+  "upstream_application_or_runtime_execution": false,
+  "selected_reviewed_provider_compiler_functions_executed": true,
+  "compiler_execution_scope": "19 reviewed provider factories invoked into scratch to establish1176 exact output mappings; no upstream entrypoint/build/install/test/server/model workflow run",
+  "test_execution": false,
+  "browser_runtime_execution": false,
+  "visual_asset_approval": false,
+  "checks": "All pinned tracked byte/blob identities, status/note/source mappings, structural error fields, delegated complete range unions/SHA/blob/byte/line identities, and detector container byte offsets verified. Semantic reading attested by explicit notes and visible reading batches, not inferred from these mechanical checks."
+}

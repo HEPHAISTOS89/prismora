@@ -1,0 +1,1766 @@
+{
+  "tests/bundle-signing.test.mjs": {
+    "path": "tests/bundle-signing.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        85
+      ]
+    ],
+    "note": "Node Ed25519 tests bind version/size/SHA/artifact/key/domain, shared Rust vector, rejects invalid version/unknown/RSA; injected 1Password secret-reader verifies public-only output/sanitized failure. Test title says pipe but callback doesn't exercise actual subprocess pipe. Adopt artifact integrity/tamper vectors; no real release signature or secrets fetched here.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/ci-test-plan.test.mjs": {
+    "path": "tests/ci-test-plan.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        151
+      ]
+    ],
+    "note": "Spawns CI planner with change/event env; asserts deterministic/optin lanes across docs/extension/ENGINE_VERSION/skill/push/manual/schedule and workflow preprovision/key declarations. Regex workflow contracts not executed GitHub jobs; manual expensive/remote lanes not default. Adopt affected-check routing and explicit optin; current repo tests not run.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/component-review-bundle.test.js": {
+    "path": "tests/component-review-bundle.test.js",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "Bun builds browserIIFE minified entry and exactmatches tracked Rust asset; generated-vs-source drift oracle, no rendered review UX or taste outcome. Build dependency external Bun not executed.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/cursor-plugin.test.mjs": {
+    "path": "tests/cursor-plugin.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        118
+      ]
+    ],
+    "note": "Temp Cursor packaging, manifests/references/launcherpermissions/versions/realprovider links and staleoutput replacement. Relocatedhook pathspaces preservescwd/stdin/exitcode (Windows skipped); mocked shell launcher not actualhost integration. Adopt portability/nonmutating source packaging; hooks are host-specific not Prismora default.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/extension-build.test.mjs": {
+    "path": "tests/extension-build.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        56
+      ]
+    ],
+    "note": "Source-regex DevTools root-relative paths and optionalbadge API guards plus exact brand colors. Static packaging/APIcompat oracle, no Chrome/Firefox extension install/runtime. Adapt existence/promise checks; don't transplantbrand palette as universaldesign.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/astro-vite7/files/astro.config.mjs": {
+    "path": "tests/framework-fixtures/astro-vite7/files/astro.config.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "note": "Astro defineConfig loopbackhost fixture, no assertions/actualserver; adapter readiness input only.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/astro-vite7/files/src/layouts/Layout.astro": {
+    "path": "tests/framework-fixtures/astro-vite7/files/src/layouts/Layout.astro",
+    "reviewed_ranges": [
+      [
+        1,
+        13
+      ]
+    ],
+    "note": "Astro.props title slot HTML layout adapter fixture; no viewportmeta/interaction oracle, no compilerexecution.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/astro-vite7/gitignore.txt": {
+    "path": "tests/framework-fixtures/astro-vite7/gitignore.txt",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "Dependency/build/lockfile ignoretemplate for generated Astro fixture; no test assertion or proof of actualignored artifacts.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/astro/files/src/layouts/Layout.astro": {
+    "path": "tests/framework-fixtures/astro/files/src/layouts/Layout.astro",
+    "reviewed_ranges": [
+      [
+        1,
+        14
+      ]
+    ],
+    "note": "Typed Astro title+slot shell fixture; templateparse/build integration requires harness, no ownoracle or journeystates.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/files/PRODUCT.md": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/files/PRODUCT.md",
+    "reviewed_ranges": [
+      [
+        1,
+        24
+      ]
+    ],
+    "note": "Synthetic schema1 webproduct brief distinguishes rootCLI and nestedwebsite, users/repo constraints and contentprinciples. Good source-of-truth rootselection testinput, not realcustomerresearch.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/files/website/src/main.jsx": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/src/main.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "React StrictMode createRoot imports App/styles, nestedentry dependency fixture. No standalone assertion and missing assignedApp inthisshard not missingglobalproject.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/files/website/src/styles.css": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        13
+      ]
+    ],
+    "note": "Nestedsite grids/card/actionrole styles geometrybaseline with margins; no mediarules. CSS fixture notpremium/tastecertificate; rolebuttonstyle no keyboardbehaviorproof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/monorepo-nested-vite/files/website/vite.config.js": {
+    "path": "tests/framework-fixtures/monorepo-nested-vite/files/website/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "LoopbackReact Vite nonstrictport fixture tests autoport/nestedapp startup viaotherharness; no serveractuallystarted.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/multipage-with-generator/files/dist/docs/one.html": {
+    "path": "tests/framework-fixtures/multipage-with-generator/files/dist/docs/one.html",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "Generated docs HTML syntheticoutput for source-vs-builtfile exclusion; no interaction or actualgenerationproof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/multipage-with-generator/files/src/template.js": {
+    "path": "tests/framework-fixtures/multipage-with-generator/files/src/template.js",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "Explicitly pretendgenerator notexecuted bytest; unsanitized string template provides sourcecandidate only. Avoid claiming generator-to-dist validated.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-app-router/gitignore.txt": {
+    "path": "tests/framework-fixtures/nextjs-app-router/gitignore.txt",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "note": "Next dependencies/build/output/lock ignores setupfixture noownassertion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-app/files/app/page.tsx": {
+    "path": "tests/framework-fixtures/nextjs-app/files/app/page.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "note": "MinimalAppRouter markup hero/features sourcefixture, no functionalcontrols or testoracle itself.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-app/gitignore.txt": {
+    "path": "tests/framework-fixtures/nextjs-app/gitignore.txt",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "note": "Next dependency/build/output ignoretemplate, no runtime or exclusion resultverified.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-inline-csp/files/app/layout.tsx": {
+    "path": "tests/framework-fixtures/nextjs-inline-csp/files/app/layout.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        19
+      ]
+    ],
+    "note": "Next metadata/htmlchildren shell; CSP described butnotdeclaredhere. Otherconfig ownsheader; filename doesn'tprove CSP behavior.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-proxy-csp/files/proxy.ts": {
+    "path": "tests/framework-fixtures/nextjs-proxy-csp/files/proxy.ts",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "NextResponse proxy injects literal self/nonce/connect CSP fixture. No actualresponse emitted here; nonce literalnotsecurityrecommendation. CSP allowances needdevonlyguard andauthorization.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-turborepo/expected-after-patch.ts": {
+    "path": "tests/framework-fixtures/nextjs-turborepo/expected-after-patch.ts",
+    "reviewed_ranges": [
+      [
+        1,
+        48
+      ]
+    ],
+    "note": "Explicit referenceoutput NOTexecuted, devonlylocalhost8400 script/connect additions throughsharedhelper preservingoptions. AlsoignoreBuildErrors true/localIPdev infixture; notrecommendedproductionpolicy. Useful patchinvariant oracle, noverifiedCSP header.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-turborepo/files/apps/web/app/layout.tsx": {
+    "path": "tests/framework-fixtures/nextjs-turborepo/files/apps/web/app/layout.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        19
+      ]
+    ],
+    "note": "MonorepoNextroot metadata/children HTMLlayout fixture, noCSPinthisfile/no ownassertion; rootresolution requiresactualapp config.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-turborepo/files/apps/web/next.config.ts": {
+    "path": "tests/framework-fixtures/nextjs-turborepo/files/apps/web/next.config.ts",
+    "reviewed_ranges": [
+      [
+        1,
+        39
+      ]
+    ],
+    "note": "App extends shared CSP/rewrites with Posthog/mapbox/images and ignoreBuildErrors. Input for preserving monorepo config while devallowances added; no actualheader/build test here, not securitybestpractice.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-turborepo/files/packages/shared/src/next-config/index.ts": {
+    "path": "tests/framework-fixtures/nextjs-turborepo/files/packages/shared/src/next-config/index.ts",
+    "reviewed_ranges": [
+      [
+        1,
+        287
+      ]
+    ],
+    "note": "287line sanitized realistic sharedhelper creates CSP arrays, previewalways true, broad unsafe-inline/eval, Supabase/mapbox/vercel domains, headers/CORS, APIrewrite, webpackexternal andtranspileconfig. Tests patchstructure not endorsepolicy; don'tautoweakenproductionCSP. Imports origins dependency outsideassignedfile.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nextjs-turborepo/gitignore.txt": {
+    "path": "tests/framework-fixtures/nextjs-turborepo/gitignore.txt",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "node_modules/.next/.turbo/out ignore setup fixture; no assertion itself.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nuxt-vite7/files/app.vue": {
+    "path": "tests/framework-fixtures/nuxt-vite7/files/app.vue",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "NuxtPage HTMLshellfixture title; mount integration external no ownoracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/nuxt-vite7/files/nuxt.config.ts": {
+    "path": "tests/framework-fixtures/nuxt-vite7/files/nuxt.config.ts",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "Nuxt ssrfalse/devtoolsfalse input tests SPA runtime; no renderedresult.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/sveltekit-csp/expected-after-patch.js": {
+    "path": "tests/framework-fixtures/sveltekit-csp/expected-after-patch.js",
+    "reviewed_ranges": [
+      [
+        1,
+        32
+      ]
+    ],
+    "note": "Explicit unexecuted reference afterpatch dev-onlylocalhost script/connect arrays preserving existingdirectives; useful constrainedsecuritypatch oracle not proofactualCSP.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/sveltekit-csp/files/src/app.html": {
+    "path": "tests/framework-fixtures/sveltekit-csp/files/src/app.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Svelte placeholders/headbody shell and preloadhover; no scriptinjection/CSP assertion itself.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/tanstack-router-vite/files/index.html": {
+    "path": "tests/framework-fixtures/tanstack-router-vite/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Root/module entry HTML fixture; actualrouter livesdependencies, no navigation assertionhere.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/tanstack-router-vite/files/src/routes/About.jsx": {
+    "path": "tests/framework-fixtures/tanstack-router-vite/files/src/routes/About.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "Route-only /about hero input forces navigation/mount beforetargeting; no actual journeyexecution.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/tanstack-router-vite/files/src/styles.css": {
+    "path": "tests/framework-fixtures/tanstack-router-vite/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        6
+      ]
+    ],
+    "note": "Nav/main typography CSSbaseline withno focus state/media; no accessibility/tasteoracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/tanstack-start/files/src/router.tsx": {
+    "path": "tests/framework-fixtures/tanstack-start/files/src/router.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "note": "TanStack routeTree generated import/getRouter scrollRestoration/Registertype fixture; generatedroute availability unverified.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/tanstack-start/files/vite.config.js": {
+    "path": "tests/framework-fixtures/tanstack-start/files/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "LoopbackTanStackStart+Reactplugins adapterconfig, startup/test elsewhere.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite-react/gitignore.txt": {
+    "path": "tests/framework-fixtures/vite-react/gitignore.txt",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "note": "Dependency/dist/.vite exclusiontemplate setupinput only.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-https/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-https/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "HTTPS fixture root/module HTML; protocol determined Viteconfig, no actualTLSresult.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-https/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-https/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "note": "Synthetic pagecopy says localhost HTTP injection shouldmixedcontentblock; expectedfailure hypothesis not browserobservation.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-https/files/vite.config.js": {
+    "path": "tests/framework-fixtures/vite8-https/files/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "React basicSsl plugin loopback nonstrictport fixture; selfsigned HTTPS requires browsercontext settings, not productionTLSproof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-base-path/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-base-path/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "Plainbody/main/herotype baseline for basepath adapter; no ownoracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-base-path/files/vite.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-base-path/files/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "Vite /app/ base +React loopback; tests nonrootpath injection/navigation invariants externally.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-csp-meta/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-csp-meta/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        15
+      ]
+    ],
+    "note": "Literalmetapolicy restrictsscripts self despiteunsafeinline/eval andconnectws. Input CSP-blocked helper startup, not authorizedpolicy bypass.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-css-modules/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-css-modules/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "CSSmodule fixture rootshell/moduleentry, no ownassertion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-css-modules/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-css-modules/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        14
+      ]
+    ],
+    "note": "Mixes semantic classes+hashedCSSmodulebindings in hero/features, useful sourceDOMmapping input; no realinteraction.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-css-modules/files/src/App.module.css": {
+    "path": "tests/framework-fixtures/vite8-react-css-modules/files/src/App.module.css",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "note": "Modulekey classsizes/grids/padding; hashedidentity builddepends, no actualcomputedstyles measured.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-css-modules/files/src/main.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-css-modules/files/src/main.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        9
+      ]
+    ],
+    "note": "StrictModeReactmount imports AppwhichownsCSSmodule; no directglobalstylesheet, sourceclosure testinput.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-insert/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-insert/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Reactinsert rootshell/moduleentry input no ownoracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-insert/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-insert/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        16
+      ]
+    ],
+    "note": "Two aria-labelled uncontrolled textinputs andfeatureanchors for state-preserving insert tests; no validation/backendbusinessflow.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-insert/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-insert/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        15
+      ]
+    ],
+    "note": "44pxminheight inputrow/grid baseline; responsivewidth/focus notimplementedhere, no UXcertificate.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-mapped-list/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-mapped-list/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        21
+      ]
+    ],
+    "note": "Three keyed ITEMSin singlemaptemplate eachhero title; DOMinstance≠separatesourcetemplate keytestinput; no actualoracle inthisfile.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-mapped-list/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-mapped-list/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        6
+      ]
+    ],
+    "note": "Threecolmappedcards CSSbaseline, noresponsive media. Template mapping geometry testcontext only.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-modal/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-modal/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Modal root/module shell, no dialog itself/assertion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-modal/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-modal/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        24
+      ]
+    ],
+    "note": "Working useStateconditional dialog open/close buttons withtestids; lacksfocus trap/Escape/label, fixture interaction≠accessiblecomplete dialog.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-modal/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-modal/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        7
+      ]
+    ],
+    "note": "Fixed backdrop centeredwhite dialog minwidth320; mobileoverflow/focus unknown; geometry baseline not passoracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-plain/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-plain/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        89
+      ]
+    ],
+    "note": "Synthetic seatsinteger asserted duringrender even hidden, foundation/list20mapped/hardcopykey+counts andtwo samecaptionrolebuttons inert. Good data-type/coupledkey/disambiguation/chunk fixtures; no realbackendor action andplaceholder socialproof none.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-plain/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-plain/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        18
+      ]
+    ],
+    "note": "Card/grids/counts/actionrole baseline identifies sourcetargets; max-contentbulk layout noresponsive, no functionproof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-radix-dialog/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-radix-dialog/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        30
+      ]
+    ],
+    "note": "ControlledRadixportal/title andopenclosefixture, browser/source mapping acrossportal; library suppliesbehavior but nottestedhere.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-radix-dialog/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-radix-dialog/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        36
+      ]
+    ],
+    "note": "Portal overlay/contentzindex50/51 andminwidth360 lightbox baseline; mobile320 risk,outline none, focusimplementation library unknown.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-router-spa/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-router-spa/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "ReactRouter rootentry HTML synthetic fixture noactualroutejump inthisfile.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-tabs/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-tabs/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Tabs rootentry HTML no actualtabpanel/control implementationhere.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv3/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv3/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "note": "Semantic+Tailwindv3 classes markup input compiledPostCSS elsewhere; utilitystyle expectation notcomputedproof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv4/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv4/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Tailwindv4 rootshell/module input noownassertion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv4/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv4/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "note": "Single Tailwindimport requires plugin/build, no standalonepaintoracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-tailwindv4/files/vite.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-tailwindv4/files/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "React + Tailwind Vite compilation bridge; loopback server and strictPort false. Config input is not a browser oracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-ts/files/src/App.tsx": {
+    "path": "tests/framework-fixtures/vite8-react-ts/files/src/App.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "note": "Typed minimal static hero/features; no interactive journey or backend.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-ts/files/src/main.tsx": {
+    "path": "tests/framework-fixtures/vite8-react-ts/files/src/main.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "Typed StrictMode mount through non-null root; module/runtime wiring only.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "HTML root/script shell for repeated-aside disambiguation; no aside in this file.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/src/styles.css": {
+    "path": "tests/framework-fixtures/vite8-react-tsx-repeated-aside/files/src/styles.css",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "note": "Simple grid/type/card baseline, no responsive media or oracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-unocss/files/src/main.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-unocss/files/src/main.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "React mount + virtual UnoCSS import tests compilation closure; not observed styling.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-vanilla-extract/files/index.html": {
+    "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Static mount shell, no test assertion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-vanilla-extract/files/src/App.jsx": {
+    "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/src/App.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        14
+      ]
+    ],
+    "note": "Static semantic and generated-class combination imports CSS module; no actions.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-vanilla-extract/files/src/styles.css.js": {
+    "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/src/styles.css.js",
+    "reviewed_ranges": [
+      [
+        1,
+        20
+      ]
+    ],
+    "note": "Vanilla Extract style objects for page/title/grid/card; generator compatibility input, not quality proof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-react-vanilla-extract/files/vite.config.js": {
+    "path": "tests/framework-fixtures/vite8-react-vanilla-extract/files/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "React + Vanilla Extract plugins, local server; compiler integration requires execution.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/routes/+layout.svelte": {
+    "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/routes/+layout.svelte",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "note": "Svelte 5 props children render layout; mount compatibility.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/routes/+page.svelte": {
+    "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/src/routes/+page.svelte",
+    "reviewed_ranges": [
+      [
+        1,
+        155
+      ]
+    ],
+    "note": "Stateful expenses synthetic catalog, cyclic add action, bound names/amounts/doc links and mount counter. Empty/list branches, deliberate yellow stripe detector target, list hover padding. Adopt preservation of collection state/hrefs/mount identity; docs unverified, no mobile rules, no actual backend or verified journey. Detector-positive stripe is not universal aesthetic truth.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-sveltekit-stateful/files/vite.config.js": {
+    "path": "tests/framework-fixtures/vite8-sveltekit-stateful/files/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        7
+      ]
+    ],
+    "note": "SvelteKit compile plugin local server config; no own runtime assertion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/framework-fixtures/vite8-sveltekit/files/src/app.html": {
+    "path": "tests/framework-fixtures/vite8-sveltekit/files/src/app.html",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Svelte head/body placeholders and preload hover shell.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/launcher-download.test.mjs": {
+    "path": "tests/launcher-download.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        226
+      ]
+    ],
+    "note": "Real copied launcher subprocess tests on loopback mock downloads/temp homes/cache, valid cache reuse; fault shims exercise cache/write/transport/404/empty/hash/mismatch/move cleanup and fail-closed exit127. Windows instrumentation at operation boundary plus valid unmodified path; Windows-only exitcode forwarding. Adopt fault injection/integrity/cache durability tests. Not actual GitHub release, signature/antivirus or production download proof; not executed in audit.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/lib/engine-bin.mjs": {
+    "path": "tests/lib/engine-bin.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        46
+      ]
+    ],
+    "note": "Engine lookup env override then packaged host binary then local release; missing returns null enabling skip. OS/arch target map; env inherits process with skill/self. No hash/version/executable validation at lookup. Explicit unavailable status preferable to treating skips as pass.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/lib/utils.test.js": {
+    "path": "tests/lib/utils.test.js",
+    "reviewed_ranges": [
+      [
+        1,
+        705
+      ]
+    ],
+    "note": "Bun unit contracts for frontmatter scalar/quoted boolean/nested metadata roundtrip, safe YAML quoting, recursive md/scripts collection, create/clean/write semantics, curated six-category DO/DONT independent of skill source, provider placeholders and explicitly marked script identifiers. Codex command rewrite excludes URLs/files. Adopt portable packaging/roundtrip tests; fixed test-tmp directory concurrency risk, no symlink/containment or browser tests, curated marketing catalog not extracted design evidence.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-agent-target.test.mjs": {
+    "path": "tests/live-agent-target.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        560
+      ],
+      [
+        561,
+        1050
+      ],
+      [
+        1051,
+        1176
+      ]
+    ],
+    "note": "Engine-gated protocol integration on temporary loopback server with fake SSE overlays; validates token/action/count/selector and no browser/timeout, holder leases/expiry/disconnect/reconnect, busy/no-match roll calls/grace/late mounts, replay and duplicate/out-of-time fencing, event journal stripping agent envelope and origin marking, token nonleak, all vocabulary through CLI, wait budgets/local errors. Strong explicit failure-oracle/concurrency tests to adapt; fake client reports do not prove actual DOM target visibility or real browser interaction. Missing binary skips entire groups; timing assertions can be flaky.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-boot-fastpath.test.mjs": {
+    "path": "tests/live-boot-fastpath.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        94
+      ]
+    ],
+    "note": "Engine-gated context-missing refusal versus explicit allow flag, named missing docs and dev-url detection against local stand-in server serving actual injected HTML; ordinary lane key absence. Adopt explicit unknown/context boundary and backward compatibility; not real Vite process/browser.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-e2e-accept-cleanup-regression.test.mjs": {
+    "path": "tests/live-e2e-accept-cleanup-regression.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        305
+      ]
+    ],
+    "note": "Provider-backed Playwright React hero accept variant2 asserts wrapper-present-before, source carbonize/variant cleanup, clean DOM and durable completed snapshot without forced completion. Diagnostics include runtime storage/outerHTML; temp fixture only, sanitize for real clients. Missing agent credentials skip after browser before hook; expensive remote opt-in described but no explicit env opt-in gate in file. Strong cross-source-DOM-durable-state oracle, no subjective quality comparison.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-e2e-cli-options.test.mjs": {
+    "path": "tests/live-e2e-cli-options.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        44
+      ]
+    ],
+    "note": "Pure CLI option oracle =/space/absent/first repeated/missing or next-flag throw/empty equals accepted; adopt deterministic parser edge cases.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-e2e-llm-agent.test.mjs": {
+    "path": "tests/live-e2e-llm-agent.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        736
+      ],
+      [
+        737,
+        1609
+      ],
+      [
+        1610,
+        1804
+      ]
+    ],
+    "note": "Mostly pure parser/config/prompt/validator unit tests, not model or browser execution: provider precedence/defaults/request settings, manual appliedEntryIDs/sourceEdits/coverage every op, candidate fallback/sourceHint line identity, exact leading zeros/framework escaping/typed values/coupled lookup and asset keys + restore integer typing. Variant count/progressive first preserved/CSS omission, visible copy unchanged/non-noop text structure and CSS/HTML malformed/reserved attrs rejections. Two actual provider replays explicitly gated IMPECCABLE_LLM_REPLAY=1 and credentials, synthetic data+visuals assertions. Adopt property-specific output validation and positive/negative pairs; prompt regex presence not compliance, substring/regex coverage not general AST semantics or visual quality; requested model config not returned model identity. Diagnostic raw500 chars can leak outside controlled fixtures.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-e2e-steer-agent.test.mjs": {
+    "path": "tests/live-e2e-steer-agent.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        95
+      ]
+    ],
+    "note": "Engine-gated fake-agent loop handles steer HTTP and source marker/template-className retention; no Playwright. File selection/marker source assertions useful adapter oracle but cannot prove browser HMR/actual user action; teardown aborts and stops helper, staged fixture cleanup delegated.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-e2e.test.mjs": {
+    "path": "tests/live-e2e.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        537
+      ],
+      [
+        538,
+        1022
+      ],
+      [
+        1023,
+        1576
+      ],
+      [
+        1577,
+        2268
+      ],
+      [
+        2269,
+        2503
+      ]
+    ],
+    "note": "Full Playwright fixture matrix real UI→fake default agent→source wrappers→computed styles→cycle→accept→clean DOM/source and component durable completed phase, nested roots, mount retry, republish revision, storage-loss recovery, missed SSE/HMR+stale source retry, orphan self-discard, foreign origin session fencing, manual copy save/apply plus source/typed/integer/coupled keys expectations, annotation uploads and Exit. Strong cross-layer actionable oracles to adapt, with fixture preactions/state and reload probes. Limits: no fixtures gives assert(true); knownLimitation converts ANY caught core error to skip; missing LLM credentials skip, deterministic param/failure scenarios only fake, manual auto mode can call remote if key present. Console cleanliness opt-in; accepted DOM predicate does not itself check CSS/visibility; readText helper uses substring not visibility; clickPickToggle has evaluate-click fallback bypassing hit testing. Failure artifacts opt-in include whole sources/live directories and raw URLs/tokens/storage, need sanitized hash manifest and containment if adapted. No viewport/accessibility/performance/taste superiority asserted; not run in audit.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-e2e/cli-options.mjs": {
+    "path": "tests/live-e2e/cli-options.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        23
+      ]
+    ],
+    "note": "Minimal first-match =/space option parser, rejects missing/next --flag but accepts empty = or -single token as value. Adopt explicit bounded parser contract; no semantic allowed-values validation.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-e2e/session.mjs": {
+    "path": "tests/live-e2e/session.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        509
+      ]
+    ],
+    "note": "Lifecycle stages fixtures in tmp/git, optional nested app, installs declared commands (npm scripts NOT disabled, optional Rollup repair), engine boot/inject, dev process, worker loop or external worker, isolated browser context and failed-request/console capture, teardown all resources plus error cleanup/reaper. Adopt isolated context, explicit handles, fail-fast engine requirement, scoped resource lifetime; appDir/path inputs trusted fixture only, inherited secrets/env/install effects unsuitable for arbitrary untrusted projects, raw URL logs need sanitization, stop errors swallowed and worker-await may hang. Ready regex on chunk can miss split output; no allowed-origin boundary.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-reference.test.mjs": {
+    "path": "tests/live-reference.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        196
+      ]
+    ],
+    "note": "Regex authoring contracts keep single main routing, targeted monorepo resolution, foreground poll parent and delegated source edits, literal data/typed keys/coverage/repair/no rollback, provider-specific sandbox blocks and capability-driven CSS vocabulary parity. Adopt interface/doc drift tests but prompt presence not actual delegation/model adherence. Hardcoded require_escalated must not override host policy (current host forbids it).",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-server-leak.test.mjs": {
+    "path": "tests/live-server-leak.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        302
+      ]
+    ],
+    "note": "Actual subprocess design tests detached engine reaped after victim SIGKILL (POSIX-only), own stop releases process/port, marker-scoped discovery avoids other sessions; pure exact env-boundary/hash neighboring checkout/realpath symlink/random whitelist tests. Adopt lifecycle leak and ownership checks; binary missing skips, Windows reaper gap explicit. Fixed ports may collide; victim reports PID after deadline even if no reachable health, assertion checks alive but not definitive readiness.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/live-svelte-adapter-deepseek.test.mjs": {
+    "path": "tests/live-svelte-adapter-deepseek.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        619
+      ],
+      [
+        620,
+        870
+      ]
+    ],
+    "note": "Explicit credential-required (throws, never fake fallback) costly actual-provider Playwright stateful Svelte sweep: injection-layout-not-app shell, shadow chrome hostile CSS isolation computed metrics, edit Cancel/Save/trash/Apply source, replace cycle/reload/discard state preservation, annotations, accept/durable real source+preview removal, insert/reload/accept, Exit flags; source+DOM evidence percheckpoint. Strong source/DOM/state identity boundary to adapt. Direct evaluate .click for several controls bypasses hit testing; silence bar-hide/screenshot/status failures, raw storage/status/session/url exports and no hashes can overstate proof completeness. Snapshot absent→failure appropriate; model configuration not returned identity, insert text regex is content heuristic not general fulfillment. No reduced motion/mobile/keyboard/accessibility/performance evidence; not executed.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/new-work-e2e.test.mjs": {
+    "path": "tests/new-work-e2e.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        532
+      ],
+      [
+        533,
+        997
+      ],
+      [
+        998,
+        1107
+      ]
+    ],
+    "note": "Engine-required offline Playwright chooser real clicks/reroll/steer/redeal/canon/close heartbeat, no external fonts/network assertion in first case, salience parity (text-only demotes catalog art), missing-comp bounded fallback facts remain reachable, verdict ordering and adopt-anyway, register reroll, followup execution-contract round, confirmed code/comp flip single-slot/zoom event delegation, wireframe layout, broken-art labelled fallback, deadserver pick must not claim recorded, fake-clock deadlines heartbeat silence/recovery. Synthetic image tests deterministic PNG signature/SYNTHETIC/text and $0 cost, SVG labelled synthetic. Adopt honest image provenance/reference-versus-promised-build/failure states/observable contract, not fake images as model-quality proof; clock/direct-click exception not actionability evidence, no mobile/keyboard/reduced-motion suite. No upstream execution.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle.test.mjs": {
+    "path": "tests/oracle.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        41
+      ]
+    ],
+    "note": "Engine-gated subprocess recorded golden/deltas replay optional prefix, exit0 only + condensed XX/?? diagnostics. Adopt reviewed regression deltas, but golden equality proves compatibility not correctness/taste/integration; missing binary skips; runner details outside this file.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/comp-responsive/index.html": {
+    "path": "tests/oracle/workspaces/comp-responsive/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "note": "Minimal empty menu/signoff DOM target for responsive component oracle, no own breakpoints or assertion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-adaptive/App.tsx": {
+    "path": "tests/oracle/workspaces/ctx-adaptive/App.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        2
+      ]
+    ],
+    "note": "React Native Text scaffold for adaptive platform detection; no real native run.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-bad-platform/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/ctx-bad-platform/PRODUCT.md",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "Schema1 Platform flutter negative context input, synthetic positioning.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-bad-platform/pubspec.yaml": {
+    "path": "tests/oracle/workspaces/ctx-bad-platform/pubspec.yaml",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "note": "Dart manifest signal paired with invalid context platform, no deps/build proof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-csp-append-arrays/packages/core/src/security.ts": {
+    "path": "tests/oracle/workspaces/ctx-csp-append-arrays/packages/core/src/security.ts",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "note": "Array spread CSP additionalScriptSrc fixture; preserve existing self and append rather than replace. No actual header/browser execution.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-csp-append-string/next.config.mjs": {
+    "path": "tests/oracle/workspaces/ctx-csp-append-string/next.config.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        6
+      ]
+    ],
+    "note": "String CSP next headers input for append detection; no permission to weaken real CSP.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-csp-append-string/src/layout.astro": {
+    "path": "tests/oracle/workspaces/ctx-csp-append-string/src/layout.astro",
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "note": "Meta CSP alongside string-header input for handling multiple surfaces.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-csp-meta/src/layouts/Base.astro": {
+    "path": "tests/oracle/workspaces/ctx-csp-meta/src/layouts/Base.astro",
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "note": "Meta-CSP slot layout fixture, detection oracle elsewhere.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-full/.impeccable/surfaces/src-pages-index-astro.md": {
+    "path": "tests/oracle/workspaces/ctx-full/.impeccable/surfaces/src-pages-index-astro.md",
+    "reviewed_ranges": [
+      [
+        1,
+        14
+      ]
+    ],
+    "note": "Versioned surface scope primary+related targets and persuade/install strategy; scoped intent contract.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-full/DESIGN.md": {
+    "path": "tests/oracle/workspaces/ctx-full/DESIGN.md",
+    "reviewed_ranges": [
+      [
+        1,
+        40
+      ]
+    ],
+    "note": "Machine YAML tokens plus human editorial colors/type/button; reference token resolution/hierarchy not screenshot validation.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-full/src/components/Hero.astro": {
+    "path": "tests/oracle/workspaces/ctx-full/src/components/Hero.astro",
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "note": "Existing class-bearing hero/CTA anchor# target; static incumbent signal not completed journey.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-legacy/.impeccable/surfaces/src-old-astro.md": {
+    "path": "tests/oracle/workspaces/ctx-legacy/.impeccable/surfaces/src-old-astro.md",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "Legacy retired primary target surface fixture for stale-scope handling.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-legacy/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/ctx-legacy/PRODUCT.md",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "note": "Legacy register/users/platform content without schema marker, context migration input.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-legacy/src/App.tsx": {
+    "path": "tests/oracle/workspaces/ctx-legacy/src/App.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        18
+      ]
+    ],
+    "note": "Class-rich existing React hero/gridcards incumbent detection; inert anchor# no functional proof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-monorepo/apps/a/PRODUCT.md": {
+    "path": "tests/oracle/workspaces/ctx-monorepo/apps/a/PRODUCT.md",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "App-local product marker/web positioning for distinct monorepo roots.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md": {
+    "path": "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "Pinned-looking minimal skill name fixture, no behavior.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md": {
+    "path": "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md",
+    "reviewed_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "note": "User-authored unpinned audit skill must not be mistaken for managed impeccable.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-signals/.gitignore": {
+    "path": "tests/oracle/workspaces/ctx-signals/.gitignore",
+    "reviewed_ranges": [
+      [
+        1,
+        2
+      ]
+    ],
+    "note": "node_modules and .impeccable ignore fixture; hiding generated context affects discovery.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/ctx-signals/index.html": {
+    "path": "tests/oracle/workspaces/ctx-signals/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        21
+      ]
+    ],
+    "note": "Explicit length/class/CSS incumbent visual heuristic threshold without PRODUCT. Warm editorial CSS, inert CTA. Signal threshold not design quality.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/detect-config/DESIGN.md": {
+    "path": "tests/oracle/workspaces/detect-config/DESIGN.md",
+    "reviewed_ranges": [
+      [
+        1,
+        11
+      ]
+    ],
+    "note": "Design body font Palatino + blue token configuration; negative/override detector input not quality certificate.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/detect-extensions/app/views/first.html.erb": {
+    "path": "tests/oracle/workspaces/detect-extensions/app/views/first.html.erb",
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "note": "ERB extension and Inter/missing image source probe; Inter presence alone not slop truth.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/hook-project/.claude/skills/impeccable/.gitkeep": {
+    "path": "tests/oracle/workspaces/hook-project/.claude/skills/impeccable/.gitkeep",
+    "reviewed_ranges": [
+      [
+        0,
+        0
+      ]
+    ],
+    "note": "Empty directory-preservation file, zero bytes/lines, no semantic payload.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/hook-project/src/components/Card.tsx": {
+    "path": "tests/oracle/workspaces/hook-project/src/components/Card.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "Combined low contrast small body, glow, Inter, canned Lightning Fast, bounce transition positive hook signature fixture. Diagnose contextual combination, do not universally ban font.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/hook-project/src/components/Clean.tsx": {
+    "path": "tests/oracle/workspaces/hook-project/src/components/Clean.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "note": "Plain static negative hook control; clean detector result not accessibility/style completeness.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-astro/src/pages/index.astro": {
+    "path": "tests/oracle/workspaces/live-astro/src/pages/index.astro",
+    "reviewed_ranges": [
+      [
+        1,
+        13
+      ]
+    ],
+    "note": "Astro Layout imported hero/features input to source wrapping goldens, no runtime oracle.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-html/dist/generated.html": {
+    "path": "tests/oracle/workspaces/live-html/dist/generated.html",
+    "reviewed_ranges": [
+      [
+        1,
+        7
+      ]
+    ],
+    "note": "Explicit generated DO NOT EDIT built output exclusion fixture; provenance only production editing avoided.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-html/index.html": {
+    "path": "tests/oracle/workspaces/live-html/index.html",
+    "reviewed_ranges": [
+      [
+        1,
+        25
+      ]
+    ],
+    "note": "Plain source hero/features/aside tree for nested source-target goldens; no actions.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-monorepo/website/vite.config.js": {
+    "path": "tests/oracle/workspaces/live-monorepo/website/vite.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "Nested React/Vite plugin config signal root discovery.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-next/app/page.tsx": {
+    "path": "tests/oracle/workspaces/live-next/app/page.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "note": "Next app-router static typed page input, no compiler/browser evidence.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-nuxt/app.vue": {
+    "path": "tests/oracle/workspaces/live-nuxt/app.vue",
+    "reviewed_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "note": "Nuxt html/head/body NuxtPage shell, source injection compatibility input.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-nuxt/nuxt.config.ts": {
+    "path": "tests/oracle/workspaces/live-nuxt/nuxt.config.ts",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "Nuxt compatibility date/devtools config, not current support verification.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-sveltekit/src/routes/+page.svelte": {
+    "path": "tests/oracle/workspaces/live-sveltekit/src/routes/+page.svelte",
+    "reviewed_ranges": [
+      [
+        1,
+        27
+      ]
+    ],
+    "note": "Svelte dynamic title and keyed expenses amounts + static grid/style targets; retain binding/each semantics rather than snapshot-only text. No actions.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-sveltekit/svelte.config.js": {
+    "path": "tests/oracle/workspaces/live-sveltekit/svelte.config.js",
+    "reviewed_ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "note": "Auto-adapter config signal for Svelte root detection.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-vite/src/Panel.tsx": {
+    "path": "tests/oracle/workspaces/live-vite/src/Panel.tsx",
+    "reviewed_ranges": [
+      [
+        1,
+        12
+      ]
+    ],
+    "note": "Typed prop title/children slot nested class-bearing Panel source target; preserving expressions/children important.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/oracle/workspaces/live-vite/src/main.jsx": {
+    "path": "tests/oracle/workspaces/live-vite/src/main.jsx",
+    "reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "note": "React entry mount imports App; source config signal not observed rendering.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/plugin-paths.test.js": {
+    "path": "tests/plugin-paths.test.js",
+    "reviewed_ranges": [
+      [
+        1,
+        374
+      ]
+    ],
+    "note": "Pure rewrite/tree/frontmatter assertions plus real temp shell probe from path with spaces: Claude skill/plugin root separation, Windows launcher quoting, references retain explicit base placeholder, no script rewrite, agent embed sidecar fallback, remove unbound allowed-tools and project fallback to avoid stale dual-install execution. Fail build if unsafe permission or unresolved paths survive; source non-Claude allowed-tools retained. Adopt relocation/idempotence/path+policy tests, adapt Codex host constraints; no host plugin install/approval behavior verified and POSIX sh probe not Windows execution.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/process-group.test.mjs": {
+    "path": "tests/process-group.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        200
+      ]
+    ],
+    "note": "Real detached benign/stubborn subprocess test design, async tracked exits avoid zombie liveness deadlock, early exit versus grace escalation, second signal and onExit still kill stopping group, no-op exited, status+exit codes. POSIX skips explicit, adopt process ownership/lifecycle; sleeps for trap/tight timing flaky and no Windows process-tree guarantee.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/publish-platform-packages.test.mjs": {
+    "path": "tests/publish-platform-packages.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        113
+      ]
+    ],
+    "note": "Template each target name/bin/files/version validation + tmp package/executable/license; loopback HTTP verifies SHA sidecar mandatory/malformed/mismatch and registry404. Adopt fail-closed hash/staging contracts, no actual registry publish/release download, SHA authenticity requires separate trusted signature.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/readme-gitignore.test.mjs": {
+    "path": "tests/readme-gitignore.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        52
+      ]
+    ],
+    "note": "Extract real README fenced ignore and actually git check-ignore temp root/nested ephemeral screenshots/questions, preserves shared config/critique. Adopt docs-as-executable contract; first fenced block dependency and narrow tested path sample.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/release-engine-workflow.test.js": {
+    "path": "tests/release-engine-workflow.test.js",
+    "reviewed_ranges": [
+      [
+        1,
+        72
+      ]
+    ],
+    "note": "YAML static boundary: tag only, least privilege read/build vs protected signing-only OIDC, no checkout signing, unsigned artifact excluded publication, same-run downloads, timestamp/valid exact publisher verification before upload, pinned action commits. Adopt release trust boundaries; not actual signing/cloud policies/artifact execution proof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/release.test.mjs": {
+    "path": "tests/release.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        319
+      ]
+    ],
+    "note": "Disposable git + local bare origin subprocess guard tests, mostly dryrun preventing tags/build/GitHub plus two non-dry refusal tests before tagging (no key or no sidecar signerstub/tagstep intercept). Versions/pins/tagdirty/unpushed/changelog/artifact gates and notes/tweet; explicit engine network escape means release order not covered here. Adopt refusal-before-effects tests; literal fake zip not valid-package proof, regex dryrun logs not published delivery; resetting/force origin safe only disposable repo.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/root-commands-sync.test.js": {
+    "path": "tests/root-commands-sync.test.js",
+    "reviewed_ranges": [
+      [
+        1,
+        73
+      ]
+    ],
+    "note": "Temp distribution/root command bridge sync tests copies generated OpenCode command, overwrites same-name stale bridge but preserves differently named user/pinned command, skips missing commands dir. Adopt packaged/root consistency and explicit ownership; same-name user edits not protected, no real OpenCode host slash invocation.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/skill-behavior-harness.test.mjs": {
+    "path": "tests/skill-behavior-harness.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        412
+      ],
+      [
+        413,
+        443
+      ]
+    ],
+    "note": "MockLanguageModel and pure assertion suite tests behavioral harness reliability, not actual frontier design. Real reads versus failed/filename mentions, v2 docs/tokens, no-mutation advice/unchanged docs, approval→brief→code→final docs order, stale screenshots after CSS or later edits and exhausted budget rejection, deny-shell warning before next tool, output ceiling/checkpoint-not-complete, retained failure traces, staged references read-only, no credentials shell, context-only command injection/symlink escapes. Adopt evidence freshness/outcome categories/negative controls. Successful engine context control explicitly env-gated, required per-task approval not universally suitable for authorized routine work; no skill efficacy certificate.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/skill-behavior/harness.mjs": {
+    "path": "tests/skill-behavior/harness.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        528
+      ]
+    ],
+    "note": "Neutral transformed independent staged skill with loaded-base metadata, AI SDK tool trace and budget/timeout/checkpoint classification. Safe relative file tools canonical nearest existing ancestor reject external/dangling symlinks; .claude protected write, mutation hashes trace; denyShell/contextOnly strict command grammar. General bash explicitly real HOST shell not security sandbox, env secret suffix filter incomplete (other secret names can leak), login shell may source credentials, kills direct child not group, snapshot ignores symlinks/.claude thus arbitrary shell can mutate staged skill unobserved; loadedFiles from matching full stdout content not robust provenance. Simulated user chooses first proposed option, biases evaluation. Adopt scoped tools/ref integrity/client timeout/progress trace + explicit limits; no custom provider runtime in Prismora core. Trace contains raw prompt/write/tool/provider responses needs redaction. Header says no mocked model but sibling unit tests intentionally use mocks; distinguish test type.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/skill-behavior/providers.mjs": {
+    "path": "tests/skill-behavior/providers.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        138
+      ]
+    ],
+    "note": "API model factory/credential loader and configured lineup; prefix provider detection, DeepSeek Anthropic-compatible auth endpoint, Google env alias, OpenAI high effort override, missing keys skip in consumers. Protocol suite not frontier aesthetic evaluation by comment; model defaults are source snapshot not current availability or measured identity. Dropped cheaper models because permanently red has survivorship/benchmark selection risk; multi-family diversity useful, explicit cost/consent/no secret copying must adapt. No network/model call executed.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/skill-workflow/browser.mjs": {
+    "path": "tests/skill-workflow/browser.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        131
+      ]
+    ],
+    "note": "Real local server Chromium preflight before billed tests, per-file realpath containment/private paths excluded, local-only/data requests and serviceworker blocked, reducedMotion reduce, ready screenshot tool desktop1440/mobile390 optional actual CSS click; sourceHash before/after freshness, image bytes fed model + capped visible text, saved PNG view validates signature. Adopt actual visual feedback/provenance and allowed origin. Snapshot-only+single optional click not full journey oracle, defaults reduced motion no normal-motion comparison, shared blockedRequests not asserted here, reused desktop/mobile filenames overwrite historical captures, no artifact hashes, no DOM bounding probes/axe. Reject interpreting screenshot as operational completion.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/skill-workflow/finish-handoff.test.mjs": {
+    "path": "tests/skill-workflow/finish-handoff.test.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        93
+      ]
+    ],
+    "note": "Actual-provider credential+engine-gated resumed synthetic documentation-only checkpoint extension/new-world/redesign. Prior assistant claims captures/reviewer ship fabricated as scenario premise (explicit not full simulation), no current browser. Requires complete/read contracts/source, preserve incumbent/no sidecar drift repair unasked vs write approved new tokens+sidecar; exact allowed mutations. Adopt documentation-from-finished-source/no unrelated drift changes, never count seeded premise as runtime QA or real user approval.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/skill-workflow/source-hash.mjs": {
+    "path": "tests/skill-workflow/source-hash.mjs",
+    "reviewed_ranges": [
+      [
+        1,
+        22
+      ]
+    ],
+    "note": "Deterministic SHA256 sorted relative path + delimiters + HTML/CSS/JS/assets/fonts tree, excludes hidden,node_modules and nonlisted extensions/symlinks. Adopt transitive asset/style freshness for standalone HTML; incomplete general app dependency closure (TSX/Vue/Svelte/JSON/hidden inputs) must not certify frameworks.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/validate-plugin-manifest.test.js": {
+    "path": "tests/validate-plugin-manifest.test.js",
+    "reviewed_ranges": [
+      [
+        1,
+        194
+      ]
+    ],
+    "note": "Bun fixture plus actual committed plugin subtree static findings: known loader keys, forbid agents key/trailing-slash skills, emitted agent filenames/provider exclusions, report malformed/nonobject/multiple failures, absent subtree returns []. Strong delivered artifact—not just source—validation to adopt but host-specific Claude loader contract must reverify for Codex and absent subtree cannot be package success. No actual host load observed here.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  },
+  "tests/workflow-security.test.js": {
+    "path": "tests/workflow-security.test.js",
+    "reviewed_ranges": [
+      [
+        1,
+        35
+      ]
+    ],
+    "note": "Parse every workflow YAML static pinned thirdparty SHA, CI read-only/nojobescalation, permitted write sync/sheriff narrow scopes. Adopt supplychain privilege constraints; expected YAML shapes not remote enforcement/run proof.",
+    "oracle_status": "source_inspected_NOT_RUN",
+    "evidence_boundary": "File-specific assertion/fixture inspected; test name is not a test result."
+  }
+}

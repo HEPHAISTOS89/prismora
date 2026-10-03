@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ev-e0f43176a2e2457d",
+    "kind": "artifact",
+    "at": "2026-10-03T06:17:18.701866+00:00",
+    "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+    "requirement": "R2",
+    "path": "research/comparators/integrity-verification.json",
+    "sha256": "ca97b59f89ab492566a58b5367fe1297fc5408e624e3da30e63d9e06438f391f",
+    "bytes": 2217,
+    "outcome": "observed",
+    "limitation": "File existence and content hash, not usability or visual correctness."
+  },
+  {
+    "id": "ev-4b003c0f546840cc",
+    "kind": "artifact",
+    "at": "2026-10-03T06:17:18.749672+00:00",
+    "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+    "requirement": "R2",
+    "path": "research/comparators/summary.json",
+    "sha256": "ac4090a33ab8694e7bc5fb6bc2ff4e7b01540c896143abc62241e407532a6f5f",
+    "bytes": 2220,
+    "outcome": "observed",
+    "limitation": "File existence and content hash, not usability or visual correctness."
+  },
+  {
+    "id": "R2",
+    "text": "Audit complementary open-source repositories with pinned inventories and complete per-file coverage within explicitly declared scope; compare mechanisms and licensing without pretending unrelated files were reviewed",
+    "proof": "artifact",
+    "optional": false,
+    "status": "satisfied",
+    "evidence": [
+      "ev-521e43e34e4549a2",
+      "ev-e0f43176a2e2457d",
+      "ev-4b003c0f546840cc"
+    ],
+    "note": "Five pinned repository inventories and complete semantic coverage within declared selected scopes. Unrelated sources, catalog/fixture structural review and binary exclusions explicit; no upstream code execution or causal quality claim."
+  }
+]

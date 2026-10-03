@@ -1,0 +1,157 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "commit_provenance": "Assignment manifest names pinned commit; local source is extracted tar snapshot, not git checkout. Every working file independently git-hash-object matches assigned canonical blob; rev-parse HEAD unavailable.",
+  "method": "Complete source shown and semantically read in contiguous sed/cat ranges, not grep as reading substitute. Clipped segments reread explicitly.",
+  "files": [
+    {
+      "path": "skill/scripts/live-browser.js",
+      "sha256": "f68a3d68ac92606e91aa8878e003d9432ddd09aa97ca01c6b3ce46c937dca316",
+      "blob": "2b149cbd90cfd4d2392cec740ba8b75e22981ff5",
+      "bytes": 547395,
+      "lines": 13510,
+      "reviewed_ranges": [
+        [
+          1,
+          260
+        ],
+        [
+          261,
+          750
+        ],
+        [
+          751,
+          1750
+        ],
+        [
+          1751,
+          2750
+        ],
+        [
+          2751,
+          3750
+        ],
+        [
+          3751,
+          4750
+        ],
+        [
+          4751,
+          5500
+        ],
+        [
+          5501,
+          6500
+        ],
+        [
+          6501,
+          7500
+        ],
+        [
+          7501,
+          8500
+        ],
+        [
+          8501,
+          9500
+        ],
+        [
+          9501,
+          10500
+        ],
+        [
+          10501,
+          11500
+        ],
+        [
+          11501,
+          12500
+        ],
+        [
+          12501,
+          13510
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    },
+    {
+      "path": "tests/live-browser-source.test.mjs",
+      "sha256": "cdbed263cbe68558041703c50802881602de5e68257f9da3e4496d75e1ee2ae3",
+      "blob": "ec3035cf02c2c8b6ef68bf6fff1106d3472f5712",
+      "bytes": 66253,
+      "lines": 1185,
+      "reviewed_ranges": [
+        [
+          1,
+          590
+        ],
+        [
+          591,
+          1185
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    },
+    {
+      "path": "tests/live-browser-ignores.test.mjs",
+      "sha256": "209513e5d5cfbd87d9001d4d0c5ef2509c62e7f57722ded8166aebcc7f7e8a0c",
+      "blob": "46745fa3e9fa4f89b2433b673b94f85d4737300e",
+      "bytes": 13879,
+      "lines": 336,
+      "reviewed_ranges": [
+        [
+          1,
+          336
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    },
+    {
+      "path": "tests/live-browser-session.test.mjs",
+      "sha256": "af4e09e9e6e857c7e6ac77e28ea5a77e8007f5c7e4fa3f21a869a6fc13c4faf0",
+      "blob": "34a4254fdcc51e34d931e53e3eaca0b0ee1b3d6d",
+      "bytes": 1903,
+      "lines": 51,
+      "reviewed_ranges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "status": "semantically_reviewed",
+      "runtime_status": "not_executed",
+      "generated": false
+    }
+  ],
+  "rereads": {
+    "skill/scripts/live-browser.js": [
+      [
+        4170,
+        4255
+      ],
+      [
+        4251,
+        4500
+      ],
+      [
+        4980,
+        5015
+      ],
+      [
+        5980,
+        6035
+      ]
+    ]
+  },
+  "total_files": 4,
+  "total_bytes": 629430,
+  "total_lines": 15082,
+  "unread_ranges": [],
+  "upstream_execution": "none",
+  "copy_or_modification_of_upstream": "none"
+}

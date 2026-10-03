@@ -1,0 +1,18 @@
+{
+  "rules": 53,
+  "levels": {
+    "F": 11,
+    "D": 28,
+    "C": 14
+  },
+  "unique_source_files": 13,
+  "source_references": 138,
+  "sha256_and_git_blob_equal_prior_audited_inventory": true,
+  "all_source_ranges_in_bounds": true,
+  "all_rule_ids_unique": true,
+  "all_required_fields_present": true,
+  "exceptions_only_D": true,
+  "upstream_executed": false,
+  "browser_tests_executed": false,
+  "schema_validation": "JSON parsed and D-only rule pattern checked; no external jsonschema runtime invoked"
+}

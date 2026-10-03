@@ -1,0 +1,12 @@
+{
+  "id": "ev-51926404869d44f0",
+  "kind": "artifact",
+  "at": "2026-10-03T07:08:54.222842+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R1",
+  "path": "research/impeccable/integrity-verification.json",
+  "sha256": "b2367d14ae018544667b335a8b6982670a9fff5d20d380e0aaa88c64b7f4214b",
+  "bytes": 3307,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

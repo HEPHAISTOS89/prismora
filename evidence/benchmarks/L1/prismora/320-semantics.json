@@ -1,0 +1,52 @@
+{
+  "title": "Flowmind — retrouver le fil",
+  "language": "fr",
+  "bodyText": "Aller au contenu\nFlowmind\nAperçu local\n\nUn concept pour se recentrer\n\nRetrouvez\nle fil.\n\nFlowmind imagine des sessions de concentration plus calmes : une intention, un temps choisi, moins de bruit autour.\n\nEssayer une session\n↓\nDécouvrir l’approche\n\nUne seule chose à la fois.\nLe reste peut attendre.\n\nL’approche Flowmind\n\nLa clarté avant la performance.\n\nPas de tableau de bord intimidant. Le concept commence par une question simple : qu’est-ce qui mérite votre attention maintenant ?\n\nNommer\nUne intention assez précise pour commencer.\nProtéger\nUn créneau lisible, sans surcharger le moment.\nRelâcher\nUne fin nette pour fermer la boucle.\n\nMini-session locale\n\nChoisissez un espace de calme.\n\nCe minuteur fonctionne uniquement dans cette page. Il ne sauvegarde rien et n’envoie aucune donnée.\n\nTemps restant\n\n10:00\nPrêt à commencer\n5 min\n10 min\n25 min\nCommencer\nRéinitialiser\n\nUn rythme possible\n\nDu brouillard à la prochaine action.\nChoisir le cap\n\nTransformer une pensée diffuse en une tâche concrète, formulée sans pression inutile.\n\nFaire de la place\n\nRéserver un intervalle réaliste et mettre de côté ce qui n’a pas besoin d’être traité maintenant.\n\nTerminer proprement\n\nNoter où reprendre, puis quitter la session avec une sensation de continuité.\n\nSuivre le concept\n\nEnvie de voir où Flowmind pourrait aller ?\n\nCette démonstration présente une direction de produit, pas un service lancé. Vous pouvez tester le formulaire ci-contre ; aucune inscription réelle ne sera créée.\n\nVotre adresse e-mail\nTester l’aperçu\n\nAucune donnée n’est transmise ni conservée : interaction locale uniquement.\n\nFlowmind — concept fictif, aperçu interactif local.\nRevenir en haut",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Retrouvezle fil."
+    },
+    {
+      "tag": "H2",
+      "text": "La clarté avant la performance."
+    },
+    {
+      "tag": "H2",
+      "text": "Choisissez un espace de calme."
+    },
+    {
+      "tag": "H2",
+      "text": "Du brouillard à la prochaine action."
+    },
+    {
+      "tag": "H3",
+      "text": "Choisir le cap"
+    },
+    {
+      "tag": "H3",
+      "text": "Faire de la place"
+    },
+    {
+      "tag": "H3",
+      "text": "Terminer proprement"
+    },
+    {
+      "tag": "H2",
+      "text": "Envie de voir où Flowmind pourrait aller ?"
+    }
+  ],
+  "form": [
+    {
+      "tag": "INPUT",
+      "id": "email",
+      "type": "email",
+      "name": "email",
+      "required": true,
+      "label": [
+        "Votre adresse e-mail"
+      ]
+    }
+  ],
+  "animations": []
+}

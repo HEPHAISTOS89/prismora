@@ -1,0 +1,460 @@
+{
+  "crates/live/assets/detect-antipatterns-browser.js": {
+    "path": "crates/live/assets/detect-antipatterns-browser.js",
+    "git_blob": "303e708f21d8fd0c49528c09ae3b041f6d4f209c",
+    "status": "partial_generated_container_assessment_not_semantically_complete",
+    "canonical_js_segments": [
+      {
+        "path": "browser-bundle/00-header.js",
+        "bytes": 411,
+        "sha256": "583a177c24f71606cd6f043b306723d94f55136faa2bf8520fd2450a921de137",
+        "offset": 0,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 0
+      },
+      {
+        "path": "browser-bundle/10-probe.js",
+        "bytes": 8631,
+        "sha256": "1f3564bdc3e5e1dbf01a07b80a2f18825a7e5e64e93667ee94b6b84e14fa6672",
+        "offset": 411,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 411
+      },
+      {
+        "path": "browser-bundle/15-snapshot.js",
+        "bytes": 31098,
+        "sha256": "2da51bd7bcc92ba410a1fa63c1f699f97e374cea416407c271a04437b8975893",
+        "offset": 9042,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 9040
+      },
+      {
+        "path": "browser-bundle/30-scan-common.js",
+        "bytes": 2662,
+        "sha256": "9746202b12cf8dd9c5a62be254cc0ef7a5331498e18a9a0cd017d998b67b7722",
+        "offset": 2182239,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 2182195
+      },
+      {
+        "path": "browser-bundle/35-visual.js",
+        "bytes": 10443,
+        "sha256": "a48facf0b4135b5a901e1e1672d7a372ccdb0338f8040282b89e1d8f6e9b6e78",
+        "offset": 2184901,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 2184853
+      },
+      {
+        "path": "browser-bundle/40-overlay.js",
+        "bytes": 23650,
+        "sha256": "cc73916359a7acbcb05e7d22f101d60893da6d3ec16ed45b1246cd4697a2a6ce",
+        "offset": 2195344,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 2195292
+      },
+      {
+        "path": "browser-bundle/50-scan.js",
+        "bytes": 19694,
+        "sha256": "7d39ce05c0c94a2ee5a54a866360dc1c480e2af06390a11347d76079bd15c11f",
+        "offset": 2218994,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 2218936
+      },
+      {
+        "path": "browser-bundle/99-footer.js",
+        "bytes": 6,
+        "sha256": "49fac5a3039bbad287ac815d533cf3abd4b4217920cbe2c93bb34a6e30003142",
+        "offset": 2238688,
+        "equivalence": "exact full canonical text segment",
+        "offset_unit": "bytes",
+        "prior_offset_characters": 2238448
+      }
+    ],
+    "canonical_js_status": "all eight canonical JS sources semantically reviewed; exact complete byte segments verified here",
+    "generated_glue": {
+      "bytes": 63088,
+      "lines": 1520,
+      "status": "All 1520 lines / 63088 bytes read in contiguous visible ranges 1-250,251-500,501-750,751-1000,1001-1250,1251-1520; generated wasm-bindgen JS semantically assessed, rebuild equivalence unproved",
+      "read_ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          750
+        ],
+        [
+          751,
+          1000
+        ],
+        [
+          1001,
+          1250
+        ],
+        [
+          1251,
+          1520
+        ]
+      ],
+      "note": "Thin JSON/UTF8/u32/bool exports over WASM snapshot/contrast/detector APIs; imports delegate node IDs, computed geometry/styles/text/visibility/DOM point hit testing to reviewed __impeccableDom. Memory views refreshed after detachment/growth; fatal UTF8 decoder, allocation/free/stack restoration, heap-ref freelist; sync/async WebAssembly initialize-once; response.ok required with MIME-specific streaming fallback. This JS text reading does not establish binary source identity or test execution.",
+      "sha256": "e543bfc512afe4dd16f3cb9d4d4118b3e6a5383d8d825d118861c021038f766b",
+      "offset": 40140
+    },
+    "embedded_wasm": {
+      "bytes": 1558842,
+      "sha256": "7928954c04ed399536e7a08301f7bc6689431a88f67251ccad86b8026a03de0a",
+      "section_structural_validity": true,
+      "sections": [
+        {
+          "id": 1,
+          "offset": 11,
+          "bytes": 1429
+        },
+        {
+          "id": 2,
+          "offset": 1443,
+          "bytes": 2733
+        },
+        {
+          "id": 3,
+          "offset": 4179,
+          "bytes": 3582
+        },
+        {
+          "id": 4,
+          "offset": 7763,
+          "bytes": 7
+        },
+        {
+          "id": 5,
+          "offset": 7772,
+          "bytes": 3
+        },
+        {
+          "id": 6,
+          "offset": 7777,
+          "bytes": 25
+        },
+        {
+          "id": 7,
+          "offset": 7805,
+          "bytes": 1199,
+          "exports": [
+            {
+              "name": "memory",
+              "kind": 2,
+              "index": 0
+            },
+            {
+              "name": "antipatterns_json",
+              "kind": 0,
+              "index": 2161
+            },
+            {
+              "name": "collect_browser_findings",
+              "kind": 0,
+              "index": 1232
+            },
+            {
+              "name": "collect_findings_from_snapshot",
+              "kind": 0,
+              "index": 791
+            },
+            {
+              "name": "collect_visual_contrast_candidates",
+              "kind": 0,
+              "index": 1233
+            },
+            {
+              "name": "is_rendered_for_browser_rule",
+              "kind": 0,
+              "index": 1558
+            },
+            {
+              "name": "measure_hidden_text",
+              "kind": 0,
+              "index": 2162
+            },
+            {
+              "name": "scoped_ignore_active",
+              "kind": 0,
+              "index": 1015
+            },
+            {
+              "name": "serialize_findings",
+              "kind": 0,
+              "index": 1234
+            },
+            {
+              "name": "snapshot_add_facts",
+              "kind": 0,
+              "index": 1465
+            },
+            {
+              "name": "snapshot_has_needs",
+              "kind": 0,
+              "index": 3405
+            },
+            {
+              "name": "snapshot_load",
+              "kind": 0,
+              "index": 1466
+            },
+            {
+              "name": "snapshot_loaded",
+              "kind": 0,
+              "index": 3406
+            },
+            {
+              "name": "snapshot_media",
+              "kind": 0,
+              "index": 1294
+            },
+            {
+              "name": "snapshot_parent_or_body",
+              "kind": 0,
+              "index": 1559
+            },
+            {
+              "name": "snapshot_take_needs",
+              "kind": 0,
+              "index": 2163
+            },
+            {
+              "name": "snapshot_unknown_style_props",
+              "kind": 0,
+              "index": 2164
+            },
+            {
+              "name": "snapshot_viewport",
+              "kind": 0,
+              "index": 2165
+            },
+            {
+              "name": "vc_alpha_composite",
+              "kind": 0,
+              "index": 792
+            },
+            {
+              "name": "vc_blend",
+              "kind": 0,
+              "index": 793
+            },
+            {
+              "name": "vc_css_plan",
+              "kind": 0,
+              "index": 837
+            },
+            {
+              "name": "vc_css_url_finish",
+              "kind": 0,
+              "index": 1235
+            },
+            {
+              "name": "vc_css_url_no_image",
+              "kind": 0,
+              "index": 2166
+            },
+            {
+              "name": "vc_css_url_source_point",
+              "kind": 0,
+              "index": 285
+            },
+            {
+              "name": "vc_finish_analysis",
+              "kind": 0,
+              "index": 482
+            },
+            {
+              "name": "vc_img_finish",
+              "kind": 0,
+              "index": 1236
+            },
+            {
+              "name": "vc_img_loaded_source_point",
+              "kind": 0,
+              "index": 434
+            },
+            {
+              "name": "vc_img_source_point",
+              "kind": 0,
+              "index": 441
+            },
+            {
+              "name": "vc_needs_scroll_retry",
+              "kind": 0,
+              "index": 1467
+            },
+            {
+              "name": "vc_pixel_sample",
+              "kind": 0,
+              "index": 523
+            },
+            {
+              "name": "vc_prepare_analysis",
+              "kind": 0,
+              "index": 1237
+            },
+            {
+              "name": "vc_raster_error_reason",
+              "kind": 0,
+              "index": 1238
+            },
+            {
+              "name": "vc_raster_failure_sample",
+              "kind": 0,
+              "index": 1239
+            },
+            {
+              "name": "vc_raster_finish",
+              "kind": 0,
+              "index": 838
+            },
+            {
+              "name": "vc_raster_no_context_sample",
+              "kind": 0,
+              "index": 2167
+            },
+            {
+              "name": "vc_raster_pixel",
+              "kind": 0,
+              "index": 648
+            },
+            {
+              "name": "vc_raster_plan",
+              "kind": 0,
+              "index": 865
+            },
+            {
+              "name": "vc_raster_source_point",
+              "kind": 0,
+              "index": 442
+            },
+            {
+              "name": "vc_sample_is_opaque",
+              "kind": 0,
+              "index": 1468
+            },
+            {
+              "name": "vc_stack_nodes",
+              "kind": 0,
+              "index": 524
+            },
+            {
+              "name": "vc_text_sample_points",
+              "kind": 0,
+              "index": 525
+            },
+            {
+              "name": "vc_unresolved_from_reasons",
+              "kind": 0,
+              "index": 1240
+            },
+            {
+              "name": "visual_contrast_result_el",
+              "kind": 0,
+              "index": 1469
+            },
+            {
+              "name": "visual_contrast_result_finding",
+              "kind": 0,
+              "index": 632
+            },
+            {
+              "name": "snapshot_clear",
+              "kind": 0,
+              "index": 3403
+            },
+            {
+              "name": "__abort_handler",
+              "kind": 3,
+              "index": 1
+            },
+            {
+              "name": "__instance_terminated",
+              "kind": 3,
+              "index": 2
+            },
+            {
+              "name": "__wbindgen_export",
+              "kind": 0,
+              "index": 1817
+            },
+            {
+              "name": "__wbindgen_export2",
+              "kind": 0,
+              "index": 1965
+            },
+            {
+              "name": "__wbindgen_add_to_stack_pointer",
+              "kind": 0,
+              "index": 3138
+            },
+            {
+              "name": "__wbindgen_export3",
+              "kind": 0,
+              "index": 2898
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "offset": 9007,
+          "bytes": 2718
+        },
+        {
+          "id": 12,
+          "offset": 11727,
+          "bytes": 2
+        },
+        {
+          "id": 10,
+          "offset": 11733,
+          "bytes": 1060096
+        },
+        {
+          "id": 11,
+          "offset": 1071833,
+          "bytes": 486947
+        },
+        {
+          "id": 0,
+          "offset": 1558782,
+          "bytes": 60,
+          "custom_name": "producers"
+        }
+      ],
+      "status": "structurally inspected binary only; no compile/rebuild or runtime proof"
+    },
+    "generator": "Fully read crates/bundle/src/lib.rs and xtask; eight exact canonical segments verified; generated glue fully read. Embedded pinned Rust/WASM compile/rebuild equivalence still unproved.",
+    "assembly_gap_text": [
+      {
+        "offset": 103228,
+        "end": 103368,
+        "text": "// --- impeccable_wasm module (generated by cargo xtask bundle) ---\nconst __IMPECCABLE_WASM_BYTES = 1558842;\nconst __IMPECCABLE_WASM_B64 = \""
+      },
+      {
+        "offset": 2181824,
+        "end": 2182239,
+        "text": "\";\nfunction __impeccableWasmBytes() {\n  const bin = atob(__IMPECCABLE_WASM_B64);\n  const bytes = new Uint8Array(bin.length);\n  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);\n  return bytes;\n}\nlet __impeccable = null;\nlet __impeccableInitError = null;\ntry {\n  wasm_bindgen.initSync({ module: __impeccableWasmBytes() });\n  __impeccable = wasm_bindgen;\n} catch (e) {\n  __impeccableInitError = e;\n}\n"
+      }
+    ],
+    "embedded_base64_offsets": [
+      103368,
+      2181824
+    ],
+    "assembly_status": "All nonbinary text covered by exact fully reviewed canonical segments, fully read generated glue, and these small assembly gaps read verbatim; embedded binary source/build identity remains unknown. Offsets verified in BYTES; older report recorded Python character offsets, now explicitly corrected."
+  }
+}

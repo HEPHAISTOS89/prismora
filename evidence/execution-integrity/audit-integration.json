@@ -1,0 +1,15 @@
+{
+  "delivery_manifest_sha256": "60417e8e34cb6cc2fd954a956897c3856000cce648b098fb40618ed2e7a0678f",
+  "manifest_artifacts_verified": 8,
+  "review_counts": {
+    "mapped_to_semantically_reviewed": 1251,
+    "mapped_to_structurally_audited_data": 40,
+    "semantically_reviewed": 990,
+    "structurally_audited_not_semantically_reviewed": 1073,
+    "structurally_audited_binary_not_visual_reviewed": 33,
+    "generated_build_provenance_unverified": 1,
+    "generated_container_text_assessed_binary_build_unverified": 1
+  },
+  "meaningful_backlog": 0,
+  "limits": "Independent source audit results reused after current manifest hash/count consistency check; not rerun upstream applications/tests, no fake full semantic coverage for data/binaries/generated exceptions."
+}

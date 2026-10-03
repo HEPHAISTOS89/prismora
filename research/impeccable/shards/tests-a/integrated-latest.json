@@ -1,0 +1,6 @@
+{
+  "new_verified": [
+    "tests/live-e2e/agent.mjs"
+  ],
+  "total_integrated": 142
+}

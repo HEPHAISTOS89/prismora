@@ -1,0 +1,32 @@
+{
+  "id": "ev-dda5a21d90234398",
+  "kind": "command",
+  "at": "2026-10-03T07:08:12.888350+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "check": "C5",
+  "requirement": "R5",
+  "argv": [
+    "/opt/homebrew/bin/python3.13",
+    "scripts/verify-delivery.py",
+    "portals"
+  ],
+  "outcome": "success",
+  "exit_code": 0,
+  "elapsed_seconds": 0.145075,
+  "watch": [
+    "evidence/portals/**",
+    "scripts/verify-delivery.py"
+  ],
+  "snapshot": {
+    "evidence/portals/**": null,
+    "scripts/verify-delivery.py": "2360061bc3b987313f70818659ec1a8b06b61020bfea61e200431b8617f9b3d1"
+  },
+  "inputs_changed": false,
+  "output": "{\n  \"verified\": \"portals\",\n  \"portal_browser_tests\": 32,\n  \"source_unit_tests\": 212,\n  \"surface_states\": 38,\n  \"original_checkout\": \"unchanged\",\n  \"boundary\": \"local-mock\",\n  \"limits\": [\n    \"Mock MFA/membership and financial endpoints, not live authentication/Store/backend proof\",\n    \"19 product surfaces inspected in two viewport states, not every state/control combination\",\n    \"Utility routes not all exercised: auth callbacks, email-changed, unauthorized, real MFA challenge\",\n    \"Automated axe zero findings does not establish full accessibility\",\n    \"No latency/device/network/browser-matrix/performance certification\",\n    \"No skill-on/off or human preference superiority benchmark\"\n  ]\n}\n",
+  "output_sha256": "e58beb5fd26a2af1b4273ddea988ff5b5935ab57d830fb4fb7ccdea5c78e4ddc",
+  "output_bytes": 702,
+  "truncated": false,
+  "error": "",
+  "reused": false,
+  "limitation": "Process outcome only; relevance of the check and unobserved dependencies require human/model judgment."
+}

@@ -1,0 +1,11 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "source_container": "pinned tarball; no .git checkout, no git clean/status claim",
+  "checked_files": 58,
+  "git_blob_sha1_equal_inventory": true,
+  "sha256_equal_shard": true,
+  "byte_counts_equal": true,
+  "complete_range_unions_checked": true,
+  "upstream_executed": false,
+  "note_count": 58
+}

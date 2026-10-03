@@ -1,0 +1,46 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "status": "READY_FOR_INTEGRATION",
+  "artifacts": [
+    {
+      "path": "inventory.json",
+      "bytes": 2885387,
+      "sha256": "f0c7e814c22c6086631fc40ca74d97ff9be245ffb47710f8f4ee2b487f1a9405"
+    },
+    {
+      "path": "semantic-notes.json",
+      "bytes": 594444,
+      "sha256": "faa974756122668e271f1990e1fe1dd90bfa609ecad81ea2162db6fe3a0adb05"
+    },
+    {
+      "path": "structural-data.json",
+      "bytes": 967259,
+      "sha256": "ad8b0e60739423be5e1e46733d4c0c437e3cb843548671b4c890e29a8e72b4c1"
+    },
+    {
+      "path": "binary-data.json",
+      "bytes": 54165,
+      "sha256": "fa43c3f46bdb71e6fb41c1c8bc9db27c791c8c71ce402d6dd0d85d9ad4c2d062"
+    },
+    {
+      "path": "generated-containers.json",
+      "bytes": 13645,
+      "sha256": "e9aaa643781cb8ec8a6cd05c2f47a30859dba11224ceefa613b05ff937b6cbd9"
+    },
+    {
+      "path": "generated-exceptions.json",
+      "bytes": 1031,
+      "sha256": "a13ee365cc26c15ddc2bdbebcb70173a733665b5172305d2529b5e348b288009"
+    },
+    {
+      "path": "integrity-verification.json",
+      "bytes": 3307,
+      "sha256": "b2367d14ae018544667b335a8b6982670a9fff5d20d380e0aaa88c64b7f4214b"
+    },
+    {
+      "path": "report.md",
+      "bytes": 38414,
+      "sha256": "d9108b741aa90cfa48eca54a828e5dbd6064629f7f0e7bf69ebf97c9e5896e88"
+    }
+  ]
+}

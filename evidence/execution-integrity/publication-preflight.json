@@ -1,0 +1,8 @@
+{
+  "high_confidence_secret_patterns_scanned_files": 976,
+  "matches": [],
+  "scope": "Heuristic, not complete DLP/security audit; environment/dependency/scratch/raw model reasoning excluded from publication",
+  "current_source_snapshot_files_match": 44,
+  "production_mutated": false,
+  "upstream_code_assets_vendored": false
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ev-056057f3c0124c2c",
+    "kind": "artifact",
+    "at": "2026-10-03T06:17:18.843533+00:00",
+    "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+    "requirement": "R4",
+    "path": "evidence/assets/native-generation.json",
+    "sha256": "9cd41eaee2f95ee65c4e4edb9d8edfa985ba348c0faa1be7e867a13e74d14c34",
+    "bytes": 2574,
+    "outcome": "observed",
+    "limitation": "File existence and content hash, not usability or visual correctness."
+  },
+  {
+    "id": "ev-f753ddc1bfc44979",
+    "kind": "artifact",
+    "at": "2026-10-03T06:17:18.890268+00:00",
+    "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+    "requirement": "R4",
+    "path": "evidence/forward-tests/runtime-forward/REPORT.md",
+    "sha256": "03f6b945eaf2f4c31ee742d8985fc16d1cb619a4945c80a9f007181fa5c934b0",
+    "bytes": 4496,
+    "outcome": "observed",
+    "limitation": "File existence and content hash, not usability or visual correctness."
+  },
+  {
+    "id": "R4",
+    "text": "Execute native image generation, inspect and integrate project assets with provenance, model identity honesty, responsive and animation constraints",
+    "proof": "artifact",
+    "optional": false,
+    "status": "satisfied",
+    "evidence": [
+      "ev-056057f3c0124c2c",
+      "ev-f753ddc1bfc44979"
+    ],
+    "note": "Native image generation actually completed, original pixels inspected and hash/dimensions/alpha recorded; DOM-first motion integration tested16actual browsersteps. Actual image backend identity unknown, not asserted as image2.5."
+  }
+]

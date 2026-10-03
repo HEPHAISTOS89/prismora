@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "kind": "dom-probe",
+  "captured_at": "2026-10-03T06:51:41.964Z",
+  "url": "http://127.0.0.1:4282/prismora/index.html",
+  "diagnostic_notice": "Geometry and styles are observations, not aesthetic quality verdicts. No input values or auth storage exported. DOM labels may still contain private content; artifacts stay local.",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "devicePixelRatio": 1
+  },
+  "document": {
+    "width": 390,
+    "height": 4323,
+    "horizontalOverflow": false
+  },
+  "regions": [
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Flowmind L’approche Essayer Aperçu local",
+      "box": {
+        "x": 0,
+        "y": -3192,
+        "width": 390,
+        "height": 67
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "id": null,
+      "name": "Navigation principale",
+      "box": {
+        "x": 16,
+        "y": -3192,
+        "width": 358,
+        "height": 66
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "main",
+      "role": null,
+      "id": "contenu",
+      "name": "Un concept pour se recentrer Retrouvezle fil. Flowmind imagine des sessions de concentration plus calmes : une intention, un temps choisi, moins de bruit autour",
+      "box": {
+        "x": 0,
+        "y": -3125,
+        "width": 390,
+        "height": 4127.328125
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "accueil",
+      "name": "Un concept pour se recentrer Retrouvezle fil. Flowmind imagine des sessions de concentration plus calmes : une intention, un temps choisi, moins de bruit autour",
+      "box": {
+        "x": 0,
+        "y": -3125,
+        "width": 390,
+        "height": 943.34375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "approche",
+      "name": "L’approche Flowmind La clarté avant la performance. Pas de tableau de bord intimidant. Le concept commence par une question simple : qu’est-ce qui mérite votre ",
+      "box": {
+        "x": 16,
+        "y": -2181.65625,
+        "width": 358,
+        "height": 810.046875
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "session",
+      "name": "Mini-session locale Choisissez un espace de calme. Ce minuteur fonctionne uniquement dans cette page. Il ne sauvegarde rien et n’envoie aucune donnée. Temps res",
+      "box": {
+        "x": 0,
+        "y": -1371.609375,
+        "width": 390,
+        "height": 752.078125
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(246, 241, 232)",
+        "backgroundColor": "rgb(22, 75, 72)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "methode",
+      "name": "Un rythme possible Du brouillard à la prochaine action. Choisir le capTransformer une pensée diffuse en une tâche concrète, formulée sans pression inutile. Fair",
+      "box": {
+        "x": 16,
+        "y": -619.53125,
+        "width": 358,
+        "height": 886.6875
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Choisir le capTransformer une pensée diffuse en une tâche concrète, formulée sans pression inutile.",
+      "box": {
+        "x": 16,
+        "y": -361.84375,
+        "width": 358,
+        "height": 183
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Faire de la placeRéserver un intervalle réaliste et mettre de côté ce qui n’a pas besoin d’être traité maintenant.",
+      "box": {
+        "x": 16,
+        "y": -178.84375,
+        "width": 358,
+        "height": 183
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Terminer proprementNoter où reprendre, puis quitter la session avec une sensation de continuité.",
+      "box": {
+        "x": 16,
+        "y": 4.15625,
+        "width": 358,
+        "height": 183
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "apercu",
+      "name": "Suivre le concept Envie de voir où Flowmind pourrait aller ? Cette démonstration présente une direction de produit, pas un service lancé. Vous pouvez tester le ",
+      "box": {
+        "x": 0,
+        "y": 267.15625,
+        "width": 390,
+        "height": 735.171875
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgb(233, 227, 216)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "id": null,
+      "name": "Flowmind — concept fictif, aperçu interactif local.Revenir en haut",
+      "box": {
+        "x": 0,
+        "y": 1002.328125,
+        "width": 390,
+        "height": 128.375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    }
+  ],
+  "controls": [
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Aller au contenu",
+      "box": {
+        "x": 16,
+        "y": -80,
+        "width": 149.53125,
+        "height": 46.375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "fixed",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Flowmind",
+      "box": {
+        "x": 16,
+        "y": -3176.40625,
+        "width": 98.84375,
+        "height": 34.796875
+      },
+      "style": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": "23.2px",
+        "fontWeight": "400",
+        "lineHeight": "34.8px",
+        "letterSpacing": "-0.696px",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Essayer",
+      "box": {
+        "x": 193.5625,
+        "y": -3169.8125,
+        "width": 54.640625,
+        "height": 21.609375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "14.4px",
+        "fontWeight": "650",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Aperçu local",
+      "box": {
+        "x": 262.59375,
+        "y": -3179.609375,
+        "width": 111.40625,
+        "height": 41.203125
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "14.4px",
+        "fontWeight": "650",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Essayer une session ↓",
+      "box": {
+        "x": 16,
+        "y": -2756.25,
+        "width": 220.421875,
+        "height": 51.59375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(22, 75, 72)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Découvrir l’approche",
+      "box": {
+        "x": 16,
+        "y": -2688.65625,
+        "width": 162.265625,
+        "height": 24
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "5 min",
+      "box": {
+        "x": 16,
+        "y": -855.3125,
+        "width": 74.046875,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(246, 241, 232)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "10 min",
+      "box": {
+        "x": 98.046875,
+        "y": -855.3125,
+        "width": 81.34375,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(22, 75, 72)",
+        "backgroundColor": "rgb(246, 241, 232)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "25 min",
+      "box": {
+        "x": 187.390625,
+        "y": -855.3125,
+        "width": 83.390625,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(246, 241, 232)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "timer-toggle",
+      "name": "Reprendre",
+      "box": {
+        "x": 16,
+        "y": -787.3125,
+        "width": 120,
+        "height": 51.59375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(22, 75, 72)",
+        "backgroundColor": "rgb(246, 241, 232)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "timer-reset",
+      "name": "Réinitialiser",
+      "box": {
+        "x": 148,
+        "y": -787.3125,
+        "width": 129.984375,
+        "height": 51.59375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(246, 241, 232)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "input",
+      "role": null,
+      "id": "email",
+      "name": "",
+      "box": {
+        "x": 16,
+        "y": 726.390625,
+        "width": 358,
+        "height": 54
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 59, 57)",
+        "backgroundColor": "rgba(255, 255, 255, 0.4)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": true,
+      "clippedHorizontally": false,
+      "targetHint": "email"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Tester l’aperçu",
+      "box": {
+        "x": 16,
+        "y": 790.78125,
+        "width": 358,
+        "height": 51.59375
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(36, 110, 102)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Revenir en haut",
+      "box": {
+        "x": 16,
+        "y": 1079.015625,
+        "width": 300.84375,
+        "height": 19.6875
+      },
+      "style": {
+        "fontFamily": "ui-sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.12px",
+        "fontWeight": "400",
+        "lineHeight": "19.68px",
+        "letterSpacing": "normal",
+        "color": "rgb(73, 103, 98)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    }
+  ],
+  "overflow": [
+    {
+      "tag": "img",
+      "id": null,
+      "box": {
+        "x": -67.09203338623047,
+        "y": -3027.1591796875,
+        "width": 524.18408203125,
+        "height": 1295.3807373046875
+      }
+    }
+  ],
+  "truncated": {
+    "controls": false,
+    "regions": false,
+    "overflow": false,
+    "textLimit": 160
+  },
+  "counts": {
+    "controls": 14,
+    "regions": 12
+  },
+  "reducedMotion": false
+}

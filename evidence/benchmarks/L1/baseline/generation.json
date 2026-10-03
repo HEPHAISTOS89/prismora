@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "arm": "baseline",
+  "exit_code": 0,
+  "duration_seconds": 181.45,
+  "model": "gpt-5.6-sol",
+  "model_scope": "per-call override; ignored user config, auth unchanged",
+  "turn_completed": true,
+  "source_guidance": null,
+  "source_guidance_sha256": null,
+  "index_created": true,
+  "index_sha256": "05f1a84f22babce4980dd43f1fe07cb77d981104bd5d84be13d8b365b957f263",
+  "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "tool_calls": 2,
+  "limits": [
+    "Guidance-only, one model/replicate; no full upstream engine",
+    "Generation has no browser proof; independent QA follows",
+    "Elapsed time includes host startup and skill reads"
+  ]
+}

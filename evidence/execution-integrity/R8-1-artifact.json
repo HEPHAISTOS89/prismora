@@ -1,0 +1,12 @@
+{
+  "id": "ev-b8b5ad69e718452a",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.481972+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R8",
+  "path": "docs/DECISIONS.md",
+  "sha256": "e9fa83ab70ea6901f7e22eef8e4a9d369c3dfaf6af5a7486adb2c51b7cb13ff2",
+  "bytes": 4912,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

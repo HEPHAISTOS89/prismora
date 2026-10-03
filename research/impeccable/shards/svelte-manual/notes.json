@@ -1,0 +1,153 @@
+{
+  "crates/live/src/svelte_ast.rs": {
+    "path": "crates/live/src/svelte_ast.rs",
+    "sections": [
+      {
+        "range": [
+          1,
+          560
+        ],
+        "note": "UTF16 source/offset helpers; insertion-ordered root identifier collection; skips noncomputed member/property names, excludes function parameters via destructuring; reserved ASCII prop naming and explicit global allowlist; bound/free/mixed scopes, expression-only contract dedup, name collision numbering; fragment const binding collection and free text/raw/const/each collection extraction, rejects mixed outer/loop and unsafe each keys."
+      },
+      {
+        "range": [
+          561,
+          1120
+        ],
+        "note": "Each body/fallback scope, if probes/key/snippet; excludes component/render/await/script/window/body/head and dynamicstyle/bind/use/transition/spread via source-preview fallback. Attribute/on handler and class condition contracts. Slot classifier detects flat item fields/destructured names, marks nested object/method/function/multifield content lossy/crashy, gathers statictexts and attribute slot probes."
+      },
+      {
+        "range": [
+          1121,
+          1669
+        ],
+        "note": "Nestedloops/if slot walk, rootclass/tag probes and eachkey field restrictions; analyze parse/script checks and collection nestedUnsupported; descending UTF16 substitution; restore props to originalexpressions via freeidentifier scope-aware walk; generated Svelte5 $props defaultstext/false/[]/noophandlers with coarse JSDoc types. Two local tests assert prop name and generated script strings only, unexecuted."
+      }
+    ],
+    "risks": [
+      "Compiler bridge AST trusted/clamped malformed offsets, from_utf16_lossy and no overlaps validation can mask badinput; scope collector handles params/each/snippet/const but not full JS lexical declarations/catch/class semantics.",
+      "prop_for dedups by expr only, so same expression in text/condition/handler/collection may retain first kind/probe and incompatible hydration default/type. Need integration tests.",
+      "restore textual identifier substitution has no parentheses/precedence or object shorthand expansion; complex originalexpr reused in arithmetic/shorthand variant can change meaning or parse validity. Compile elsewhere may reject, but semantic success not proved.",
+      "Generated handler noops and defaults create visual preview, NOT real interaction parity or live data proof; raw HTML/global browser access aren't sandboxed by analysis.",
+      "ASCII naming/global whitelist and first regular-element/staticclasses probes constrain language/framework/branch fidelity; failclosed/source-preview is valuable but must explicit capability status."
+    ],
+    "decision": "ADAPT AST+UTF16+scope/failclosed ideas; do not import full Svelte bridge/prop hydration backend into lightweight Prismora or claim preview function parity."
+  },
+  "crates/live/src/manual_edits/commit.rs": {
+    "path": "crates/live/src/manual_edits/commit.rs",
+    "sections": [
+      {
+        "range": [
+          1,
+          570
+        ],
+        "note": "Commit wraps explicit codex/claude/mock/chat provider callback without executing here; strictbuffer then evidencebatch; unique entry result/failure merge; repairlimit3 clamped1..10; lexical sourcepath excluding generatedfiles; sourcehint check originalstill on hintedline; plausible targets candidatehint/text/objectkey/context/locator plus sibling entry sources."
+      },
+      {
+        "range": [
+          571,
+          1140
+        ],
+        "note": "Targets dedup filelinekind; quoted/bare objectkeyscan checks coupledkey near±3 and requires update; reported locator search max20, exactline or nearwindow±4/context±20 whitespacecollapse; deletion means original absent even emptyline. Tag/id/class locator uses textsubstr rather than parsedscope. verify eachop accepts anypassing plausible target if coupledkeyguardclean; detect changed unreportedentries compares post versus snapshot for nonempty newtext."
+      },
+      {
+        "range": [
+          1141,
+          1710
+        ],
+        "note": "Clear only verifiedentries but bufferwrite ignored; snapshotfiles bytes decodedlossy, extensionfiltered treefallback depth10/canonicaldedup; changed scope comparisons, restore/delete onlyknownsnapshot, no_snapshot failures; ownedfiles candidateclosure; unreportedchanges restrictedowned/reportedscope; boundedrepair repeatedly agent+sourceverify+externalpostchecks, successclear and repairresult."
+      },
+      {
+        "range": [
+          1711,
+          2273
+        ],
+        "note": "Exhaustedrepair returns needsManualDecision clears0 leaves files fordecision. runcommit strictbuffer/count/scopedsnapshot/agent or repaironly; onfailure rollback; conflict applied+failed and unreportedchanges checks; missingids/files repair; verifyreportedops, mark omittedentries pending, detect leakedunapplied nonemptytext androllbackbatch; failedsourcecheck→repair, postchecks→repair, successclear verifiedonly withwarnings/notes."
+      }
+    ],
+    "risks": [
+      "Stronger than agentreply: independent source inspection and owned-change reporting gates. But substring/window anytarget success isn't effectidentity: newtext already in comment/unrelatedtarget canpass, deletion passes if original absent on staleempty/outofrange line. No pre/post op delta or ASTowner identity.",
+      "Sourcekey guard assumes UIcopy string used as objectkey must rename coupling; adjacent newkey withinwindow suffices and maymiss remoteconsumers. Need domaincontract/AST/reference review not blindrename.",
+      "Scope bounded to candidate/reported files: unrelated unreportedmutations outside scope aren't detected when base scope exists. If base empty, treefallback coverage maxdepth10/extensions/skipdirs and unreadable omissions unexplained.",
+      "Snapshots lossystrings and lexicalnormalize; canonicalization used only tree dedup not rootcontainment check. External symlink/hardlink target and concurrent edits remain caller/environment concerns.",
+      "Rollback restores entirefile, lacks CAS/contentgeneration ownership; extrafiles unknownsnapshot cannotrestore and no_snapshot surfaced; repairloop doesn't rerun allinitial unreported/leaked/conflict gates on eachrepair and keeps broadenedfiles/IDs.",
+      "Postapplychecks delegated othermodule; no browserjourney, accessibility, visualtaste or compilecoverage proof established here. Raw resultfile list passed externalchecks, pathguard there unknown.",
+      "clear_applied_entries ignores write_buffer failure yet reports cleared count. Readstrict then later read/clear not atomicfiletransaction; concurrent pendingentries/sourceedits mayrace unless caller serialization controls it.",
+      "Repairexhaustion intentionally leaves sourcechanges andpendingstate, needsdecision not rollbacksuccess. Durable transaction lifecycle outerapply/controller dependency, no finalclear shown here.",
+      "No inline tests inassignedcommit file andnoneupstreamexecuted; verifier logicalfailures are observedcode/inferred consequences, not runtime exploits."
+    ],
+    "decision": "ADAPT verify-reported-effect/clear-only-verified, ownedfiles/changeaccounting, boundedrepair andneedsdecision; REJECT substring-only proof as sufficient, blindrollback and ignored persistence failures. Prismora remains honest lightweight local evidence system, no customagentbackend."
+  },
+  "crates/live/src/svelte_component.rs": {
+    "path": "crates/live/src/svelte_component.rs",
+    "sections": [
+      {
+        "range": [
+          1,
+          630
+        ],
+        "note": "Svelte5 app compiler-loaded component variants under node_modules/.impeccable-live, environment opt-out, helper/probe files, regex script/style extraction, v2 prop scaffold and CSS seeding, manifest absolute/relativepaths, insertstubs, session manifest direct/legacy/search lookup, lexical source containment. Several directory/write errors discarded yet scaffold returns Session."
+      },
+      {
+        "range": [
+          631,
+          1260
+        ],
+        "note": "CSS ready/variant/scope/parameter stripping and rewriting into accepted selectors; raw brace/quote/comment parser, scoped bodiesflattened; top openingtag/attribute regex, restore missing originalattrs/staticclass union; reindent relative depth; selectorremoval and lostselectors, declaredparams file read. Regex grammar not full Svelte/CSS AST and stripping scopes may widen effects."
+      },
+      {
+        "range": [
+          1261,
+          1886
+        ],
+        "note": "Accept variantparse/merge originalattrs/restore propsexpressions/compiler-or-stringfallback; numeric valid source line replace, param bake/CSS reconcile, outsideclass seededselector retention, unused CSS pruning and lostselector refuse; sourcewrite then sessiondelete then verify_source. Insert path rejects empty/previewattrs but writes without same selectorsafeguards. compilecheck returns ok true checked0 when unsupported/absent, revisioncopy removesoldrevs then manifestwrite; cleanup sweep, authoringrequirements preserve bindings and variant-only edits."
+      }
+    ],
+    "risks": [
+      "resolve_source_file lexical relative boundary does not canonicalize symlinks here; componentDir/id/variant_num/params paths trustcaller/manifest, session cleanup recursive. Must inspect external validation before global security conclusion.",
+      "No local stale source digest/originalblock comparison in accept replacement, only numeric range: changed file can receive stale line replacement. Outer serialization unknown.",
+      "Write and delete session precede verify_accepted_source; no final compiler failure gate or rollback inside accept; compile closures swallow compile error into None and restoration fallback weakens AST guarantees when compiler absent.",
+      "compile_check_variants returns ok:true,checked:0 for missing compiler/manifest/read-dir; Prismora must mark unavailable/unchecked rather than verified success.",
+      "Regex strips onlyfirst script andfirst style for variantparse, trailingmarkup/multiple scripts and expression-aware > attrs notfullyhandled; staticclass union retains oldutilityconflicts, missingoriginalattr preservation canrestore unwantedbehavior.",
+      "CSS matching sharesclass/token/tag rather than full selector applicability, keyframe dependencies not fullyseeded; supersededselector outside-use classheuristic and lostselector presence don'tprove cascade/value/behavior parity.",
+      "Helper/scaffold silentwrite errors, non-atomic sourcewrite, revision copy cleanup before durable manifest update and recursivecleanup risks need hardened boundaries and transaction tests."
+    ],
+    "decision": "ADAPT binding preservation, component-local variants, compile/selector reconciliation invariants; REJECT wholesale backend injection, unchecked defaults, lexical-only containment and postwrite-only quality gates for Prismora."
+  },
+  "crates/live/src/manual_edits/apply.rs": {
+    "path": "crates/live/src/manual_edits/apply.rs",
+    "sections": [
+      {
+        "range": [
+          1,
+          615
+        ],
+        "note": "Chat-routed apply controller timeouts150s/soft120s chunkops3 clamped1..20; fullbatch JSON evidence tempfiles, lexical evidencepathbound; compactcontext240chars/nearby4/candidates24/matchescaps logs and op payload; replycommand warns leasing notcommit; projectfiles lexicalnormalize, candidates scope and activity summaries. Original/newtext andpageUrl copied unredacted."
+      },
+      {
+        "range": [
+          616,
+          1230
+        ],
+        "note": "Compact failurediagnostics; resultvalidator strict objectstatus done/partial/error arrays, entryids membershipwhenavailable and some statusinvariants, not sourceproof. Splits byop count preservingentry pieces/refcandidates and metadata; snapshotcandidate files as UTF8lossy strings; rollbackscope matchesonlycaptured files; durable transaction JSON beforecontents tmp+rename withignorederrors and optional IDclear."
+      },
+      {
+        "range": [
+          1231,
+          1834
+        ],
+        "note": "Pendingentry transactionrollback pageURLmatching, restores then clears transaction evenfailures; sharedstate dispatch evidence+snapshot+event channel andtimeoutthread tombstone200, no immediate timeoutrestorehere. Sequential chunks aggregate applied op counts/reportedentryids and failures, abort onerror; resolve deletes evidence; staleevidence pruning; late-reply snapshotrollback; cancel rollsback and tombstones then replies Err. External routes own reply verification/commit."
+      }
+    ],
+    "risks": [
+      "Agent summary data validates shape, not actualsourceeffect, duplicate or fullcoverage disjointness; done accepts subset (singlechunk fastpath), duplicate applied IDs can distort aggregation. Must distinguish validator gate from later commit verifier.",
+      "normalize_project_file/evidence path lexical only, no symlinkcanonicalization here; file candidates snapshot entire contents and rawurls/text may include secrets. Truncation not redaction.",
+      "Snapshot lossily decodes arbitrary file bytes; unreadable files skipped; extra reportednewfiles absent snapshot aren't rollbackcovered. Rollbackblindwrite canclobber concurrentexternal edits or mutate symlinktarget; no postapplyCAS expectedhash.",
+      "Transaction tmpwrite/rename errors ignored, returns apparently validrecord even notdurable; oneglobaltransaction path may overwriteexisting transaction absent caller guard. Rollbackclearsrecord evenrestorefails, losesretrydurability.",
+      "Timeout thread tombstones but doesnot immediatelyrestore, late-replyrollback depends retained200 IDs, cancellation andlate return can restore samebaseline twice. Need executioncancel/CAS andleasegeneration ownership.",
+      "Evidence getsdeleted on resolve/cancel/timeout, leavingcompactactivity ratherthanimmutableproof; contextcaps lackgeneral truncatedcoverage indicator.",
+      "Fullsource/DOMsnapshotrecovery and synchronouscontroller threads are morecomplex than Prismora skillneeds; no privacy/authboundary inthismodule andno tests inside assignedfile."
+    ],
+    "decision": "ADAPT small boundedchunks, explicitstatus/identity, timeouttombstone and recoverable transaction concepts; REJECT schema-only executionproof, blindrollback and silentdurability failures. Keep externalcommit verification dependency explicit."
+  }
+}

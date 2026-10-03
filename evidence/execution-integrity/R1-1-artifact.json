@@ -1,0 +1,12 @@
+{
+  "id": "ev-e23119a8477243f8",
+  "kind": "artifact",
+  "at": "2026-10-03T07:08:54.172361+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R1",
+  "path": "research/impeccable/report.md",
+  "sha256": "d9108b741aa90cfa48eca54a828e5dbd6064629f7f0e7bf69ebf97c9e5896e88",
+  "bytes": 38414,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

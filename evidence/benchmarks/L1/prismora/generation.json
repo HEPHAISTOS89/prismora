@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "arm": "prismora",
+  "exit_code": 0,
+  "duration_seconds": 69.41,
+  "model": "gpt-5.6-sol",
+  "model_scope": "per-call override; ignored user config, auth unchanged",
+  "turn_completed": true,
+  "source_guidance": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/outputs/prismora/skills/prismora/SKILL.md",
+  "source_guidance_sha256": "307b17855555e923a9c90803bb3c88df0850e375a80c9d0208777612c88038e5",
+  "index_created": true,
+  "index_sha256": "6012bdd5045eb097278302dbb4b1b2bfeda2fa26ac046ca527f19523430f2a78",
+  "asset_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "tool_calls": 10,
+  "limits": [
+    "Guidance-only, one model/replicate; no full upstream engine",
+    "Generation has no browser proof; independent QA follows",
+    "Elapsed time includes host startup and skill reads"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ev-143132a3cfb54b57",
+  "kind": "command",
+  "at": "2026-10-03T07:15:09.220678+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "check": "C7",
+  "requirement": "R7",
+  "argv": [
+    "/opt/homebrew/bin/python3.13",
+    "scripts/verify-delivery.py",
+    "installation"
+  ],
+  "outcome": "success",
+  "exit_code": 0,
+  "elapsed_seconds": 0.190195,
+  "watch": [
+    "scripts/**",
+    "skills/**",
+    "evidence/installation/**"
+  ],
+  "snapshot": {
+    "scripts/**": null,
+    "skills/**": null,
+    "evidence/installation/**": null
+  },
+  "inputs_changed": false,
+  "output": "{\n  \"verified\": \"installation\",\n  \"plugin_version\": \"0.1.5\",\n  \"host_discovered_skills\": 9,\n  \"explicit_installed_skill_forward_test\": \"passed\",\n  \"slash_alias\": \"design-language shorthand, not custom host command\",\n  \"model_visible_skill_budget\": \"overloaded; explicit installed-path fallback used\"\n}\n",
+  "output_sha256": "07e9ac356a5ffbcac9466aa045a5e0b385710a5bc58bead152be36ee6c919572",
+  "output_bytes": 302,
+  "truncated": false,
+  "error": "",
+  "reused": false,
+  "limitation": "Process outcome only; relevance of the check and unobserved dependencies require human/model judgment."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "R8",
+  "text": "Independent realistic forward-evaluation plus failure-first integration review, with observed outcomes and unresolved limitations; do not claim universal superiority",
+  "proof": "artifact",
+  "optional": false,
+  "status": "satisfied",
+  "evidence": [
+    "ev-b8b5ad69e718452a",
+    "ev-8c05effc0b704179",
+    "ev-99dc45de344e415c"
+  ],
+  "note": "Independent actual browser forward evidence and integrated fix-or-kill review"
+}

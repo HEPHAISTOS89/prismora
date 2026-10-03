@@ -1,0 +1,101 @@
+{
+  "title": "Flowmind — Retrouvez le fil",
+  "language": "fr",
+  "bodyText": "Aller au contenu\nflowmind\nLa méthode\nL’expérience\nNos principes\nVoir l’aperçu\nCONCEPT D’EXPÉRIENCE CALME\nRetrouvez\nle fil.\n\nFlowmind imagine un espace où planifier devient plus léger et se concentrer, plus naturel. Une intention. Une session. Rien de trop.\n\nEssayer la mini-session\nAperçu local · sans compte\nVotre attention,\nsans le bruit.\nUne interface pensée comme une respiration.\nCLARTÉ AVANT QUANTITÉ\nRYTHME CHOISI\nPRÉSENCE RETROUVÉE\nUNE MÉTHODE EN TROIS TEMPS\nMoins prévoir.\nMieux avancer.\n\nFlowmind rapproche le plan et l’action pour éviter les listes qui s’allongent. Chaque session commence par une décision simple et se termine par un point clair.\n\n01 / POSER\nChoisissez un cap\n\nUne seule intention formulée avec vos mots. Assez précise pour commencer, assez légère pour respirer.\n\n02 / HABITER\nProtégez le moment\n\nUn temps choisi et une interface qui s’efface. Votre session garde le cap, sans vous presser.\n\n03 / REFERMER\nGardez une trace\n\nNotez où vous en êtes et ce qui vient ensuite. La reprise devient évidente, même après une pause.\n\nAPERÇU INTERACTIF\nUn espace qui se tait avec vous.\n\nChoisissez une durée, nommez votre intention, puis lancez cette démonstration locale. Rien n’est enregistré et aucune donnée n’est envoyée.\n\nSESSION CALME\nPrête à commencer\n25:00\n\nUne chose à la fois.\n\nMON INTENTION\n10 min\n25 min\n45 min\nCommencer la session\n\nDémonstration locale : le minuteur s’arrête si vous rechargez cette page.\n\nLE CALME, PAR CONCEPTION\nJuste ce qui\nvous aide.\n\nUne vision volontairement sobre de la productivité : plus attentive au rythme qu’au volume, plus utile que spectaculaire.\n\n« La concentration n’a pas besoin de plus de pression. Elle a besoin de place. »\nLE PRINCIPE FONDATEUR DE FLOWMIND\n01\nUn horizon lisible\n\nLe prochain geste reste visible, sans transformer la journée en tableau de bord.\n\n02\nDes transitions douces\n\nCommencer, suspendre, reprendre : chaque état reste compréhensible.\n\n03\nLa donnée à sa place\n\nCe concept ne collecte ni ne transmet les informations saisies dans cet aperçu.\n\nSUIVRE LE CONCEPT\nEt si votre journée retrouvait son rythme ?\n\nTestez le formulaire de l’aperçu. Il valide votre adresse dans ce navigateur, mais ne vous inscrit à aucun service réel.\n\nAdresse e-mail\nTester l’invitation\n\nAperçu local uniquement : aucune adresse n’est stockée, transmise ou ajoutée à une liste d’attente.\n\nflowmind\nConcept fictif · aperçu local\n© 2026 Flowmind",
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Retrouvezle fil."
+    },
+    {
+      "tag": "H2",
+      "text": "Moins prévoir.Mieux avancer."
+    },
+    {
+      "tag": "H3",
+      "text": "Choisissez un cap"
+    },
+    {
+      "tag": "H3",
+      "text": "Protégez le moment"
+    },
+    {
+      "tag": "H3",
+      "text": "Gardez une trace"
+    },
+    {
+      "tag": "H2",
+      "text": "Un espace qui se tait avec vous."
+    },
+    {
+      "tag": "H2",
+      "text": "Juste ce quivous aide."
+    },
+    {
+      "tag": "H2",
+      "text": "Et si votre journée retrouvait son rythme ?"
+    }
+  ],
+  "form": [
+    {
+      "tag": "INPUT",
+      "id": "intent",
+      "type": "text",
+      "name": "",
+      "required": false,
+      "label": [
+        "Mon intention"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "email",
+      "type": "email",
+      "name": "email",
+      "required": true,
+      "label": [
+        "Adresse e-mail"
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "targetTag": "DIV",
+      "targetId": "",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 700,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "both",
+        "iterationStart": 0,
+        "iterations": 1,
+        "activeDuration": 700,
+        "currentIteration": 0,
+        "endTime": 700,
+        "localTime": 700,
+        "progress": 1
+      }
+    },
+    {
+      "targetTag": "DIV",
+      "targetId": "",
+      "timing": {
+        "delay": 120,
+        "direction": "normal",
+        "duration": 700,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "both",
+        "iterationStart": 0,
+        "iterations": 1,
+        "activeDuration": 700,
+        "currentIteration": 0,
+        "endTime": 820,
+        "localTime": 820,
+        "progress": 1
+      }
+    }
+  ]
+}

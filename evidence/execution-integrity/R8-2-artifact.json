@@ -1,0 +1,12 @@
+{
+  "id": "ev-8c05effc0b704179",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.539721+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R8",
+  "path": "evidence/forward-tests/creator-build/REPORT.md",
+  "sha256": "a60cdfd85a4bfa21cc56911ff00af60df55f93cb14090eb8738539a9dd92e2e3",
+  "bytes": 4716,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

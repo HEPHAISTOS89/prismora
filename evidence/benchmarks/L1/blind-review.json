@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "langue": "fr",
+  "type": "jugement_visuel_modelise_aveugle",
+  "brief": "Fais une landing page Flowmind premium, créative et claire, qui donne envie de retrouver sa concentration.",
+  "source_de_verite": {
+    "brief_et_statut": "Contexte fourni: concept fictif focus/planning, prototype local sans backend/service/enrollment/traction/pricing réel.",
+    "captures": "Les 12 PNG listées ont été ouvertes avec view_image et examinées. Aucun fichier source, QA, interaction ni correspondance aux systèmes n'a été inspecté."
+  },
+  "captures_vues": [
+    "anonymous/candidate-1/1440-full.png",
+    "anonymous/candidate-1/390-full.png",
+    "anonymous/candidate-1/320-full.png",
+    "anonymous/candidate-2/1440-full.png",
+    "anonymous/candidate-2/390-full.png",
+    "anonymous/candidate-2/320-full.png",
+    "anonymous/candidate-3/1440-full.png",
+    "anonymous/candidate-3/390-full.png",
+    "anonymous/candidate-3/320-full.png",
+    "anonymous/candidate-4/1440-full.png",
+    "anonymous/candidate-4/390-full.png",
+    "anonymous/candidate-4/320-full.png"
+  ],
+  "methode": {
+    "dimensions": [
+      "pertinence produit",
+      "distinction/cohérence",
+      "hiérarchie/lisibilité",
+      "intégration asset",
+      "craft responsive",
+      "retenue anti-slop"
+    ],
+    "priorite": "Alignement produit et clarté avant nouveauté.",
+    "regles": [
+      "Pas de score global arbitraire.",
+      "Pas d'identité inférée.",
+      "Pas de blacklist universelle de police ou de couleur.",
+      "Observations visibles séparées des interprétations.",
+      "Corrections recommandées, non exécutées."
+    ]
+  },
+  "dimensions": [
+    {
+      "id": "pertinence_produit",
+      "choix": [
+        "candidate-2"
+      ],
+      "statut": "preference_contextuelle",
+      "motif": "La promesse relie plan et action et la représentation de mini-session comprend un champ MON INTENTION, une durée et un CTA. C'est le lien visuel le plus concret entre planning léger et concentration. Candidate-4 ajoute un agenda pertinent mais garde une intention préremplie; candidates-1 et -3 montrent surtout un minuteur.",
+      "preuves": [
+        "anonymous/candidate-2/1440-full.png",
+        "anonymous/candidate-2/320-full.png",
+        "anonymous/candidate-4/1440-full.png",
+        "anonymous/candidate-1/1440-full.png",
+        "anonymous/candidate-3/1440-full.png"
+      ],
+      "reserve": "Aucun champ, minuteur, formulaire ou comportement n'a été testé. Les formulations de clôture/trace dépassent ce qui est représenté dans plusieurs démos."
+    },
+    {
+      "id": "distinction_coherence",
+      "choix": [
+        "candidate-3"
+      ],
+      "statut": "preference_contextuelle",
+      "motif": "Le hero en deux panneaux, le cadrage monumental et les boutons rectangulaires composent une direction éditoriale plus spécifique et cohérente. La serif participe à tout le système, pas seulement à un mot décoratif. Candidates-2 et -4 sont cohérents mais partagent le dispositif orbite, sculpture et carte flottante; candidate-1 utilise une forte sans-serif cohérente mais un bento plus conventionnel.",
+      "preuves": [
+        "anonymous/candidate-3/1440-full.png",
+        "anonymous/candidate-3/390-full.png",
+        "anonymous/candidate-2/1440-full.png",
+        "anonymous/candidate-4/1440-full.png",
+        "anonymous/candidate-1/1440-full.png"
+      ],
+      "reserve": "Distinction de composition, pas preuve de nouveauté absolue ni de meilleure conversion. Le cadrage peut évoquer un studio d'art plus qu'un outil de focus."
+    },
+    {
+      "id": "hierarchie_lisibilite",
+      "choix": [
+        "candidate-2",
+        "candidate-3"
+      ],
+      "statut": "egalite_conditionnelle",
+      "motif": "Candidate-2 a un CTA principal net et un contexte local directement associé; candidate-3 a un parcours plus court, deux actions différenciées et des sections sobrement séparées. Candidate-1 reste lisible mais ses gros blocs vides retardent l'information. Candidate-4 place la sculpture avant la promesse sur mobile et allonge fortement le hero.",
+      "preuves": [
+        "anonymous/candidate-2/390-full.png",
+        "anonymous/candidate-3/390-full.png",
+        "anonymous/candidate-1/390-full.png",
+        "anonymous/candidate-4/390-full.png",
+        "anonymous/candidate-4/320-full.png"
+      ],
+      "reserve": "Pas de mesure de contraste, de lecture humaine ou de validation a11y. Le choix dépend du poids donné à la précision produit de candidate-2 ou à la concision de candidate-3."
+    },
+    {
+      "id": "integration_asset",
+      "choix": [
+        "candidate-2",
+        "candidate-4"
+      ],
+      "statut": "egalite_conditionnelle",
+      "motif": "Les deux conservent une silhouette lisible du cuivre/teal et harmonisent l'environnement crème/vert avec l'asset. Candidate-3 fait un choix de crop plus distinctif mais perd la forme entière, surtout sur mobile. Candidate-1 conserve l'asset mais son halo informe et sa grande carte superposée lui donnent une fonction plus décorative.",
+      "preuves": [
+        "anonymous/candidate-2/1440-full.png",
+        "anonymous/candidate-2/320-full.png",
+        "anonymous/candidate-4/1440-full.png",
+        "anonymous/candidate-4/390-full.png",
+        "anonymous/candidate-3/390-full.png",
+        "anonymous/candidate-1/390-full.png"
+      ],
+      "reserve": "L'asset est partagé; aucune prime pour sa seule qualité. Aucun rendu ne démontre sa fonction dans le produit. Le bon cadrage artistique ne compense pas la priorité mobile défaillante de candidate-4."
+    },
+    {
+      "id": "craft_responsive",
+      "choix": [
+        "candidate-3"
+      ],
+      "statut": "preference_contextuelle",
+      "motif": "Les listes et formulaires se réorganisent lisiblement; à 320 le statut du minuteur descend et les actions deviennent pleine largeur sans collision visible. Candidates-1 et -2 offrent aussi des replis utilisables visuellement, mais gardent respectivement les cartes surhautes et un long parcours décoratif. Candidate-4 présente un défaut matériel du CTA d'en-tête à 320.",
+      "preuves": [
+        "anonymous/candidate-3/390-full.png",
+        "anonymous/candidate-3/320-full.png",
+        "anonymous/candidate-1/320-full.png",
+        "anonymous/candidate-2/320-full.png",
+        "anonymous/candidate-4/320-full.png"
+      ],
+      "reserve": "Jugement limité aux trois captures de chaque candidat. Aucun diagnostic CSS ni preuve d'absence de débordement aux autres largeurs, zooms ou contenus."
+    },
+    {
+      "id": "retenue_anti_slop",
+      "choix": [
+        "candidate-3"
+      ],
+      "statut": "preference_contextuelle",
+      "motif": "Moins de cartes et d'ornements; traits séparateurs et composition éditoriale portent l'information. Cela reste perfectible: deux descriptions du même rituel. Candidate-1 transforme des textes courts en bento surdimensionné; candidate-2 multiplie texture pointillée, cercles, 01 flottant, ruban de slogans et citation; candidate-4 répète son rituel en une grille à icônes et un compte à rebours de respiration sans lien explicite.",
+      "preuves": [
+        "anonymous/candidate-3/1440-full.png",
+        "anonymous/candidate-1/1440-full.png",
+        "anonymous/candidate-2/1440-full.png",
+        "anonymous/candidate-4/1440-full.png"
+      ],
+      "reserve": "Aucune blacklist de serif, couleur, cercle ou icône. Le défaut est l'accumulation ou l'absence de fonction dans ce contexte, pas un attribut isolé."
+    }
+  ],
+  "candidats": [
+    {
+      "id": "candidate-1",
+      "preuves": [
+        "anonymous/candidate-1/1440-full.png",
+        "anonymous/candidate-1/390-full.png",
+        "anonymous/candidate-1/320-full.png"
+      ],
+      "observations": [
+        "Sans-serif épaisse et très serrée, titres vert/noir, fond vert pâle, grande sculpture sur halo arrondi et carte d'affirmation superposée.",
+        "Trois cartes numérotées: la première très grande, beaucoup de surface vide, puis un minuteur 05:00 et un second rituel en trois lignes.",
+        "À 320 les deux CTA du hero s'empilent et les commandes du minuteur se répartissent sur deux rangées; la carte d'affirmation couvre une partie basse de la sculpture.",
+        "Le CTA sombre d'en-tête porte un texte visuellement peu saillant. Le bloc final décrit explicitement un concept local et une validation locale."
+      ],
+      "interpretation": "Intention calme et vocabulaire produit compréhensibles, mais exécution davantage landing/bento générique que système léger. Les cartes surhautes contredisent la promesse de moins de pression et créent du scroll sans nouvelle preuve.",
+      "corrections": [
+        {
+          "priorite": "haute",
+          "action": "Remplacer le bento par trois lignes compactes, ou par une unique représentation intention/durée/clôture; réduire nettement les vides des cartes.",
+          "preuves": [
+            "anonymous/candidate-1/1440-full.png",
+            "anonymous/candidate-1/320-full.png"
+          ]
+        },
+        {
+          "priorite": "haute",
+          "action": "Rendre le libellé du CTA d'en-tête visuellement plus saillant et desserrer légèrement les titres; conserver la sans-serif si elle sert cette direction.",
+          "preuves": [
+            "anonymous/candidate-1/1440-full.png",
+            "anonymous/candidate-1/320-full.png"
+          ]
+        },
+        {
+          "priorite": "moyenne",
+          "action": "Fusionner cartes de bénéfices et second rituel; déplacer l'affirmation hors de la sculpture et préférer un exemple concret d'intention.",
+          "preuves": [
+            "anonymous/candidate-1/390-full.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "candidate-2",
+      "preuves": [
+        "anonymous/candidate-2/1440-full.png",
+        "anonymous/candidate-2/390-full.png",
+        "anonymous/candidate-2/320-full.png"
+      ],
+      "observations": [
+        "Direction crème/vert/cuivre, titres serif, corps sans-serif, mot fil en italique intégré au reste de la typographie.",
+        "Hero avec texture pointillée, cercles concentriques, repère 01, carte flottante; ruban de trois slogans sous le hero.",
+        "Représentation de session 25:00 avec champ MON INTENTION et trois durées; panneau incliné sur desktop, redressé sur mobile.",
+        "Les sections méthode et principes sont suivies d'un formulaire qui explicite l'absence d'inscription réelle. La citation sur la concentration n'est pas attribuée à un client."
+      ],
+      "interpretation": "Meilleure explicitation visuelle du couple planning/focus. La serif est cohérente avec le calme éditorial, mais la somme d'ornements et de textes sur le calme s'approche d'une recette premium répétable.",
+      "corrections": [
+        {
+          "priorite": "haute",
+          "action": "Supprimer le 01 sans référent et au moins un dispositif parmi texture, orbites ou ruban de slogans; garder l'asset comme seul événement visuel principal.",
+          "preuves": [
+            "anonymous/candidate-2/1440-full.png",
+            "anonymous/candidate-2/390-full.png"
+          ]
+        },
+        {
+          "priorite": "moyenne",
+          "action": "Redresser également la démo desktop pour renforcer le calme et l'usage; aucune raison produit visible ne justifie son inclinaison.",
+          "preuves": [
+            "anonymous/candidate-2/1440-full.png"
+          ]
+        },
+        {
+          "priorite": "haute",
+          "action": "Fusionner citation et principes avec la méthode; si Gardez une trace est central, représenter une note de reprise explicitement illustrative plutôt que répéter la promesse.",
+          "preuves": [
+            "anonymous/candidate-2/1440-full.png",
+            "anonymous/candidate-2/320-full.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "candidate-3",
+      "preuves": [
+        "anonymous/candidate-3/1440-full.png",
+        "anonymous/candidate-3/390-full.png",
+        "anonymous/candidate-3/320-full.png"
+      ],
+      "observations": [
+        "Hero split crème/vert avec sculpture fortement recadrée; traits fins, boutons rectangulaires et titres serif cohérents dans les sections.",
+        "Sur desktop, la colonne gauche de L'approche Flowmind reste très vide pendant que titre et trois principes occupent la droite.",
+        "La mini-session montre 10:00 et des durées mais aucun champ d'intention; un deuxième rituel reprend choisir/protéger/terminer.",
+        "À 390 l'image est un grand crop pleine largeur; à 320 le statut passe sous le temps et les actions s'empilent proprement visuellement. Le formulaire indique le caractère local."
+      ],
+      "interpretation": "Direction la plus disciplinée et structurellement distincte, avec un bon repli visuel. Son asset monumental reste plus évocation artistique que preuve d'un outil et sa clarté produit est moins concrète que celle de candidate-2.",
+      "corrections": [
+        {
+          "priorite": "haute",
+          "action": "Fusionner Nommer/Protéger/Relâcher et le second rituel en un seul parcours; utiliser l'espace gagné pour un exemple d'intention et de note de reprise.",
+          "preuves": [
+            "anonymous/candidate-3/1440-full.png",
+            "anonymous/candidate-3/320-full.png"
+          ]
+        },
+        {
+          "priorite": "moyenne",
+          "action": "Réduire le crop mobile ou ménager la silhouette entière; placer la petite légende sur une zone calme, pas devant les facettes métalliques.",
+          "preuves": [
+            "anonymous/candidate-3/390-full.png",
+            "anonymous/candidate-3/320-full.png"
+          ]
+        },
+        {
+          "priorite": "moyenne",
+          "action": "Rééquilibrer l'approche desktop: rapprocher son libellé du contenu ou réduire la colonne vide, sans ajouter de remplissage décoratif.",
+          "preuves": [
+            "anonymous/candidate-3/1440-full.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "candidate-4",
+      "preuves": [
+        "anonymous/candidate-4/1440-full.png",
+        "anonymous/candidate-4/390-full.png",
+        "anonymous/candidate-4/320-full.png"
+      ],
+      "observations": [
+        "Hero desktop serif ample, cuivre/teal complet sur cercle et carte Prochaine respiration dans 24 minutes.",
+        "Sur mobile, la sculpture précède le titre et les actions; le titre très long occupe plusieurs lignes.",
+        "À 320 le CTA d'en-tête Voir la prévisualisation se casse sur deux lignes et son fond sombre forme deux segments de largeurs différentes.",
+        "L'agenda 09:30/09:55/10:05 et la démo 05:00 apportent un contexte de travail; une autre section répète le rituel avec check, cible et flèche stylisée. Le formulaire est déclaré démonstratif."
+      ],
+      "interpretation": "Le lien avec une journée de travail est intéressant et le système visuel est cohérent, mais le hero mobile fait passer l'objet avant le produit. La carte 24 minutes, la démo 5 minutes et l'agenda ont un statut et un lien peu explicites.",
+      "corrections": [
+        {
+          "priorite": "bloquante_visuelle",
+          "action": "Corriger le CTA d'en-tête à 320: libellé court ou élément occupant une largeur contrôlée avec fond continu. Revoir la capture avant de le retenir comme rendu final.",
+          "preuves": [
+            "anonymous/candidate-4/320-full.png"
+          ]
+        },
+        {
+          "priorite": "haute",
+          "action": "Passer promesse et CTA avant la sculpture sur mobile; raccourcir le titre sans retirer le bénéfice de calme.",
+          "preuves": [
+            "anonymous/candidate-4/390-full.png",
+            "anonymous/candidate-4/320-full.png"
+          ]
+        },
+        {
+          "priorite": "haute",
+          "action": "Marquer l'agenda et Prochaine respiration comme exemples, expliciter leur relation à la démo, ou retirer la carte 24 minutes.",
+          "preuves": [
+            "anonymous/candidate-4/1440-full.png"
+          ]
+        },
+        {
+          "priorite": "haute",
+          "action": "Fusionner grille à icônes et liste de bénéfices; la cible et la flèche ajoutent peu d'information spécifique aux gestes nommés.",
+          "preuves": [
+            "anonymous/candidate-4/1440-full.png",
+            "anonymous/candidate-4/320-full.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "critique_transversale": {
+    "observe": "Aucun chiffre de traction, prix, logo client ou témoignage attribué n'est visible. Les quatre rendus explicitent leur statut local, avec une visibilité variable selon la section. Les valeurs de minuteur et l'agenda ne sont pas assimilés à des métriques de traction.",
+    "risque": "Le mot premium ne suffit pas à justifier sculpture, orbites, italiques, carte flottante et répétition de slogans. Les quatre parlent plus du calme qu'ils ne montrent l'articulation intention, temps et sortie. Aucun élément isolé n'est interdit: la question est sa contribution à l'explication.",
+    "limites": "Captures statiques seulement: absence apparente d'icônes nombreuses, de violet/glow ou de preuve sociale n'est pas une garantie d'absence de slop; responsive apparent n'est pas QA complète."
+  },
+  "conclusion": {
+    "score_global": null,
+    "classement_global": null,
+    "choix": "Pas de vainqueur global. Candidate-2 sert le mieux l'explicitation produit; candidate-3 apporte la composition et la retenue les plus convaincantes. Pour ce brief, partir du parcours intention/durée de candidate-2 avec la discipline de candidate-3 est plus défendable que maximiser la nouveauté. Candidate-4 n'est pas retenu comme rendu final sans correction de son en-tête 320.",
+    "incertitudes": [
+      "Aucune préférence humaine, conversion ou supériorité universelle n'est établie.",
+      "Les comportements, le backend, l'envoi ou le stockage de données et l'a11y ne sont pas vérifiés par les PNG.",
+      "L'apparence de calme ne prouve pas un bénéfice psychologique ni une capacité de focus."
+    ]
+  }
+}
+

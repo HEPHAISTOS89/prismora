@@ -1,0 +1,830 @@
+{
+  "commit": "e103efe779e2dd01274dabae83531fef00bf2563",
+  "files": [
+    {
+      "path": "crates/context/Cargo.toml",
+      "sha256": "9a9cd680102f6a730caadfe929f9dbf60eb5cef5f2bf58ebedd048d5dea140e5",
+      "blob": "c57e546f91daed938ec74d21bb19a381d454db02",
+      "bytes": 855,
+      "lines": 28,
+      "reviewed_ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/assets/component-review.js",
+      "sha256": "d3dbc7a8db912ea914e95ad8e280d47ffdafa3c7119d921fe77d77a8b2993682",
+      "blob": "12d102b2309e5e27488af30270f92971a15502e4",
+      "bytes": 181398,
+      "lines": 1582,
+      "reviewed_ranges": [],
+      "status": "generated_build_provenance_unverified",
+      "exclusion": "Minified generated bundle. Main auditor fully read 26 UI source inputs plus Bun.build generator; exact build equivalence not reproduced; no semantic/full mapping claim."
+    },
+    {
+      "path": "crates/context/src/artifact_schema.rs",
+      "sha256": "2647bf2f1d20d3e95a5eef4dcc59954642155807ffb96ea89e4caf245885ed38",
+      "blob": "e7f0e5bd2249355372d3bff0eeded87dd36b0a52",
+      "bytes": 2500,
+      "lines": 66,
+      "reviewed_ranges": [
+        [
+          1,
+          66
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/capture.rs",
+      "sha256": "09894ad73c54ff653565e1fc59bb87a1a8438ad160cf44c0aeb84896243da3e7",
+      "blob": "d14516de5da173b21f3899b7c3479923941f35d5",
+      "bytes": 3353,
+      "lines": 65,
+      "reviewed_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/history.rs",
+      "sha256": "57a1c4099216f56a7288c2deab5ebc75348b86cadfbdb274e2dcae7eff55bdb7",
+      "blob": "3fbf89432cefb5d9d9a2d541c50b5ebf4178385b",
+      "bytes": 4804,
+      "lines": 116,
+      "reviewed_ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/lifecycle.rs",
+      "sha256": "ef750d08be389d64c7d1b0965e8166293f37366837a79d93cc70be793e75e7e4",
+      "blob": "b77dcb4643d0896e5e4b3a361f42d3dd4c625c74",
+      "bytes": 5087,
+      "lines": 107,
+      "reviewed_ranges": [
+        [
+          1,
+          107
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/manifest.rs",
+      "sha256": "a607b337d6e41baef02093ca85a7c5fdd841cce7deee37a71d0b849f35eec020",
+      "blob": "d6534da7d7f61bca013d982264d953fb959b73f9",
+      "bytes": 14872,
+      "lines": 317,
+      "reviewed_ranges": [
+        [
+          1,
+          317
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/mod.rs",
+      "sha256": "5bfd6ac88b0d940ae87e9b4a30d270225c43af13a723c513c0cbdf376f8e8e43",
+      "blob": "99f8dccc3d101692279658c689c5feda1ec7eeab",
+      "bytes": 9996,
+      "lines": 178,
+      "reviewed_ranges": [
+        [
+          1,
+          178
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/plan.rs",
+      "sha256": "5af43566e8f894190623bb01f5fa5abb2eb6f94467d56b1ec5ee8256be58e530",
+      "blob": "84a6f523010bd07dab7efa97d0771f248bb0576a",
+      "bytes": 14136,
+      "lines": 253,
+      "reviewed_ranges": [
+        [
+          1,
+          253
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/server.rs",
+      "sha256": "3fa2b8c42b561d1d1bb0ee6a42cca20937f2af2b20334b58558a7bb0fe40f40e",
+      "blob": "c31891acc1c189368f06224c6bc4c485b7159fc1",
+      "bytes": 11665,
+      "lines": 260,
+      "reviewed_ranges": [
+        [
+          1,
+          260
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/store.rs",
+      "sha256": "2d9fd9dddeab9074ba1cbaea47e90353848259fd22e9a2d3a5a70d4879fe571d",
+      "blob": "033c13b0ccac763d8bcd7f94572ce1f83f0c68f0",
+      "bytes": 19961,
+      "lines": 466,
+      "reviewed_ranges": [
+        [
+          1,
+          466
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/tests.rs",
+      "sha256": "7ed1786e82fff6a2f80b85654183003e5b8986bcfd8b5bcca82637286538f4c9",
+      "blob": "951656ad167337dad63b259c116b2ea6eaaed2a6",
+      "bytes": 65600,
+      "lines": 1299,
+      "reviewed_ranges": [
+        [
+          1,
+          1299
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/verify.rs",
+      "sha256": "12933ef8fad6c1321f23b26d7c0fc5aec927d8807a5efa050c1b1ecf42362a2e",
+      "blob": "d12eeac5c6016437ddd3bb2c14e6e9b8250a8fb1",
+      "bytes": 6419,
+      "lines": 124,
+      "reviewed_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/component_review/visual_approval.rs",
+      "sha256": "36a181d4bdfc175cbd6a6134039aa555c7b492a62f76b1b0948d195d7419c501",
+      "blob": "c06edc3f99eb07ce311e972f033c53fbfbcb849c",
+      "bytes": 5587,
+      "lines": 137,
+      "reviewed_ranges": [
+        [
+          1,
+          137
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/context.rs",
+      "sha256": "941b3ef46aabd0fbf0367b3c34605a928ffebedc593e48e5840f4214b86a5297",
+      "blob": "d6317788bc61c2c2f844b31863c41e96a067d01d",
+      "bytes": 45265,
+      "lines": 1262,
+      "reviewed_ranges": [
+        [
+          1,
+          1262
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/context_cli.rs",
+      "sha256": "9c5a996e6128105b1f132e0aa47ea517117694363f7be6017148ecf3e95e01f8",
+      "blob": "a75c082347a050e4ef5c662ee2cb5a76c629d2e5",
+      "bytes": 35323,
+      "lines": 731,
+      "reviewed_ranges": [
+        [
+          1,
+          731
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/critique_storage.rs",
+      "sha256": "4f9eadd274ba31d1b8e093592f96cc7f0d91ac208c34149dabab6b1cf379f235",
+      "blob": "fc514c9e514bdbe3618e9cbe87f1c87c21deebe9",
+      "bytes": 39279,
+      "lines": 956,
+      "reviewed_ranges": [
+        [
+          1,
+          956
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/design_parser.rs",
+      "sha256": "66edcf685091f926052f7587a3a63edb2c83ee17a80386446e86b6304ac66008",
+      "blob": "96c6f6dd91b4e3a7a5e9d1ac618627c74104208c",
+      "bytes": 9970,
+      "lines": 289,
+      "reviewed_ranges": [
+        [
+          1,
+          289
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/detect_csp.rs",
+      "sha256": "799495ee45838ff83b2400744beab6a66e6866c3290c64c81738f1b0a3efda0c",
+      "blob": "1e4aac49f92839b6da90de3cc2a030ffbbfcc2eb",
+      "bytes": 11489,
+      "lines": 288,
+      "reviewed_ranges": [
+        [
+          1,
+          288
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/doctor.rs",
+      "sha256": "be54f836d1e1a3f4877c8565ffdde2ed04e5c4c8f71ed27aefe945a19af38e18",
+      "blob": "b73f7e9d9520cb76cf27beceebf53991624c387f",
+      "bytes": 12352,
+      "lines": 295,
+      "reviewed_ranges": [
+        [
+          1,
+          295
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/embed_prompt.rs",
+      "sha256": "0e6d44a1b3b9dde4a4b2dc6c693bf5f4eb5c240fbd3d41c35b67ca27b2f27d61",
+      "blob": "162ae5ccc7bf48840b74daadeecbbf2e18ac8d0f",
+      "bytes": 12147,
+      "lines": 342,
+      "reviewed_ranges": [
+        [
+          1,
+          342
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/hook_markers.rs",
+      "sha256": "b39606350e59b595ba3692c8c75178b6ddb66214391f72f784b6a270910499b7",
+      "blob": "9adfef2fa461dc67fc8425647dce5f0adb064292",
+      "bytes": 14554,
+      "lines": 315,
+      "reviewed_ranges": [
+        [
+          1,
+          315
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/jsp.rs",
+      "sha256": "caa4448eb03b84b27d26f97561350e88639d96bba6b5a6df0d5ff7721c6422cb",
+      "blob": "3169511b153cd1ca6fc1e82e7ede9ea32f2aa787",
+      "bytes": 189,
+      "lines": 3,
+      "reviewed_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/lib.rs",
+      "sha256": "fb7c627346cdd63ca2236fc0d18940ec5f639c2b14c410ea16cb27e788573466",
+      "blob": "dd45f61a1b555f140607609b2efcd05436734085",
+      "bytes": 1430,
+      "lines": 51,
+      "reviewed_ranges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/palette.rs",
+      "sha256": "d09681e165892e6d310570c5c2c84febf785ca0c55c25ba5fa7abd78fefaf143",
+      "blob": "dc599d848c7fcc89354f8fc3aea9a8c92a7b6a9c",
+      "bytes": 4114,
+      "lines": 129,
+      "reviewed_ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/palette_data.rs",
+      "sha256": "9c5a828a4160e7a812e1c7b66ce678d67f9ad9c3481c9671424ebf1968c25f55",
+      "blob": "022c95549a1072fcd28f1946ef8375248efaeb78",
+      "bytes": 51929,
+      "lines": 136,
+      "reviewed_ranges": [
+        [
+          1,
+          136
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/pin.rs",
+      "sha256": "7d08bbaf991646a0f124158108dcadc3d9d1ad2218fe359a844a82ba4b6e62bf",
+      "blob": "84cd22da628dac37c42deaac07b9e66248af4be0",
+      "bytes": 13797,
+      "lines": 322,
+      "reviewed_ranges": [
+        [
+          1,
+          322
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/question_page.rs",
+      "sha256": "3914473c4bb336053f524a1a58e3f476b6320379b03e6379c2ec359e93004fe0",
+      "blob": "62199cbd10f082562df36405f56d1f57c49e58d5",
+      "bytes": 69478,
+      "lines": 26,
+      "reviewed_ranges": [
+        [
+          1,
+          26
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/serve_question.rs",
+      "sha256": "e9bd3b1dc25a59b527001ede6b11f2faa38e1d396b4ed6767eea1eb0b3f18860",
+      "blob": "4119dd1debe12c3431c3aecfa0e2071987fb783f",
+      "bytes": 128771,
+      "lines": 2298,
+      "reviewed_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          2298
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/signals.rs",
+      "sha256": "49599da1ab9ec3d3652918ddd660b39c577827430cd3adc07147d012dcd2b39c",
+      "blob": "74b54d921f72175f757c7817203f22ff4a981490",
+      "bytes": 14577,
+      "lines": 351,
+      "reviewed_ranges": [
+        [
+          1,
+          351
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/staleness.rs",
+      "sha256": "b41a4d2d8d6a63e72f3ae11b891706e0d3f7813f33d991893877fe2c1ce17dd8",
+      "blob": "a04b7351635b826d97cb68468826f2bf55513f52",
+      "bytes": 22550,
+      "lines": 525,
+      "reviewed_ranges": [
+        [
+          1,
+          525
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/staleness_deep.rs",
+      "sha256": "993feaa22c406970320712bafc8bf214a4e7973f1665eb393f040b3863fe0b1a",
+      "blob": "fb3ea4622a624d06134ee1ca9011896201df9d27",
+      "bytes": 21444,
+      "lines": 500,
+      "reviewed_ranges": [
+        [
+          1,
+          500
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/staleness_notice.rs",
+      "sha256": "01427e2e1551f8dd111926532a29b5fba54714978d1fc2c85d1d9ff25c1cd09f",
+      "blob": "4e47c7816ed7a492efd785ceddec0b380afef13b",
+      "bytes": 6093,
+      "lines": 152,
+      "reviewed_ranges": [
+        [
+          1,
+          152
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/surface_brief_cli.rs",
+      "sha256": "00c0b968303284f4ced38b35c680e07fa183b8e78ae17b0ff59425fcbe7f650b",
+      "blob": "146f75db519150bc35bfb3530238da829feaa17b",
+      "bytes": 3695,
+      "lines": 91,
+      "reviewed_ranges": [
+        [
+          1,
+          91
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/surface_briefs.rs",
+      "sha256": "a7dc07a71a5948854cb5965a18610f8411ab114667e569c7273110a8edd418f9",
+      "blob": "be2be1cd8facb32b51d3dc83c9e588c2fbdf6494",
+      "bytes": 15732,
+      "lines": 401,
+      "reviewed_ranges": [
+        [
+          1,
+          401
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/target_args.rs",
+      "sha256": "32638089af636d9543cbce94d75c2ce5e401684f5c3676b05d236181a46d7db4",
+      "blob": "e0f040cbb7feb550c8df5c33b8db7f618517b26d",
+      "bytes": 1650,
+      "lines": 55,
+      "reviewed_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/context/src/util.rs",
+      "sha256": "ea12a95780ec0bdac764d10a222cb26a66a5020aea8d81f94d49937cb2f4974e",
+      "blob": "55398c084cb744c0c4b1dfede68d52922f48bfd2",
+      "bytes": 10139,
+      "lines": 330,
+      "reviewed_ranges": [
+        [
+          1,
+          330
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/Cargo.toml",
+      "sha256": "535bab0b66a80f3a73dc848561d59451097f9472649801d4756de6bab802dd35",
+      "blob": "3e56a1a5aa505f538dc576a219023867df43c8b8",
+      "bytes": 797,
+      "lines": 25,
+      "reviewed_ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/background.rs",
+      "sha256": "b297d839eb99b52763c537e516e3a68db73b1a40e894ef5740c04b946291b914",
+      "blob": "1be607586e2c9ab89c5fd49e19117fb6844bd445",
+      "bytes": 11996,
+      "lines": 313,
+      "reviewed_ranges": [
+        [
+          1,
+          313
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/element_checks.rs",
+      "sha256": "af45f5b035839d8e603c25857005585dd20504a5ee05c90f4bc984fe654d257e",
+      "blob": "0fe50420227e5f49de139e6e2dfebc91e973d873",
+      "bytes": 65506,
+      "lines": 1841,
+      "reviewed_ranges": [
+        [
+          1,
+          1841
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/mod.rs",
+      "sha256": "8c32b55bf0b5d03994ca99d751858d77ab37675f52e59ac74db21f50806ed902",
+      "blob": "3901ebcf3fdc2c0794d1007e15d21a669ada2b7d",
+      "bytes": 4980,
+      "lines": 91,
+      "reviewed_ranges": [
+        [
+          1,
+          91
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/page_checks.rs",
+      "sha256": "aa0258119c54fe0f1beed44f4bf6bc86f97e8528fe3fcaaa98230a1c5bca19c4",
+      "blob": "d8ca4e3b15f4ea23b9576e98a14bd42a0d5c6141",
+      "bytes": 60567,
+      "lines": 1704,
+      "reviewed_ranges": [
+        [
+          1,
+          1704
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/quality.rs",
+      "sha256": "cca590c5f849b5e23da728a44911ce020c9e963cbd1da11d502144f488cd9df8",
+      "blob": "aced6e1aab42ef0465dff3c3364888fcda864b4f",
+      "bytes": 56965,
+      "lines": 1289,
+      "reviewed_ranges": [
+        [
+          1,
+          1289
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/snapshot.rs",
+      "sha256": "fdcaa9530655e67ef41b439948afa02d7809574ba34f4fb7405bf380351f6974",
+      "blob": "c271f99c0e73fcbbf306b96970331d0a2df081f5",
+      "bytes": 894,
+      "lines": 21,
+      "reviewed_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/text_collectors.rs",
+      "sha256": "f5708bb89b816476ff510e72f6c5cd69ca725e700473ff409ef412463e6405be",
+      "blob": "d039fdc7a95010491bc5212e225e7f1f801787a2",
+      "bytes": 23206,
+      "lines": 631,
+      "reviewed_ranges": [
+        [
+          1,
+          631
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/browser/visual.rs",
+      "sha256": "6d60f77be4c73112862a49b19e2f6f450da1e058b6ea41b4ed96a0f7396644e0",
+      "blob": "64eb15545456f623cf4364dac7f2b4cde2657d04",
+      "bytes": 45570,
+      "lines": 1181,
+      "reviewed_ranges": [
+        [
+          1,
+          1181
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/css_scan.rs",
+      "sha256": "7949fc33666742cb50a796f459d5760d9984fea8765c9bd0f7cda23fd5ebe444",
+      "blob": "10cf9241ab558641690024927d84e8ce0f23aaa4",
+      "bytes": 60866,
+      "lines": 1725,
+      "reviewed_ranges": [
+        [
+          1,
+          1725
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/html_patterns.rs",
+      "sha256": "441b277f8a08be2707e834c53db7f724d2ee2f63dcc4c9776cb36273da5b2f81",
+      "blob": "fa5163ee00e1a1c64ae7c50615dc2382ca95dd4d",
+      "bytes": 23652,
+      "lines": 714,
+      "reviewed_ranges": [
+        [
+          1,
+          714
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/measures.rs",
+      "sha256": "65d641d416ca78493b9c82c03657a15cbf6f44d834054246e59e0bf7d3acf31b",
+      "blob": "d6e58bc0e2bc6e4bdcd45097a606a6fb5e336e71",
+      "bytes": 23334,
+      "lines": 661,
+      "reviewed_ranges": [
+        [
+          1,
+          661
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/mod.rs",
+      "sha256": "4413fbc4fe3c3b6026754091a7d5bc34fb7e9f9552687a9025d806569ddcbcd8",
+      "blob": "760af4962b0a0228078c88a672e1821f8c37688c",
+      "bytes": 2726,
+      "lines": 51,
+      "reviewed_ranges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/rules.rs",
+      "sha256": "0aed540d8685a65ef1fe0c5f5a53bbd081bdc1fd678c435d37dcc09fb4a9791d",
+      "blob": "b8a5bf81f2eac1bfc97cec15da2e2d0dcbf016b9",
+      "bytes": 41264,
+      "lines": 1182,
+      "reviewed_ranges": [
+        [
+          1,
+          1182
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/text_rules.rs",
+      "sha256": "19284d8b6748efaf8c0541b7837e12c0919027b12c578e91d18480739a0f59cb",
+      "blob": "0de0e3bf0caf8d8e5db877ab63848bedd2259c77",
+      "bytes": 15172,
+      "lines": 451,
+      "reviewed_ranges": [
+        [
+          1,
+          451
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/vectors_a.rs",
+      "sha256": "1f115d663f3df6efcf7e0aa8a45a7678c8a6f94cca5da6eadf0bf35d4397ea40",
+      "blob": "a49fafb78cf4210ca893ab51290efadb0c719e62",
+      "bytes": 15286,
+      "lines": 383,
+      "reviewed_ranges": [
+        [
+          1,
+          383
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/checks/vectors_b.rs",
+      "sha256": "74fbf86ffbf3846c67edf4976f12018981e212bfd0c55c48612a5ff4cf36d9f8",
+      "blob": "13bc825af85f713f0690c5da55f4ee01c4b5bfda",
+      "bytes": 9378,
+      "lines": 234,
+      "reviewed_ranges": [
+        [
+          1,
+          234
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/lib.rs",
+      "sha256": "c7577b6b90d17e3bed618908a9f2fbe2e16eaf9ab8b6d4384525182b3a2ff1d4",
+      "blob": "50de43f8cd7353c24e6d875219a15d313291471d",
+      "bytes": 1110,
+      "lines": 24,
+      "reviewed_ranges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/src/vectors.rs",
+      "sha256": "89bb4e106d663755b2e2cb78fe60eb180994c019ae7193491824c249f9d100d5",
+      "blob": "9d1880e760d071ec338d30f860d4bb9ef8e96be5",
+      "bytes": 1503,
+      "lines": 35,
+      "reviewed_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/tests/rule_pack.rs",
+      "sha256": "4a94d6bfd01a0aefdff90b07d632365dc433443a866b03b61076d48375f74f14",
+      "blob": "d60b48741abe1764c1d22bb2a64383dffaed06e5",
+      "bytes": 6549,
+      "lines": 205,
+      "reviewed_ranges": [
+        [
+          1,
+          205
+        ]
+      ],
+      "status": "semantically_reviewed"
+    },
+    {
+      "path": "crates/core/tests/vectors.rs",
+      "sha256": "bfb32171e509848daf963ad6f5f9fe7a6841694ff4c102cc6d0e76167d6cb796",
+      "blob": "b85bdf6689f29e3f8f642a09508e087754644aff",
+      "bytes": 7339,
+      "lines": 202,
+      "reviewed_ranges": [
+        [
+          1,
+          202
+        ]
+      ],
+      "status": "semantically_reviewed"
+    }
+  ],
+  "upstream_executed": false,
+  "summary": {
+    "assigned_files": 58,
+    "complete_files": 57,
+    "complete_bytes": 1189462,
+    "generated_provenance_unverified_files": 1,
+    "generated_provenance_unverified_bytes": 181398,
+    "pending_files": 0,
+    "partial_files": 0,
+    "all_semantically_complete": false,
+    "all_assigned_dispositioned": true,
+    "execution": "read-only static audit; no upstream tests, build, model/API/browser calls"
+  }
+}

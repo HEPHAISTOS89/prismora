@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prismora visual-default exception",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["rule_id", "surface", "visitor_mode", "observed_trigger", "anchor", "specific_gain", "rejected_alternative", "bounds", "rendered_evidence", "affected_checks", "freshness", "status"],
+  "properties": {
+    "rule_id": {"type": "string", "pattern": "^D[0-9]{2}$"},
+    "surface": {"type": "string", "minLength": 1},
+    "visitor_mode": {"enum": ["persuade", "operate", "read", "experience"]},
+    "observed_trigger": {"type": "string", "minLength": 1},
+    "anchor": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "reference", "confidence"],
+      "properties": {
+        "kind": {"enum": ["explicit_request", "incumbent_identity", "observed_reference", "user_job", "stated_assumption"]},
+        "reference": {"type": "string", "minLength": 1},
+        "confidence": {"enum": ["observed", "inferred", "assumed"]}
+      }
+    },
+    "specific_gain": {"type": "string", "minLength": 1},
+    "rejected_alternative": {"type": "string", "minLength": 1},
+    "bounds": {"type": "string", "minLength": 1},
+    "rendered_evidence": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "affected_checks": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "freshness": {"type": "object", "additionalProperties": false, "required": ["fingerprint", "states", "viewports"], "properties": {"fingerprint": {"type": "string", "minLength": 1}, "states": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "viewports": {"type": "array", "minItems": 1, "items": {"type": "string"}}}},
+    "status": {"enum": ["proposed", "rendered_pending_checks", "accepted_with_evidence", "rejected", "stale"]}
+  }
+}

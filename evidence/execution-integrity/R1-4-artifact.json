@@ -1,0 +1,12 @@
+{
+  "id": "ev-ed96d742d8814911",
+  "kind": "artifact",
+  "at": "2026-10-03T07:08:54.316343+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R1",
+  "path": "research/impeccable/inventory.json",
+  "sha256": "f0c7e814c22c6086631fc40ca74d97ff9be245ffb47710f8f4ee2b487f1a9405",
+  "bytes": 2885387,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}

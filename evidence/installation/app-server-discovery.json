@@ -18,7 +18,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -35,7 +35,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-assets for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-assets/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-assets/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -52,7 +52,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-brief for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-brief/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-brief/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -69,7 +69,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-browser for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-browser/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-browser/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -86,7 +86,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-build for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-build/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-build/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -103,7 +103,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-direction for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-direction/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-direction/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -120,7 +120,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-inspire for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-inspire/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-inspire/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -137,7 +137,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-motion for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-motion/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-motion/SKILL.md",
             "scope": "user",
             "enabled": true
           },
@@ -154,7 +154,7 @@
               "brandColor": null,
               "defaultPrompt": "Use $prismora-repair for this task, preserving its scope and reporting actual evidence."
             },
-            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-repair/SKILL.md",
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.5/skills/prismora-repair/SKILL.md",
             "scope": "user",
             "enabled": true
           }

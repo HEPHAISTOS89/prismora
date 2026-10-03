@@ -1,0 +1,12 @@
+{
+  "id": "ev-2b068336915b4064",
+  "kind": "artifact",
+  "at": "2026-10-03T07:03:51.776042+00:00",
+  "contract_digest": "7d5c0a3f0e5c2489cb5fac38f251d7920d923f51e14b6c2c83cca41f0825b261",
+  "requirement": "R10",
+  "path": "research/visual-exclusions/matrix.json",
+  "sha256": "3c67e7c809a1ecd205657ca287a1ca4ba8e66d1dcd16bad1dc0cfebee92b40af",
+  "bytes": 121485,
+  "outcome": "observed",
+  "limitation": "File existence and content hash, not usability or visual correctness."
+}
