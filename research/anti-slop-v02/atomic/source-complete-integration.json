@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "status": "PASS_SOURCE_COMPLETE_SCOPED_INTEGRATION",
+  "scope": "Pinned 46 Impeccable canonical skill texts and all40 Taste texts, plus explicit supporting/native/excluded source dispositions. Original paraphrased interpretations, not wholesale upstream copying.",
+  "installed_reference_source_index": {
+    "path": "skills/prismora-direction/references/atomic/index.json",
+    "sha256": "876f673692cc567fe4a34a78d6dd17c70e498956d4c1217ef89ada91fafc8214"
+  },
+  "normalizer_sha256": "861a5761ea5e0797bd5fe5c2279e4e375b167ca805349e84d30fdb5336b5622d",
+  "source_occurrences": 7000,
+  "unique_rule_count": "not established",
+  "source_repositories": [
+    {
+      "repository": "impeccable",
+      "commit": "e103efe779e2dd01274dabae83531fef00bf2563"
+    },
+    {
+      "repository": "taste-skill",
+      "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b"
+    }
+  ],
+  "independent_final_receipts": [
+    {
+      "path": "research/anti-slop-v02/atomic/reviews/source-population-review.json",
+      "sha256": "acd5691f317dd99d8c2a8db405e363ef19536d14fbc0fa281213d9da46e2e847",
+      "status": "PASS_BOUNDED_SOURCE_SET_AND_DISPOSITION_ACCOUNTING"
+    },
+    {
+      "path": "research/anti-slop-v02/atomic/reviews/normalized-integration-review.json",
+      "sha256": "95c76c5cbdf3181e0828b84e7ee6969c90c54ff26192f9697576dadb52abaaa3",
+      "status": "PASS_BOUNDED_7000_NORMALIZATION_AND_PROVENANCE"
+    },
+    {
+      "path": "research/anti-slop-v02/atomic/reviews/cross-source-coherence.json",
+      "sha256": "51191b3108848023f37f7acfe00a3d6e31370347dfa2a3c1014939e54743b04d",
+      "status": "PASS_BOUNDED_CROSS_SOURCE_COHERENCE"
+    }
+  ],
+  "precedence": [
+    "host/system authorization and execution integrity",
+    "verified product truth, task completion, accessibility, safety and agreed budgets",
+    "user surface brief and explicit redesign/refinement scope",
+    "visitor mode: Operate/Read/Persuade/Experience",
+    "incumbent identity and chosen direction where not explicitly replaced",
+    "conditional style recipe/default",
+    "upstream generic aesthetic prohibition or quota"
+  ],
+  "limitations": [
+    "Bounded independently source-reviewed interpretations; not a mathematical guarantee of perfect extraction.",
+    "No universal aesthetic blacklist. Source recipes retain context; rejected behaviors are not commands.",
+    "150 annotations and61 native detector dispositions retained; no upstream scanner port or runtime execution claimed.",
+    "Not7000unique anti-slop laws, rendered-quality certification, conversion uplift, image model entitlement or benchmark superiority.",
+    "Native installation/discovery/invocation and browser evidence are separately required; source completeness cannot replace them."
+  ]
+}

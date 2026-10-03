@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "kind": "local-npx-laboratory",
-  "created_at": "2026-10-03T12:28:03.613Z",
+  "created_at": "2026-10-03T13:28:37.846Z",
   "status": "pass",
   "package": {
     "name": "prismora",
     "version": "0.2.0",
-    "sha256": "e410fac132cfe69a926ea5445e6e4a411e0f5f3d2b418b311b241a98c0a0e5c5",
+    "sha256": "aabff99586030195a031b998331c93d9310a3a78778ffc19f8f68c9b11883be5",
     "files": [
       ".agents/plugins/marketplace.json",
       ".codex-plugin/plugin.json",
@@ -28,6 +28,7 @@
       "package.json",
       "runtime/inspect.mjs",
       "runtime/install.mjs",
+      "runtime/lock.mjs",
       "runtime/project.mjs",
       "runtime/verify.mjs",
       "schemas/config.schema.json",
@@ -38,6 +39,7 @@
       "scripts/check.py",
       "scripts/prismora.py",
       "scripts/verify-delivery.py",
+      "scripts/verify-lab-v02.py",
       "skills/prismora-assets/agents/openai.yaml",
       "skills/prismora-assets/references/asset-plan.md",
       "skills/prismora-assets/SKILL.md",
@@ -103,7 +105,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "590fc5411ae48486b925c2c255cf189e1087cbbec26c02d8c4d96ec9bede6d3f",
+      "output_sha256": "987f2a38c9351ff50d31795accfef2dc070b40123353945ee7226df89ff54042",
       "passed": true
     },
     {
@@ -136,7 +138,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "8912594349273e5d8c99183f3de69e7ff528eb7926059965f39870e42948d853",
+      "output_sha256": "a803c0aa1e14865b9792457d5fe86f64bc6d5f139189e8d633204fb2e11c06f3",
       "passed": true
     },
     {
@@ -153,7 +155,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "21a2f65eee7a35d274257fabf6311ebf64e814f51e3d1db65d1188de308c7609",
+      "output_sha256": "b00f3b682bdd34f4809428f3ae1380e813450578f8f4138be630875a995fb3a8",
       "passed": true
     },
     {
@@ -206,7 +208,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "ffae237d5509da39d14a2ec5d6d2026b0993e5d863191ffdead03ad9f2821e94",
+      "output_sha256": "f65e48dba20c80e9eb076838e798037b82c954deb06920078634aa652ce8aebb",
       "passed": true
     },
     {
@@ -223,7 +225,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "86a85e42ae7f6b471be906c20c261de8583632abd30d3db93b090f68487f348c",
+      "output_sha256": "f9bb777e719a3d93f8a23dbb443f4862fc18546e4e2e997390979b5872b381f9",
       "passed": true
     },
     {
@@ -242,7 +244,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "a3ae45f12f807c673243066336b11295c85c324e4c20a45bb2a9dacb8b2d5e15",
+      "output_sha256": "7588550bd0ff5910eb3663dfc28f354de9bb3789a53d92021fc830dade242ff0",
       "passed": true
     },
     {
@@ -261,7 +263,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "bec0458fbabc3f537ca3be1cca30c9b60ad97bb55c35550cb5bba2eddf68d06f",
+      "output_sha256": "7d681d2852f222eb2276d897917ca915868f9c664290ac33704ddeb790540a78",
       "passed": true
     },
     {
@@ -280,7 +282,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "a664e922e54d536a5236a3f4fefdfd114c70ba36d462e73325f44bc47952a91c",
+      "output_sha256": "40f3e689d7b64f5bf85957500a7cbb54cafa7065483758a5f24894607a898190",
       "passed": true
     }
   ],
@@ -299,7 +301,7 @@
     },
     {
       "path": "runtime/install.mjs",
-      "sha256": "edbbe4bc93c7a4796bae503f109b8d31245f9610f1231d79c0c63ed7b4bd6eed"
+      "sha256": "d26e414474aeddce55225f5bc67bb14174b7827505ff21804974fc7f421e445c"
     },
     {
       "path": "scripts/lab-npx-v02.mjs",

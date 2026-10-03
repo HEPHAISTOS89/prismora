@@ -14,7 +14,7 @@ class AtomicIntegration(unittest.TestCase):
  def edit(self,name,fn):
   p=m.RESEARCH/name;d=json.loads(p.read_text());fn(d);p.write_text(json.dumps(d))
  def test_current_reviewed_only(self):
-  d=m.assemble()['index.json'];self.assertEqual(d['count_unique_entries'],1692);self.assertEqual(d['status'],'PARTIAL_WHOLE_CORPUS_REVIEW')
+  d=m.assemble()['index.json'];self.assertEqual(d['count_unique_entries'],sum(x['entries'] for x in d['shards']));self.assertIn('taste-remaining',[x['name'] for x in d['shards']]);self.assertEqual(d['status'],'PARTIAL_WHOLE_CORPUS_REVIEW')
  def test_source_catalog_changed_rejected(self):
   self.edit('taste-core.json',lambda d:d['atoms'][0].update(rule='mutated constraint'))
   with self.assertRaisesRegex(ValueError,'snapshot stale'):m.assemble()
@@ -23,4 +23,4 @@ class AtomicIntegration(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'population mismatch'):m.assemble()
  def test_failed_review_not_shipped(self):
   self.edit('reviews/taste-core-review.json',lambda d:d.update(status='BLOCKED'))
-  d=m.assemble()['index.json'];self.assertIn('taste-core',d['pending_core_shards']);self.assertEqual(d['count_unique_entries'],1141)
+  d=m.assemble()['index.json'];self.assertIn('taste-core',d['pending_core_shards']);self.assertEqual(d['count_unique_entries'],sum(x['entries'] for x in d['shards']));self.assertNotIn('taste-core',[x['name'] for x in d['shards']])

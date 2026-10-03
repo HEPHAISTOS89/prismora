@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "PARTIAL_WHOLE_CORPUS_REVIEW",
-  "count_unique_entries": 1692,
+  "count_unique_entries": 7000,
   "shards": [
     {
       "name": "taste-core",
@@ -26,10 +26,26 @@
       "review_sha256": "5a196d366d7f02738e88877a9928e2e7833219eea904f7dc242f3f5b8def53dd",
       "review_status": "PASS_BOUNDED_SIX_FILE_SEMANTIC_REVIEW",
       "review_scope": "All 627 current atoms across the six pinned canonical core files; 623 original atoms fully read, six defects repaired, four new register atoms individually read and source-checked. No all-46/all-corpus, runtime/native, backend execution, or rendered quality certification."
+    },
+    {
+      "name": "taste-remaining",
+      "entries": 2157,
+      "sha256": "34fcddba9800bd179cd85de44a9539cfdb8f595f62b63cb7d6957aba792a52d6",
+      "review_sha256": "c6275824fd4c16235a615d4e8e8a0fe0e98aaf10b22a054c214c09859cab7a9d",
+      "review_status": "PASS_BOUNDED_34_FILE_SEMANTIC_AND_ROUTING_REVIEW",
+      "review_scope": "All2157 authored atoms TR0001–TR2157, all34 Taste remaining-source files6220 physical lines independently reviewed. Full source/predicate/compound/disposition/level/context accounting plus every changed scope and purpose route reviewed;45 routing repairs confirmed. This is bounded to pinned remaining-source shard, not global corpus/runtime/native-device/design-quality proof."
+    },
+    {
+      "name": "impeccable-remaining",
+      "entries": 3151,
+      "sha256": "faa0ce5123d95cb566979696d8bceda88c27d5789ea6c847fd82b4d2ef4eebbc",
+      "review_sha256": "c89bef7e768193d8896c41c5c00bed7df076c37164111c4b156e772d762fc4c2",
+      "review_status": "PASS_BOUNDED_40_FILE_SEMANTIC_REVIEW",
+      "review_scope": "All3151 authored atoms IR0001–IR3151 independently reviewed against all40 complete pinned remaining-source files5250 physical lines. Source predicates, compound omissions, explicit context/nonrule accounting, scopes, F/D/C and dispositions checked. All identified corrections target-confirmed. Bounded remaining-source40 interpretation receipt; no runtime/native-device/global-quality/all-corpus integration certification."
     }
   ],
   "pending_core_shards": [],
-  "remaining_population": "Impeccable remaining40 canonical files and Taste remaining34 texts require atomic authoring, independent verification and integration. Context/excluded duties must be explicit.",
+  "remaining_population": "Pending shards are not shipped. Reviewed source interpretations do not certify runtime tooling or rendered quality. Whole-source accounting and cross-source integration closure remain separate gates.",
   "precedence": [
     "host/system authorization and execution integrity",
     "verified product truth, task completion, accessibility, safety and agreed budgets",
@@ -50,87 +66,87 @@
     {
       "id": "SC-ACCESS",
       "file": "SC-ACCESS.json",
-      "entries": 52
+      "entries": 282
     },
     {
       "id": "SC-BEHAVIOR",
       "file": "SC-BEHAVIOR.json",
-      "entries": 78
+      "entries": 626
     },
     {
       "id": "SC-COLOR",
       "file": "SC-COLOR.json",
-      "entries": 100
+      "entries": 320
     },
     {
       "id": "SC-COMPOSITION",
       "file": "SC-COMPOSITION.json",
-      "entries": 109
+      "entries": 543
     },
     {
       "id": "SC-COPY",
       "file": "SC-COPY.json",
-      "entries": 49
+      "entries": 175
     },
     {
       "id": "SC-DIRECTION",
       "file": "SC-DIRECTION.json",
-      "entries": 234
+      "entries": 1136
     },
     {
       "id": "SC-ENGINEERING",
       "file": "SC-ENGINEERING.json",
-      "entries": 124
+      "entries": 729
     },
     {
       "id": "SC-INTEGRITY",
       "file": "SC-INTEGRITY.json",
-      "entries": 44
+      "entries": 436
     },
     {
       "id": "SC-LABEL",
       "file": "SC-LABEL.json",
-      "entries": 22
+      "entries": 85
     },
     {
       "id": "SC-MEDIA",
       "file": "SC-MEDIA.json",
-      "entries": 160
+      "entries": 624
     },
     {
       "id": "SC-MOTION",
       "file": "SC-MOTION.json",
-      "entries": 113
+      "entries": 225
     },
     {
       "id": "SC-RESPONSIVE",
       "file": "SC-RESPONSIVE.json",
-      "entries": 37
+      "entries": 200
     },
     {
       "id": "SC-STRUCTURE",
       "file": "SC-STRUCTURE.json",
-      "entries": 115
+      "entries": 316
     },
     {
       "id": "SC-TRUTH",
       "file": "SC-TRUTH.json",
-      "entries": 75
+      "entries": 215
     },
     {
       "id": "SC-TYPE",
       "file": "SC-TYPE.json",
-      "entries": 129
+      "entries": 414
     },
     {
       "id": "SC-UNSUPPORTED",
       "file": "SC-UNSUPPORTED.json",
-      "entries": 22
+      "entries": 117
     },
     {
       "id": "SC-WORKFLOW",
       "file": "SC-WORKFLOW.json",
-      "entries": 229
+      "entries": 1646
     }
   ]
 }

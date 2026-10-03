@@ -6,3 +6,19 @@ test('unowned and edited conflicts preserve files',t=>{const o=fixture(t);const 
 test('fake home global and symlink denial',t=>{const o=fixture(t),home=path.join(o.d,'home');fs.mkdirSync(home);installResources({...o,scope:'global',home});assert.ok(fs.existsSync(path.join(home,'.agents/skills/prismora/SKILL.md')));uninstallResources({...o,scope:'global',home});fs.symlinkSync(home,path.join(o.project,'.agents'));assert.throws(()=>installResources(o),/Symlink/);});
 test('transaction rolls back prior writes on rename failure',t=>{const o=fixture(t);const original=fs.renameSync;let count=0;fs.renameSync=(...args)=>{if(++count===2)throw Error('injected failure');return original(...args);};try{assert.throws(()=>installResources(o),/rolled back/);}finally{fs.renameSync=original;}assert.equal(fs.existsSync(path.join(o.project,'.agents/skills/prismora/SKILL.md')),false);assert.equal(fs.existsSync(path.join(o.project,'.prismora/install-manifest.json')),false);});
 test('source symlink and hostile manifest denied',t=>{const o=fixture(t);fs.symlinkSync(path.join(o.d,'target'),path.join(o.source,'skills/prismora/link'));assert.throws(()=>installResources(o),/symlink/i);fs.unlinkSync(path.join(o.source,'skills/prismora/link'));installResources(o);fs.writeFileSync(path.join(o.project,'.prismora/install-manifest.json'),JSON.stringify({schema_version:2,scope:'project',files:[{path:'../escape',sha256:'a'.repeat(64)}]}));assert.throws(()=>uninstallResources(o),/escape/);});
+test('real cooperating processes exclude overlapping writes and preserve lock owner',async t=>{
+ const o=fixture(t),{spawn,spawnSync}=await import('node:child_process');
+ const release=path.join(o.d,'release'),lock=path.join(o.project,'.prismora/install.lock');
+ const moduleURL=new URL('../../runtime/install.mjs',import.meta.url).href;
+ const child=spawn(process.execPath,['--input-type=module','-e',`import fs from 'node:fs';import {installResources} from ${JSON.stringify(moduleURL)};const original=fs.renameSync;let held=false;fs.renameSync=(...args)=>{if(!held){held=true;process.stdout.write('HELD\\n');const end=Date.now()+15000;while(!fs.existsSync(${JSON.stringify(release)})){if(Date.now()>end)throw Error('release timeout');Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,20);}}return original(...args);};installResources(${JSON.stringify(o)});`],{stdio:['ignore','pipe','pipe']});
+ t.after(()=>{if(child.exitCode===null)child.kill();});
+ let errors='';child.stderr.on('data',b=>errors+=b);
+ await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('holder did not start')),10000);child.stdout.on('data',b=>{if(b.toString().includes('HELD')){clearTimeout(timer);resolve();}});child.on('exit',c=>{if(c!==0){clearTimeout(timer);reject(Error(errors));}});});
+ const owner=fs.readFileSync(lock,'utf8');
+ const second=spawnSync(process.execPath,['--input-type=module','-e',`import {installResources} from ${JSON.stringify(moduleURL)};installResources(${JSON.stringify(o)});`],{encoding:'utf8',timeout:10000});
+ assert.notEqual(second.status,0);assert.match(second.stderr,/write lock exists/);assert.equal(fs.readFileSync(lock,'utf8'),owner);
+ assert.throws(()=>installResources({...o,dryRun:true}),/locked/);assert.equal(fs.readFileSync(lock,'utf8'),owner);
+ fs.writeFileSync(release,'release');await new Promise((resolve,reject)=>child.on('exit',c=>c===0?resolve():reject(Error(errors))));
+ assert.equal(fs.existsSync(lock),false);assert.ok(doctor(o).files.every(f=>f.status==='current'));
+ fs.writeFileSync(lock,'unknown interrupted owner');assert.throws(()=>updateResources(o),/write lock exists/);assert.equal(fs.readFileSync(lock,'utf8'),'unknown interrupted owner');fs.unlinkSync(lock);
+});

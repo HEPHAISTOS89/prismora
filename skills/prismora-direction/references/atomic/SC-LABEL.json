@@ -968,6 +968,2776 @@
         "pointer_check": "Fresh numbered source read; exact referenced line contains the described duty; no semantic support inferred from range validity.",
         "manual_mapping_relation": "Refines or contextually relates to this broader scoped interpretation; not an equivalence or a proof that its full span is atomic."
       }
+    },
+    {
+      "id": "TR0028",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Optional marketing/portfolio visual exploration, hero/AIDA/composition and GSAP recipes; not universal app/native law or authority to simulate execution.",
+      "constraint": "Remove arbitrary hero stamps and spam tags when they add no unique information.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/gpt-tasteskill/SKILL.md",
+        "sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
+        "lines": [
+          40,
+          40
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/gpt-tasteskill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
+        "lines": [
+          40,
+          40
+        ],
+        "span_sha256": "4e7fe16d9350a3d250d98bfe2d6e4b06e456c910accbcc429c0a86744ce75182",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "3d5e6f102a3416d3ca2878802c85e98f316bef15d4a508e7e90974074c48eed4"
+      }
+    },
+    {
+      "id": "TR0029",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Optional marketing/portfolio visual exploration, hero/AIDA/composition and GSAP recipes; not universal app/native law or authority to simulate execution.",
+      "constraint": "Pill tags and true stats may belong in a hero when they serve the actual task; no blanket factual-data ban.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/gpt-tasteskill/SKILL.md",
+        "sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
+        "lines": [
+          40,
+          40
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/gpt-tasteskill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
+        "lines": [
+          40,
+          40
+        ],
+        "span_sha256": "4e7fe16d9350a3d250d98bfe2d6e4b06e456c910accbcc429c0a86744ce75182",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "8f62858efa8349371cae61726fc6d8ff4ac5a46faf871c7c4f5a1f60180fe896"
+      }
+    },
+    {
+      "id": "TR0046",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Optional marketing/portfolio visual exploration, hero/AIDA/composition and GSAP recipes; not universal app/native law or authority to simulate execution.",
+      "constraint": "Remove meaningless repeated section/question numbering; authentic useful labels such as About Us may remain.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/gpt-tasteskill/SKILL.md",
+        "sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
+        "lines": [
+          62,
+          62
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/gpt-tasteskill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
+        "lines": [
+          62,
+          62
+        ],
+        "span_sha256": "b5294e59d037442d8bc8ed1f2ca994bcc4876bcf9c5d17211dd8cf3a5b3aa3d9",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "4a2877dc68837483e2350bbdc5e54e74e74b1ffb1f88386bc8b52d6981a6c1cd"
+      }
+    },
+    {
+      "id": "TR0160",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Selected descriptive design-contract/export workflow for intended web screen references; no actual Stitch/tool availability or live behavior presumed.",
+      "constraint": "Repeated scroll instructions ban targets redundant decorative prompts.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/stitch-skill/SKILL.md",
+        "sha256": "46bdb08fee2dded38b6ba0a051230a502d6ac6e4044afd47592cb40c256028b5",
+        "lines": [
+          111,
+          111
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/stitch-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "46bdb08fee2dded38b6ba0a051230a502d6ac6e4044afd47592cb40c256028b5",
+        "lines": [
+          111,
+          111
+        ],
+        "span_sha256": "a706f9bb4f1a88289aae789204e0e3815ddc11cd5420c5b8ce23d81d9a5729cb",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "4bed42ce366544eebe649b83996a110764101a9d1db8da55ce697be1e7ae9826"
+      }
+    },
+    {
+      "id": "TR0280",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Illustrative selected Stitch design-contract preset, with recipes conditional on actual web brief; static code-phase intent is not runtime proof.",
+      "constraint": "Repeated instructiontext ban targets filler, not required discoverability assistance.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/stitch-skill/DESIGN.md",
+        "sha256": "0ab6740c4ebb1966dbceddb823a66d4bf027e960efbd73faca56cbf8370ae2ad",
+        "lines": [
+          113,
+          113
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/stitch-skill/DESIGN.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "0ab6740c4ebb1966dbceddb823a66d4bf027e960efbd73faca56cbf8370ae2ad",
+        "lines": [
+          113,
+          113
+        ],
+        "span_sha256": "d9a8070777e0523da3d796325737038a282c5c22181cbb86fc78d1ecdd7c6fa6",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "742c0853c947c3da0ce55ee3ec7d78995f3fc26b441a74d12302cd06e46b5238"
+      }
+    },
+    {
+      "id": "TR0477",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Authorized brand identity concept/overview-board illustration; not shipped UI, real operational evidence, trademark clearance or universal web palette/grid law.",
+      "constraint": "Smallnumber/footer/alignment cues are optional details requiring legibility and relevance.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/brandkit/SKILL.md",
+        "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          535,
+          537
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-COMPOSITION"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/brandkit/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          535,
+          537
+        ],
+        "span_sha256": "8a7e541113996591d2ae61632508776d0092975515b81f5ebac394b70bf74a84",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-COMPOSITION"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "2f3619a422607d06c80ad4e81d7e7ae62bd8e060f7923d4fda379de7d6d47f02"
+      }
+    },
+    {
+      "id": "TR0478",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Authorized brand identity concept/overview-board illustration; not shipped UI, real operational evidence, trademark clearance or universal web palette/grid law.",
+      "constraint": "Construction/crosshair/rule cues are optional structural detail.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/brandkit/SKILL.md",
+        "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          538,
+          540
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-COMPOSITION"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/brandkit/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          538,
+          540
+        ],
+        "span_sha256": "16857fd6d7e82b512f64a158ed2922c5352c6650316d342de2680569c7ccec0f",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-COMPOSITION"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "191345916b7e4edaf1ad65b7e87c80af17758cce1e564e75753fa2e04f385b7d"
+      }
+    },
+    {
+      "id": "TR0479",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Authorized brand identity concept/overview-board illustration; not shipped UI, real operational evidence, trademark clearance or universal web palette/grid law.",
+      "constraint": "Browserbars/roundrects/masks are alternative application/composition detail.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/brandkit/SKILL.md",
+        "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          541,
+          543
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-COMPOSITION"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/brandkit/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          541,
+          543
+        ],
+        "span_sha256": "da56287a19582164c07676d574bd59428460935118bc849d749a43e110fe2a15",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-COMPOSITION"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "09020f998a416e46eba520a237ae2c933d7c7b506b8d10c13fdf655f068e8e72"
+      }
+    },
+    {
+      "id": "TR0480",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Authorized brand identity concept/overview-board illustration; not shipped UI, real operational evidence, trademark clearance or universal web palette/grid law.",
+      "constraint": "Shadow/texture/halftone are optional material detail.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/brandkit/SKILL.md",
+        "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          544,
+          546
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-COMPOSITION"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/brandkit/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          544,
+          546
+        ],
+        "span_sha256": "cf2c66ce7d4ce266d6113fe486f0a3077ba8e3706ed081cc06e103d3ea4742b8",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-COMPOSITION"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "e77c5231a76f2dfca1479be7030e151915fc41cb2e8bf7d1c8445f4d68501f49"
+      }
+    },
+    {
+      "id": "TR0481",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Authorized brand identity concept/overview-board illustration; not shipped UI, real operational evidence, trademark clearance or universal web palette/grid law.",
+      "constraint": "Highlightedword/accentchip/iconstate are optional focal details with actual meaning.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/brandkit/SKILL.md",
+        "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          547,
+          549
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-COMPOSITION"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/brandkit/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          547,
+          549
+        ],
+        "span_sha256": "0939a4383c7e7488901f22eb1769f7856aa435c3295efe75b1c47dc5ba8a0e74",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-COMPOSITION"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "e0cfa97ebe262f75f2cd31b544726492f69d668e130fcf24085e2c07d6957cab"
+      }
+    },
+    {
+      "id": "TR0482",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized brand identity concept/overview-board illustration; not shipped UI, real operational evidence, trademark clearance or universal web palette/grid law.",
+      "constraint": "Do not repeat decorative details beyond a useful coherent role.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/brandkit/SKILL.md",
+        "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          551,
+          551
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-COMPOSITION"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/brandkit/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          551,
+          551
+        ],
+        "span_sha256": "9bc0204b192fa9cfe48e81a87b1a0fb08eb7fee95878a923cddb48f2f174a1a9",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-COMPOSITION"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "68921062b77bb1a64020f70fa68d3d77f5fbb3754375be7d0101d71c21a4d106"
+      }
+    },
+    {
+      "id": "TR0483",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Authorized brand identity concept/overview-board illustration; not shipped UI, real operational evidence, trademark clearance or universal web palette/grid law.",
+      "constraint": "Closeinspection detail is an optional aesthetic aim, not a license to obscure essential information.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/brandkit/SKILL.md",
+        "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          553,
+          553
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-COMPOSITION"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/brandkit/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+        "lines": [
+          553,
+          553
+        ],
+        "span_sha256": "eef4f1e7750ac3bbf62556b2a04615394d60129f52bcc8e208cded2dbb738966",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-COMPOSITION"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "96a09baf4dbc3d4c8f51b1ed0cb366750a64bd38e604edf8e9c1e33e7097daec"
+      }
+    },
+    {
+      "id": "TR1045",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Pinned source change-history and repeated canonical interpretations; not unique new rules, executed tests or guaranteed current package compatibility.",
+      "constraint": "Remove meaningless sectionnumber eyebrows rather than actual useful indexes.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "CHANGELOG.md",
+        "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          37,
+          37
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-DIRECTION",
+        "SC-WORKFLOW"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "CHANGELOG.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          37,
+          37
+        ],
+        "span_sha256": "f3d8d1991d4d55d564891fa035c93c86b1067399d9996215f2b7bdaa2f47c57c",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-DIRECTION",
+            "SC-WORKFLOW"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "15ea230d0cc086b0fc1ed3a97a66d2f028f1cd600f74239d4b1013e396e2b694"
+      }
+    },
+    {
+      "id": "TR1046",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Pinned source change-history and repeated canonical interpretations; not unique new rules, executed tests or guaranteed current package compatibility.",
+      "constraint": "Hero version/preview labels need real distinct launchinformation.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "CHANGELOG.md",
+        "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          38,
+          38
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-DIRECTION",
+        "SC-WORKFLOW"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "CHANGELOG.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          38,
+          38
+        ],
+        "span_sha256": "0f94f6121502fe8a01878accb4ba55cdb0e4c0b8da1c66e9fc65604bbef26ed8",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-DIRECTION",
+            "SC-WORKFLOW"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "f78f04755c0a0b9c5030f950589ac31fe4fb13a2e703199c1456d90818e47546"
+      }
+    },
+    {
+      "id": "TR1048",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Pinned source change-history and repeated canonical interpretations; not unique new rules, executed tests or guaranteed current package compatibility.",
+      "constraint": "Remove decorative hero-word strips without unique meaning.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "CHANGELOG.md",
+        "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          40,
+          40
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-DIRECTION",
+        "SC-WORKFLOW"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "CHANGELOG.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          40,
+          40
+        ],
+        "span_sha256": "c9ededc5c972b0a9b2c52f93ae26bd88eddaa15def2006be9710ec0b50b0bf7a",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-DIRECTION",
+            "SC-WORKFLOW"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "1384623784e70bea1b24b12a87622bd4389462cab5a4411e97304b26bfcbfea1"
+      }
+    },
+    {
+      "id": "TR1050",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Pinned source change-history and repeated canonical interpretations; not unique new rules, executed tests or guaranteed current package compatibility.",
+      "constraint": "Marketingbuild/version footer labels need useful authentic information.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "CHANGELOG.md",
+        "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          42,
+          42
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-DIRECTION",
+        "SC-WORKFLOW"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "CHANGELOG.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          42,
+          42
+        ],
+        "span_sha256": "0f672b5a5f1e8f7d878eae30476d827b5bd997f843a249a4d984bc7f9b2447cf",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-DIRECTION",
+            "SC-WORKFLOW"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "a0adbf08a1c9a2afa7a6666d4076e12026f838016c47847c7cce41211968502e"
+      }
+    },
+    {
+      "id": "TR1051",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Pinned source change-history and repeated canonical interpretations; not unique new rules, executed tests or guaranteed current package compatibility.",
+      "constraint": "Remove decorative city/time/weather strips when irrelevant; actual locality information may remain.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "CHANGELOG.md",
+        "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-DIRECTION",
+        "SC-WORKFLOW"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "CHANGELOG.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          43,
+          43
+        ],
+        "span_sha256": "1892e2ea3d8a524a0e65ee9c593e14efaf0e877cb6b64295153517632d70e04c",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-DIRECTION",
+            "SC-WORKFLOW"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "728f0934b8fdbe0fa514e12c0530d8b8f6c7028fc5144af4fac2d3dd8ec52ed1"
+      }
+    },
+    {
+      "id": "TR1052",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Pinned source change-history and repeated canonical interpretations; not unique new rules, executed tests or guaranteed current package compatibility.",
+      "constraint": "Remove redundant ornamental scrollcues; actual discoverability help remains.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "CHANGELOG.md",
+        "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          44,
+          44
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-DIRECTION",
+        "SC-WORKFLOW"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "CHANGELOG.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          44,
+          44
+        ],
+        "span_sha256": "a0d8f98ea74df4b05400263afddffa49e5ffed2e572998ddc92ebdf30d911ce4",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-DIRECTION",
+            "SC-WORKFLOW"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "c589b8406f420a3f1ab7cb4ea72daa01159da17cdfadd9028527f70f0dd8f77a"
+      }
+    },
+    {
+      "id": "TR1053",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Pinned source change-history and repeated canonical interpretations; not unique new rules, executed tests or guaranteed current package compatibility.",
+      "constraint": "Remove decorative statusdots that imply no real state.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "CHANGELOG.md",
+        "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          45,
+          45
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL",
+        "SC-TRUTH",
+        "SC-DIRECTION",
+        "SC-WORKFLOW"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "CHANGELOG.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+        "lines": [
+          45,
+          45
+        ],
+        "span_sha256": "975c5359794329c56b34b04132b5fa46516526bb706da5c770d631ba1b29a782",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL",
+            "SC-TRUTH",
+            "SC-DIRECTION",
+            "SC-WORKFLOW"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "607d62d0e38b51b7ca3734b6900913cf5e6057e205a07a17495d9bdb4e68e5ce"
+      }
+    },
+    {
+      "id": "TR1309",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove tinyextras that fail to improve actual clarity.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          612,
+          612
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          612,
+          612
+        ],
+        "span_sha256": "edc0f7dcaff9ef694dd5fcabb8513edf8bd11cb8b838326ad80aa92663bffd98",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "5ea7ed7cd94c2adb25ce8555b0b5eb88a9e595317d673134b448da22bd4f672f"
+      }
+    },
+    {
+      "id": "TR1310",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove unnecessary pills.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          615,
+          615
+        ],
+        "span_sha256": "4af0cc8b586106854f86b74300d7aaa0c03f0358fe9bcc052d563dbb78042c6c",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "15feedd8b2117929c7c6e7f67c7ac64cc06c0e90d2de5a80db5d81cd0d95a7f1"
+      }
+    },
+    {
+      "id": "TR1311",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove pseudosystem markers without actual meaning.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          616,
+          616
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          616,
+          616
+        ],
+        "span_sha256": "d5a99a33b5d4a7bdbc5058d1ede70ce676e1ab921d0d05f7f4f48a4fcaac9ec6",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "d39b7aafd93f1e42c74bb6bb78bbeaf017b1ebccfeedb8ab23eaefa7a171b67c"
+      }
+    },
+    {
+      "id": "TR1312",
+      "level": "F",
+      "decision": "reject",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Do not present fake controllabels as functioning productaffordances.",
+      "reason": "Preserve applicable function, truth, authorization or accessibility; a prescription is not observed proof.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          617,
+          617
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-ACCESS",
+        "SC-TRUTH",
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          617,
+          617
+        ],
+        "span_sha256": "8872aa6ccec774dc620e60d18fe365700e9c9a4f4ebc0e676428be16b5600617",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-ACCESS",
+            "SC-TRUTH",
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "e4904211aab8fdf2287f469bdb16cafce9e5cc830fdebd3f4d01bb914030f0d1"
+      }
+    },
+    {
+      "id": "TR1313",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove decorative code-tags without meaningful role.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          618,
+          618
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          618,
+          618
+        ],
+        "span_sha256": "b8adf5b5a46293267de93970220aeb3b77e5ca863ac30354c4cdb86942b279b3",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "e3e7ec7a46b6a34bd8ee3d1866bd69f296374fa14b07964e6b657aa6d99aff61"
+      }
+    },
+    {
+      "id": "TR1314",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove irrelevant smallmetadatarows.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          619,
+          619
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          619,
+          619
+        ],
+        "span_sha256": "63e710ab5c8c58c3c88e6b59c80537678d57e82b87126666e78e690712ef00fd",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "63bfa858adefc6895ab0038f82aba6fc763d6b892ca360927c00a60221040689"
+      }
+    },
+    {
+      "id": "TR1315",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove fillerchips.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          620,
+          620
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          620,
+          620
+        ],
+        "span_sha256": "4459d54ab852e9e0e58562c71ff701227b6b94b9b18f5ffc97babf9048603062",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "449b5701faf6c6b089f7558edae2853c9fdec1e6650d983f22b764ef7fe811b6"
+      }
+    },
+    {
+      "id": "TR1316",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove badge proliferation without actual distinct information.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          621,
+          621
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          621,
+          621
+        ],
+        "span_sha256": "091084c8278ff330167024349ec00699ad91460cb2bf88aefcf2621ce0e967ec",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "9784d30a063f005b99fce94817856306b91efb8787a235a424789546761a4fef"
+      }
+    },
+    {
+      "id": "TR1317",
+      "level": "F",
+      "decision": "reject",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Do not fabricate operational dashboardjargon as productproof.",
+      "reason": "Preserve applicable function, truth, authorization or accessibility; a prescription is not observed proof.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          622,
+          622
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-TRUTH",
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          622,
+          622
+        ],
+        "span_sha256": "266a7077afa41f18a0167fb753f9a9d57e99fad818a754fd87df058c802033fd",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-TRUTH",
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "8e58eec6d9e224ee9670d2d257e804c5740916c89aee047f5bea11197ddb9b69"
+      }
+    },
+    {
+      "id": "TR1318",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Remove labeloverdesign that distracts from real hierarchy.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          623,
+          623
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          623,
+          623
+        ],
+        "span_sha256": "ffa4a103effa86d44d898082a90407b4df9d7abedda29e2612b9778ab520bfd8",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "49b8cfe09903e2c7d0634e799032ba9f2aac0baa2f78d8a8f667591cd558b060"
+      }
+    },
+    {
+      "id": "TR1319",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Orchestration/runtime/operator labels need genuine taskmeaning, not decorative pseudoenterprise complexity.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          626,
+          630
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          626,
+          630
+        ],
+        "span_sha256": "6a102777e15a3b480255520bae5c2788255ab13a86b6df66fb189523a57e2175",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "6b384bbe0bc04a63191e103d8559840e10fc8df9f901ca027c10d0156456cf87"
+      }
+    },
+    {
+      "id": "TR1320",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Cleanerheadings/fewerlabels/strongtype/clearspacing/simplecopy are optional clarity techniques.",
+      "reason": "Optional recipe or workflow heuristic, not universal correctness law.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          633,
+          638
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          633,
+          638
+        ],
+        "span_sha256": "0d6da7a873fc6e691d175ab3d4c319d13f21e789b52efced1fe0d20eb85d10e1",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "eb12a6dc0cc6427194168cf39e9163aaa055c11a9c7617926e48d8d51acadacd"
+      }
+    },
+    {
+      "id": "TR1462",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Pseudoenterprise controllabels need actual taskmeaning.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          944,
+          944
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          944,
+          944
+        ],
+        "span_sha256": "8620c908a091c462f24373e3e5ee69fb0aef2594797e2e4d2b56fdb509077456",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "82ab74bac2d3429fdd42c1386fd6d8a66098427324412fec66949233ebedb918"
+      }
+    },
+    {
+      "id": "TR1463",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Systemmarkers need real structured role, not decoration.",
+      "reason": "Correct actual generic default unless a bounded product/task need and rendered affected-path evidence supports exception.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          945,
+          945
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          945,
+          945
+        ],
+        "span_sha256": "99654526e71214c36f4184a6c0f72141d395047826fe74aa703bf33d5ef444ac",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "147c8487a474bb2d374d72e5da1a649095a2e20df5e6489492236afc1e6f420a"
+      }
+    },
+    {
+      "id": "TR1464",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Statuscopy must correspond to authentic state or clearlyillustrative sample, not invented runtimeproof.",
+      "reason": "Preserve applicable function, truth, authorization or accessibility; a prescription is not observed proof.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          946,
+          946
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-TRUTH",
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          946,
+          946
+        ],
+        "span_sha256": "c2ab8249fa928ba958fa905972967cef70fff44e1b08a5e18620633e6ba18ccb",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-TRUTH",
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "9a1eb553297a620d962b28d9683bd2f0ddd1d61fd5601cd101f198e8dcbea85d"
+      }
+    },
+    {
+      "id": "TR1465",
+      "level": "F",
+      "decision": "adapt",
+      "scope": "Authorized website-reference-to-implementation workflow; approved visual direction subordinate to real product, truthful content, responsive/accessibility and actual tool constraints.",
+      "constraint": "Runtime/operator/orchestration jargon must not imply unimplemented operations; actual brandmeaning alone is not behaviorproof.",
+      "reason": "Preserve applicable function, truth, authorization or accessibility; a prescription is not observed proof.",
+      "source": {
+        "repository": "taste-skill",
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          947,
+          947
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "Manual concise interpretation of cited source clause, including explicit adaptation/rejection; not a literal inherited command",
+      "policies": [
+        "SC-TRUTH",
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "taste-remaining",
+      "interpretation_metadata": {
+        "path": "skills/image-to-code-skill/SKILL.md",
+        "repository": "taste-skill",
+        "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+        "file_sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+        "lines": [
+          947,
+          947
+        ],
+        "span_sha256": "c34ad0110cd37bbb1f16b779df4c397ada527e1a7ceea9ef35ad5ea6dc64fd41",
+        "mapping": {
+          "existing53_ids": [],
+          "policy_ids": [
+            "SC-TRUTH",
+            "SC-LABEL"
+          ],
+          "status": "Author purpose-level source-section route plus inspected per-ID floor/evidence overrides; independent mapping review pending",
+          "semantics": "Domain relationship only, not a literal rule or matcher equivalence. Unknown original53 links deliberately empty."
+        },
+        "atom_sha256": "328c6da528f556494e963c89170f19fc5708911d3c6e4c853040c1b1481696bd"
+      }
+    },
+    {
+      "id": "IR1018",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Actual authorized clarify refinement inside incumbent identity and visitor mode; platform/state/viewport clauses apply only where supported and task-relevant. Source recipes cannot waive truth/accessibility/task floors.",
+      "constraint": "Use specific meaningful verb/object when needed",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/clarify.md",
+        "sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5",
+        "lines": [
+          35,
+          35
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/clarify.md",
+        "source_sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5",
+        "lines": [
+          35,
+          35
+        ],
+        "source_span_sha256": "cbd98232a79bc581c66c1db63f895b97ac0fb414ad8d20b5d882f5be7392bcc9",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR1019",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Actual authorized clarify refinement inside incumbent identity and visitor mode; platform/state/viewport clauses apply only where supported and task-relevant. Source recipes cannot waive truth/accessibility/task floors.",
+      "constraint": "Describe outcome instead of triggering gesture",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/clarify.md",
+        "sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5",
+        "lines": [
+          35,
+          35
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/clarify.md",
+        "source_sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5",
+        "lines": [
+          35,
+          35
+        ],
+        "source_span_sha256": "cbd98232a79bc581c66c1db63f895b97ac0fb414ad8d20b5d882f5be7392bcc9",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR1020",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Actual authorized clarify refinement inside incumbent identity and visitor mode; platform/state/viewport clauses apply only where supported and task-relevant. Source recipes cannot waive truth/accessibility/task floors.",
+      "constraint": "Keep same terms for same concept",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/clarify.md",
+        "sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5",
+        "lines": [
+          35,
+          35
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/clarify.md",
+        "source_sha256": "4738e125835bd6c166aec2622977c9bc59bada52aaeb186585ed38b3900860b5",
+        "lines": [
+          35,
+          35
+        ],
+        "source_span_sha256": "cbd98232a79bc581c66c1db63f895b97ac0fb414ad8d20b5d882f5be7392bcc9",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR1798",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actual authorized onboard refinement inside incumbent identity and visitor mode; platform/state/viewport clauses apply only where supported and task-relevant. Source recipes cannot waive truth/accessibility/task floors.",
+      "constraint": "New/unused badge is conditional real state cue, not decorative eyebrow quota",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/onboard.md",
+        "sha256": "0d871444769f48a86db68b8b480bb6bfa61bef42d3784e65c248d7e5a555a085",
+        "lines": [
+          119,
+          119
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/onboard.md",
+        "source_sha256": "0d871444769f48a86db68b8b480bb6bfa61bef42d3784e65c248d7e5a555a085",
+        "lines": [
+          119,
+          119
+        ],
+        "source_span_sha256": "b63731b5f0f7dc5cb2f5d79b79f8f9134fbffbca3f6a89e4d25cb10dfe5c5e8c",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2337",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually authorized visual-system scan/update or explicitly provisional seed; compatible schema recipes apply only chosen tooling. Existing system preserved; no silent identity replacement or invented built facts.",
+      "constraint": "Descriptive semantic color names are optional documentation translation, not authority to rename incumbent keys",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/document.md",
+        "sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/document.md",
+        "source_sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          109,
+          109
+        ],
+        "source_span_sha256": "961b7f635077cc01b30af6e225ae481ff1b43a76c32e9fbaafe69c1b12618139",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2348",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually authorized visual-system scan/update or explicitly provisional seed; compatible schema recipes apply only chosen tooling. Existing system preserved; no silent identity replacement or invented built facts.",
+      "constraint": "Suggest descriptive color character without rewriting canonical values",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/document.md",
+        "sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          122,
+          122
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/document.md",
+        "source_sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          122,
+          122
+        ],
+        "source_span_sha256": "152c5880ecbab3b9c72c9d648e8e8c84a2700500ce13f807c221b85644b32ee3",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2477",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually authorized visual-system scan/update or explicitly provisional seed; compatible schema recipes apply only chosen tooling. Existing system preserved; no silent identity replacement or invented built facts.",
+      "constraint": "Lead with descriptive language plus real technical value",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/document.md",
+        "sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          397,
+          397
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/document.md",
+        "source_sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          397,
+          397
+        ],
+        "source_span_sha256": "871575e9af87dc92e931dc8e38da2e898beb5a2160ce2f212eb8422b98af298f",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2486",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually authorized visual-system scan/update or explicitly provisional seed; compatible schema recipes apply only chosen tooling. Existing system preserved; no silent identity replacement or invented built facts.",
+      "constraint": "Translate implementation class names to intelligible system descriptions",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/document.md",
+        "sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          408,
+          408
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/document.md",
+        "source_sha256": "aca6d5ea0770131b8f97a3feb68e1bd3cc536b1ef2e7d05bb0c2c1c9c96c68d3",
+        "lines": [
+          408,
+          408
+        ],
+        "source_span_sha256": "69eee058c1e9e1d4dd774b4c63fd623806921daa4128ef0286627048295a303b",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2881",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Name actual problem clearly",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          165,
+          165
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          165,
+          165
+        ],
+        "source_span_sha256": "16f22587c7e98a45bd3aeaea87e914bd252c62b38f2d7db6a12500b1e343b67d",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2894",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Give direct useful feedback not vagueflattery",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          200,
+          200
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          200,
+          200
+        ],
+        "source_span_sha256": "ea4756371727de0d32634f3b37f8e7f1c4a4f294e4bca23e29d81d8931566bce",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2895",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Name exact affectedcontrol rather than anonymous elements",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          201,
+          201
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          201,
+          201
+        ],
+        "source_span_sha256": "29a4ad4f832a41968c4e4040edd0f7f91f53c4f502d38bd86c080d96e2846134",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2953",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Correct labels forcing users to guess meaning",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          337,
+          337
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          337,
+          337
+        ],
+        "source_span_sha256": "c401f92c19642c8388c15042030178209b665fbfd4c41fbc2197ca96455463f3",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2989",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Diagnose unnecessary technicaltranslation burden",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          403,
+          403
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          403,
+          403
+        ],
+        "source_span_sha256": "208821b934759f1ad79a6707b616cf30030cf399b2981be7fa15bd456913fecb",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2990",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Use audience-appropriate plainlanguage",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          404,
+          404
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          404,
+          404
+        ],
+        "source_span_sha256": "cc8b8c37d2b8c311e024375ab5139fde1bade3db25b729d544276ac8a0cde2f4",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR2991",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Explain unavoidable domainterms",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          404,
+          404
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          404,
+          404
+        ],
+        "source_span_sha256": "cc8b8c37d2b8c311e024375ab5139fde1bade3db25b729d544276ac8a0cde2f4",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3008",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Use actual userlanguage/conventions",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          452,
+          452
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          452,
+          452
+        ],
+        "source_span_sha256": "5f9b89c3ba84c327611469ab59928083675291d5ec4b71e4ba5280f1c0259dea",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3009",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Order information logically for audience",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          452,
+          452
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          452,
+          452
+        ],
+        "source_span_sha256": "5f9b89c3ba84c327611469ab59928083675291d5ec4b71e4ba5280f1c0259dea",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3010",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Review familiar explained terminology",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          455,
+          455
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          455,
+          455
+        ],
+        "source_span_sha256": "467acec332c42982f687340ad55a734443559b7170ba54dbfcbc1c22be0c07ae",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3013",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Review actual targetaudience domainlanguage",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          458,
+          458
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          458,
+          458
+        ],
+        "source_span_sha256": "f4a2b915ff7a0b55b4647263071c2fd31683712f249e0c6ffebd6cc727a0dfd9",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3022",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Review actual terminologyconsistency",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          495,
+          495
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          495,
+          495
+        ],
+        "source_span_sha256": "7e497f90a19a36efce3b12cd199456ff1888e11a7e774065beca46d451e9d07d",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3031",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Clear meaningfullabels prevent misunderstanding",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          518,
+          518
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          518,
+          518
+        ],
+        "source_span_sha256": "9bbb7e591fb3ec5bf61dc7d0d9e95e7febe86a15605743d64c3cd5c315562b09",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3038",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Review iconmeaning labels;visible text contextual, accessiblemeaning nonwaivable",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          539,
+          539
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          539,
+          539
+        ],
+        "source_span_sha256": "544b8455ae8edf735aa85410e3e1d132ad5443f6ae1c2f069d968150ea9298cd",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3054",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Review plainlanguage errors;technicalcode may supplement actualmeaning",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          595,
+          595
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          595,
+          595
+        ],
+        "source_span_sha256": "4c05738f5557eff4c9e77962a295e2ba8abb39ecc99736b31ade4245d1c9c43c",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3055",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Review genuine specificproblem identification",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          596,
+          596
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          596,
+          596
+        ],
+        "source_span_sha256": "fe41e4c6388320794afb43e21cd5b2d36ffd33732f7a849c0eeb75ad60af44b7",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3095",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Texticonlabels useful where meaning otherwise unclear;not universal visiblelabel for every decorativeicon",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          712,
+          712
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          712,
+          712
+        ],
+        "source_span_sha256": "e524af372e94854711a351105fc231e586aa6a9bd128ad4ee8d4e4ef05bcfaff",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3097",
+      "level": "C",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Check actual required prior domainknowledge and explain meaningfulterms",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          714,
+          714
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          714,
+          714
+        ],
+        "source_span_sha256": "33add2d43da9ff1cc7d99b1308ac83ae553a62fb48db0a049506d75872bf1b9b",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3099",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Flag unclear icononlynavigation, not decorativeiconban",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          718,
+          718
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          718,
+          718
+        ],
+        "source_span_sha256": "da7bd2f33fe1464ea1bee60ee89bcf95a893444c9e490cb552274c40f3184ef6",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
+    },
+    {
+      "id": "IR3100",
+      "level": "D",
+      "decision": "adapt",
+      "scope": "Actually requested evidence-grounded design review, report rather than implementation by default; personas and thresholds are contextual analysis lenses, not real observed user research.",
+      "constraint": "Flag unexplained inappropriate jargon",
+      "reason": "Retain source purpose subject to actual surface, authorized scope, incumbent identity and evidence. Recipes are conditional; a triggered generic default needs correction or grounded exception.",
+      "source": {
+        "repository": "impeccable",
+        "path": "skill/reference/critique.md",
+        "sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          719,
+          719
+        ]
+      },
+      "source_meaning": null,
+      "additional_provenance": [],
+      "semantic_origin": "manual numbered-source interpretation; adaptive constraints are not verbatim upstream laws",
+      "policies": [
+        "SC-LABEL"
+      ],
+      "reviewed_shard": "impeccable-remaining",
+      "interpretation_metadata": {
+        "path": "skill/reference/critique.md",
+        "source_sha256": "8d2cdf4f583a0caf7685620069069354b4fb81582fb63c349783298454140a0e",
+        "lines": [
+          719,
+          719
+        ],
+        "source_span_sha256": "c5f850e96cfd46f7f5b3dda92aa4ea17b8d78891859b77af90da823e3331889a",
+        "policy_ids": [
+          "SC-LABEL"
+        ],
+        "existing_53_ids": [
+          "D04",
+          "D14",
+          "D24"
+        ],
+        "mapping_semantics": "purpose link, not strict source/matcher equivalence"
+      }
     }
   ]
 }

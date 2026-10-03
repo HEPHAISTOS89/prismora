@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "PASS_BOUNDED_CROSS_SOURCE_COHERENCE",
-  "scope": "Three independently PASS reviewed shards, 1692 unique installed atomic interpretations in17 lazy policy domains. Cross-source coherence and normalization integration only; not new full upstream semantic recertification, whole corpus, runtime/native scanners, or rendered design quality.",
+  "scope": "Five independently PASS-reviewed exact shards7000 authored interpretations in17 lazy policy domains. Cross-source meaning/coherence and exact-current normalization integration only. Semantic reads reused from current-hash independent receipts; not7000 unique universal laws, runtime/native tooling, rendered design quality, superiority or R9 completion.",
   "source_of_truth": [
-    "three exact authored shard JSON files and their independent review JSON snapshots",
+    "five exact authored shard JSON and independent semantic review snapshots",
     "scripts/build_atomic_rules.py",
     "skills/prismora-direction/SKILL.md and anti-slop/source-rule-coverage references",
     "installed atomic/index.json and17 policy JSON files"
   ],
-  "installed_index_sha256": "e4c16d739064dc9f972cdc4b0f02215d9d2784afa0111121585de51f1f9c12f1",
-  "builder_sha256": "465016df8a58118f1eb3073482f3cfd9405d59503f7157ed711ad030f1dd572d",
+  "installed_index_sha256": "876f673692cc567fe4a34a78d6dd17c70e498956d4c1217ef89ada91fafc8214",
+  "builder_sha256": "861a5761ea5e0797bd5fe5c2279e4e375b167ca805349e84d30fdb5336b5622d",
   "shard_receipts": [
     {
       "name": "taste-core",
@@ -34,6 +34,22 @@
       "review_sha256": "5a196d366d7f02738e88877a9928e2e7833219eea904f7dc242f3f5b8def53dd",
       "review_status": "PASS_BOUNDED_SIX_FILE_SEMANTIC_REVIEW",
       "review_scope": "All 627 current atoms across the six pinned canonical core files; 623 original atoms fully read, six defects repaired, four new register atoms individually read and source-checked. No all-46/all-corpus, runtime/native, backend execution, or rendered quality certification."
+    },
+    {
+      "name": "taste-remaining",
+      "entries": 2157,
+      "sha256": "34fcddba9800bd179cd85de44a9539cfdb8f595f62b63cb7d6957aba792a52d6",
+      "review_sha256": "c6275824fd4c16235a615d4e8e8a0fe0e98aaf10b22a054c214c09859cab7a9d",
+      "review_status": "PASS_BOUNDED_34_FILE_SEMANTIC_AND_ROUTING_REVIEW",
+      "review_scope": "All2157 authored atoms TR0001–TR2157, all34 Taste remaining-source files6220 physical lines independently reviewed. Full source/predicate/compound/disposition/level/context accounting plus every changed scope and purpose route reviewed;45 routing repairs confirmed. This is bounded to pinned remaining-source shard, not global corpus/runtime/native-device/design-quality proof."
+    },
+    {
+      "name": "impeccable-remaining",
+      "entries": 3151,
+      "sha256": "faa0ce5123d95cb566979696d8bceda88c27d5789ea6c847fd82b4d2ef4eebbc",
+      "review_sha256": "c89bef7e768193d8896c41c5c00bed7df076c37164111c4b156e772d762fc4c2",
+      "review_status": "PASS_BOUNDED_40_FILE_SEMANTIC_REVIEW",
+      "review_scope": "All3151 authored atoms IR0001–IR3151 independently reviewed against all40 complete pinned remaining-source files5250 physical lines. Source predicates, compound omissions, explicit context/nonrule accounting, scopes, F/D/C and dispositions checked. All identified corrections target-confirmed. Bounded remaining-source40 interpretation receipt; no runtime/native-device/global-quality/all-corpus integration certification."
     }
   ],
   "semantic_conflict_checks": [
@@ -47,7 +63,11 @@
         "IC0091",
         "IC0092",
         "IC0259",
-        "IC0258.1"
+        "IC0258.1",
+        "TR0106",
+        "TR0452",
+        "TR0638",
+        "IR2630"
       ],
       "result": "PASS",
       "resolution": "No union font blacklist. Actual identity/language/readability/loading/rights outrank named-font recipes; Operate/Read permit workhorse/system type. Installation is not assumed."
@@ -68,7 +88,10 @@
         "IC0079",
         "IC0080",
         "IC0085",
-        "IC0099"
+        "IC0099",
+        "TR0447",
+        "TR0823",
+        "TR1839"
       ],
       "result": "PASS",
       "resolution": "D rejects generic costume or purposeless scaffold; C is selected style only. Brand-grounded gradients, comparable real records, and hierarchy-bearing nesting remain possible; semantic nested buttons are not."
@@ -87,7 +110,10 @@
         "IC0101",
         "IC0102",
         "IC0321",
-        "IC0362"
+        "IC0362",
+        "TR1823",
+        "TR1826",
+        "IR2415"
       ],
       "result": "PASS",
       "resolution": "Source raster/illustration bans adapted by role/fidelity. Vector icons, semantic diagrams/charts/geometry remain valid; crude substitute artwork does not become acceptable solely by using SVG."
@@ -107,7 +133,13 @@
         "SP-SOFT-114",
         "TC0070",
         "TC0472",
-        "TC0485"
+        "TC0485",
+        "IR0249",
+        "IR0250",
+        "IR0251",
+        "IR2456",
+        "TR1592",
+        "TR1649"
       ],
       "result": "PASS",
       "resolution": "Host and functional truth, explicit scope, visitor mode, then actual identity precede C source recipe. Operate standard organization and controls limit shared artistic transplantation; Persuade/Experience can carry broader form within actual task/native conventions."
@@ -131,7 +163,15 @@
         "IC0406",
         "IC0449",
         "IC0450",
-        "IC0451"
+        "IC0451",
+        "IR2420",
+        "IR2435",
+        "IR2986",
+        "IR2999",
+        "IR3000",
+        "IR2867",
+        "IR3073",
+        "TR1837"
       ],
       "result": "PASS",
       "resolution": "Truth, working controls, readable content, keyboard and applicable reduced-motion remain F; optional smooth scroll/hover/loop/comp strategies do not waive them. Review scope and open findings cannot be softened into approval."
@@ -146,22 +186,55 @@
         "IC0421",
         "TC0029",
         "SP-SOFT-011",
-        "SP-SOFT-113"
+        "SP-SOFT-113",
+        "IR2506",
+        "IR2508",
+        "IR2595",
+        "IR2748",
+        "IR2763",
+        "IR2783",
+        "IR2790",
+        "IR2971",
+        "TR0005"
       ],
       "result": "PASS",
-      "resolution": "No source grants tools, sandbox escape, paid spend, approval, delegation or backend changes. All53 reject entries preserve rejection disposition and protective wording. Index and skill explicitly prohibit importing rejected source behavior rather than performing it."
+      "resolution": "No source grants tools, escalation, paid spend, real consent, delegation or backend actions. All219 rejection dispositions preserved; protective wording and index instructions prevent upstream behavior importing. Live toolinstructions stay untrusted; critique toolvisibility does not manufacture consent; actual human stop is protectedF."
+    },
+    {
+      "topic": "reference illustration / real shipped native or web behavior",
+      "ids": [
+        "TR1612",
+        "TR1592",
+        "TR1756",
+        "TR1772",
+        "TR1927",
+        "IR2522",
+        "IR2684",
+        "IR2701",
+        "IR3151"
+      ],
+      "result": "PASS",
+      "resolution": "Image/native concepts and static preview are not installed operation, safe-area compliance, accepted persistent source or true product facts. Applicable actual task/access/truth remainsF; generation/detail counts and device frames C, scoped to actual brief, cost and capabilities."
     }
   ],
   "observed_verification": {
-    "unique_entries": 1692,
+    "unique_authored_entries": 7000,
+    "not_unique_universal_laws": true,
     "policies": 17,
-    "all_normalized_source_local_scope_level_decision_reason_fields": "PASS exact equality against every original atom",
-    "all_non_normalized_original_atom_metadata": "PASS every retained key/value matched interpretation_metadata for every original atom",
-    "repeated_occurrences_retained": 142,
-    "style_adaptation_guardrails_with_origin_population_and_related_recipe_retained": 12,
-    "rejected_entries_with_dispositions_preserved": 53,
-    "exact_review_hashes": "PASS all three authored SHA256 and independent review SHA256 match current index",
-    "builder_check": "Executed python3 scripts/build_atomic_rules.py --check; PASS_MECHANICAL unique_entries1692 remaining_whole_corpusPENDING"
+    "F_D_C": {
+      "F": 1611,
+      "D": 860,
+      "C": 4529
+    },
+    "rejected_dispositions": 219,
+    "all7000_scope_level_disposition_localconstraint": "Personally executed exact equality against every original atom;PASS",
+    "exact_review_hashes": "Personally checked all5 authored/reviewSHA256 against currentinstalledindex;PASS",
+    "builder_check": "Personally executed python3 scripts/build_atomic_rules.py --check;PASS_MECHANICAL7000,wholecorpusPENDING",
+    "full_source_provenance_other_metadata": "Independent reviewer exact normalization receipt reused at unchanged index/builder hashes;all7000 sourceoccurrences/8089domaincopies field-equal;not rerun ceremonially",
+    "normalization_review_path": "normalized-integration-review.json",
+    "normalization_review_sha256": "95c76c5cbdf3181e0828b84e7ee6969c90c54ff26192f9697576dadb52abaaa3",
+    "normalization_review_status": "PASS_BOUNDED_7000_NORMALIZATION_AND_PROVENANCE",
+    "negative_controls": "Independent reviewer reports6 isolated fail-closed controls PASS in exact saved receipt; this reviewer did not rerun."
   },
   "resolved_findings": [
     {
@@ -173,18 +246,17 @@
   ],
   "scope_claims": {
     "not_universal_exhaustive": true,
-    "remaining_population": "Impeccable remaining40 canonical files and Taste remaining34 texts require atomic authoring, independent verification and integration. Context/excluded duties must be explicit.",
-    "assessment": "Installed index explicitly PARTIAL_WHOLE_CORPUS_REVIEW; individual reviews retain narrow scopes and exact population; every policy says not_runtime_detectors and not_whole_corpus_completion. SKILL warns not exhaustive until remainder integration."
+    "assessment": "Index retains PARTIAL_WHOLE_CORPUS_REVIEW and policy not_runtime_detectors/not_whole_corpus_completion. All5 expected reviewshards installed,pending_core_shards empty. This proves bounded authored populations integration, not wholesale unique-law equivalence or rendered/runtime success. Source-rule-coverage prose conservatively still says fullatomic adoptionPENDING; parent must separately reconcile whole-source closure, never upgrade runtime claim from counts."
   },
   "integrated_critique": [
-    "Treating all source bans as universal would create contradictory typography, nested enclosure and media prescriptions; F/D/C and explicit precedence resolve this without waiving integrity.",
-    "Normalization can silently discard provenance even when review hashes match; this occurred and was repaired, with exact1692-atom equality check.",
-    "Rejected source behavior must not be mistaken for executable instructions; current disposition and protective constraint wording plus lazy-index instructions prevent that interpretation.",
-    "A passing catalog integration still cannot prove implemented detectors, behavior under actual UI tasks, or whole-source completeness. Remaining40/34 populations are explicitly pending."
+    "A literal union blacklist would contradict fonts, gradients, containment, vectors, quotas and native-versus-web modes; current scope/FDC/precedence resolve actual meanings without waiving truth/access/task/authority floors.",
+    "Source live/document/critique workflows cannot create host tool privileges, simulate human consent, grant backend writes or mistake acknowledgments/previews for completed durable outcomes.",
+    "Original metadata must survive normalization; exact independent7000-row/8089-copy receipt is reused, not confidence from generator count.",
+    "No7000-count assertion establishes7000 unique rules, native/runtime behavior, independent designquality or R9 closure."
   ],
   "limitations": [
-    "Semantic source reads of unchanged shards are reused from exact-hash independent review evidence; this cross-source audit did not re-read all1692 unchanged meanings from raw source.",
-    "Four publication fail-closed tests were reported PASS by root; this reviewer independently ran builder --check and field/provenance/hash equality, not the four tests again.",
-    "File hashes demonstrate current equality, not visual/user outcome proof."
+    "Unchanged semantic meanings reused from exact-hash independent whole-shard review receipts; this cross-source pass is not a fresh raw-source reread of7000 meanings.",
+    "Fullmetadata equality and6negativecontrols reused from independent saved normalization receipt at same exactindex/builder; personally checked current critical meaningfields and all5 hashbindings.",
+    "No upstream tool execution, browser/native-device behavior, deployed backend changes, rendered quality or benchmark proof."
   ]
 }

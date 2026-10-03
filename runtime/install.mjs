@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import crypto from 'node:crypto';
+import {withExclusiveLock} from './lock.mjs';
 const hash = b => crypto.createHash('sha256').update(b).digest('hex');
 const payload = ['docs','README.md','bin','package.json','runtime','scripts','schemas','templates','src','assets','modes.json','LICENSE','THIRD_PARTY_NOTICES.md'];
 function roots({project,scope='project',home=os.homedir()}) {
@@ -59,8 +60,8 @@ function transaction(r,writes,deletes) {
   try {for(const [p,b] of writes) {mkdir(path.dirname(p));const temp=p+'.prismora-'+crypto.randomUUID();try{fs.writeFileSync(temp,b,{flag:'wx'});fs.renameSync(temp,p);}finally{if(fs.existsSync(temp))fs.unlinkSync(temp);}}for(const p of deletes)if(fs.existsSync(p))fs.unlinkSync(p);}
   catch(e) {for(const [p,b] of [...backup].reverse()) {if(b===null){if(fs.existsSync(p))fs.unlinkSync(p);}else fs.writeFileSync(p,b);}for(const p of created.reverse())try{fs.rmdirSync(p);}catch{}throw Error(`Resource transaction rolled back: ${e.message}`);}
 }
-function operate(opts,mode) {
-  const r=roots(opts);safe(r.base,r.base); const old=manifest(r),next=mode==='uninstall'?new Map():desired(opts.source,r);
+function operateLocked(opts,mode,r) {
+  safe(r.base,r.base); const old=manifest(r),next=mode==='uninstall'?new Map():desired(opts.source,r);
   const owned=new Map((old?.files??[]).map(f=>[path.resolve(r.base,f.path),f.sha256]));
   if(mode==='install'&&old) throw Error('Prismora is already installed; use update.');
   if(mode==='update'&&!old) throw Error('Prismora is not installed; use install.');
@@ -73,7 +74,8 @@ function operate(opts,mode) {
   const result={schema_version:2,operation:mode,scope:r.scope,dry_run:!!opts.dryRun,changed:!!(writes.size||deletes.length),writes:[...writes.keys()].map(p=>path.relative(r.base,p)),removals:deletes.map(p=>path.relative(r.base,p)),limitations:['No tools, models, dependencies or browser installed.','Uninstall preserves project models, documents and unowned files.']};
   if(!opts.dryRun)transaction(r,writes,deletes);return result;
 }
+function operate(opts,mode){const r=roots(opts),lock=path.join(r.data,'install.lock');safe(r.base,lock);if(opts.dryRun){if(fs.existsSync(lock))throw Error('Installation locked; dry-run cannot promise a coherent snapshot. Inspect the writer before retrying.');return operateLocked(opts,mode,r);}return withExclusiveLock({root:r.base,lock},()=>operateLocked(opts,mode,r));}
 export const installResources=opts=>operate(opts,'install');
 export const updateResources=opts=>operate(opts,'update');
 export const uninstallResources=opts=>operate(opts,'uninstall');
-export function doctor({project,home}={}) {const r=roots({project,home,scope:project?'project':'global'});const m=manifest(r);return {schema_version:2,node:process.versions.node,installed:!!m,scope:r.scope,files:(m?.files??[]).map(f=>{const p=path.join(r.base,f.path);return {...f,status:!fs.existsSync(p)?'missing':hash(fs.readFileSync(p))===f.sha256?'current':'edited'};}),prerequisites:[{name:'Chrome',status:'unknown',recovery:'Install Chrome for browser inspection; doctor does not launch or download it.'},{name:'Native tools and model access',status:'unknown',recovery:'Discover available tools in your Codex session.'}]};}
+export function doctor({project,home}={}) {const r=roots({project,home,scope:project?'project':'global'});safe(r.base,path.join(r.data,'install.lock'));const m=manifest(r);return {schema_version:2,write_lock:{status:fs.existsSync(path.join(r.data,'install.lock'))?'present':'absent',recovery:'Do not remove an active or unknown lock. Inspect owner and interrupted operation before manual recovery.'},node:process.versions.node,installed:!!m,scope:r.scope,files:(m?.files??[]).map(f=>{const p=path.join(r.base,f.path);return {...f,status:!fs.existsSync(p)?'missing':hash(fs.readFileSync(p))===f.sha256?'current':'edited'};}),prerequisites:[{name:'Chrome',status:'unknown',recovery:'Install Chrome for browser inspection; doctor does not launch or download it.'},{name:'Native tools and model access',status:'unknown',recovery:'Discover available tools in your Codex session.'}]};}
