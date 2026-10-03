@@ -1,19 +1,18 @@
-# Current laboratory status — 2026-10-03
+# Prismora v0.2 — verified laboratory scope
 
-Implementation is ongoing; this is not a complete release or an all-rules certification.
+Private experimental system; no universal superiority claim. Final publication and installed-resource equality are checked separately against current state.
 
 ## Observed
-- Node owned-resource installation/project models, real CLI lifecycle and actual Chrome inspector implemented. Declared journeys bind source/artifact hashes; a seeded broken form fails and its repair passes. Missing coverage, screenshot-only and changed-source cases do not pass.
-- Regression evidence: actual last full suite passed28 Python +5 legacy browser +18 v0.2 tests; four newly added comparative-integrity controls passed separately. Full final-source rerun remains required. These are not aesthetic or exhaustive-semantic certificates.
-- Local packed-tarball npx laboratory:11 executed lifecycle steps passed for a disposable project/fake home;82 files packaged. No public npm publication. This is a snapshot, not a guarantee later edits were installed.
-- Three atomic source shards independently reviewed and locally integrated:551 Taste core +514 style/redesign +627 Impeccable core =1,692 source interpretations/occurrences, **not unique anti-slop rules**. Cross-source normalization/coherence reviewed; provenance loss corrected and checked.17 lazy policy files preserve conditional scopes and original metadata.
-- Native Codex0.2.0 snapshot installed through the owned Prismora marketplace only; unrelated plugin metadata unchanged. Nine skills actually discovered by app-server. A real read-only `$prismora:prismora` forward call loaded installed main/brief/atomic index and completed. Implicit triggering/custom slash registration is not proved. **Later source edits make that snapshot stale until refreshed; final installed/source alignment remains required.**
-- Bounded guidance-only comparison executed on eight frozen landing/queue outputs.264 real browser actions and168 outcome assertions passed across1440/390/320. All four arms passed the bounded tasks; no functional superiority demonstrated. First Prismora landing had actual contrast/overflow defects, then separately repaired and retested. Timeouts and harness failures preserved; no repaired-first-shot or universal ranking claim. See `benchmarks/v02/RESULTS.md` and source-bound receipts.
+- Actual Node/npm CLI owned-resource lifecycle, versioned product/design/config/surface/decision/asset contracts, source freshness, localized browser inspection and declared journey verification. Screenshot-only, changed-source and missing-coverage cases fail rather than claim success.
+- Full regression suite executed successfully: **32 Python,5 legacy Chrome and19 v0.2 tests**. Includes a real two-process installation-lock contention test; no crash-durability or hostile-writer guarantee.
+- Local npm-packed tarball/npx laboratory: **11 lifecycle steps**, disposable project and fake-home global targets; no public npm publication or registry-name claim.
+- Five exact independently reviewed atomic source shards: **7,000 source occurrences**, not unique rules. All46 canonical Impeccable/all40 Taste texts accounted;150 annotations/61 detector dispositions retained. Independent whole-source, normalization and coherence receipts are bound by `research/anti-slop-v02/atomic/source-complete-integration.json`. No upstream scanner copied or executed.
+- Current owned Codex plugin0.2.0 installed; nine skills actually discovered. Real read-only supported `$prismora:prismora` invocation loaded installed main/brief/atomic index and completed. Source/cache equality is checked by `node scripts/verify-v02.mjs installation`; implicit triggering or custom slash registration is not proved.
+- Bounded guidance-only comparison: eight frozen landing/queue outputs,264 actual browser actions/168 outcome assertions at1440/390/320. All arms passed bounded functional tasks. Initial Prismora landing technical defects and generation/harness failures preserved; separately repaired output retested. The comparison predates the final atomic expansion and does not isolate its effect.
+- Prior isolated Admin/Creator portal evidence remains source-bound:32 local browser tests,212 unit tests, lint/typecheck; empty/error guidance defect reproduced and locally repaired. Production/original checkout unchanged; mocks are not live auth/payment proof.
+- Original image asset generated and integrated with code-driven motion; reported backend identity unknown. Desired model names do not establish actual image2.5 entitlement.
 
-## Still open
-- **R9 whole-corpus atomic completeness:** remaining40 Impeccable canonical files and34 Taste texts are being enumerated; partial checkpoints do not close them. Independent review of newly authored Impeccable sections is active. Remaining sources are not silently declared integrated.
-- Final source-matched native cache refresh/discovery verification and current npx/full regressions after final integration.
-- Final private GitHub main integration and goal completion. Intermediate branch checkpoints are not a complete main release.
-- Comparison does not isolate the effect of the latest atomic expansion: frozen guidance precedes that integration. No full upstream-engine, human conversion, device, live payment/auth or Production test inferred.
+## Deliberate limits
+Source completeness does not establish aesthetic excellence. N=1 guidance-only trials do not prove universal superiority, conversion uplift, complete upstream-engine effectiveness or current catalog causality. Browser fixtures/portals do not prove real-device/backend/payment/auth outcomes. No production deployment, public npm publication, implicit spending or unrelated plugin disabling.
 
-No Production/deployment/public npm publication, invented image-backend version/entitlement, or universal superiority claim is made.
+Read [delivery scope](DELIVERY.md), [CLI guide](CLI.md), [specification](SPEC.md), and exact source-bound receipts under `evidence/v02/`. A final GitHub check must confirm private main SHA and clean tree; an intermediate branch is not that proof.

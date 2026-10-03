@@ -6,7 +6,7 @@
   "exit_code": 0,
   "turn_completed": true,
   "timeout": false,
-  "elapsed_seconds": 51.76,
+  "elapsed_seconds": 42.99,
   "installed_skill_reads_exit_zero": true,
   "reads": [
     {
@@ -38,10 +38,10 @@
     },
     {
       "path": "skills/prismora-direction/references/atomic/index.json",
-      "sha256": "e4c16d739064dc9f972cdc4b0f02215d9d2784afa0111121585de51f1f9c12f1"
+      "sha256": "876f673692cc567fe4a34a78d6dd17c70e498956d4c1217ef89ada91fafc8214"
     }
   ],
-  "response_sha256": "cec489211fd452358b935db6e24f526307d07e82701cb3548df07f2e4eff146c",
+  "response_sha256": "259bc7d93d83b5a1687252edba662930b9d1ec603eb2477d51fcbb4ed2cd5659",
   "limits": [
     "Explicit installed-path reads after supported plugin invocation; no implicit selection claimed.",
     "Read-only forward contract test, not generated UI/browser or performance certification.",

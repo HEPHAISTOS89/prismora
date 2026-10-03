@@ -1,4 +1,6 @@
-# Current delivery state
+# Historical initial delivery checkpoint
+
+For current v0.2 source/distribution/laboratory proof, read [v0.2 status](v02/STATUS.md) and [delivery](v02/DELIVERY.md). The observations below preserve the earlier scoped checkpoint, not current source/cache freshness.
 
 Prismora is a private experimental implementation, not a claim to universal superiority.
 

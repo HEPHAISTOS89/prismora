@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "kind": "local-npx-laboratory",
-  "created_at": "2026-10-03T13:28:37.846Z",
+  "created_at": "2026-10-03T13:38:37.471Z",
   "status": "pass",
   "package": {
     "name": "prismora",
     "version": "0.2.0",
-    "sha256": "aabff99586030195a031b998331c93d9310a3a78778ffc19f8f68c9b11883be5",
+    "sha256": "c325f6f9857f4c4a03a8ac14f49e2e150aae0e0b8231e774a809d35f142718c4",
     "files": [
       ".agents/plugins/marketplace.json",
       ".codex-plugin/plugin.json",
@@ -22,6 +22,7 @@
       "docs/SOURCES-AND-LICENSES.md",
       "docs/STATUS.md",
       "docs/v02/CLI.md",
+      "docs/v02/DELIVERY.md",
       "docs/v02/SPEC.md",
       "docs/v02/STATUS.md",
       "modes.json",
@@ -105,7 +106,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "987f2a38c9351ff50d31795accfef2dc070b40123353945ee7226df89ff54042",
+      "output_sha256": "aadc8dc959e8f8a7a4353d83f386ed70b7151927a40874eeafdd483f99e0323d",
       "passed": true
     },
     {
@@ -138,7 +139,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "a803c0aa1e14865b9792457d5fe86f64bc6d5f139189e8d633204fb2e11c06f3",
+      "output_sha256": "d24f4b8a6dfcfbafa21c90e3ef60e30dca1a097e08a71ce3c665aa72ad5955a5",
       "passed": true
     },
     {
@@ -155,7 +156,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "b00f3b682bdd34f4809428f3ae1380e813450578f8f4138be630875a995fb3a8",
+      "output_sha256": "eb3ed4c206ec2ea2956bec3c7dd9eab8ee22b9a304e2883b96143f51f99f0d8b",
       "passed": true
     },
     {
@@ -208,7 +209,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "f65e48dba20c80e9eb076838e798037b82c954deb06920078634aa652ce8aebb",
+      "output_sha256": "d6dd1af41f6792b21f179b81fc9f4ec41af3a4075709bf34efb6c6ef7e5a3f63",
       "passed": true
     },
     {
@@ -225,7 +226,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "f9bb777e719a3d93f8a23dbb443f4862fc18546e4e2e997390979b5872b381f9",
+      "output_sha256": "902640a753ec88e1edc6120c59f1f4baa4eb23b18af4af348d6769f1497a3adf",
       "passed": true
     },
     {
@@ -244,7 +245,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "7588550bd0ff5910eb3663dfc28f354de9bb3789a53d92021fc830dade242ff0",
+      "output_sha256": "2e149bdca2f553dc3dccd7db78636cbbc4a3f69db96977306e0dfc7503beea74",
       "passed": true
     },
     {
@@ -263,7 +264,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "7d681d2852f222eb2276d897917ca915868f9c664290ac33704ddeb790540a78",
+      "output_sha256": "d94da34d33b4df2e92a16a6504c0ff0514ef4e0168d7a27b4d981469124650bd",
       "passed": true
     },
     {
@@ -282,7 +283,7 @@
       ],
       "expected_exit": 0,
       "exit": 0,
-      "output_sha256": "40f3e689d7b64f5bf85957500a7cbb54cafa7065483758a5f24894607a898190",
+      "output_sha256": "e868261d68a305e9cc13d8aaa974b2bbc3db5457d96b2992b9e458494a547ad2",
       "passed": true
     }
   ],

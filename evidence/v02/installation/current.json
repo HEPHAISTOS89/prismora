@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ff52bb6d2b65b2c9c9feac423e6fcf2cd6866e54bf9029186c90786cf7629a62"
+      "sha256": "c88b562ad23460ae879de74422159ebd0f3182ad1638009c0417972656bbe0eb"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -51,7 +51,7 @@
     },
     {
       "path": "docs/INSTALL.md",
-      "sha256": "0a492217d3182cdce0182398c80b34bcd2307f802dc5b26a0b17eb0efbcbf7c7"
+      "sha256": "7a92670307bde87b1ff718e797be27c7c1c0161c1f3d5982e876cd84f032ed78"
     },
     {
       "path": "docs/SOURCES-AND-LICENSES.md",
@@ -59,11 +59,15 @@
     },
     {
       "path": "docs/STATUS.md",
-      "sha256": "82447a39a3f22fab562d71c8c7e97b4e021a503f3a86df45f62fa19165b1f0c4"
+      "sha256": "04379d41ccaa05e66fbc7083e58904c7b857150fe1b5271631d90001b5d6ebf4"
     },
     {
       "path": "docs/v02/CLI.md",
       "sha256": "123bd3b85dbf00a6e7a76e2a0913d42f03f8762ef0c196186f48bbc8064c4f96"
+    },
+    {
+      "path": "docs/v02/DELIVERY.md",
+      "sha256": "53775ce314ef93eacdc2219ce20eef35fa54c0695df2a09e29f99eaa4f72bb8d"
     },
     {
       "path": "docs/v02/SPEC.md",
@@ -71,7 +75,7 @@
     },
     {
       "path": "docs/v02/STATUS.md",
-      "sha256": "9c28ce5b33b3a7dddfc4e6c18f25cb87598f6ba39cc6475c2785a43d448a10fd"
+      "sha256": "45185c598bfb7b0241546810c4b83469477828aeb0368005c33e3c261195e900"
     },
     {
       "path": "examples/asset-lab.html",
@@ -374,7 +378,7 @@
       "sha256": "1e48b9dbb132469292ddc414b113a04923f1f0ae3bad2b7161aa44acb29818c8"
     }
   ],
-  "package_sha256": "ecb42af86ff8040fe34c4b64f29ee4d7cf4eb3fda29b4798607b92e31f75bb2b",
+  "package_sha256": "3f4b7806e724c39ef775250edd5e8209eed80a2c8f7ba55ba7579582b69b9f55",
   "unrelated_plugin_metadata": "unchanged",
   "boundary": "only owned Prismora marketplace registration updated; no unrelated plugin removed/disabled",
   "limits": [

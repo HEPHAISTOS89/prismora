@@ -1,55 +1,64 @@
-## Contrat de surface — Portail de commissions créateurs
+## Contrat produit — portail de commissions créateurs
 
-### Visiteur et tâche
-- **Hypothèse de travail :** gestionnaire/opérateur du programme créateurs — rôle exact à confirmer.
-- **Mission :** repérer immédiatement ce qui bloque une commission, comprendre pourquoi, puis identifier **une prochaine action explicite**.
+**Utilisateur cible**  
+Créateur qui veut comprendre immédiatement :
 
-### Connu
-- Portail web de commissions créateurs.
-- Résultat recherché : **premium, clair et opérationnel**.
-- Priorité : blocages et prochaine action.
-- Aucun prix, paiement, backend ou statut réel n’a été fourni.
+1. ce qui bloque sa commission ;
+2. pourquoi ;
+3. quelle action effectuer maintenant.
 
-### Inconnu
-- Rôles et permissions, routes, stack, marque et terminologie existante.
-- États métier autorisés et critères déterminant un blocage.
-- Actions réellement disponibles : validation, correction, relance, export, paiement.
-- Contrats de données, historique et source de vérité.
+**Direction produit**  
+Un **cockpit de déblocage premium et sobre**, organisé par priorité plutôt qu’un tableau de bord financier décoratif :
 
-### Direction proposée
-Un **cockpit de résolution**, pas un tableau de bord décoratif :
+- en tête : **prochaine action recommandée** ;
+- ensuite : éléments **bloqués / à vérifier / terminés** ;
+- pour chaque élément : cause connue, information manquante et action possible ;
+- historique secondaire, sans détourner l’attention de l’action urgente.
 
-1. En-tête compact : périmètre, fraîcheur des données et éventuel mode démo.
-2. Zone prioritaire **« À débloquer »** : créateur, motif vérifiable, conséquence et prochaine action.
-3. File secondaire des commissions, structurée pour le balayage rapide.
-4. Panneau de détail conservant contexte, historique et action sans perdre la liste.
-5. Hiérarchie sobre, contrastée et dense juste ce qu’il faut. « Premium » ne signifie pas automatiquement noir, or ou effets luxueux.
+### Vérités et inconnues
 
-### États obligatoires
-- **Chargement :** structure stable, libellé explicite, sans faux montants.
-- **Vide confirmé :** « Aucun blocage détecté » uniquement si la source l’établit.
-- **Données absentes :** distinctes d’un véritable état vide.
-- **Erreur :** cause compréhensible, périmètre affecté et bouton **Réessayer**.
-- **Récupération :** nouvelle tentative, conservation du contexte et référence copiable; aucune réussite inventée.
+**Connu**
+- Le portail concerne les commissions de créateurs.
+- La clarté des blocages et de la prochaine action est prioritaire.
+- Le rendu attendu est premium.
 
-Toute donnée financière synthétique doit porter un marquage visible tel que **« Données de démonstration — aucun paiement réel »**. Sans cela, des montants ou statuts plausibles pourraient être interprétés comme des obligations financières réelles.
+**Inconnu — à ne pas inventer**
+- prix, montants et devises ;
+- backend et contrats de données ;
+- statuts métier exacts ;
+- paiements, délais et éligibilité ;
+- identité de marque, terminologie officielle et permissions utilisateur.
+
+Toute donnée financière de démonstration doit porter un libellé visible tel que **« Données fictives — démonstration »** : sans cela, un montant synthétique pourrait être interprété comme un solde, une dette ou un paiement réel.
+
+### États indispensables à concevoir
+
+- **Chargement** : structure stable et annonce accessible.
+- **Vide** : distinguer « aucune commission » de « données indisponibles ».
+- **Erreur** : expliquer ce qui n’a pas été chargé sans inventer la cause.
+- **Récupération** : réessayer, revenir ou contacter l’assistance selon les capacités réelles.
+- **Succès** : confirmer uniquement l’action effectivement enregistrée.
 
 ### Autorisation préservée
-Aucune modification, navigation navigateur, génération d’image, appel de modèle, connexion backend, paiement ou déploiement n’a été effectué. Les capacités, la marque, le vocabulaire, les permissions et la stack existants restent à préserver jusqu’à observation.
 
-### Vérifications navigateur — **NON EXÉCUTÉES**
-- Rendu desktop/mobile et débordements.
-- Navigation clavier, focus, contraste et zoom.
-- Chargement, vide, erreur et récupération réels.
-- Persistance des filtres et ouverture du détail.
-- Exactitude des actions et résultats backend.
+Aucun fichier modifié, aucune image générée, aucun backend ou paiement sollicité, aucun déploiement, aucune interaction navigateur et aucune donnée réelle utilisée.
 
-### Règles esthétiques
-Interdire universellement gradients, cartes ou noms de polices serait injustifié : leur pertinence dépend de l’identité existante, de la densité, de l’accessibilité et du rôle précis de chaque élément. Ce sont des choix conditionnels, pas des lois universelles.
+**Contrôles navigateur non exécutés :** rendu responsive, navigation clavier, ordre de lecture, contrastes, chargement, états vide/erreur, actions de récupération et parcours complet.
 
-### Ressources effectivement lues
+### Pourquoi les interdictions visuelles ne sont pas universelles
+
+Dégradés, cartes ou polices nommées ne sont ni automatiquement bons ni automatiquement mauvais. Leur validité dépend de leur rôle :
+
+- une carte doit matérialiser une unité de décision, pas emballer chaque texte ;
+- un dégradé peut soutenir la hiérarchie ou l’identité, mais ne doit pas simuler le « premium » ;
+- une police doit servir lisibilité, densité et marque ; interdire un nom précis sans contexte ne garantit aucune qualité.
+
+L’index donne d’ailleurs priorité à la vérité produit, à l’accessibilité, au brief et à la direction retenue avant les prohibitions esthétiques génériques.
+
+### Ressources effectivement chargées
+
 - `/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.2.0/skills/prismora/SKILL.md`
 - `/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.2.0/skills/prismora-brief/SKILL.md`
 - `/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.2.0/skills/prismora-direction/references/atomic/index.json`
 
-L’index annonce une couverture **partielle** de 1 692 entrées : 40 fichiers Impeccable et 34 textes Taste restent à traiter. Il ne certifie ni l’intégration de toutes les règles amont, ni l’exécution navigateur/backend, ni une supériorité visuelle ou de performance.
+**Limite de couverture :** l’index déclare `PARTIAL_WHOLE_CORPUS_REVIEW` avec 7 000 entrées. Il atteste des revues bornées par shards, mais pas l’intégration globale de toutes les sources, l’exécution du runtime, ni une supériorité visuelle ou de performance.

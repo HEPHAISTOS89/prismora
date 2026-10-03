@@ -3,7 +3,7 @@
 
 Prismora transforms a vague request into a product-specific web direction, creates and integrates original assets, implements purposeful motion, then uses the page in a browser and repairs observed failures. A screenshot is not a user journey.
 
-Private experimental 0.2 system (implementation and laboratory verification in progress). Web/landing pages/web applications first. Universal superiority over existing systems is a goal, not an established result.
+Private experimental 0.2 system, with source-reviewed design guidance and executed local laboratory checks. Web/landing pages/web applications first. Universal superiority over existing systems is a goal, not an established result.
 
 ## Use
 Design-language shorthand: `/prismora create the landing page`, `/prismora audit checkout`, `/prismora assets hero`, `/prismora animate onboarding`, `/prismora repair the failed submit`.
@@ -20,9 +20,9 @@ Image generation is first-class: original hero assets, illustration, texture and
 ## Anti-slop and observed results
 The lazy visual floor combines **53 source-backed rules** from pinned Impeccable and Taste Skill audits: integrity/function refusals, strong visual defaults, and contextual choices. Exceptions need product-specific justification and current rendered/functional evidence, not the word “intentional”.
 
-The [source-specific coverage](skills/prismora-direction/references/source-rule-coverage.md) adds pinned dispositions and contradiction handling. Exhaustive atomic source-rule adoption remains under review; file/hash accounting is not that proof.
+The [source-specific coverage](skills/prismora-direction/references/source-rule-coverage.md) adds pinned dispositions and contradiction handling. Five independently source-reviewed catalogs integrate 7,000 source occurrences across all46 canonical Impeccable texts and all40 Taste texts, with explicit support/native/excluded dispositions. These are not7,000 unique rules or a certificate of rendered quality; exact coverage, normalization and coherence receipts live in `research/anti-slop-v02/atomic/`.
 
-See the [combined floor](skills/prismora-direction/references/anti-slop.md), [initial comparative pilot](https://github.com/HEPHAISTOS89/prismora/blob/main/benchmarks/RESULTS.md), [integrated decisions](docs/DECISIONS.md) and [current status](docs/STATUS.md). The four-arm pilot is one guidance-only landing task, not an overall ranking. Initial Prismora contrast defects and baseline product-clarity advantages are retained; a separate repaired example passed36real browser steps. Other comparative cases remain unexecuted.
+See the [combined floor](skills/prismora-direction/references/anti-slop.md), [initial comparative pilot](https://github.com/HEPHAISTOS89/prismora/blob/main/benchmarks/RESULTS.md), [integrated decisions](docs/DECISIONS.md) and [current status](docs/STATUS.md). The four-arm pilot is one guidance-only landing task, not an overall ranking. Initial Prismora contrast defects and baseline product-clarity advantages are retained; a separate repaired example passed36real browser steps. The [v0.2 two-case comparison](benchmarks/v02/RESULTS.md) exercised eight frozen outputs with264 real browser actions/168 assertions. All arms passed the bounded journeys; initial Prismora contrast/overflow defects were separately repaired and retested. No universal ranking or full-engine comparison is inferred.
 
 ## Install and test
 The intended public UX is `npx prismora install`, but **no public npm package has been published**. Authorized private-repository users can pack and invoke a local tarball:
