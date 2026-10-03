@@ -1,6 +1,6 @@
 {
   "status": "observed-pass",
-  "payload_files": 130,
+  "payload_files": 137,
   "licensed_extraction": "pinned hashes match",
   "private_generated_data": "not included",
   "production_permissions": [

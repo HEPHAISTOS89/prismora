@@ -6,7 +6,8 @@ import {parse as parseSFC,compileScript,compileTemplate,compileStyle} from '@vue
 import {parse as parseVueTemplate} from '@vue/compiler-dom';
 import {parse as parseSvelte,compile as compileSvelte} from 'svelte/compiler';
 import {hash,inside,save} from './paths.mjs';
-import {withExclusiveLock} from './lock.mjs';
+import {withSourceLock} from './lock.mjs';
+import {guardFinancialCopy} from './framework-render-witness.mjs';
 const maxSourceBytes=1000000;
 function associationError(code,message){const error=Error(message);error.code=code;return error;}
 function readSource(project,target){
@@ -66,25 +67,42 @@ function located(text,target,id){
 }
 export function locateComponent({project,target,id}){
  const {text}=readSource(project,target),n=located(text,target,id);
- return {schema_version:3,status:'mapped-source-node',framework:n.doc.framework,file:target,id,line:n.line,start:n.start,end:n.end,sha256:hash(text),markup:n.markup,limitations:['Compiler AST literal source association only, not runtime component ownership. Rendered selector uniqueness and actual browser behavior require independent checks.','Dynamic IDs/spreads/raw HTML, repeated loops, custom components and preprocessed/external Vue templates/styles are unsupported, never guessed.']};
+ return {schema_version:3,status:'mapped-source-node',framework:n.doc.framework,file:target,id,tag:n.doc.framework==='vue'?n.node.tag:n.node.name,line:n.line,start:n.start,end:n.end,sha256:hash(text),markup:n.markup,limitations:['Compiler AST literal source association only, not runtime component ownership. Rendered selector uniqueness and actual browser behavior require independent checks.','Dynamic IDs/spreads/raw HTML, repeated loops, custom components and preprocessed/external Vue templates/styles are unsupported, never guessed.']};
+}
+// Literal template children only. Attribute values, directives, scripts/styles,
+// textarea contents and expression ASTs are protected separately, never treated as copy.
+function literalTemplateTexts(node,framework){
+ const texts=[];
+ if(framework==='vue'){
+  const visit=n=>{if(n.type===2){texts.push(n.content);return;}if(n.type===1&&['script','style','textarea'].includes(n.tag))return;for(const child of n.children??[])visit(child);};visit(node);
+ }else{
+  const visit=n=>{if(!n||typeof n!=='object')return;if(n.type==='Text'){texts.push(n.data);return;}if(['script','style','textarea'].includes(n.name)||n.type==='ExpressionTag'||n.type==='HtmlTag'||n.type==='ConstTag'||n.type==='DebugTag')return;
+   // Compiler-defined template structural edges; never recurse attributes or expressions.
+   for(const child of n.nodes??[])visit(child);
+   for(const key of ['fragment','body','fallback','consequent','alternate','pending','then','catch'])if(n[key]?.type==='Fragment')visit(n[key]);
+  };visit(node);
+ }
+ // Joining catches financial words authored across nested inline text nodes.
+ return [...texts,texts.join('')];
 }
 function writeBackup(project,relative,text){const file=inside(project,relative,{exists:false});fs.mkdirSync(path.dirname(file),{recursive:true});if(fs.existsSync(file)){if(hash(fs.readFileSync(file))!==hash(text))throw Error('Backup collision or drift');return;}const temp=file+'.'+crypto.randomUUID();try{fs.writeFileSync(temp,text,{flag:'wx',mode:0o600});fs.renameSync(temp,file);}finally{if(fs.existsSync(temp))fs.unlinkSync(temp);}}
 export function acceptComponentVariant({project,target,id,variant,expectedSha}){
  project=fs.realpathSync(project);
  if(typeof variant!=='string'||Buffer.byteLength(variant)>100000)throw Error('Bounded component variant required');
- const lock=inside(project,`.prismora/framework/locks/${hash(String(target))}.lock`,{exists:false});
- return withExclusiveLock({root:project,lock},()=>{
+ return withSourceLock({project,target},()=>{
   const {file,text,mode}=readSource(project,target);if(hash(text)!==expectedSha)throw Error('Source drift: component acceptance refused');
   const original=located(text,target,id),next=text.slice(0,original.start)+variant+text.slice(original.end),proposed=located(next,target,id);
   // Only the selected compiler node may occupy the replacement, not new sibling/script/style nodes.
   if(proposed.start!==original.start||proposed.end!==original.start+variant.length)throw Error('Variant must replace exactly one compiler element');
   const sig=original.doc.framework==='vue'?vueSignature:svelteSignature;
   if(JSON.stringify(sig(original.node))!==JSON.stringify(sig(proposed.node)))throw Error('Variant changes protected template structure, handlers, expressions, directives, routes or attributes');
+  guardFinancialCopy(literalTemplateTexts(original.node,original.doc.framework),literalTemplateTexts(proposed.node,proposed.doc.framework));
   const targetKey=hash(target),backup=`.prismora/framework/backups/${expectedSha}.txt`,receiptPath=`.prismora/framework/component-receipts/${targetKey}.json`;
   const receipt={schema_version:3,status:'prepared',framework:original.doc.framework,target,id,before:expectedSha,after:hash(next),backup};
   writeBackup(project,backup,text);save(project,receiptPath,receipt);
   const temp=file+'.prismora-'+crypto.randomUUID();try{fs.writeFileSync(temp,next,{flag:'wx',mode});if(inside(project,target)!==file||hash(fs.readFileSync(file))!==expectedSha)throw Error('Source drift before component replacement');fs.renameSync(temp,file);}finally{if(fs.existsSync(temp))fs.unlinkSync(temp);}
   save(project,receiptPath,{...receipt,status:'accepted'});
-  return {...receipt,status:'accepted',receipt:receiptPath,limitations:['Cooperative lock and final hash refusal, not atomic compare-and-swap against noncooperating filesystem writers.','Compiler validity and preserved parsed structure do not prove financial meaning, accessibility, runtime behavior or actual browser rendering. Retest the affected application.']};
+  return {...receipt,status:'accepted',receipt:receiptPath,limitations:['Cooperative lock and final hash refusal, not atomic compare-and-swap against noncooperating filesystem writers.','Literal numeric/currency/date and EN/FR financial-copy guards are conservative, not universal semantic understanding.',
+   'Compiler validity and preserved parsed structure do not prove financial meaning, accessibility, runtime behavior or actual browser rendering. Retest the affected application.']};
  });
 }

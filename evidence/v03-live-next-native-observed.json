@@ -1,0 +1,27 @@
+{
+  "status": "observed-pass",
+  "environment": "owned local synthetic Next fixture and disposable Chrome for Testing",
+  "interaction_source": "native cua_repl App accessibility controls",
+  "journey": [
+    "original Count1",
+    "synthetic error and recovery",
+    "explicit source selection suppresses count handler",
+    "independent real hydrated preview count and different name",
+    "explicit acceptance",
+    "original Fast Refresh render-observed with count/name preserved"
+  ],
+  "accept_receipt": {
+    "schema_version": 3,
+    "status": "accepted",
+    "target": "app/controls.jsx",
+    "id": "increment",
+    "before": "25d25264917868f4b0e4a33a31693ec6a9fc363abd6a67915383338de4801a80",
+    "after": "93be3b65df4a8843a08821800fc00620304d7bd63428cd3bf2bcbf4f0535885a",
+    "backup": ".prismora/framework/backups/25d25264917868f4b0e4a33a31693ec6a9fc363abd6a67915383338de4801a80.txt"
+  },
+  "limits": [
+    "Not Protly portals or visual design approval",
+    "Not all framework/host support",
+    "Source display retains selection baseline until reselect"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "observed-integrated-pass",
+  "claims": [
+    "actual SDK pairing/current ID selection and compiler association",
+    "two real immutable independent Next previews with working controls",
+    "cycle/discard leave source and live app state unchanged",
+    "explicit controller accept; original Fast Refresh preserves count/name without reload",
+    "postaccept keyboard/error/recovery",
+    "390px controller layout"
+  ],
+  "limitations": [
+    "Explicit trusted synthetic Next App Router fixture only; not an OS sandbox or generic authenticated-app integration.",
+    "Controller SDK receipt is locally trusted metadata, not cryptographic proof of human gesture.",
+    "Cooperative filesystem locks and source hashes, not atomic CAS against noncooperating writers.",
+    "Preview state independent; other framework launchers and actual integrated HMR still require validation."
+  ]
+}

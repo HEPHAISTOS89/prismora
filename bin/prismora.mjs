@@ -16,6 +16,7 @@ const help=`Prismora ${pkg.version} — private experimental web-design infrastr
 Usage: prismora <command> [options]
   install | update | uninstall   Manage owned Codex resources (never dependencies)
   live --target FILE.html        Static-HTML picker/variants/accept/discard local lab
+  framework-live --file JSON     Opt-in synthetic hydrated controller (Next webpack presently)
   live-request --file JSON        Send a declared local lab request
   source-map --selector CSS --file JSON  Verify explicit source association
   fidelity --reference PNG --render PNG  Measure equal-size pixel/region differences
@@ -70,6 +71,7 @@ async function main(){
  case 'engine-fetch':result=await fetchEngine({project});break;
  case 'native-detect':result=nativeDetect({project,target:required(o,'target')});break;
  case 'live':{const {startLive}=await import('../runtime/live.mjs');const {server,session}=await startLive({project,target:required(o,'target'),port:Number(o.port??4298)});console.log(JSON.stringify({status:'listening',origin:session.origin,target:session.target,limitations:['Static HTML only; no framework adapter or automatic generation.']},null,2));for(const signal of ['SIGINT','SIGTERM'])process.once(signal,()=>server.close(()=>process.exit(0)));return;}
+ case 'framework-live':{const {startFrameworkLive}=await import('../runtime/framework-live.mjs');const live=await startFrameworkLive({...readJSON(required(o,'file')),project});console.log(JSON.stringify({status:'running-synthetic-framework-live',origin:live.origin,limitations:live.limits},null,2));let closing=false;for(const signal of ['SIGINT','SIGTERM'])process.once(signal,async()=>{if(closing)return;closing=true;try{await live.close();}catch(e){console.error(JSON.stringify({status:'cleanup-unconfirmed',error:e.message}));process.exitCode=1;}});return;}
  case 'live-request':{const {liveRequest}=await import('../runtime/live.mjs');result=await liveRequest({project,request:readJSON(required(o,'file'))});break;}
  case 'fidelity':{const {measureFidelity}=await import('../runtime/fidelity.mjs');result=measureFidelity({reference:required(o,'reference'),render:required(o,'render')});break;}
  case 'source-map':result=resolveSource({project,selector:required(o,'selector'),entries:readJSON(required(o,'file'))});break;

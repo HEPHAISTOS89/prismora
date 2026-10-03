@@ -38,3 +38,11 @@ Independent pinned source audits live in `docs/v03/audit`. Every manifest distin
 `python3.13 scripts/check.py` runs structural, Python, browser, v02, v03 and framework regressions. `npm run test:framework` includes actual synthetic Next App Router, Vue, Svelte and isolated Chromium MV3/offscreen tests. Next validates server/client components, forms/error/recovery, source acceptance and Fast Refresh preserving client state. Vue/Svelte validate actual compiler bundles and browser behavior after explicit rebuild/reload. The extension test does not prove toolbar grant.
 
 All eight requested capabilities remain in scope; this matrix is not a reduced completion contract. See VERIFICATION.md for observed checks. No deployment, registry publication, installed-plugin update or remote push.
+
+## Opt-in hydrated Next controller
+
+`prismora framework-live --project PROJECT --file CONFIG.json` starts a loopback-only controller for a trusted synthetic Next App Router webpack fixture. Config requires `synthetic: true`, `framework: "next"`, a local `appUrl`, explicit project-relative `files`, and an existing local `dependencyRoot`. The fixture must opt in to `mountFrameworkPicker` using the supplied controller origin/channel. No source-writing capability is sent to the app SDK. Configuration and SDK are not silently injected into ordinary applications.
+
+Selection is compiler-unique and epoch-bound. Two to six explicitly supplied JSX variants are validated before copying. Preview executes a separately copied project with bounded startup/output and a minimal environment, preserving the original working app. Only the displayed, source-fresh preview with a matching static target text/tag witness enables explicit acceptance. Dynamic/unverifiable targets fail closed. Acceptance keeps a local backup/receipt; Fast Refresh is verified by the Next lab, not guaranteed for every app. Closure waits for owned work, fences late publication and reports cleanup failures instead of claiming removal.
+
+This launcher currently supports Next only. React/Vue/Svelte source adapters and compiled browser labs exist, but integrated independent preview/HMR launchers remain incomplete. No production activation, global hook installation, deployment or external model call is implied.
