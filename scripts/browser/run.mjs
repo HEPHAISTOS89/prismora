@@ -10,6 +10,20 @@ import {pathToFileURL} from 'node:url';
 const types=new Set(['goto','click','fill','select','press','check','uncheck','setViewport','assert','screenshot']);
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 export function localOrigin(value){const u=new URL(value);return ['http:','https:'].includes(u.protocol)&&['localhost','127.0.0.1','[::1]'].includes(u.hostname)&&!u.username&&!u.password&&u.pathname==='/'&&!u.search&&!u.hash;}
+// Explicit fixture-only dev channel; strict default remains deny-all WebSockets.
+export function isAllowedDevelopmentHmr(plan, value) {
+  if (plan.allowDevHmr !== true || !['local-fixture','local-mock'].includes(plan.environment)) return false;
+  try {
+    const base = new URL(plan.baseURL), socket = new URL(value);
+    return localOrigin(base.origin) && !socket.username && !socket.password
+      && socket.protocol === (base.protocol === 'https:' ? 'wss:' : 'ws:')
+      && socket.host === base.host && socket.pathname === '/_next/hmr'
+      && !socket.hash && (!socket.search || (
+        [...socket.searchParams.keys()].length === 1 && socket.searchParams.has('id')
+        && /^[A-Za-z0-9_.-]{1,64}$/.test(socket.searchParams.get('id'))
+      ));
+  } catch { return false; }
+}
 function cleanURL(value){const u=new URL(value);u.search='';u.hash='';u.username='';u.password='';return u.toString();}
 function locator(page,l){
   if(!l||typeof l!=='object')throw Error('locator required');
@@ -23,6 +37,8 @@ export function validatePlan(p){
   if(p.schema_version!==1)throw Error('schema_version must be 1');
   if(!['local-fixture','local-mock','local-readonly'].includes(p.environment))throw Error('unsupported environment; production mutations denied');
   if(!localOrigin(new URL(p.baseURL).origin))throw Error('baseURL must be localhost');
+  if(p.allowDevHmr !== undefined && typeof p.allowDevHmr !== 'boolean')throw Error('allowDevHmr must be an explicit boolean');
+  if(p.allowDevHmr === true && !['local-fixture','local-mock'].includes(p.environment))throw Error('Development HMR requires a fixture/mock boundary');
   if(!Array.isArray(p.steps)||!p.steps.length)throw Error('steps required');
   if(!p.coverage||!Array.isArray(p.coverage.declared)||!p.coverage.declared.length||!Array.isArray(p.coverage.excluded))throw Error('explicit coverage required');
   for(const o of p.allowedOrigins??[])if(!localOrigin(o))throw Error('only explicit localhost allowedOrigins accepted');
@@ -61,7 +77,7 @@ export async function runPlan(plan,out){
   out=path.resolve(out);try{await fs.lstat(out);throw Error('output directory already exists; refusing overwrite');}catch(e){if(e.code!=='ENOENT')throw e;}
   for(let ancestor=out;ancestor!==path.dirname(ancestor);ancestor=path.dirname(ancestor)){try{if((await fs.lstat(ancestor)).isSymbolicLink())throw Error('symlink output ancestor rejected');}catch(e){if(e.code!=='ENOENT')throw e;}}
   await fs.mkdir(out,{recursive:true});
-  const allowed=new Set([new URL(plan.baseURL).origin,...(plan.allowedOrigins??[])]),network=[],consoleErrors=[],httpErrors=[],steps=[],artifacts=[];
+  const allowed=new Set([new URL(plan.baseURL).origin,...(plan.allowedOrigins??[])]),network=[],allowedDevelopmentSockets=[],consoleErrors=[],httpErrors=[],steps=[],artifacts=[];
   const write=async(name,data)=>{const bytes=typeof data==='string'?Buffer.from(data):data;await fs.writeFile(path.join(out,name),bytes,{flag:'wx'});artifacts.push({path:name,sha256:sha(bytes)});};
   let browser,page,fatal;
   try{
@@ -71,7 +87,7 @@ export async function runPlan(plan,out){
     browser=await chromium.launch({headless:true,...(channel==='chrome'?{channel:'chrome'}:{})});
     const ctx=await browser.newContext({viewport:plan.viewport??{width:1440,height:1000},reducedMotion:plan.reducedMotion??'reduce',serviceWorkers:'block'});
     await ctx.route('**/*',async route=>{const r=route.request(),u=new URL(r.url());if(!allowed.has(u.origin)){network.push({url:cleanURL(r.url()),method:r.method(),reason:'origin blocked'});await route.abort('blockedbyclient');}else if(plan.environment==='local-readonly'&&!['GET','HEAD','OPTIONS'].includes(r.method())){network.push({url:cleanURL(r.url()),method:r.method(),reason:'mutation blocked'});await route.abort('blockedbyclient');}else await route.continue();});
-    await ctx.routeWebSocket('**/*',ws=>{network.push({url:cleanURL(ws.url()),method:'WEBSOCKET',reason:'websocket blocked'});ws.close();});
+    await ctx.routeWebSocket('**/*',ws=>{if(isAllowedDevelopmentHmr(plan,ws.url())){allowedDevelopmentSockets.push({url:cleanURL(ws.url()),reason:'explicit same-origin Next development HMR'});ws.connectToServer();return;}network.push({url:cleanURL(ws.url()),method:'WEBSOCKET',reason:'websocket blocked'});ws.close();});
     ctx.on('page',p=>{if(page&&p!==page)p.close().catch(()=>{});});
     page=await ctx.newPage();page.on('response',r=>{if(r.status()>=400)httpErrors.push({url:cleanURL(r.url()),status:r.status()});});page.on('console',m=>{if(m.type()==='error')consoleErrors.push({type:'console',observation:'browser console error; raw message omitted to protect secrets'});});page.on('pageerror',()=>consoleErrors.push({type:'pageerror',observation:'uncaught page error; raw message omitted to protect secrets'}));
     for(let i=0;i<plan.steps.length;i++){
@@ -101,7 +117,7 @@ export async function runPlan(plan,out){
   }catch(e){fatal=String(e.message).split('\n')[0].slice(0,180);}
   finally{await browser?.close();}
   const passed=!fatal&&!network.length&&!consoleErrors.length&&!httpErrors.length&&steps.length===plan.steps.length&&steps.every(s=>s.status==='pass');
-  const result={schema_version:1,kind:'journey',environment:{boundary:plan.environment,base_url:cleanURL(plan.baseURL)},model_identity:{status:'not-applicable'},created_at:new Date().toISOString(),coverage:plan.coverage,artifact_root:plan.artifact_root??null,steps,checks:steps,artifacts,source_files:plan.source_files??[],network,consoleErrors,httpErrors,fatal:fatal??null,status:passed?'pass':'fail',notice:'Browser assertions prove only declared local coverage. No production or exact image model proof.'};
+  const result={schema_version:1,kind:'journey',environment:{boundary:plan.environment,base_url:cleanURL(plan.baseURL)},model_identity:{status:'not-applicable'},created_at:new Date().toISOString(),coverage:plan.coverage,artifact_root:plan.artifact_root??null,steps,checks:steps,artifacts,source_files:plan.source_files??[],network,allowedDevelopmentSockets,consoleErrors,httpErrors,fatal:fatal??null,status:passed?'pass':'fail',notice:'Browser assertions prove only declared local coverage. No production or exact image model proof.'};
   await fs.writeFile(path.join(out,'evidence.json'),JSON.stringify(result,null,2),{flag:'wx'});return result;
 }
 async function cli(){const args=process.argv.slice(2);if(args.includes('--help')){console.log('node scripts/browser/run.mjs --plan <local JSON> --out <new directory>\nSemantic steps: goto click fill select press check uncheck setViewport assert screenshot; each non-screenshot requires expect. Local origins only.');return;}const pi=args.indexOf('--plan'),oi=args.indexOf('--out');if(pi<0||oi<0)throw Error('--plan and --out required');const result=await runPlan(JSON.parse(await fs.readFile(args[pi+1],'utf8')),args[oi+1]);console.log(JSON.stringify({status:result.status,steps:result.steps.length,fatal:result.fatal,blockedRequests:result.network.length}));if(result.status!=='pass')process.exitCode=1;}

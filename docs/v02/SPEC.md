@@ -34,3 +34,6 @@ Comparison: identical briefs/truth/assets/model/budget per declared candidate. O
 
 ## UX requirements
 Beginner sees one understandable command and next step; advanced user sees scope, JSON diagnostics and reproducible evidence. Missing browser/auth/tool is UNKNOWN with recovery instructions. Errors identify cause and safe next action, not stack traces/secrets. No surprise overwrite/network/mutation, no false success. Creative decisions remain explainable and editable.
+
+## Explicit development HMR (laboratory finding)
+Browser plans may opt into allowDevHmr: true only with local-fixture or local-mock. Default remains deny-all WebSockets. The only allowed socket is the plan base URL's matching host/port and ws/wss scheme at /_next/hmr, with no credentials/hash and no query or one bounded id client identifier. Other sockets remain blocked/failing; query values and message content are not exported. This is Next development compatibility, not permission for authenticated external apps or arbitrary channels. Known generated output directories no longer consume the bounded authored-source inventory. Computed custom output paths and truncation still require explicit limits.
