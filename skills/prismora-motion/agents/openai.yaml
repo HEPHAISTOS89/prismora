@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prismora motion"
+  short_description: "Create purposeful web animations and interactive generated-a"
+  default_prompt: "Use $prismora-motion for this task, preserving its scope and reporting actual evidence."
+policy:
+  allow_implicit_invocation: false

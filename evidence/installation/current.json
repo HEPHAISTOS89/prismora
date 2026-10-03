@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "plugin": {
+    "pluginId": "prismora@prismora-private",
+    "name": "prismora",
+    "marketplaceName": "prismora-private",
+    "version": "0.1.1",
+    "installedPath": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1",
+    "authPolicy": "ON_INSTALL"
+  },
+  "discovered_skill_names": [
+    "prismora:prismora",
+    "prismora:prismora-assets",
+    "prismora:prismora-brief",
+    "prismora:prismora-browser",
+    "prismora:prismora-build",
+    "prismora:prismora-direction",
+    "prismora:prismora-inspire",
+    "prismora:prismora-motion",
+    "prismora:prismora-repair"
+  ],
+  "files": [
+    {
+      "path": "skills/prismora-repair/SKILL.md",
+      "sha256": "4ac6da4be15de19ea1b07a4acbb9b638151245731e47a35cb36412f7dd4509fb",
+      "installed_sha256": "4ac6da4be15de19ea1b07a4acbb9b638151245731e47a35cb36412f7dd4509fb"
+    },
+    {
+      "path": "skills/prismora-assets/SKILL.md",
+      "sha256": "d085171d360ab3f55049b15de2666eb03c9c4c0280c367185e28d815878b73eb",
+      "installed_sha256": "d085171d360ab3f55049b15de2666eb03c9c4c0280c367185e28d815878b73eb"
+    },
+    {
+      "path": "skills/prismora-build/SKILL.md",
+      "sha256": "88ca1089e5a93f79b4c57cac760e27d620e5949057c3eda9a42606c7cdf1812f",
+      "installed_sha256": "88ca1089e5a93f79b4c57cac760e27d620e5949057c3eda9a42606c7cdf1812f"
+    },
+    {
+      "path": "skills/prismora-direction/SKILL.md",
+      "sha256": "c438320789910291dacde005fd1b268c6bd70fe1337bca12e39e5b86ff19d1ed",
+      "installed_sha256": "c438320789910291dacde005fd1b268c6bd70fe1337bca12e39e5b86ff19d1ed"
+    },
+    {
+      "path": "skills/prismora-browser/SKILL.md",
+      "sha256": "04ebe35c0201a09335de31ea0b81e2557d2ad744f039285ba4ca2079593d4b96",
+      "installed_sha256": "04ebe35c0201a09335de31ea0b81e2557d2ad744f039285ba4ca2079593d4b96"
+    },
+    {
+      "path": "skills/prismora-brief/SKILL.md",
+      "sha256": "46290952e85600ca260069e475156796c52f9b47c6e5950bcde60a79bd86ef5f",
+      "installed_sha256": "46290952e85600ca260069e475156796c52f9b47c6e5950bcde60a79bd86ef5f"
+    },
+    {
+      "path": "skills/prismora/SKILL.md",
+      "sha256": "307b17855555e923a9c90803bb3c88df0850e375a80c9d0208777612c88038e5",
+      "installed_sha256": "307b17855555e923a9c90803bb3c88df0850e375a80c9d0208777612c88038e5"
+    },
+    {
+      "path": "skills/prismora-motion/SKILL.md",
+      "sha256": "c26b0bd79c75e905b81f5bea74567d1137a3767f606fcd79934023d5b800edcc",
+      "installed_sha256": "c26b0bd79c75e905b81f5bea74567d1137a3767f606fcd79934023d5b800edcc"
+    },
+    {
+      "path": "skills/prismora-inspire/SKILL.md",
+      "sha256": "4421860461782a2d64480967caa1b8cbdc20b3bba5d526fe5dc16f869ec74fca",
+      "installed_sha256": "4421860461782a2d64480967caa1b8cbdc20b3bba5d526fe5dc16f869ec74fca"
+    },
+    {
+      "path": "skills/prismora-inspire/agents/openai.yaml",
+      "sha256": "ada7ac87a5d4c2f2d3556912348df8a344f3ca8cd612444b278aafd638f48a7d",
+      "installed_sha256": "ada7ac87a5d4c2f2d3556912348df8a344f3ca8cd612444b278aafd638f48a7d"
+    },
+    {
+      "path": "skills/prismora-motion/references/recipes.md",
+      "sha256": "f8edb8d6569a74dcece2dda2f81c393bad61a28737801cd34653a88cc8fa5f94",
+      "installed_sha256": "f8edb8d6569a74dcece2dda2f81c393bad61a28737801cd34653a88cc8fa5f94"
+    },
+    {
+      "path": "skills/prismora-motion/agents/openai.yaml",
+      "sha256": "007e49223b69aa64dd506db9d0a6d18330931c16700038453a0fa7a25d576e71",
+      "installed_sha256": "007e49223b69aa64dd506db9d0a6d18330931c16700038453a0fa7a25d576e71"
+    },
+    {
+      "path": "skills/prismora/references/evidence.md",
+      "sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67",
+      "installed_sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67"
+    },
+    {
+      "path": "skills/prismora/references/worked-example.md",
+      "sha256": "7d7d9d28b68f4c8c45b2e76a85d23b0da05fc2d52ec44124f5dcac09105078e7",
+      "installed_sha256": "7d7d9d28b68f4c8c45b2e76a85d23b0da05fc2d52ec44124f5dcac09105078e7"
+    },
+    {
+      "path": "skills/prismora/agents/openai.yaml",
+      "sha256": "89a8c7c6adb9080299c2d9a8578479ae796501eb6a67f354cc77e01751ec04f9",
+      "installed_sha256": "89a8c7c6adb9080299c2d9a8578479ae796501eb6a67f354cc77e01751ec04f9"
+    },
+    {
+      "path": "skills/prismora-brief/references/surface-contracts.md",
+      "sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375",
+      "installed_sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375"
+    },
+    {
+      "path": "skills/prismora-brief/agents/openai.yaml",
+      "sha256": "9db668c9f67ae5d68558c7827123990158501fec9f45e92552eb4a172f43e5d1",
+      "installed_sha256": "9db668c9f67ae5d68558c7827123990158501fec9f45e92552eb4a172f43e5d1"
+    },
+    {
+      "path": "skills/prismora-browser/references/interaction-contracts.md",
+      "sha256": "b3b25c1b3928ee6f03b6581cb3134c6f30c16bdea1893efb0c93530d7ee5da60",
+      "installed_sha256": "b3b25c1b3928ee6f03b6581cb3134c6f30c16bdea1893efb0c93530d7ee5da60"
+    },
+    {
+      "path": "skills/prismora-browser/references/coverage.md",
+      "sha256": "cfb24c9b2451522f4925cb789758b1ac99348d8ae2bc8266e6c08d59d9115ad1",
+      "installed_sha256": "cfb24c9b2451522f4925cb789758b1ac99348d8ae2bc8266e6c08d59d9115ad1"
+    },
+    {
+      "path": "skills/prismora-browser/agents/openai.yaml",
+      "sha256": "3a1aa486ec5ecd2441172003bea2b23373d4873cc683b551ea0f62dfb3218b6c",
+      "installed_sha256": "3a1aa486ec5ecd2441172003bea2b23373d4873cc683b551ea0f62dfb3218b6c"
+    },
+    {
+      "path": "skills/prismora-direction/references/technical-craft.md",
+      "sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308",
+      "installed_sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308"
+    },
+    {
+      "path": "skills/prismora-direction/agents/openai.yaml",
+      "sha256": "d017502baf2f2211476314550ad2da3c90bc707531cf01683f0c47cf433964c8",
+      "installed_sha256": "d017502baf2f2211476314550ad2da3c90bc707531cf01683f0c47cf433964c8"
+    },
+    {
+      "path": "skills/prismora-build/agents/openai.yaml",
+      "sha256": "19fe5e73b6ce841b6a7bea9cf26dd806b6076fdf9bd452cbb11d577abbe93c76",
+      "installed_sha256": "19fe5e73b6ce841b6a7bea9cf26dd806b6076fdf9bd452cbb11d577abbe93c76"
+    },
+    {
+      "path": "skills/prismora-assets/references/asset-plan.md",
+      "sha256": "3c3064979a97555393386bf07d21dace8a0344fcac1d1b7ce2913a81aba6fdd9",
+      "installed_sha256": "3c3064979a97555393386bf07d21dace8a0344fcac1d1b7ce2913a81aba6fdd9"
+    },
+    {
+      "path": "skills/prismora-assets/agents/openai.yaml",
+      "sha256": "abe78aaf835306e6ce113ea9fe1691940789fdfcce972f55e4ef4179f99f9eba",
+      "installed_sha256": "abe78aaf835306e6ce113ea9fe1691940789fdfcce972f55e4ef4179f99f9eba"
+    },
+    {
+      "path": "skills/prismora-repair/agents/openai.yaml",
+      "sha256": "9da48579337d14d4770216fc602829f655aa28a5a3ae3aff8d2d98cb1cdcfb37",
+      "installed_sha256": "9da48579337d14d4770216fc602829f655aa28a5a3ae3aff8d2d98cb1cdcfb37"
+    }
+  ],
+  "native_custom_slash_registered": false,
+  "syntax": "$prismora:prismora <mode> <target> or host picker; direct skill copies use $prismora",
+  "first_default_model_attempt": "failed, gpt-6.1-sol server refused; no result claimed",
+  "desktop_picker_inspected": false,
+  "new_turn_reload_note": "Current long-running root tool registry is a startup snapshot; no claim automatic mid-turn update"
+}

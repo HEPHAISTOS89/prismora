@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prismora assets"
+  short_description: "Generate and integrate original web raster assets with nativ"
+  default_prompt: "Use $prismora-assets for this task, preserving its scope and reporting actual evidence."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prismora brief"
+  short_description: "Translate vague web-design requests into product-grounded in"
+  default_prompt: "Use $prismora-brief for this task, preserving its scope and reporting actual evidence."
+policy:
+  allow_implicit_invocation: false

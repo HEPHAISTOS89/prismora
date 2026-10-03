@@ -1,0 +1,1524 @@
+{
+  "repository": "PGraeff/frontend-design-pro-agent-skill",
+  "commit": "6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82",
+  "audit_date": "2026-10-03",
+  "scope": "Entire tracked repository",
+  "semantic_scope_prefixes": [
+    "ALL_UNIQUE_TEXT_SOURCE"
+  ],
+  "extra_read_files": [],
+  "counts": {
+    "tracked": 70,
+    "unique_sha256": 68,
+    "review_status": {
+      "SEMANTIC_READ": 35,
+      "STRUCTURAL_DATA_REVIEW_ONLY": 35
+    }
+  },
+  "method": "Static semantic reading of listed text, with exact hash reuse and explicitly recorded base+diff reuse. No upstream scripts/tests/installers executed. Structural data parsing is not semantic reading.",
+  "files": [
+    {
+      "path": ".editorconfig",
+      "bytes": 264,
+      "sha256": "ce7268748b7122968ec64d8f76a2ba99910703e267c6aea2e092c92387f60a99",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.editorconfig",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 158,
+      "sha256": "7a605ec78f0c0639207431db5df4086198a42074637e810e0dcfc6eab22cedfb",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.gitattributes",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "bytes": 11,
+      "sha256": "a36a8367d044edec5a0e33529a516276c26a0ae21e9de70c4aac15f905293221",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/CODEOWNERS",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "bytes": 1130,
+      "sha256": "4c2c6dc1674a05d0a0f7896b5c78b1cfcf11bd504c9d37c8f1a9eecae8b92a72",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/ISSUE_TEMPLATE/bug.yml",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 246,
+      "sha256": "581f9e50300cf3c26615c34d94e7cf475a07802eb1940969fb504877baacd1a1",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/ISSUE_TEMPLATE/config.yml",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "bytes": 870,
+      "sha256": "97d2b9b48b6a6832e19d0281e45fcbff5c7bd9b2305f005f3ecb98b5159217b3",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/ISSUE_TEMPLATE/feature.yml",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "bytes": 165,
+      "sha256": "9d907e95a5446cbba743fcedda685aa635b21d60340e39167e938556d060debc",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/dependabot.yml",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 396,
+      "sha256": "8cadef963d72bc136cc6cc483a00d8ac0a2fa7bc26faa2dc7910b0d170e11c20",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/pull_request_template.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "bytes": 591,
+      "sha256": "4bfc032da735c14424fbf93d23f72adc1aa539f205347addd1dd42bb95583bda",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/workflows/release.yml",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "bytes": 1328,
+      "sha256": "92f1f69fb8035e22f0c103497927522af42e50f3b67b1ccb8dfb2d993dc148af",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.github/workflows/validate.yml",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 114,
+      "sha256": "3ec810f9b02ccb6a4ecfabebe9716cbd3d2f9802c0040d09f4a7b511b3cf3dda",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/.gitignore",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1998,
+      "sha256": "32f19bac8d0c482816c96a41ad4bc16fe9e8b0e0529ca143d30ac4e03f590f0a",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/AGENTS.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1758,
+      "sha256": "c9ca6613ca47db7cab1d7735aae56451739ddd75d4b6b0edac442dcd10fe3ca9",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/CONTRIBUTING.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "classification": "license-notice",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Apache-2.0 original work; separate MIT upstream notices.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/LICENSE",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "LICENSES/ui-ux-pro-max-MIT.txt",
+      "bytes": 1075,
+      "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/LICENSES/ui-ux-pro-max-MIT.txt",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 879,
+      "sha256": "221c4dc4187d3568ccbb9e7580ddab95cc9eca5149c5e17aa412ac595be65ae7",
+      "classification": "license-notice",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Apache upstream and MIT derived components attributed; preserve if copying.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/NOTICE",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5355,
+      "sha256": "37ef95da1c96d9d6ce09fc777ff259c56c49047dd67758ff4b29203be1a16396",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/README.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 696,
+      "sha256": "a51c24a207387f7e43f51010c414cba645812bd2249b85451f5f10c0042beb5a",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/SECURITY.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/VERSION",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "scripts/install.ps1",
+      "bytes": 925,
+      "sha256": "9dc71d4730460b4462a8adddc6d9700bc0e1c6313121d80603ddf8932b082a92",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Windows install wrapper invokes external skills CLI; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/scripts/install.ps1",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "scripts/install.sh",
+      "bytes": 1006,
+      "sha256": "676062b338cc0028aee4710eb139d3900025b29ce940f90cd951189a245628a5",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Installer invokes unpinned external skills CLI; not executed/global installed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/scripts/install.sh",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "scripts/package_skill.py",
+      "bytes": 2136,
+      "sha256": "90c4662359c22dd19085cf762159708268132ec41c1bbe676b8d528ee73998c6",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Deterministic ZIP dates, sorted paths, newline normalization and cache exclusion.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/scripts/package_skill.py",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "scripts/validate_repo.py",
+      "bytes": 6196,
+      "sha256": "1d1fefc811d48ad9470e9a65e5549713fc5f70863185f9846ffbc431591f583f",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Packaging/frontmatter/path/data/test smoke checks; reviewed but not run.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/scripts/validate_repo.py",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "classification": "license-notice",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/LICENSE.txt",
+      "duplicate_of": "LICENSE",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/NOTICE.txt",
+      "bytes": 427,
+      "sha256": "0c74055cba2874eb2c23364d8ca2760d429a1eeaca07c943cb0996c080039bff",
+      "classification": "license-notice",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/NOTICE.txt",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/SKILL.md",
+      "bytes": 10260,
+      "sha256": "8c9e7584f8246fb730a3f43b609ba63eb3e92dc4ccec7ad5ae410c3bc5de8241",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Context→direction→retrieval→implementation→verification. Safety/accessibility and project conventions above novelty; one justified signature detail.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/SKILL.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/THIRD_PARTY_LICENSES.txt",
+      "bytes": 1075,
+      "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
+      "classification": "license-notice",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/THIRD_PARTY_LICENSES.txt",
+      "duplicate_of": "LICENSES/ui-ux-pro-max-MIT.txt",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/agents/openai.yaml",
+      "bytes": 265,
+      "sha256": "e16b2dd12223edaca288e0edce41b0a41b941dd59b55df266a3a65e5717b373d",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Codex discovery/display metadata; no proof of native slash alias.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/agents/openai.yaml",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/app-interface.csv",
+      "bytes": 9743,
+      "sha256": "2a17ef810dab715ce1f339861817a8fbe3ccc38142b70517301e874803e838ac",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/app-interface.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Issue",
+          "Keywords",
+          "Platform",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Example Good",
+          "Code Example Bad",
+          "Severity"
+        ],
+        "data_rows": 30,
+        "row_widths": [
+          11
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/charts.csv",
+      "bytes": 19365,
+      "sha256": "a70ef7460b0eaaea8614f86a0d09a4bc38b467804179762464b5ca45b491baac",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/charts.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Data Type",
+          "Keywords",
+          "Best Chart Type",
+          "Secondary Options",
+          "When to Use",
+          "When NOT to Use",
+          "Data Volume Threshold",
+          "Color Guidance",
+          "Accessibility Grade",
+          "Accessibility Notes",
+          "A11y Fallback",
+          "Library Recommendation",
+          "Interactive Level"
+        ],
+        "data_rows": 25,
+        "row_widths": [
+          14
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/colors.csv",
+      "bytes": 38668,
+      "sha256": "cb26759805217edaaa31b09836aec09eab0fe245c58f5884e9a16ef802c6e26a",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/colors.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Product Type",
+          "Primary",
+          "On Primary",
+          "Secondary",
+          "On Secondary",
+          "Accent",
+          "On Accent",
+          "Background",
+          "Foreground",
+          "Card",
+          "Card Foreground",
+          "Muted",
+          "Muted Foreground",
+          "Border",
+          "Destructive",
+          "On Destructive",
+          "Ring",
+          "Notes"
+        ],
+        "data_rows": 192,
+        "row_widths": [
+          19
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/google-fonts.csv",
+      "bytes": 743272,
+      "sha256": "3fd2898fb0fdd31ba758bf05cfcd2b58cd0f038a20cf08e417d09e5a8a4a509e",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/google-fonts.csv",
+      "structural_observation": {
+        "header": [
+          "Family",
+          "Category",
+          "Stroke",
+          "Classifications",
+          "Keywords",
+          "Styles",
+          "Variable Axes",
+          "Subsets",
+          "Designers",
+          "Popularity Rank",
+          "Trending Rank",
+          "Is Noto",
+          "Date Added",
+          "Last Modified",
+          "Google Fonts URL"
+        ],
+        "data_rows": 1923,
+        "row_widths": [
+          15
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/icons.csv",
+      "bytes": 20637,
+      "sha256": "f376c29fb4df37b4bdb366a5aa70cb211ba3dd8b435390aaa03152a64b07d2e8",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/icons.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Icon Name",
+          "Keywords",
+          "Library",
+          "Import Code",
+          "Usage",
+          "Best For",
+          "Style"
+        ],
+        "data_rows": 105,
+        "row_widths": [
+          9
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/landing.csv",
+      "bytes": 16685,
+      "sha256": "121a2cac7cf21050234b5f80e7b4e182f10123536032e0f9ad862ad3aec9677d",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/landing.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Pattern Name",
+          "Keywords",
+          "Section Order",
+          "Primary CTA Placement",
+          "Color Strategy",
+          "Recommended Effects",
+          "Conversion Optimization"
+        ],
+        "data_rows": 34,
+        "row_widths": [
+          8
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/motion.csv",
+      "bytes": 10500,
+      "sha256": "6452fbd8028ab71d52993775340e1bc40a150d92be8d4b4cb8710620fd1a7512",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/motion.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Intensity Tier",
+          "Keywords",
+          "Trigger",
+          "Duration",
+          "Easing",
+          "GSAP Snippet",
+          "Framework Notes",
+          "Do",
+          "Don't",
+          "Performance Notes"
+        ],
+        "data_rows": 16,
+        "row_widths": [
+          12
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/products.csv",
+      "bytes": 73485,
+      "sha256": "e9749e4fd8f7d4c94919c25ebd347a4adaddb671e7b01d33fbc2c87d447e6667",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/products.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Product Type",
+          "Keywords",
+          "Primary Style Recommendation",
+          "Secondary Styles",
+          "Landing Page Pattern",
+          "Dashboard Style (if applicable)",
+          "Color Palette Focus",
+          "Key Considerations"
+        ],
+        "data_rows": 192,
+        "row_widths": [
+          9
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/react-performance.csv",
+      "bytes": 14822,
+      "sha256": "904c8afcda229629545912dde0e8ac37503757131f0169f80b016f1f58c4fd3f",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/react-performance.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Issue",
+          "Keywords",
+          "Platform",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Example Good",
+          "Code Example Bad",
+          "Severity"
+        ],
+        "data_rows": 44,
+        "row_widths": [
+          11
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/angular.csv",
+      "bytes": 18137,
+      "sha256": "9de35bbda536ced9af7642d88b7675cefa3e18c370ab40c0875f75ab473f0fd6",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/angular.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 50,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/astro.csv",
+      "bytes": 11870,
+      "sha256": "6b587e32df201b6e5e7b2ed187b65eee8e6d55dcd6cc16bde29fc25e0f911dae",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/astro.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 53,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/avalonia.csv",
+      "bytes": 25626,
+      "sha256": "6bfa40ec6609fcb59e52a38281edcc3a3e5b5e56341304fe5628b32cb9b1f875",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/avalonia.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 56,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/flutter.csv",
+      "bytes": 10416,
+      "sha256": "fe36d404c799781e8ba6e9a8179b45799ed5126a545528550cd2eb0f2346e8c5",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/flutter.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 52,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/html-tailwind.csv",
+      "bytes": 11305,
+      "sha256": "7aef38e75c53559470afcfa91580a9917ca8b7dbf8b92110389e23e93703ac52",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/html-tailwind.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 55,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/javafx.csv",
+      "bytes": 30871,
+      "sha256": "5545e331b2479eb431ca45203799ce1b0ab1e369045ab7735d5a9f85ec78f956",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/javafx.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 75,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/jetpack-compose.csv",
+      "bytes": 8195,
+      "sha256": "6c8fd4b0391c342c12b0af15610cd5becbeccaef0bbe8dcfc01d928c3195d93e",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/jetpack-compose.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 52,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/laravel.csv",
+      "bytes": 18519,
+      "sha256": "3e9f551b5232136f7b5ce1304c5e1bf5a83bd63c0dc02afb37502b238772d145",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/laravel.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 50,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/nextjs.csv",
+      "bytes": 12493,
+      "sha256": "e828ccc04843742f52f545a068e8a9ab0d2b97c0e771f7e93bf0cef74da05554",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/nextjs.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 52,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/nuxt-ui.csv",
+      "bytes": 21230,
+      "sha256": "b9972b31e721faabc667ee2b4e93ba2af29e1df86f186c2ff608b68370f0e3a5",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/nuxt-ui.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 70,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/nuxtjs.csv",
+      "bytes": 16539,
+      "sha256": "f7a3f2d9542856d00199f85c6c023b7c284cc698e2e6e12d61afce2edacb24d6",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/nuxtjs.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 58,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/react-native.csv",
+      "bytes": 9983,
+      "sha256": "077aefc81d194895ecf7936b3ed298b978e36961f183e3a275f8acda19b5f621",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/react-native.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 51,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/react.csv",
+      "bytes": 12962,
+      "sha256": "e5624ab41d33427d88e41d07581ce4eca59b37b36ab72a6ad43a9c8e2d0a1c72",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/react.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 53,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/shadcn.csv",
+      "bytes": 15921,
+      "sha256": "395c2e415ef6f48a474acccdc8eb2c7258a6ed751a5037ba171a2d8823e02ded",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/shadcn.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 60,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/svelte.csv",
+      "bytes": 11009,
+      "sha256": "71af52d64f266c88070b91dbbaa900c2f8074b6baae9f35eaea6ba9cec6fd803",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/svelte.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 53,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/swiftui.csv",
+      "bytes": 10821,
+      "sha256": "c9c2d2510f8e66281a2514e8dd0125a6b653b9ef53a71281b5e7dfe003d5b569",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/swiftui.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 50,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/threejs.csv",
+      "bytes": 44860,
+      "sha256": "c74d6ba76021f8d72c0ed12c559caecfeb6961829242acf6bcb9e99926b1a396",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/threejs.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 53,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/uno.csv",
+      "bytes": 27471,
+      "sha256": "5d2e0f396bb9dc5a2661204264cc0eda7cc4fa3d78152dec89d668704a41b8fc",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/uno.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 59,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/uwp.csv",
+      "bytes": 22867,
+      "sha256": "debf669928871261ced9333788d5afd5784377ea1fa1b4f53993dd8f1574c0fc",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/uwp.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 55,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/vue.csv",
+      "bytes": 11006,
+      "sha256": "c2724915d3c11cd67263f25896cff721f787a0fdd8326002d31e9f5806dfd8f8",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/vue.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 49,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/winui.csv",
+      "bytes": 25152,
+      "sha256": "2d970b08e44509d7afa53ce7feb446930b2d5e0667fa637df9aeeed65c42bbbe",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/winui.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 59,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/stacks/wpf.csv",
+      "bytes": 22538,
+      "sha256": "ca78b5f28dc50d66900548d602d74856400097284c73e076fcfbb5a38ae5083c",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/stacks/wpf.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Guideline",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Good",
+          "Code Bad",
+          "Severity",
+          "Docs URL"
+        ],
+        "data_rows": 56,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/styles.csv",
+      "bytes": 142602,
+      "sha256": "1bf9c1d8484a0a7a54fb67555902380446865b604c8449e47a449cb3d9c1ef88",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/styles.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Style Category",
+          "Type",
+          "Keywords",
+          "Primary Colors",
+          "Secondary Colors",
+          "Effects & Animation",
+          "Best For",
+          "Do Not Use For",
+          "Light Mode ✓",
+          "Dark Mode ✓",
+          "Performance",
+          "Accessibility",
+          "Mobile-Friendly",
+          "Conversion-Focused",
+          "Framework Compatibility",
+          "Era/Origin",
+          "Complexity",
+          "AI Prompt Keywords",
+          "CSS/Technical Keywords",
+          "Implementation Checklist",
+          "Design System Variables"
+        ],
+        "data_rows": 84,
+        "row_widths": [
+          22
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/typography.csv",
+      "bytes": 49830,
+      "sha256": "7abead73de0e43e09544f164cb60cd431674e411f1e063e555a8b44d51273328",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/typography.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Font Pairing Name",
+          "Category",
+          "Heading Font",
+          "Body Font",
+          "Mood/Style Keywords",
+          "Best For",
+          "Google Fonts URL",
+          "CSS Import",
+          "Tailwind Config",
+          "Notes"
+        ],
+        "data_rows": 74,
+        "row_widths": [
+          11
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/ui-reasoning.csv",
+      "bytes": 52908,
+      "sha256": "06e4369445388ba9b7a57347510b125b7a2145bbf8546a327ba50292503b204a",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/ui-reasoning.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "UI_Category",
+          "Recommended_Pattern",
+          "Style_Priority",
+          "Color_Mood",
+          "Typography_Mood",
+          "Key_Effects",
+          "Decision_Rules",
+          "Anti_Patterns",
+          "Severity"
+        ],
+        "data_rows": 161,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/data/ux-guidelines.csv",
+      "bytes": 18667,
+      "sha256": "e01943c433b2cad3040f19389b3b0455673758a569b7a927b5bedf65c989cb96",
+      "classification": "data-catalog-or-fixture",
+      "review_status": "STRUCTURAL_DATA_REVIEW_ONLY",
+      "notes": "Parsed schema/row count and checksum, not semantic verification of every recommendation/content/license claim.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/data/ux-guidelines.csv",
+      "structural_observation": {
+        "header": [
+          "No",
+          "Category",
+          "Issue",
+          "Platform",
+          "Description",
+          "Do",
+          "Don't",
+          "Code Example Good",
+          "Code Example Bad",
+          "Severity"
+        ],
+        "data_rows": 99,
+        "row_widths": [
+          10
+        ]
+      },
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/references/pro-rules.md",
+      "bytes": 9585,
+      "sha256": "bc56db7cb40c5f4d8d4f6229f5c7072865278488fe5b97c76d3a38eb596da4fc",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Operational anti-slop/UX quality rules; instructions not independent test evidence.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/references/pro-rules.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/references/quick-reference.md",
+      "bytes": 21637,
+      "sha256": "b01ad594cc069d18786d5e8865356cc511226ba6f48d328fd975d31aae8e5781",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Full text read: repository/package/support guidance; not executed.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/references/quick-reference.md",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/scripts/core.py",
+      "bytes": 18801,
+      "sha256": "64c149019196ee24647464a27278eb96d3b4638ded73ebfc35ccd2bc99c083a9",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "BM25 keyword catalog search; no calibrated relevance abstention; mtime cache; global synonym substitution can corrupt substrings.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/scripts/core.py",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/scripts/design_system.py",
+      "bytes": 59217,
+      "sha256": "75117a58925695d91e0b1e61e748369c0872dec5aea6f3fafdd347786de36219",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Deterministic catalog generator and defaults, not intelligent creative inference; master-exists early return also prevents adding page; generic card/button output.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/scripts/design_system.py",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/scripts/search.py",
+      "bytes": 8687,
+      "sha256": "69a349d69543f35f45a12c0c82922c550d1b0a16a2b37f6b1406afb2ad2919c8",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "CLI domain/stack/generator routing; search output is guidance, not product truth.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/scripts/search.py",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/scripts/tests/test_core.py",
+      "bytes": 5901,
+      "sha256": "ce60ac571164cf35e8c866550ad989fa686706a56fa48df4fdf76444b94fdd8d",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Search/result/persistence integrity unit tests; no browser journeys or aesthetic benchmark; not run.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/scripts/tests/test_core.py",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    },
+    {
+      "path": "skills/frontend-design-pro/scripts/validate_data.py",
+      "bytes": 4185,
+      "sha256": "f1b5e0916f3c2f8271416f93f6ff9ebf3311a68a943a19c1b83f16823cbb05a7",
+      "classification": "text-source",
+      "review_status": "SEMANTIC_READ",
+      "notes": "Schema/type/row integrity checks, not rendered design quality.",
+      "selected_scope": true,
+      "source_url": "https://github.com/PGraeff/frontend-design-pro-agent-skill/blob/6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82/skills/frontend-design-pro/scripts/validate_data.py",
+      "license_evidence": "Root Apache-2.0; NOTICE attributes UIPro-derived data/search/reference to MIT. Exact derivative boundaries in report.",
+      "repository_role": "source-or-support-file"
+    }
+  ]
+}

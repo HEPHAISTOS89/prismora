@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "kind": "browser-interaction-log",
+  "steps": [
+    {
+      "id": "keyboard-route",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Use Tab from document to wordmark then navigation",
+      "expected": "Focusable controls in meaningful reading order",
+      "observation": "Keyboard Tab focused wordmark,then Commissions",
+      "artifact_paths": [
+        "keyboard-route-probe.json",
+        "keyboard-route.png"
+      ]
+    },
+    {
+      "id": "all-record-details",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Review each of five synthetic records",
+      "expected": "Dialog identity/status match the selected ledger record",
+      "observation": "All5 identifiers/statuses correct; Escape focus restored every time",
+      "artifact_paths": [
+        "all-record-details-probe.json",
+        "all-record-details.png"
+      ]
+    },
+    {
+      "id": "csv-pending",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Filter pending and export visible CSV",
+      "expected": "Downloaded file contains only2 pending rows,USD numeric values",
+      "observation": "Downloaded2 pending records,18.00 and16.20,commission_usd column",
+      "artifact_paths": [
+        "csv-pending-probe.json",
+        "csv-pending.png"
+      ]
+    },
+    {
+      "id": "csv-unknown",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Filter unknown and export visible CSV",
+      "expected": "Unknown amount blank,not0.00",
+      "observation": "Unknown amount exported blank; record status unknown",
+      "artifact_paths": [
+        "csv-unknown-probe.json",
+        "csv-unknown.png"
+      ]
+    },
+    {
+      "id": "reload-clears-notes",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Save a sample note then reload and reopen record",
+      "expected": "Session-only note disappears,record remainspending",
+      "observation": "Reload clears note; sample evidence status unchanged",
+      "artifact_paths": [
+        "reload-clears-notes-probe.json",
+        "reload-clears-notes.png"
+      ]
+    },
+    {
+      "id": "mobile-navigation-destinations",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Resize390,openmenu,clickeachnavigationdestination",
+      "expected": "Menu closes and corresponding hash reached",
+      "observation": "All3 mobile links close nav and reach intended section",
+      "artifact_paths": [
+        "mobile-navigation-destinations-probe.json",
+        "mobile-navigation-destinations.png"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "pathname": "/examples/creator-workspace-lab.html"
+    },
+    {
+      "method": "GET",
+      "pathname": "/examples/creator-workspace-lab.html"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "failed",
+  "passed": 17,
+  "failed": 11,
+  "baseline_commit": "96004c548775cb044adedc41eec367b26e24b01e",
+  "environment": "isolated local mock; no live Supabase/Store proof",
+  "failure_contexts": [
+    "authenticated-flows-creato-b0066-ed-and-responsive-on-mobile-mobile.md",
+    "authenticated-flows-admin--99f61-d-one-payout-item-reference-desktop.md",
+    "authenticated-flows-admin--5dd0d-tays-focused-and-responsive-mobile.md",
+    "authenticated-flows-creato-b0066-ed-and-responsive-on-mobile-desktop.md",
+    "authenticated-flows-admin--51e95-alid-files-stay-client-side-mobile.md",
+    "authenticated-flows-admin--5dd0d-tays-focused-and-responsive-desktop.md",
+    "authenticated-flows-creato-27b58-tive-synchronization-status-mobile.md",
+    "authenticated-flows-creato-27b58-tive-synchronization-status-desktop.md",
+    "authenticated-flows-admin--51e95-alid-files-stay-client-side-desktop.md",
+    "redesign-surfaces-redesign-00636-r-with-accessible-structure-desktop.md",
+    "authenticated-flows-admin--99f61-d-one-payout-item-reference-mobile.md"
+  ],
+  "note": "Initial baseline failures retained, not relabelled as Prismora regressions."
+}

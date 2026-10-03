@@ -1,0 +1,1040 @@
+{
+  "schema_version": 1,
+  "kind": "dom-probe",
+  "captured_at": "2026-10-03T05:41:57.318Z",
+  "url": "http://127.0.0.1:4174/admin",
+  "diagnostic_notice": "Geometry and styles are observations, not aesthetic quality verdicts. No input values or auth storage exported. DOM labels may still contain private content; artifacts stay local.",
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "devicePixelRatio": 1
+  },
+  "document": {
+    "width": 1280,
+    "height": 936,
+    "horizontalOverflow": false
+  },
+  "regions": [
+    {
+      "tag": "aside",
+      "role": null,
+      "id": null,
+      "name": "Portal",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 264,
+        "height": 720
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(240, 243, 239)",
+        "display": "flex",
+        "position": "fixed",
+        "overflowX": "auto",
+        "overflowY": "auto"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "id": null,
+      "name": "Main navigation",
+      "box": {
+        "x": 12,
+        "y": 92,
+        "width": 239,
+        "height": 546
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "main",
+      "role": null,
+      "id": "main-content",
+      "name": "Finance modeSandboxProductionTest data · no real transfersProgram administration/OverviewSearch creators⌘ KPProtly operatoradmin@example.testProgram overviewCre",
+      "box": {
+        "x": 264,
+        "y": 0,
+        "width": 1016,
+        "height": 935.5625
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(246, 247, 243)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Program overviewCreator programAttribution, test activity, commissions, and payout readiness.Manage creators",
+      "box": {
+        "x": 315.1875,
+        "y": 156,
+        "width": 913.625,
+        "height": 97.21875
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "Active creators40Creators with tracked activityConfirmed attributions6417 locked before first paymentSandbox pending$186.40Within the safety windowSimulated pay",
+      "box": {
+        "x": 315.1875,
+        "y": 281.21875,
+        "width": 913.625,
+        "height": 146.71875
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "hidden",
+        "overflowY": "hidden"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Active creators40Creators with tracked activity",
+      "box": {
+        "x": 316.1875,
+        "y": 282.21875,
+        "width": 227.90625,
+        "height": 144.71875
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Confirmed attributions6417 locked before first payment",
+      "box": {
+        "x": 544.09375,
+        "y": 282.21875,
+        "width": 227.90625,
+        "height": 144.71875
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Sandbox pending$186.40Within the safety window",
+      "box": {
+        "x": 772,
+        "y": 282.21875,
+        "width": 227.90625,
+        "height": 144.71875
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Simulated payable$45.30Next batch Oct 30, 2026",
+      "box": {
+        "x": 999.90625,
+        "y": 282.21875,
+        "width": 227.90625,
+        "height": 144.71875
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "Program operations",
+      "box": {
+        "x": 315.1875,
+        "y": 503.9375,
+        "width": 913.625,
+        "height": 359.625
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "hidden",
+        "overflowY": "hidden"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Attribution pipelineFrom code selection to the first confirmed payment.No open anomalies",
+      "box": {
+        "x": 338.1875,
+        "y": 526.9375,
+        "width": 434.59375,
+        "height": 58.625
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "OperationsContinue with the task that needs attention.",
+      "box": {
+        "x": 817.78125,
+        "y": 526.9375,
+        "width": 388.015625,
+        "height": 48
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "id": null,
+      "name": "Creator program operations",
+      "box": {
+        "x": 817.78125,
+        "y": 584.9375,
+        "width": 388.015625,
+        "height": 232
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    }
+  ],
+  "controls": [
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Skip to main content",
+      "box": {
+        "x": 12,
+        "y": -60,
+        "width": 178.765625,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "fixed",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Collapse navigation",
+      "box": {
+        "x": 212,
+        "y": 16.5,
+        "width": 32,
+        "height": 32
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(79, 91, 83)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Overview",
+      "box": {
+        "x": 12,
+        "y": 112,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "680",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(7, 95, 55)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/overview"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Creators",
+      "box": {
+        "x": 12,
+        "y": 190,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/creators"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Terms & offers",
+      "box": {
+        "x": 12,
+        "y": 232,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/terms"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Transactions",
+      "box": {
+        "x": 12,
+        "y": 310,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/transactions"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Commissions",
+      "box": {
+        "x": 12,
+        "y": 352,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/commissions"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Reconciliation",
+      "box": {
+        "x": 12,
+        "y": 394,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/reconciliation"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Payouts",
+      "box": {
+        "x": 12,
+        "y": 436,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/payouts"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Qualified subscribers",
+      "box": {
+        "x": 12,
+        "y": 514,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/qps"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Anomalies",
+      "box": {
+        "x": 12,
+        "y": 556,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/anomalies"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Audit log",
+      "box": {
+        "x": 12,
+        "y": 598,
+        "width": 239,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13.28px",
+        "fontWeight": "560",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(77, 88, 81)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/audit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Sign out",
+      "box": {
+        "x": 64,
+        "y": 697,
+        "width": 71.34375,
+        "height": 36
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.48px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(79, 91, 83)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "main",
+      "role": null,
+      "id": "main-content",
+      "name": "Finance modeSandboxProductionTest data · no real transfersProgram administration/OverviewSearch creators⌘ KPProtly operatoradmin@example.testProgram overviewCre",
+      "box": {
+        "x": 264,
+        "y": 0,
+        "width": 1016,
+        "height": 935.5625
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(246, 247, 243)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": null
+    },
+    {
+      "tag": "select",
+      "role": null,
+      "id": "_r_0_",
+      "name": "Admin finance environment",
+      "box": {
+        "x": 410.03125,
+        "y": 0,
+        "width": 113,
+        "height": 42
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "select-one"
+    },
+    {
+      "tag": "input",
+      "role": null,
+      "id": "workspace-search",
+      "name": "",
+      "box": {
+        "x": 672.28125,
+        "y": 70.5,
+        "width": 350,
+        "height": 36
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "11.68px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "search"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Manage creators",
+      "box": {
+        "x": 1066.1875,
+        "y": 160,
+        "width": 162.625,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.8px",
+        "fontWeight": "680",
+        "lineHeight": "12.8px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(8, 119, 70)",
+        "display": "inline-flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/creators"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "CreatorsReview creator accounts, codes, and access.",
+      "box": {
+        "x": 817.78125,
+        "y": 584.9375,
+        "width": 388.015625,
+        "height": 58
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/creators"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "ReconciliationInvestigate anomalies and prepare for payout.",
+      "box": {
+        "x": 817.78125,
+        "y": 642.9375,
+        "width": 388.015625,
+        "height": 58
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/reconciliation"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "PayoutsReview batches and record manual payments.",
+      "box": {
+        "x": 817.78125,
+        "y": 700.9375,
+        "width": 388.015625,
+        "height": 58
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/payouts"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Audit logSee administrative changes and system events.",
+      "box": {
+        "x": 817.78125,
+        "y": 758.9375,
+        "width": 388.015625,
+        "height": 58
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "/admin/audit"
+    }
+  ],
+  "overflow": [],
+  "truncated": {
+    "controls": false,
+    "regions": false,
+    "overflow": false,
+    "textLimit": 160
+  },
+  "counts": {
+    "controls": 21,
+    "regions": 13
+  },
+  "reducedMotion": false
+}

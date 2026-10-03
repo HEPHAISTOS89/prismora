@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "kind": "dom-probe",
+  "captured_at": "2026-10-03T05:34:40.811Z",
+  "url": "http://127.0.0.1:4174/login",
+  "diagnostic_notice": "Geometry and styles are observations, not aesthetic quality verdicts. No input values or auth storage exported. DOM labels may still contain private content; artifacts stay local.",
+  "viewport": {
+    "width": 1505,
+    "height": 1045,
+    "devicePixelRatio": 1
+  },
+  "document": {
+    "width": 1505,
+    "height": 1045,
+    "horizontalOverflow": false
+  },
+  "regions": [
+    {
+      "tag": "main",
+      "role": null,
+      "id": null,
+      "name": "ProtlyCreator portalYour code, customers, commissions, and payouts—clearly tracked.ActivityCommissionsStatementsPaymentsYour earnings, clearly trackedProtlySecu",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 1505,
+        "height": 1045
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(247, 248, 245)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "aside",
+      "role": null,
+      "id": null,
+      "name": "Protly creator portal",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 602,
+        "height": 1045
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(12, 44, 32)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "hidden",
+        "overflowY": "hidden"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "ProtlySecure creator accessWelcome backAccess is invitation-only. Use the email address approved by Protly and we will send a secure one-time code.Email address",
+      "box": {
+        "x": 833.5,
+        "y": 293.5625,
+        "width": 440,
+        "height": 457.859375
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    }
+  ],
+  "controls": [
+    {
+      "tag": "input",
+      "role": null,
+      "id": null,
+      "name": "",
+      "box": {
+        "x": 833.5,
+        "y": 560.59375,
+        "width": 440,
+        "height": 42
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.48px",
+        "fontWeight": "620",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "email"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Email me a one-time code",
+      "box": {
+        "x": 833.5,
+        "y": 622.59375,
+        "width": 440,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.8px",
+        "fontWeight": "680",
+        "lineHeight": "12.8px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(8, 119, 70)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    }
+  ],
+  "overflow": [],
+  "truncated": {
+    "controls": false,
+    "regions": false,
+    "overflow": false,
+    "textLimit": 160
+  },
+  "counts": {
+    "controls": 2,
+    "regions": 3
+  },
+  "reducedMotion": false
+}

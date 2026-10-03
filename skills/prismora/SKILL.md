@@ -1,0 +1,43 @@
+---
+name: prismora
+description: "Design, redesign, explore, audit or repair websites and web applications with contextual creative direction, generated assets, purposeful motion and interactive browser verification. Use for Prismora requests and substantial web design work; not native mobile apps."
+---
+
+# Prismora — creative initiative, accountable delivery
+Turn an imperfect request into a distinctive, useful web experience, then use it in a browser. Surprise in the solution; preserve the objective. Websites, landing pages and web applications only. Scope redesign according to authorized changes; keep working product contracts and stack.
+
+## Entry and capabilities
+The design-language shorthand is `/prismora <mode> <target>`. Codex's supported skill invocation is `$prismora:prismora <mode> <target>` or the skill picker. Do not claim a custom slash command registered merely because this folder exists. Plugin selection and native skill discovery are separate from actual execution.
+
+Before choosing tools, identify available browser/computer-use, source access, image generation, local runners and test environments. Use actual host tool documentation. A missing capability is a concrete limitation, not permission to invent a tool or switch silently to a paid API. The runtime CLI routes/resources/validates; it does not call an AI model or magically complete a design.
+
+## Mode routing
+| Request | Skill to read |
+|---|---|
+| init; ambiguous product truth | [brief](../prismora-brief/SKILL.md) |
+| explore; references/inspiration | [inspire](../prismora-inspire/SKILL.md) |
+| create; redesign | [build](../prismora-build/SKILL.md) |
+| polish; typography; layout; responsive | [direction](../prismora-direction/SKILL.md) |
+| assets; generated imagery | [assets](../prismora-assets/SKILL.md) |
+| animate; motion | [motion](../prismora-motion/SKILL.md) |
+| audit; verify | [browser](../prismora-browser/SKILL.md) |
+| repair; observed failure | [repair](../prismora-repair/SKILL.md) |
+| resume | Recover the existing `.prismora` scope, decisions, evidence and next action before doing new work. |
+
+Read only the relevant modules. A button-spacing task does not require research, concept generation or a team. A full redesign does. For no mode, infer it from the user's actual request; show a brief working interpretation rather than blocking on vocabulary.
+
+## Coherent operating loop
+1. Recover product truth and constraints. Distinguish facts, preferences, suggested solutions and material unknowns.
+2. Make a surface-specific creative proposition. Resolve structure, composition, typography and content together. Use references and image generation where they improve it, not by quota.
+3. Select code-first, asset-led or hybrid production according to the experience. Raster assets can be central; DOM text and controls remain real.
+4. Implement a bounded coherent batch in the existing architecture. Do not claim a refont when only colors changed.
+5. Open the real render; inspect its components and complete the relevant journeys. Observe visual and functional results separately.
+6. Reproduce defects, fix, retest the affected paths, report real evidence and limits. Iterate material failures; do not chase an ungrounded 10/10 forever.
+
+## Initiative with boundaries
+Make routine local reversible choices autonomously. Ask only for missing facts that materially change the product, trust or scope. Do not silently change the audience, promise nonexistent features, invent testimonials/user counts, replace a required brand, submit live forms, pay, deploy, or modify Production. Test destructive-looking actions only against isolated explicit fixtures.
+
+## Completion
+A complete delivery states surfaces/states/viewports inspected; actions attempted and observed outcomes; corrections and retests; environment (live vs fixtures); untested cases and unavailable capabilities. Browser DOM diagnostics are not aesthetic proof; a screenshot is not journey proof; a mock response is not backend proof. Do not label unexecuted planned steps as passed.
+
+Read [evidence contract](references/evidence.md) for cross-mode evidence and [worked example](references/worked-example.md) when translating a vague request. Use `scripts/prismora.py` in the plugin repository for optional deterministic routing/inventory/state tooling; paths must be resolved from the actual installed payload, never guessed.

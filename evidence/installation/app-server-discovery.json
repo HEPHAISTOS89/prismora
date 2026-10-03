@@ -1,0 +1,166 @@
+{
+  "id": 2,
+  "result": {
+    "data": [
+      {
+        "cwd": "/Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/outputs/prismora",
+        "skills": [
+          {
+            "name": "prismora:prismora",
+            "description": "Design, redesign, explore, audit or repair websites and web applications with contextual creative direction, generated assets, purposeful motion and interactive browser verification. Use for Prismora requests and substantial web design work; not native mobile apps.",
+            "interface": {
+              "displayName": "Prismora",
+              "shortDescription": "Creative web design with interactive proof",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-assets",
+            "description": "Generate and integrate original web raster assets with native image tools, crop/layer/motion planning and provenance; use for Prismora assets or asset-led design, not simple vector edits.",
+            "interface": {
+              "displayName": "Prismora assets",
+              "shortDescription": "Generate and integrate original web raster assets with nativ",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-assets for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-assets/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-brief",
+            "description": "Translate vague web-design requests into product-grounded intentions, constraints and surface contracts; use for Prismora init or material ambiguity before design.",
+            "interface": {
+              "displayName": "Prismora brief",
+              "shortDescription": "Translate vague web-design requests into product-grounded in",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-brief for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-brief/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-browser",
+            "description": "Inspect rendered web components and complete real browser journeys, forms and responsive/error states with reproduction evidence; use Prismora audit/verify, not screenshot-only review.",
+            "interface": {
+              "displayName": "Prismora browser",
+              "shortDescription": "Inspect rendered web components and complete real browser jo",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-browser for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-browser/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-build",
+            "description": "Create or structurally redesign web experiences in the existing project stack, coordinating direction/assets/motion and browser-tested user journeys; use Prismora create or redesign.",
+            "interface": {
+              "displayName": "Prismora build",
+              "shortDescription": "Create or structurally redesign web experiences in the exist",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-build for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-build/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-direction",
+            "description": "Design and refine web composition, typography, color/material systems and responsive behavior; use for Prismora polish, typography, layout and responsive modes.",
+            "interface": {
+              "displayName": "Prismora direction",
+              "shortDescription": "Design and refine web composition, typography, color/materia",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-direction for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-direction/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-inspire",
+            "description": "Research and analyze web references, inspect accessible browser styles and interactions, and synthesize distinct product-specific creative directions without cloning.",
+            "interface": {
+              "displayName": "Prismora inspire",
+              "shortDescription": "Research and analyze web references, inspect accessible brow",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-inspire for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-inspire/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-motion",
+            "description": "Create purposeful web animations and interactive generated-asset compositions with reversible state, reduced-motion and performance verification; use for Prismora animate.",
+            "interface": {
+              "displayName": "Prismora motion",
+              "shortDescription": "Create purposeful web animations and interactive generated-a",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-motion for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-motion/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          },
+          {
+            "name": "prismora:prismora-repair",
+            "description": "Reproduce and minimally repair observed visual/interaction failures, then retest affected web journeys and shared components; use Prismora repair.",
+            "interface": {
+              "displayName": "Prismora repair",
+              "shortDescription": "Reproduce and minimally repair observed visual/interaction f",
+              "iconSmall": null,
+              "iconLarge": null,
+              "iconSmallUrl": null,
+              "iconLargeUrl": null,
+              "brandColor": null,
+              "defaultPrompt": "Use $prismora-repair for this task, preserving its scope and reporting actual evidence."
+            },
+            "path": "/Users/hephaistos/.codex/plugins/cache/prismora-private/prismora/0.1.1/skills/prismora-repair/SKILL.md",
+            "scope": "user",
+            "enabled": true
+          }
+        ],
+        "errors": []
+      }
+    ]
+  }
+}

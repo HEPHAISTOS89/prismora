@@ -1,0 +1,33 @@
+[
+  {
+    "width": 1440,
+    "height": 1000,
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 320,
+    "height": 800,
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "width": 320,
+    "height": 800,
+    "state": "dialog-open",
+    "violations": [],
+    "incomplete": []
+  }
+]

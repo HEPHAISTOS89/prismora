@@ -1,0 +1,201 @@
+{
+  "repository": "https://github.com/Leonxlnx/taste-skill",
+  "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+  "decisions": [
+    {
+      "decision": "adopt",
+      "topic": "Brief-first design read",
+      "sources": [
+        "skills/taste-skill/SKILL.md §0"
+      ],
+      "rationale": "Context and audience before style, compact correctable interpretation.",
+      "prismora_action": "Brief module articulates product, audience, action, constraint, uncertainty before design.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adopt",
+      "topic": "Motivated motion",
+      "sources": [
+        "skills/taste-skill/SKILL.md §5"
+      ],
+      "rationale": "Motion earns place through narrative, state, feedback or hierarchy.",
+      "prismora_action": "Motion spec includes role, trigger, property ownership, static/reduced behavior and tests.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adopt",
+      "topic": "Semantic role design specification",
+      "sources": [
+        "skills/stitch-skill/SKILL.md",
+        "skills/stitch-skill/DESIGN.md"
+      ],
+      "rationale": "Descriptive names plus exact values and function bridge inspiration and code.",
+      "prismora_action": "Project DESIGN.md with token roles, states and responsive decisions; no Stitch dependency.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adopt",
+      "topic": "Original concept spine and second-read",
+      "sources": [
+        "skills/imagegen-frontend-web/SKILL.md §2"
+      ],
+      "rationale": "Coherent memorable idea stronger than random effect collage.",
+      "prismora_action": "Inspiration records reasoned concept and purposeful visual motif without universal motif quota.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adopt",
+      "topic": "Refactoring invariants",
+      "sources": [
+        "skills/taste-skill/SKILL.md §11",
+        "skills/redesign-skill/SKILL.md"
+      ],
+      "rationale": "Preserve route, identity, tracking, permissions and accessibility while transforming visual language.",
+      "prismora_action": "Redesign contract includes unchanged product invariants, actual baseline and affected journey retests.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adapt",
+      "topic": "Dials and creative exploration",
+      "sources": [
+        "skills/taste-skill/SKILL.md §1",
+        "skills/gpt-tasteskill/SKILL.md §1"
+      ],
+      "rationale": "Useful vocabulary, but fixed preset/random choice cannot judge contextual utility.",
+      "prismora_action": "Contextual parameters and argued alternatives, no fake Python output or universal variance/motion.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adapt",
+      "topic": "Image-first art direction",
+      "sources": [
+        "skills/image-to-code-skill/SKILL.md",
+        "skills/imagegen-frontend-web/SKILL.md"
+      ],
+      "rationale": "Analysis and anti-drift valuable; compulsory section regeneration costly and hallucinates details.",
+      "prismora_action": "Native image assets optional purpose-driven, separated transparent plates, actual DOM text, inspected originals, source provenance; comps not interface evidence.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adapt",
+      "topic": "Design-system versus aesthetic map",
+      "sources": [
+        "skills/taste-skill/SKILL.md §2 / appendices"
+      ],
+      "rationale": "Honest official/inspired distinction useful; package list/standards could drift and no mandatory library migration warranted.",
+      "prismora_action": "Check project dependencies and current official docs only when needed; preserved stack and honest approximation label.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adapt",
+      "topic": "Block contract",
+      "sources": [
+        "skills/taste-skill/SKILL.md §12"
+      ],
+      "rationale": "Schema is useful but actual blocks folder absent.",
+      "prismora_action": "Optional recipes with usage, props, mobile/reduced, tests, sources and failures; do not claim upstream delivered components.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adapt",
+      "topic": "Detailed typography/CTA/copy audit",
+      "sources": [
+        "skills/taste-skill/SKILL.md §4",
+        "skills/redesign-skill/SKILL.md"
+      ],
+      "rationale": "Readability and optical corrections useful; fixed line/word/font/image quotas fail localization and context.",
+      "prismora_action": "Inspect actual strings, focus, alignment, glyph clipping, contrast, zoom; configurable acceptance not fixed aesthetic bans.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "adapt",
+      "topic": "Style family modules",
+      "sources": [
+        "skills/minimalist-skill/SKILL.md",
+        "skills/brutalist-skill/SKILL.md",
+        "skills/soft-skill/SKILL.md",
+        "skills/brandkit/SKILL.md"
+      ],
+      "rationale": "Inspiring vocabulary but marketing roles and assertions not quality proof.",
+      "prismora_action": "Optional context-selected vocabulary, rights-aware real assets/fonts, usable semantically honest interfaces.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "reject",
+      "topic": "Simulated execution as proof",
+      "sources": [
+        "skills/gpt-tasteskill/SKILL.md:14-20,69"
+      ],
+      "rationale": "Explicit simulated Python/mock output is not actual execution.",
+      "prismora_action": "Never claim tool results without tool invocation; actual deterministic seed optional not authoritative aesthetic choice.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "reject",
+      "topic": "Mandatory universal aesthetic blacklist",
+      "sources": [
+        "skills/taste-skill/SKILL.md §9 / preflight",
+        "skills/soft-skill/SKILL.md"
+      ],
+      "rationale": "Em dash, serif, Inter, flat surface, three cards bans replace old slop with new dogma.",
+      "prismora_action": "Contextual critique, preserve appropriate familiar conventions; measured usability and task relevance outrank novelty.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "reject",
+      "topic": "Invented organic data / social proof",
+      "sources": [
+        "skills/taste-skill/SKILL.md §9.D",
+        "skills/redesign-skill/SKILL.md content"
+      ],
+      "rationale": "Non-round realistic numbers/names and real logo artwork do not establish truthful customers or metrics.",
+      "prismora_action": "Sources for all consequential content; synthetic explicitly labeled, no fake testimonials/logos.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "reject",
+      "topic": "Perpetual dashboard choreography",
+      "sources": [
+        "skills/taste-skill-v1/SKILL.md §9",
+        "skills/stitch-skill/DESIGN.md"
+      ],
+      "rationale": "Distracts from operational task; some variants lack reduced motion explicit policies.",
+      "prismora_action": "Real state feedback, no endless fake sorting, static faithful data, user pause and reduced controls where required.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "reject",
+      "topic": "Unsupported empirical gains",
+      "sources": [
+        "research/laziness/findings/empirical-results.md",
+        "research/laziness/findings/references.md",
+        "research/laziness/remediation/architectural-patterns.md"
+      ],
+      "rationale": "No scientific locators/datasets/logs in repo to verify numerical/causal claims.",
+      "prismora_action": "Independent actual evaluated cases, unknowns explicit, no near-zero hallucinations or universal best claims.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "exclude",
+      "topic": "Native mobile image workflow",
+      "sources": [
+        "skills/imagegen-frontend-mobile/SKILL.md"
+      ],
+      "rationale": "Explicitly not web; platform concepts transferable but no current mobile scope.",
+      "prismora_action": "Keep web focus, borrow state continuity and consistency principles only; not native device mockup requirement.",
+      "upstream_copied": false
+    },
+    {
+      "decision": "exclude",
+      "topic": "Sponsor/readme assets and scripts",
+      "sources": [
+        "assets/",
+        "scripts/",
+        "examples/"
+      ],
+      "rationale": "Promotional pipelines/hardcoded Windows paths/rights unknown; static captures not code or journey proof.",
+      "prismora_action": "Do not vendor sponsors/Floria images; use original generated assets and new real browser evidence.",
+      "upstream_copied": false
+    }
+  ]
+}

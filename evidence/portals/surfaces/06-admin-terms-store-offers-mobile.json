@@ -1,0 +1,679 @@
+{
+  "schema_version": 1,
+  "kind": "dom-probe",
+  "captured_at": "2026-10-03T05:42:29.111Z",
+  "url": "http://127.0.0.1:4174/admin/terms",
+  "diagnostic_notice": "Geometry and styles are observations, not aesthetic quality verdicts. No input values or auth storage exported. DOM labels may still contain private content; artifacts stay local.",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "devicePixelRatio": 2.625
+  },
+  "document": {
+    "width": 390,
+    "height": 2146,
+    "horizontalOverflow": false
+  },
+  "regions": [
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "ProtlyTerms & offers",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 66
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(250, 251, 249, 0.92)",
+        "display": "grid",
+        "position": "sticky",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "main",
+      "role": null,
+      "id": "main-content",
+      "name": "Finance modeSandboxProductionTest data · no real transfersProgram administration/Terms & offersSearch creators⌘ KPProtly operatoradmin@example.testProgram infra",
+      "box": {
+        "x": 0,
+        "y": 66,
+        "width": 390,
+        "height": 2080.125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(246, 247, 243)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Program infrastructureTerms & Store offersVersion the commercial rules and connect the matching App Store and Play offers.Create terms version",
+      "box": {
+        "x": 14,
+        "y": 189,
+        "width": 362,
+        "height": 163.984375
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "id": null,
+      "name": "Terms sections",
+      "box": {
+        "x": 14,
+        "y": 369.984375,
+        "width": 362,
+        "height": 42
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "Current program terms and Store coverage",
+      "box": {
+        "x": 14,
+        "y": 429.984375,
+        "width": 362,
+        "height": 941.515625
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Current · Effective Sep 1, 2026v1Program terms (v1)These terms are immutable. Existing attribution keeps its original version.Client discount20%Creator commissi",
+      "box": {
+        "x": 14,
+        "y": 429.984375,
+        "width": 362,
+        "height": 597.703125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "hidden",
+        "overflowY": "hidden"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Current · Effective Sep 1, 2026v1",
+      "box": {
+        "x": 15,
+        "y": 430.984375,
+        "width": 360,
+        "height": 52
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.48px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(9, 102, 59)",
+        "backgroundColor": "rgb(239, 248, 242)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Store coverageConnected Store offers for this version.ConfiguredApp StoreUnited States · ProductionEnabledGoogle PlayUnited States · ProductionEnabledStore mapp",
+      "box": {
+        "x": 14,
+        "y": 1045.6875,
+        "width": 362,
+        "height": 325.8125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "hidden",
+        "overflowY": "hidden"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Store coverageConnected Store offers for this version.Configured",
+      "box": {
+        "x": 15,
+        "y": 1046.6875,
+        "width": 360,
+        "height": 75.59375
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "Version historyAll terms versions for this program. Only one version can be active at a time.Create the next terms versionThe version must increase. V1 commerci",
+      "box": {
+        "x": 14,
+        "y": 1389.5,
+        "width": 362,
+        "height": 486.3125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "hidden",
+        "overflowY": "hidden"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Version historyAll terms versions for this program. Only one version can be active at a time.",
+      "box": {
+        "x": 15,
+        "y": 1390.5,
+        "width": 360,
+        "height": 84.3125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "article",
+      "role": null,
+      "id": null,
+      "name": "Versionv1StatusCurrentEffectiveSep 1, 2026, 12:00 AM UTCCreatedAug 25, 2026, 12:00 AM UTCCommercial model20% client · 30% creatorCoverageUS production · US, BE ",
+      "box": {
+        "x": 33,
+        "y": 1545.8125,
+        "width": 324,
+        "height": 313
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "Store offer mappingsShared Store infrastructure. Individual creators receive Protly codes on their creator record.Add or update a Store offerMatch one platform,",
+      "box": {
+        "x": 14,
+        "y": 1893.8125,
+        "width": 362,
+        "height": 180.3125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "hidden",
+        "overflowY": "hidden"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "Store offer mappingsShared Store infrastructure. Individual creators receive Protly codes on their creator record.",
+      "box": {
+        "x": 15,
+        "y": 1894.8125,
+        "width": 360,
+        "height": 84.3125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    }
+  ],
+  "controls": [
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Skip to main content",
+      "box": {
+        "x": 12,
+        "y": -60,
+        "width": 178.765625,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "fixed",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Open navigation",
+      "box": {
+        "x": 15,
+        "y": 12.5,
+        "width": 40,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "button"
+    },
+    {
+      "tag": "main",
+      "role": null,
+      "id": "main-content",
+      "name": "Finance modeSandboxProductionTest data · no real transfersProgram administration/Terms & offersSearch creators⌘ KPProtly operatoradmin@example.testProgram infra",
+      "box": {
+        "x": 0,
+        "y": 66,
+        "width": 390,
+        "height": 2080.125
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(246, 247, 243)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": null
+    },
+    {
+      "tag": "select",
+      "role": null,
+      "id": "_r_0_",
+      "name": "Admin finance environment",
+      "box": {
+        "x": 108.84375,
+        "y": 66,
+        "width": 113,
+        "height": 42
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(18, 32, 24)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "select-one"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Create terms version",
+      "box": {
+        "x": 14,
+        "y": 312.984375,
+        "width": 362,
+        "height": 40
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.8px",
+        "fontWeight": "680",
+        "lineHeight": "12.8px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(8, 119, 70)",
+        "display": "inline-flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Program terms",
+      "box": {
+        "x": 14,
+        "y": 369.984375,
+        "width": 100.3125,
+        "height": 41
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.8px",
+        "fontWeight": "650",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(9, 102, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Store offer mappings",
+      "box": {
+        "x": 142.3125,
+        "y": 369.984375,
+        "width": 139.53125,
+        "height": 41
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "12.8px",
+        "fontWeight": "650",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(70, 82, 73)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Manage mappings",
+      "box": {
+        "x": 261.875,
+        "y": 1312.28125,
+        "width": 87.125,
+        "height": 32.21875
+      },
+      "style": {
+        "fontFamily": "-apple-system, \"system-ui\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+        "fontSize": "11.52px",
+        "fontWeight": "660",
+        "lineHeight": "16.128px",
+        "letterSpacing": "normal",
+        "color": "rgb(9, 102, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    }
+  ],
+  "overflow": [],
+  "truncated": {
+    "controls": false,
+    "regions": false,
+    "overflow": false,
+    "textLimit": 160
+  },
+  "counts": {
+    "controls": 8,
+    "regions": 14
+  },
+  "reducedMotion": false
+}

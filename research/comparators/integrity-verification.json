@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "scope": "Audit artifact integrity, not upstream runtime/design effectiveness",
+  "repositories": [
+    {
+      "repository": "PGraeff/frontend-design-pro-agent-skill",
+      "commit": "6555e72f2a172eacdc2fc6b7ffe4f43d2eb89e82",
+      "tracked_verified": 70,
+      "all_bytes_and_sha256_match": true,
+      "selected_text_queue_closed": true,
+      "statuses": {
+        "SEMANTIC_READ": 35,
+        "STRUCTURAL_DATA_REVIEW_ONLY": 35
+      }
+    },
+    {
+      "repository": "anthropics/skills",
+      "commit": "8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4",
+      "tracked_verified": 430,
+      "all_bytes_and_sha256_match": true,
+      "selected_text_queue_closed": true,
+      "statuses": {
+        "EXCLUDED_UNRELATED_SCOPE": 421,
+        "SEMANTIC_READ": 9
+      }
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "09170eec67eefd46a7ae85de61b40c194020f997",
+      "tracked_verified": 682,
+      "all_bytes_and_sha256_match": true,
+      "selected_text_queue_closed": true,
+      "statuses": {
+        "SEMANTIC_READ": 273,
+        "STRUCTURAL_DATA_REVIEW_ONLY": 188,
+        "EXACT_DUPLICATE_OF_SEMANTIC_READ": 155,
+        "BINARY_INVENTORIED_NOT_VISUALLY_REVIEWED": 62,
+        "SEMANTIC_READ_VIA_BASE_PLUS_FULL_DIFF": 1,
+        "STRUCTURAL_LOCKFILE_REVIEW_ONLY": 3
+      }
+    },
+    {
+      "repository": "openai/plugins",
+      "commit": "5fd93af4cd0c623e020d0cc7e9ce178b4ac1f70f",
+      "tracked_verified": 5388,
+      "all_bytes_and_sha256_match": true,
+      "selected_text_queue_closed": true,
+      "statuses": {
+        "EXCLUDED_UNRELATED_SCOPE": 5375,
+        "SEMANTIC_READ": 13
+      }
+    },
+    {
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "tracked_verified": 783,
+      "all_bytes_and_sha256_match": true,
+      "selected_text_queue_closed": true,
+      "statuses": {
+        "EXCLUDED_UNRELATED_SCOPE": 755,
+        "SEMANTIC_READ": 24,
+        "EXACT_DUPLICATE_OF_SEMANTIC_READ": 1,
+        "BINARY_INVENTORIED_NOT_VISUALLY_REVIEWED": 3
+      }
+    }
+  ],
+  "unread_unique_selected_text_sources": 0,
+  "upstream_tests_executed": false,
+  "upstream_code_copied": false
+}

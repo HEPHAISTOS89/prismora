@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prismora direction"
+  short_description: "Design and refine web composition, typography, color/materia"
+  default_prompt: "Use $prismora-direction for this task, preserving its scope and reporting actual evidence."
+policy:
+  allow_implicit_invocation: false

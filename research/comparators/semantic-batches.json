@@ -1,0 +1,1069 @@
+{
+  "method": "Notes written only after full tool source reading. Exact hashes propagate equivalent reads. Static review, not upstream execution.",
+  "batches": [
+    {
+      "batch": "batch-001.json",
+      "files": [
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/validate_data.py",
+          "note": "Full source read in chunks1-450/451-900/901-end. Rich catalog contracts: identity/parent/redirect cycle integrity, 192 label alignment, opaque token contrast, imports/font license snapshot hashes, icon semantic roles, forbidden unsupported conversion/WCAG guarantees, official source/date/applicability metadata. Metadata validity is not live source verification; fixed host/version allowlists require maintenance. Static checker only, not runtime UI certification; not executed."
+        },
+        {
+          "path": ".claude/skills/brand/scripts/validate-asset.cjs",
+          "note": "Full source read. Actual checks are naming/extension/size/manifest registration; dimensions RULES never used, no palette/image pixel analysis despite approval-checklist broader claim; --fix documented but no implementation. PASS means these shallow file checks only, not brand/content/security/a11y quality. Not executed."
+        }
+      ],
+      "remaining_unique_sources": 231
+    },
+    {
+      "batch": "batch-002.json",
+      "files": [
+        {
+          "path": ".claude/skills/brand/scripts/sync-brand-to-tokens.cjs",
+          "note": "Full376line source read. Detects existing token/Theme/Tailwind sources including local CSS imports; dry-run no writes, force required. Token sync guesses shades in sRGB, hardcodes ClaudeKit brand, deletes old named colors, maps success/error to accent/primary rather than independent semantic intent; skips missing primitive roles but still writes semantic references. JSON write precedes child CSS generation; failure warns then completion message, no atomic all-or-nothing result. Adapt existing-source guard, reject brand/semantic mutation and false completion. Not executed."
+        },
+        {
+          "path": ".claude/skills/brand/scripts/extract-colors.cjs",
+          "note": "Full337line source read. Actually parses Markdown palette and PRINTS ImageMagick instructions, does not decode image pixels. Unused compliance math returns100 for no extracted colors and simplistic RGB threshold; should be UNKNOWN not compliant. Printed shell command interpolates unescaped path, do not execute untrusted filename command. No real image quality proof. Not executed."
+        },
+        {
+          "path": ".claude/skills/brand/scripts/inject-brand-context.cjs",
+          "note": "Full349line source read. Regex extracts colors/fonts/voice/attributes/image prompt from project Markdown, emits JSON provenance/time or prompt addition. Untrusted brand text must remain source material not elevated system instruction; incomplete parse defaults Professional/Systemfonts can hide missing context. No persistence or runtime verification. Not executed."
+        }
+      ],
+      "remaining_unique_sources": 228
+    },
+    {
+      "batch": "batch-003.json",
+      "files": [
+        {
+          "path": ".claude/skills/design-system/scripts/generate-tokens.cjs",
+          "note": "Full205line source read. Recursively flattens $value references to CSS primitive/semantic/component/dark tokens and Tailwind JS export. No reference-cycle detection, schema/type validation, escaping or existing-output guard; resolveReference truthiness mishandles zero and unresolved tokens leak literal references. Output direct overwrite not atomic. Reject untrusted config\u2192CSS/JS as safe-by-prompt; validate references/cycles/types and preserve existing sources. Not executed."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/validate-tokens.cjs",
+          "note": "Full246line source read. Regex-only hardcoded CSS color/px/rem scan, skips globals.css/token/min/config and some comments, --fix means suggested fixes not writes; cannot prove token resolution/contrast/rendering. Case normalization exceptions malformed for some values, conservative false positives/false negatives. Useful targeted lint concept not full design QA. Not executed."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/embed-tokens.cjs",
+          "note": "Full103line source read. Cross-platform upward root search; extracts only :root variables via regex, optional prefix subset, dedupes exact declaration strings, omits dark selectors and dependency closure. Embedding raw CSS into style markup requires trustworthy input/escaping; missing root silent empty output. Not executed."
+        },
+        {
+          "path": ".claude/skills/ui-styling/scripts/shadcn_add.py",
+          "note": "Full source read. components.json gate, installed .tsx detection using simplistic @/ aliases, project package version or pinned2.3.0 fallback, subprocess argument array and dry-run. Component values may include CLI flags; version ranges stripped not robustly resolved; permission/dependency install is separate write boundary. Overwrite explicit. Not executed."
+        },
+        {
+          "path": ".claude/skills/ui-styling/scripts/tailwind_config_gen.py",
+          "note": "Full source read. Supports TS/JS theme config and CLI color/fonts/spacing/screens, strict plugin-package syntax prevents require-string injection, competing-sibling config guard and --force. Validation only checks nonempty content paths, not actual framework/Tailwind compatibility or CSS semantics; default animation dependency and config-era assumptions inappropriate for arbitrary repo. Non-atomic output writes, no parent creation. Not executed."
+        }
+      ],
+      "remaining_unique_sources": 223
+    },
+    {
+      "batch": "batch-004.json",
+      "files": [
+        {
+          "path": ".claude/skills/design/scripts/logo/generate.py",
+          "note": "Full769line source read in1-420/421-end. Gemini/Atlas/MuAPI adapter, explicit provider and key checks, bounded90poll loops. Public-HTTPS/IP-literal guard rejects localhost/private literal but does not resolve DNS or constrain origins; MuAPI result URL receives API key and redirects permit arbitrary public origin. Static secret leakage/SSRF risk inference, not exploited. Media only content-type/nonempty check, unlimited body/direct overwrite; brand slug not path-safe, batch hardcodes tech/U letter and nine styles; --batch without brand can crash default dir, partial failure returns CLI success. Preserve capability separation; do not copy adapter. Not executed."
+        },
+        {
+          "path": ".claude/skills/design/scripts/cip/generate.py",
+          "note": "Full487line source read in1-270/271-end. Catalog-derived mockup prompt, optional actual-logo edit, PIL alpha composited white, Gemini image extraction, prompt-only and set mode. Logo invariance is prompt not measured output proof; unknown-logo set mode may silently reinterpret, generated name lacks path/collision guard, no MIME/resolution verification despite8k prompt/model claims. No transferable layered-asset animation output. Reject blanket white compositing and unsupported resolution claims. Not executed."
+        },
+        {
+          "path": "cli/src/utils/extract.ts",
+          "note": "Full149line source read. ZIP expansion and fallback copying interpolate paths into shell commands; no archive-entry traversal/symlink/checksum validation; copy fallback bypasses settings.local exclusion and errors swallowed. Temp lifecycle useful but unsafe to import; argv-safe verified extraction and containment needed. Not executed."
+        },
+        {
+          "path": "cli/src/utils/github.ts",
+          "note": "Full127line source read. Release/latest queries, rate-limit handling, token precedence, media buffer write, first ZIP asset or tag fallback. downloadRelease accepts arbitrary URL and attaches auth without origin guard, no digest/body limit/timeout/schema validation. Upstream availability not integrity proof. No actual network call executed."
+        }
+      ],
+      "remaining_unique_sources": 219
+    },
+    {
+      "batch": "batch-005.json",
+      "files": [
+        {
+          "path": "cli/src/commands/init.ts",
+          "note": "Full255line source read. Assistant selection, template-first local/global plan/install; legacy download path exists internally but CLI entrypoint does not expose legacy flag. Dry-run avoids writes. Unknown failures fallback and zero copied folders can still announce success; successful legacy temp ZIP parent not cleaned. No runtime discovery proof from folders. Not executed."
+        },
+        {
+          "path": "cli/src/commands/uninstall.ts",
+          "note": "Full177line source read. Explicit interactive confirmation, derives package/sibling and legacy install paths, removes matching skill dirs recursively. No ownership/hash manifest means matching user-edited or unrelated same-name brand/design siblings may be removed; no backup. Adapt narrow owned uninstall not directory-name trust. Not executed."
+        },
+        {
+          "path": "cli/src/commands/update.ts",
+          "note": "Full106line source read. Latest release tag normalized then semver-syntax guard; argv npm install globally, Windowsshell; version inequality can downgrade rather than semver compare. Update mutates global package, current-version path force-refreshes skills. Authorization needed for installs/overwrites; no automatic Prismora update transplantation. Not executed."
+        },
+        {
+          "path": "cli/src/commands/versions.ts",
+          "note": "Full46line source read. Lists first API release as latest by index, human localdates, no pagination or schema check. Reporting helper not install/test proof. Not executed."
+        },
+        {
+          "path": "cli/src/index.ts",
+          "note": "Full CLI entrypoint read. Commander init/update/uninstall/versions with AI allowlist; token flag can leak through shell history/process listing. Legacy internal API not registered CLIflag. No plugin marketplace native Codex registration. Not executed."
+        },
+        {
+          "path": "cli/src/types/index.ts",
+          "note": "Full types/maps read. Concrete22AItypes union includes all; legacyfolderCodex.codex differs currentgenerated.agents. Release interfaces compile only not runtimevalidation. Supports platform contracts, not availability. Not executed."
+        },
+        {
+          "path": "cli/src/utils/detect.ts",
+          "note": "Full143line source read. Directory-existence heuristics mark .agents as Codex/Antigravity/universal and .github as Copilot, may falsely infer user/runtime; multi detection suggests all. Prefer actual capability discovery and explicit install target. Not executed."
+        },
+        {
+          "path": "cli/src/utils/logger.ts",
+          "note": "Full11line source read. Colored console wrapper only; no machine status/evidence store; success depends caller trust. Not executed."
+        },
+        {
+          "path": "cli/scripts/build.mjs",
+          "note": "Full source read. argv spawn Bun first, falls back local tsc only when missing, inherits status; no fetching. Package build evidence only if executed, not here."
+        },
+        {
+          "path": "cli/scripts/run-python.mjs",
+          "note": "Full source read. Platform Python launcher with inherited args/cwd/status; null-status treated0 except spawnerror so signal termination may false-pass. Not executed."
+        },
+        {
+          "path": "cli/scripts/sync-assets.mjs",
+          "note": "Full source read. Canonical src/data/scripts/templates\u2192CLI and Claude core, sixsubskills .claude\u2192CLI; LFnormalized hashes, binaries/buildcruft excluded, check vs destructive mirror separate. Containment startsWith(repoRoot) not boundary/realpath robust; deletes target before rewrite so failurespartial. Useful drift guard, not safe transactional installer. Not executed."
+        }
+      ],
+      "remaining_unique_sources": 208
+    },
+    {
+      "batch": "batch-006.json",
+      "files": [
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py",
+          "note": "Full343line source read. Token boundary/routing/unknownlibrary and hardnegative abstention, cache snapshot replacement, diagnostics, all domains/stacks smoke, eight-process exclusive persistence race, addpage preservation and force. Real source tests for search/file contracts, not browser journey or design taste; not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+          "note": "Full198line source read; truncated combined output repaired by full individual read. Opaque contrast/destructive hue, WCAG topic retrieval/native-web target distinction, motion opt-out phrase, chart text/keyboard imports/font/icon mutation tests. Content contracts, not screenreader/DOM behavior; not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+          "note": "Full421line source read; truncated initial imports repaired1-90. Crosscatalog exact categories192/styles/aliases/rules/patterns/sourceidentity trace, semanticprovenance enums/official hosts/scopes and font/icon summary mutation. No execution, metadata correctness not external current fact proof."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+          "note": "Full233line source read. Unit palette/luminance/stylepref and output foreground contrast/anti-pattern coherence, width formatting; fixtures preserve old emoji mode labels. End-to-end means generator data not browser. Not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+          "note": "Full61line source read. CLI subprocess assertions design-system ignores --stack with stderr warning, standalone stack no warning. Useful truthful discarded-parameter contract, not full framework design support. Not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+          "note": "Full177line source read. Fixed curated applicability/currentlegacy isolation, official highimpact URL host/date format and deprecated forbidden tokens; tests hardcoded declared versions, do not verify actual web latest release. Not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+          "note": "Full179line source read. Currentnative/desktop/3D guidance and UWP maintenance lane, oldversion abstention, migration/replacement routing, forbidden APIs; not runtime implementations or current release verification. Not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+          "note": "Full175line source read. Taxonomy50active29supplemental9deprecated, aliases/redirects/platformfamilies, non-guarantee language/provenance and promptlength ratio1.6 inconsistent validator1.25. Useful label integrity not visual comparison. Not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+          "note": "Full78line source read. LF/CRLF normalized digest and committed catalog snapshot equality simulation. Portable artifact integrity contract; not executed."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+          "note": "Full354line source read. Offline deterministic fixture refresh/schema/license/date/count guards, family-set approval, lock/incomplete interruption guards, exclusion source host policy and icon React export correctness. Strong catalog maintenance mechanics not external-source semantics or designquality. Not executed."
+        }
+      ],
+      "remaining_unique_sources": 198
+    },
+    {
+      "batch": "batch-007.json",
+      "files": [
+        {
+          "path": ".claude/skills/brand/scripts/tests/test_sync_brand_to_tokens.py",
+          "note": "Full static semantic read. Pytest Node subprocess temporary fixtures cover guideline parsing, shade-ramp noncollapse, absent inputs/assets, existing JSON/CSS preservation, force mode, Tailwind-v4 imports/presets, CSS root/comment handling. Does not prove rendered brand fidelity, semantic status-color correctness, atomic writes, or actual execution."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/tests/test_validate_tokens.py",
+          "note": "Full static semantic read. Two pytest Node fixtures distinguish a same-line hardcoded color plus var from a token-only file. Useful regression of lexical detection; no comprehensive token resolution, contrast, browser behavior or executed tests."
+        }
+      ],
+      "remaining_unique_sources": 196
+    },
+    {
+      "batch": "batch-008.json",
+      "files": [
+        {
+          "path": ".claude/skills/banner-design/references/banner-sizes-and-styles.md",
+          "note": "Full semantic read. Twenty-two art-direction options plus canvas/safe-zone/CTA/type guidance and research queries. Useful vocabulary; platform sizes and unsourced highest-CTR/Meta-20%-text claims require current verification, not universal rules. Fixed bottom-right CTA/one CTA/color ratios are context-dependent heuristics."
+        },
+        {
+          "path": ".claude/skills/brand/references/brand-guideline-template.md",
+          "note": "Full semantic read. Brand documentation schema for palettes, type, logo variants, voice-context, image/icon treatment and script-extractable fields. Placeholder all-interactives-WCAG assertion must never become evidence; default type/min-logo numbers illustrative and inconsistent with detailed logo reference."
+        },
+        {
+          "path": ".claude/skills/brand/references/color-palette-management.md",
+          "note": "Full semantic read. Primitive/semantic palette roles and contrast formula, script extraction/compliance claims, 60/30/10-like ratio constraints and tech palettes. Important discrepancy: extract-colors.cjs does not perform the documented image k-means extraction; empty extraction can report 100% compliance. Reject arbitrary rigid ratios and off-brand tolerance as proof."
+        },
+        {
+          "path": ".claude/skills/brand/references/consistency-checklist.md",
+          "note": "Full semantic read. Cross-channel logo/color/type/image/voice/message checklist and audit schedule. Useful coverage list, but each checkbox needs measured source/evidence rather than scripted file-name pass."
+        },
+        {
+          "path": ".claude/skills/brand/references/logo-usage-rules.md",
+          "note": "Full semantic read. Logo variants, clear-space/min-size, co-brand balance, format/placement and approval. Useful context-sensitive brand preservation; generic absolute bans on effects/gradient/rotation and fixed dimensions are examples, not every brand policy. Font/logo asset rights remain separate."
+        },
+        {
+          "path": ".claude/skills/brand/references/messaging-framework.md",
+          "note": "Full semantic read. Audience need -> message -> proof mapping, positioning and CTA architecture, credibility/differentiation tests. Adopt mechanism with real product evidence; never fabricate proof points."
+        },
+        {
+          "path": ".claude/skills/brand/references/typography-specifications.md",
+          "note": "Full semantic read. Type-scale/weight/tracking/line measure/responsive implementation and font-load examples. Inter defaults and fixed ratio are generic, not creative selection; large-text contrast shorthand 18px+ omits weight distinction. Adapt rendered text-fit/language/licensing checks instead of blanket scale."
+        },
+        {
+          "path": ".claude/skills/brand/references/update.md",
+          "note": "Full semantic read. Coordinates guideline/JSON/CSS updates, detects existing token sources, requires intentional force and reports extraction. Good preserve-source guard; command/tool names Claude-specific. Grep/extraction does not verify rendered contrast or atomic synchronization; scripts previously audited show write/failure weaknesses."
+        },
+        {
+          "path": ".claude/skills/brand/references/visual-identity.md",
+          "note": "Full semantic read. Compact logo/palette/type/image guidance and quick checks. Reusable inventory structure, illustrative visual defaults not user-brand evidence."
+        },
+        {
+          "path": ".claude/skills/brand/references/voice-framework.md",
+          "note": "Full semantic read. Separates stable voice from context-sensitive tone across formality/complexity/playfulness/emotion; contrast traits and before/after examples. Strong product/copy mechanism if concrete copy checked rather than generic personality adjectives."
+        },
+        {
+          "path": ".claude/skills/brand/templates/brand-guidelines-starter.md",
+          "note": "Full semantic read. Broad complete starter with token/type/logo/voice/image/components and imagegen negative constraints. Hardcoded blue/purple/Inter/card conventions and unsupported AAA/AA/all-interactive claims risk cloning slop and false compliance; use empty evidence-backed schema rather than copying defaults."
+        }
+      ],
+      "remaining_unique_sources": 185
+    },
+    {
+      "batch": "batch-009.json",
+      "files": [
+        {
+          "path": ".claude/skills/design-system/references/component-specs.md",
+          "note": "Full semantic read. Concrete component anatomy/variants/states/sizing for buttons, input/card/badge/alert/dialog/table. Useful state inventory, but optional-label wording and 32/40px touch examples need semantics/device context; no behaviors or measured accessibility. Defaults are not brand-specific creative decisions."
+        },
+        {
+          "path": ".claude/skills/design-system/references/component-tokens.md",
+          "note": "Full semantic read. Component aliases for default/hover/active/disabled/error/focus roles, spacing/type/shadow, example consumer CSS. Useful isolation; referenced tokens need dependency-closure validation, actual state transitions and mode pair verification."
+        },
+        {
+          "path": ".claude/skills/design-system/references/primitive-tokens.md",
+          "note": "Full semantic read. Raw color/spacing/type/radius/shadow/duration/z-index examples. These are Tailwind-like vocabulary, not a universal visual direction. Semantics reference red700 absent here; real dependency validator needed. Fixed z-order ladder cannot alone guarantee stacking-context correctness."
+        },
+        {
+          "path": ".claude/skills/design-system/references/semantic-tokens.md",
+          "note": "Full semantic read. Purpose aliases and dark override examples plus interactive/focus roles. Pair-based theming useful; dark override omits state variants, destructive refers red700 absent primitive example. Broad transition-all role and contrast claims need behavioral/performance testing."
+        },
+        {
+          "path": ".claude/skills/design-system/references/tailwind-integration.md",
+          "note": "Full semantic read. Tailwind-v3 config and @tailwind/HSL shadcn conventions, component/state and accordion examples. Adapt to detected project versions, not latest-init blindly; card vars referenced without declared definitions, RGB values comment mislabeled HSL. Color-mode and motion examples need complete pairs/reduced-motion."
+        },
+        {
+          "path": ".claude/skills/design-system/templates/design-tokens-starter.json",
+          "note": "Full semantic read. Primitive/semantic/component/dark JSON starter and token reference structure. Static mismatch: dark secondary uses gray800 while secondary foreground remains gray900; card background directly white never dark override. Schema URL is declaration not schema validation. Treat as illustrative, no copying default blue aesthetic or compliance claim."
+        }
+      ],
+      "remaining_unique_sources": 179
+    },
+    {
+      "batch": "batch-010.json",
+      "files": [
+        {
+          "path": ".claude/skills/design/references/cip-deliverable-guide.md",
+          "note": "Full semantic read. Inventory of core identity, print/stationery/environment/apparel/vehicle/digital/event deliverables. Mostly out of Prismora web v1; ADA/production labels are requirements not compliance proof."
+        },
+        {
+          "path": ".claude/skills/design/references/cip-design.md",
+          "note": "Full semantic read. BM25 brief -> imagegen mockups using existing logo -> portable HTML workflow. Good asset context reuse, but provider/model/4K claims not verified and declared responsive is not browser-tested. Print/broad CIP scope exclude v1."
+        },
+        {
+          "path": ".claude/skills/design/references/cip-prompt-engineering.md",
+          "note": "Full semantic read. Role/brand/material/light/context prompt modifiers with negatives. Useful art-directing concrete scene parameters; mandatory photorealistic/8k wording not measured fidelity/resolution and should not constrain every asset."
+        },
+        {
+          "path": ".claude/skills/design/references/cip-style-guide.md",
+          "note": "Full semantic read. Eight industry/style/material/color/type mappings and color psychology table. Advisory vocabulary only; generic purple-tech/gold-luxury categorical defaults risk slop and cultural mismatch."
+        },
+        {
+          "path": ".claude/skills/design/references/design-routing.md",
+          "note": "Full semantic read. Task router, dependencies and minimal multi-skill workflows. Adopt mode routing and contextual references, not all-eight workflows or shadcn/Tailwind/provider assumptions. Listed file/script counts are descriptive not executable guarantees."
+        },
+        {
+          "path": ".claude/skills/design/references/icon-design.md",
+          "note": "Full semantic read. Fifteen icon styles, SVG currentColor/viewBox/clarity guidance and provider generation usage. Useful family/output contract. Always-title advice ignores decorative icon hiding; structured-output and multi-size consistency claims not secured by generator. Sanitize untrusted SVG before render."
+        },
+        {
+          "path": ".claude/skills/design/references/logo-color-psychology.md",
+          "note": "Full semantic read. Categorical color meanings, industry palettes/avoid lists and harmony. Reject as universal inference (healthcare red/black bans, appetite claims), culturally/contextually evidence-led palette selection preferred."
+        },
+        {
+          "path": ".claude/skills/design/references/logo-design.md",
+          "note": "Full semantic read. Catalog brief and opt-in external providers, white-background imperative, gallery optional. Preserve existing identity before generation; output resolution/vector/trademark/legal rights require actual checks, not vector-style prose."
+        },
+        {
+          "path": ".claude/skills/design/references/logo-prompt-engineering.md",
+          "note": "Full semantic read. Concrete brief, style/negative/variant Keep-vs-Change prompts, scalable silhouette/monochrome constraints. Adopt constraint preservation; generated raster is not vector or print-ready; HIPAA-appropriate aesthetics is unsupported regulatory framing."
+        },
+        {
+          "path": ".claude/skills/design/references/logo-style-guide.md",
+          "note": "Full semantic read. Logo-type vocabulary, style matrix and favicon/monochrome checklist. Useful forms/candidate comparison, not fixed category/color formula or copying cited brand marks."
+        },
+        {
+          "path": ".claude/skills/design/references/slides-copywriting-formulas.md",
+          "note": "Full semantic read. PAS/AIDA/FAB/BAB/urgency mapping and proof patterns. Use true audience evidence; do not invent numbers/testimonials/urgency from templates. Slides not primary web scope."
+        },
+        {
+          "path": ".claude/skills/design/references/slides-create.md",
+          "note": "Full semantic read. Only dispatcher to slides skill with argument placeholder; not the step-by-step guide claimed by adjacent reference."
+        },
+        {
+          "path": ".claude/skills/design/references/slides-html-template.md",
+          "note": "Full semantic read. Navigable responsive HTML deck/Chart.js and animation/background examples. Static hazards: overflow-hidden clips dense content; document-wide click/space/arrow advances even nested interactive controls; no aria button names/reduced motion/chart text equivalent. Screenshot-worthy template not journey-safe."
+        },
+        {
+          "path": ".claude/skills/design/references/slides-layout-patterns.md",
+          "note": "Full semantic read. Content-goal/layout/color/type selection and break-pattern rhythms; mostly common cards/grid/gradient motifs. One-third pattern-break prescriptions illustrative, not validated creative or engagement law."
+        },
+        {
+          "path": ".claude/skills/design/references/slides-strategies.md",
+          "note": "Full semantic read. Deck-purpose/audience/story/emotion sequencing. Adapt content hierarchy to job; proven/engagement-peak claims unmeasured; no fabricated traction or financial proof."
+        },
+        {
+          "path": ".claude/skills/design/references/slides.md",
+          "note": "Full semantic read. Routes references and declarative features/workflow. No verification runtime; claimed creation-guide link is only dispatcher."
+        },
+        {
+          "path": ".claude/skills/design/references/social-photos-design.md",
+          "note": "Full semantic read. Requirement -> multiple compositions -> brand/token integration -> exact-size export -> visual inspection/fix/report. Useful report and thumbnail-fit evidence loop; fixed sleeps/networkidle not asset-ready proof, no-sandbox flag not default-safe, retina Puppeteer-only statement inaccurate to Playwright capability. Static asset QA not application journey; imagegen explicitly separate."
+        }
+      ],
+      "remaining_unique_sources": 162
+    },
+    {
+      "batch": "batch-011.json",
+      "files": [
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/ArsenalSC-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2012 The Arsenal Project Authors (andrij.design@gmail.com). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/BigShoulders-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Boldonse-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2024 The Boldonse Project Authors (https://github.com/googlefonts/boldonse). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/CrimsonPro-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/DMMono-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/EricaOne-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright (c) 2011 by LatinoType Limitada (luciano@latinotype.com), \nwith Reserved Font Names \"Erica One\". OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/GeistMono-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Gloock-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/IBMPlexMono-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright \u00a9 2017 IBM Corp. with Reserved Font Name \"Plex\". OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/InstrumentSans-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Italiana-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright (c) 2011, Santiago Orozco (hi@typemade.mx), with Reserved Font Name \"Italiana\".. OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/JetBrainsMono-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Jura-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2019 The Jura Project Authors (https://github.com/ossobuffo/jura). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/LibreBaskerville-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) with Reserved Font Name Libre Baskerville.. OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Lora-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".. OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/NationalPark-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2025 The National Park Project Authors (https://github.com/benhoepner/National-Park). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Outfit-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/PixelifySans-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/PoiretOne-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright (c) 2011, Denis Masharov (denis.masharov@gmail.com). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/RedHatMono-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Silkscreen-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2001 The Silkscreen Project Authors (https://github.com/googlefonts/silkscreen). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/SmoochSans-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2016 The Smooch Sans Project Authors (https://github.com/googlefonts/smooch-sans). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/Tektur-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/WorkSans-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        },
+        {
+          "path": ".claude/skills/ui-styling/canvas-fonts/YoungSerif-OFL.txt",
+          "note": "Full semantic review via complete ArsenalSC OFL-1.1 base plus complete per-file unified diff (only copyright/reserved-name header changes). Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif). OFL permits use/embed/bundle with copyright/license preservation, no standalone sale, modified reserved-name restrictions and continued OFL for font software; document output not relicensed. Binary font metadata/visual glyph quality not inspected."
+        }
+      ],
+      "remaining_unique_sources": 135
+    },
+    {
+      "batch": "batch-012.json",
+      "files": [
+        {
+          "path": ".claude/skills/design/scripts/logo/core.py",
+          "note": "Full semantic read. Standalone older BM25 CSV search for style/palette/industry: no source quality calibration or freshness; substring routing and short-word filtering; zero-score excluded but no calibrated abstention. Silent missing CSV in helper and no result-limit validation. Advisory retrieval not design reasoning."
+        },
+        {
+          "path": ".claude/skills/design/scripts/logo/search.py",
+          "note": "Full semantic read. Formats field-truncated retrieval and aggregates two results per style/color/industry into a brief. Explicit constraints/real brand inspection absent; errors printed but normal CLI exit. Brief is catalog synthesis, not researched creative direction."
+        },
+        {
+          "path": ".claude/skills/design/scripts/cip/core.py",
+          "note": "Full semantic read. Similar older BM25 plus industry-first style brief. Key Deliverables splits whitespace and takes five tokens, fragmenting multiword deliverable names; default corporate minimal lookup when missing. Source provenance/relevance/confidence unmeasured."
+        },
+        {
+          "path": ".claude/skills/design/scripts/cip/search.py",
+          "note": "Full semantic read. CLI domains/all/brief/JSON plus formatter; missing CSV error path later direct count indexing can raise. Negative max not validated. Output evidence limited to retrieval, not delivered asset quality."
+        },
+        {
+          "path": ".claude/skills/design/scripts/cip/render-html.py",
+          "note": "Full semantic read. Globs PNGs, embeds full base64, filename-derived descriptive cards, fixed dark gradient responsive layout. Unescaped brand/industry/file title inserted into HTML/attributes; unsafe brand-derived path, overwrite/noatomic/noimage bounds/content signature. Palette classes unused and brief colors not applied; declared brand presentation not actual brand fidelity."
+        },
+        {
+          "path": ".claude/skills/design/scripts/logo/tests/test_generate.py",
+          "note": "Full semantic read. Mocked Atlas/MuAPI submit-once/poll sequencing, API key requirements/header separation, failed/missing/insecure-result URL cases, literal private-IP guard. Good mock contracts but no external invocation or actual output. Does not test attacker-controlled public polling origins receiving MuAPI key, DNS redirects or render fidelity; not executed."
+        }
+      ],
+      "remaining_unique_sources": 129
+    },
+    {
+      "batch": "batch-013.json",
+      "files": [
+        {
+          "path": "scripts/relevance_metrics.py",
+          "note": "Full semantic read. Precision/MRR/NDCG, split/sample minima, exact identity grades, finite [0,1] thresholds and locked cases. Strong version-bound retrieval regression, but manually judged corpus is not visual preference, conversion or journey success; designSystemCoherence only categorical expectations."
+        },
+        {
+          "path": "scripts/evaluate-relevance.py",
+          "note": "Full semantic read. Runtime/data and oracle/judgment SHA fingerprints, fixture identity uniqueness, split evaluation, global hard-negative abstention, category/style/pattern/color-mode coherence and failures diffs. Adopt independent benchmark/negative-case/source binding; no actual UI rendering, observed user outcome or novelty measurement. No execution."
+        },
+        {
+          "path": "scripts/generate-catalog-summary.py",
+          "note": "Full semantic read. Deterministic CSV/JSON counts, LF-normalized snapshot digests, review date/exclusion summary and checks against two READMEs. Useful provenance/metadata consistency; verifiedAt only supplied valid date, not independent current upstream verification. Nonatomic output; other README translations not count-checked."
+        },
+        {
+          "path": "scripts/refresh-icon-catalog.py",
+          "note": "Full semantic read. Pinned core+React versions, bounded JSON, exact schema/icons/count/category/aliases, real named imports matched client+SSR export lists, curated identities and atomic fsync replace. Strong input contract; supplied export files not executed/independently source-authenticated. Default package versions dated; metadata icon list not glyph visual quality."
+        },
+        {
+          "path": "scripts/refresh-google-fonts.py",
+          "note": "Full semantic read (lines1-340 then341-end). Explicit offline/live official input, bounded API response, exact metadata license exclusion coverage/date/axes/schema/overrides, family-set approval, deterministic normalization and lock+staging+incomplete marker after partial publish. Good safest catalog mechanism; metadata-revision is user string not git-authenticated, fail-closed licensed records distinct from real font-loading/language fit. No network/scripts executed."
+        },
+        {
+          "path": "scripts/validate-agent-guide.py",
+          "note": "Full semantic read. Text/count/platform/flag/query contract validation and three locked search subprocess examples. Stops guide drift and contradictory CLI docs, not real agent following instruction or rendered design quality. No execution."
+        },
+        {
+          "path": "scripts/validate-csv.py",
+          "note": "Full semantic read. Entire canonical CSV structural reader validates blank/duplicate headers and row width/blank rows. Structure only, not recommendation accuracy; reused concept in audit inventories with separate semantic statuses."
+        },
+        {
+          "path": "scripts/smoke-domains.sh",
+          "note": "Full semantic read. Registry-count lock, twelve focused search probes/override and diagnostic failure output. Checks nonempty retrieval, not instruction quality or frontend workflows. Explicit fail code despite suppressed subprocess stderr; not executed."
+        },
+        {
+          "path": "scripts/smoke-stacks.sh",
+          "note": "Full semantic read. Twenty-two registered stack count and focused nonempty search probes; strips CRLF. Actual stack startup/build/browser interactions absent, cannot market as tested framework support. Not executed."
+        },
+        {
+          "path": "scripts/sync-release-version.mjs",
+          "note": "Full semantic read. Regex preserves JSON formatting while mutating skill/Claude plugin/marketplace/CLI/lock versions. Version input unvalidated and replacement-string metacharacters can corrupt; multiple manifests sequential nonatomic, first-plugin-only regex despite all-item object mutation. Adapt parsed schema checked transaction, not this updater."
+        }
+      ],
+      "remaining_unique_sources": 119
+    },
+    {
+      "batch": "batch-014.json",
+      "files": [
+        {
+          "path": "stack/.claude/commands/design-plan.md",
+          "note": "Full semantic read. Catalog tokens before taste/one signature, explicit rationale. Demonstrably stale web-vitals domain not registered, query CLI argument order differs canonical immediate-query contract. Plan gate useful but data cannot decide what is correct by itself."
+        },
+        {
+          "path": "stack/.claude/commands/design-review.md",
+          "note": "Full semantic read. Real browser review, ranked severity, blockers/high fixes, explicitly labeled heuristic fallback. Strong evidence separation; subagent/browser tools Claude-specific and require host capability routing, no runtime proof here."
+        },
+        {
+          "path": "stack/.claude/settings.json",
+          "note": "Full semantic read. Enables all project MCP servers and broad Bash/browser/read permissions; reject importing broad permissions into Codex plugin. Tool presence does not confer authorization to mutate production."
+        },
+        {
+          "path": "stack/.github/workflows/design-review.yml",
+          "note": "Full semantic read. UI paths trigger dependencies+Chromium+two identical static audits, artifact upload and failing gate. Running audit twice expensive duplicate; index path placeholder no server startup/journey. No observed CI run, npm latest not lock reproducibility."
+        },
+        {
+          "path": "stack/.gitignore",
+          "note": "Full semantic read. Excludes dependencies/lockfiles/browser reports/secrets while retains worked example. Secret exclusions useful; lockfile exclusion weakens audit reproducibility."
+        },
+        {
+          "path": "stack/.mcp.json",
+          "note": "Full semantic read. Three npx latest project MCP servers Playwright/ChromeDevTools/shadcn; no version/hash pin and auto-enable safety concerns. Use host-existing capabilities, not hidden installation."
+        },
+        {
+          "path": "stack/docs/SETUP.md",
+          "note": "Full semantic read. Claude plugin/MCP setup, optional Figma/Magic and troubleshooting. Clearly ecosystem-specific; claimed key storage instructions should use local secrets not committed config. Verify actual runtime capabilities before adapting."
+        },
+        {
+          "path": "stack/docs/STACK.md",
+          "note": "Full semantic read. Knowledge + taste + browser + independent reviewer layered architecture. Useful separation; 84 style/99 UX/web-vitals dataset claims stale versus canonical current registry/counts. Data correctness vs taste distinction too categorical."
+        },
+        {
+          "path": "stack/docs/WORKFLOW.md",
+          "note": "Full semantic read. Plan/commit/build/see/review and pricing example real viewport/focus/toggle/fix evidence expectations. Adopt never-done-without-browser; illustrative scenario not actual executed evidence. Re-screenshot after every fix should target affected states not duplicate ceremonial passes."
+        },
+        {
+          "path": "stack/examples/juniper-audit/README.md",
+          "note": "Full semantic read. Documents purported prior real run, heuristic findings and scroll-reveal/fullpage screenshot limits; local HTTP serving vs production headline not verified by this audit. Key insight: evidence-ready state not arbitrary fullpage capture; console clean wording conflicts one404 entry."
+        },
+        {
+          "path": "stack/examples/juniper-audit/report.json",
+          "note": "Full semantic read. Committed artifact records six viewports, sampled focus, small targets, approximate contrast and one404. Source-provided evidence only, not our invocation or runtime check. No selectors/reproduction/actual journey assertions."
+        },
+        {
+          "path": "stack/examples/juniper-audit/report.md",
+          "note": "Full semantic read. Human-readable heuristic report with viewport screenshot links. Useful severity/finding structure; we have not visually inspected binary screenshots or reproduced live site."
+        },
+        {
+          "path": "stack/package.json",
+          "note": "Full semantic read. Private ESM Claude stack with Playwright caret1.49 Node18 script audit. No actual browser-test suite/server routes or packaging for Codex; MIT declaration matches root but not other file-local font rights."
+        },
+        {
+          "path": "stack/scripts/setup.sh",
+          "note": "Full semantic read. npm install, Chromium install and npx skill install, catches failures and prints done. Failed browser install indistinguishably described already-present/managed and final done despite missing skills; reject false-positive readiness and unpinned automatic installs. Not executed."
+        }
+      ],
+      "remaining_unique_sources": 105
+    },
+    {
+      "batch": "batch-015.json",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "note": "Full semantic read. Pins canonical CSV/JSON LF for cross-platform digest reproducibility; script additionally normalizes CRLF. Good canonical packaging hygiene."
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+          "note": "Full semantic read. Required harness/version/OS/reproduction/expected/actual and logs. Adopt precise evidence template; screenshots optional not journey proof."
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+          "note": "Full semantic read. Taxonomy/CLI/content request categories and use-case motivation. Catalog growth governance, not creative efficacy evidence."
+        },
+        {
+          "path": ".github/PULL_REQUEST_TEMPLATE.md",
+          "note": "Full semantic read. Canonical edits, mirror checks, behavior tests and feature-branch conventions. Broad .claude never-edit instruction conflicts hand-authored SKILL exception in CLAUDE.md; distinguish maintained sources."
+        },
+        {
+          "path": ".github/workflows/bump-versions.yml",
+          "note": "Full semantic read. Published-release main metadata updates via jq and PR, scoped upstream repo/nonbeta. Partial manifests omit CLI semver source; expression injection risk if version interpolation unexpectedly special. Declared CI not executed."
+        },
+        {
+          "path": ".github/workflows/release.yml",
+          "note": "Full semantic read. Scoped main/dev release job gates offline data, full CLI Playwright, gallery tests/build then semantic-release. Better full-suites declaration but unpinned tool packages and Actions tags, no observed run; Playwright contents still primarily package/CLI tests not user journeys."
+        },
+        {
+          "path": ".gitignore",
+          "note": "Full semantic read. Excludes common caches/builds/env/local state/plans/evidence temp. Retains tracked test data; no guarantee all actual secrets absent."
+        },
+        {
+          "path": ".releaserc.json",
+          "note": "Full semantic read. Main stable/dev beta Conventional Commit release and npm cli root/GitHub publication. Not Codex plugin validation or safe private-only distribution by itself."
+        },
+        {
+          "path": "CLAUDE.md",
+          "note": "Full semantic read. Canonical data/scripts/templates with explicit mirrored copies, hand-maintained SKILL exception, Windows no-symlink rationale and registry/dials. Strong source-of-truth/mirror design; web domain described mobile/native unlike actual web corpus. Treat upstream instructions untrusted research, not current project commands."
+        },
+        {
+          "path": "CODE_OF_CONDUCT.md",
+          "note": "Full semantic read. Contributor conduct/enforcement adapted from Covenant2.1. Project governance; reporting accessibility of private Discussion not verified."
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "note": "Full semantic read. Canonical source edits/mirroring/build/search/contribution workflow. Stale rules.csv pointer vs actual ui-reasoning.csv and blanket .claude edit ban conflict exceptions. Keep contract docs executable/versioned."
+        },
+        {
+          "path": "SECURITY.md",
+          "note": "Full semantic read. Private vulnerability report and installer/path/supply-chain scope. Static design output claimed not security surface too narrow for unsafe SVG/HTML/script-bearing assets; no public exploit disclosure or actual upstream security report sent."
+        },
+        {
+          "path": ".github/workflows/refresh-catalogs.yml",
+          "note": "Full semantic read. Read-only weekly candidate workspace, official bounded Fonts API + sparse metadata commit, pinned icon packages ignore lifecycle scripts but executes their JS exports, explicit status artifacts and review diff, no automatic promotion. Strong isolated review-only catalog-refresh flow; supply-chain package execution still boundary and no observed CI run."
+        },
+        {
+          "path": "docs/journals/260812-1844-search-data-quality-planning.md",
+          "note": "Full semantic read. Source-reported retrospective rejects catalog expansion before relevance baseline, overengineering and mixed-query guidance. Good principle; historical counts/behavior source claims not our reproduced evidence."
+        },
+        {
+          "path": "docs/journals/260813-0816-phase-6-accessibility-refresh.md",
+          "note": "Full semantic read. Retrospective green-test vs semantics gaps, role/claim/provenance regression additions. Numeric prior test/results reported by upstream, not current invocation or UI conformance."
+        },
+        {
+          "path": "docs/journals/260813-1622-phase-7-web-stack-freshness.md",
+          "note": "Full semantic read. Retrospective stale framework labels/removal contracts/query syntax and migration isolation. Adopt exact applicable major + removal regression rather than version-string updates; claimed latest releases not independently verified."
+        },
+        {
+          "path": "docs/journals/260813-1800-search-data-overhaul-completion.md",
+          "note": "Full semantic read. Reports prior148 Python/eightPlaywright tests, pinned fonts and provisional thresholds awaiting second human review. Important calibrated quality limitation; reported historic run not observed audit execution. All green remains retrieval/data/package not user-design superiority."
+        },
+        {
+          "path": "docs/\u4e09\u4e2a data-scripts-templates \u7684\u533a\u522b.md",
+          "note": "Full semantic read in Chinese. Explains canonical src, actual Windows-safe skill/bundle copies, hand-authored SKILL exception and synchronization check. Avoid triple manual maintenance; physical duplicates justified for packaging but Prismora may need smaller source set."
+        }
+      ],
+      "remaining_unique_sources": 87
+    },
+    {
+      "batch": "batch-016.json",
+      "files": [
+        {
+          "path": ".claude/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+          "note": "Full semantic read. Pytest temporary component aliases/detection, mocks install success/error/overwrite and dryrun/--all, pinned2.3.0 command. These are mock CLI contracts, not actual component install/build/accessibility or journey tests. No adversarial component flag/name/version cases; not executed."
+        },
+        {
+          "path": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+          "note": "Full semantic read. Generator shapes/content/customizations and filesystem force/cross-extension preservation plus stripped-output Node syntax parser regression. Emitted-output parsing stronger than object checks, but not real Tailwind compile/render/version integration. --force can create competing config intentionally; not executed."
+        },
+        {
+          "path": ".claude/skills/ui-styling/scripts/requirements.txt",
+          "note": "Full semantic read. Stdlib production, pytest dev dependency lowerbounds, Node18 and obsolete shadcn-ui CLI example. Not locked environment or installed capability proof."
+        },
+        {
+          "path": ".claude/skills/ui-styling/scripts/tests/requirements.txt",
+          "note": "Full semantic read. Three lower-bound pytest dependencies, version differs scripts root. Declarative only, no package installation."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/html-token-validator.py",
+          "note": "Full semantic read. Working-directory/upward root with override, lexical HTML import/color/font/var detector, project asset globs. Empty/missing directories report allpassed0/0, --fix unused, actual CSS variables loaded only --colors and never validates used-variable resolution. Hardcoded palette exceptions/external-nearby/comment/script skipping cause broad false negatives; no UI/token graph verification."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/slide-token-validator.py",
+          "note": "Full semantic read. Legacy argv subprocess wrapper delegates html validator and forwards exitcode. all-flags heuristic treats option values as files when choosing default type; unified validator handles most flags itself. No own verification."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/fetch-background.py",
+          "note": "Full semantic read. Despite header fetch/scrape claims no actual network: fixed Pexels URL first item by slide category, fallback manual search plus overlay. Unknown categories default hero, stock attribution-free-to-use claim not current rights/release verification. Token alias resolves one-hop, adds hex alpha suffix invalid for some tokenformats; generic palette fallbacks hide missing brand."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/slide_search_core.py",
+          "note": "Full semantic read. Older uncalibrated BM25 plus deterministic goal/type/emotion/layout/background mapping. Pattern-break previous-emotion membership ignores new emotion; fullbleed function claims neverconsecutive without prior state and positions1/3 etc mayconsecutive. Advisory rhythm must be reasoned against actual content not premium algorithm."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/search-slides.py",
+          "note": "Full semantic read. Formats retrieval plus contextual metadata/animation class, positive-count JSON/text. No max/position/total bounds and printederror returnszero. Concrete output vocabulary not real creative judgment or runtime tested deck."
+        },
+        {
+          "path": ".claude/skills/design-system/scripts/generate-slide.py",
+          "note": "Full semantic read (1-370,371-end). Escapes HTML data and bounded URL scheme, but fixedfonts/gradients/card grids, no responsive breakpoints or focus/reducedmotion; literal rgba/dimensions violate strict nohardcoded claim. Default fake traction/testimonial/thousandsusers can silently become false proof; placeholder titleCTAs# no real journey. Root from installed script unlike cwd validators, unknown slide type silentlyskipped; artifact generation only."
+        }
+      ],
+      "remaining_unique_sources": 77
+    },
+    {
+      "batch": "batch-017.json",
+      "files": [
+        {
+          "path": "gallery/.gitignore",
+          "note": "Full semantic source review. Caches/build/test outputs excluded; no installed runtime evidence."
+        },
+        {
+          "path": "gallery/app/globals.css",
+          "note": "Full semantic source review. Full read. Tailwind-v3 base gray/lightdark and scrollbar utility; aesthetic shell not a complete bespoke style."
+        },
+        {
+          "path": "gallery/app/layout.tsx",
+          "note": "Full semantic source review. Full read. Metadata claims67styles while canonical50active; Englishlang/theme hydration provider, no audit evidence."
+        },
+        {
+          "path": "gallery/app/page.tsx",
+          "note": "Full semantic source review. Full read. Server synchronous trusted local CSV parse -> GalleryGrid; no failure UI if missing/invalid CSV."
+        },
+        {
+          "path": "gallery/app/providers.tsx",
+          "note": "Full semantic source review. Full read. next-themes system default/class provider. Consumers compare theme rather than resolvedTheme, so systemdark mismatch possible."
+        },
+        {
+          "path": "gallery/package.json",
+          "note": "Full semantic source review. Full read. Private Next14 React18 Tailwind3, static unit render/parser tests only; no browser gallery journeys, old installed versions not refreshed by corpus current-framework guidance."
+        },
+        {
+          "path": "gallery/tsconfig.json",
+          "note": "Full semantic source review. Full read. Next bundlerstrict noemit type setup; no runtime verification."
+        },
+        {
+          "path": "gallery/tsconfig.test.json",
+          "note": "Full semantic source review. Full read. CommonJS build only selected lib/badge/filter tests, excludes interactive modal/showcase/search behaviors."
+        },
+        {
+          "path": "gallery/next-env.d.ts",
+          "note": "Full semantic source review. Full read. Next generated type reference notice; no execution."
+        },
+        {
+          "path": "gallery/next.config.js",
+          "note": "Full semantic source review. Full read. Empty default Next config, no special QA/image safeguards."
+        },
+        {
+          "path": "gallery/postcss.config.js",
+          "note": "Full semantic source review. Full read. Tailwind/autoprefixer declarations; no observed compile."
+        },
+        {
+          "path": "gallery/tailwind.config.ts",
+          "note": "Full semantic source review. Full read. App/component contentclassdark noextensions; no bespoke token theme."
+        },
+        {
+          "path": "gallery/lib/colorExtractor.ts",
+          "note": "Full semantic source review. Full read. Regex3/6hex and commaRGB extraction/dedup, not image color analysis; 8hex alpha and modernCSS unsupported."
+        },
+        {
+          "path": "gallery/lib/cssGenerator.ts",
+          "note": "Full semantic source review. Full read. Regex selected CSS properties and generic preview/gradient using colors with alpha appended. Commas in rgba/font/shadow truncate parsing; suffixing rgba invalid. isDark/colors unused in previewstyle. Not accurate reference rendering."
+        },
+        {
+          "path": "gallery/lib/filterStyles.ts",
+          "note": "Full semantic source review. Full read. Active default exact taxonomy + substring search/aliases; scope options dynamic. No semantic recommendation or typo model."
+        },
+        {
+          "path": "gallery/lib/parseStyles.test.ts",
+          "note": "Full semantic source review. Full read. Header/status/default-filter/multiline static tests; not runtime query/control states. Not executed."
+        },
+        {
+          "path": "gallery/lib/parseStyles.ts",
+          "note": "Full semantic source review. Full read. Quote/multiline reader explicit statuses, header keyed mapping and preview extraction. Unknown preferredMode cast unchecked, duplicateheaders/rowwidth/incompletefields not validated. Actual catalog globalvalidator separate."
+        },
+        {
+          "path": "gallery/lib/types.ts",
+          "note": "Full semantic source review. Full read. Taxonomy/role/status/preview typed contract; compile-time not external validation."
+        },
+        {
+          "path": "gallery/components/CodeSnippet.tsx",
+          "note": "Full semantic source review. Full read. Clipboardbutton hover-onlyopacity, ignores errors and timer not cleanup; no announced outcome. Browser failures invisible despite correct screenshot."
+        },
+        {
+          "path": "gallery/components/ColorPalette.tsx",
+          "note": "Full semantic source review. Full read. Eight colorbuttons with titles/focusring and clipboard state; errorsignored/timersno cleanup, hover-onlyfeedback; nesting parentstylecard click opens modal on copy."
+        },
+        {
+          "path": "gallery/components/DarkModeToggle.tsx",
+          "note": "Full semantic source review. Full read. Mounted hydration guard, labeled toggle. theme system !=dark so effective dark appears light logic; use resolvedTheme and actual click verification."
+        },
+        {
+          "path": "gallery/components/ExpandableSection.tsx",
+          "note": "Full semantic source review. Full read. Nativebutton toggles content but no aria-expanded/controls, parent cardclick bubbles modalopen; real browser would expose broken expandjourney."
+        },
+        {
+          "path": "gallery/components/FilterBar.tsx",
+          "note": "Full semantic source review. Full read. Named groups/nativebuttons aria-pressed/defaultrestore and count. Good selected-state semantics but not current browser proof; broad styles tiny targets."
+        },
+        {
+          "path": "gallery/components/GalleryGrid.tsx",
+          "note": "Full semantic source review. Full read. Filter/search/empty/reset/modal state, actualstatus options and memoizedsubset. Brandtext Antigravity Kit vs repository identity; stalefilter values remain acrossstatus switch. Only static tests, no endtoend."
+        },
+        {
+          "path": "gallery/components/InteractiveChecklist.tsx",
+          "note": "Full semantic source review. Full read. Controlled native checkbox labels and localcompletioncount, parses comma-beforebox. Manualchecked completion not actual verification, state not persisted; parent cardbubble conflict."
+        },
+        {
+          "path": "gallery/components/MetadataBadges.tsx",
+          "note": "Full semantic source review. Full read. Controlled cost/risk/support semantics with sr-only and unknown instead of WCAG/conversion conformance. Strong honest metadata; stringparse no trim and unsupportedcomplexity defaultsred. Not measured pagea11y."
+        },
+        {
+          "path": "gallery/components/SearchInput.tsx",
+          "note": "Full semantic source review. Full read. Debounced local/parentvalue; clearbutton does not cancel pendingtimer so query can reappear, no effectcleanup, inputonlyplaceholder and icon-onlyclear lacks label. Requires functional clear/unmount test."
+        },
+        {
+          "path": "gallery/components/PhoneMockup.tsx",
+          "note": "Full semantic source review. Full read. Fixed300pxwidth540height fakeiPhone frame/status/icons and overflow inner. Visual only, narrowmodal possibleoverflow and decorativeSVGsemantics omitted; not realresponsive deviceproof."
+        },
+        {
+          "path": "gallery/components/StyleCard.tsx",
+          "note": "Full semantic source review. Full read. Clickablediv opensmodal around multiple nested interactive copy/expand/checkbox/buttons. No keyboardactivation/role and bubbling makes controls openmodal; signaturegallery not journey-safe. Reactescapes CSVtext."
+        },
+        {
+          "path": "gallery/components/StyleDetailModal.tsx",
+          "note": "Full semantic source review. Full read. Escapelistener/scrolllock/backdropclose but no dialogrole/name/focustrap/inert/restore; bodyoverflow reset destroys priorvalue, systemtheme mismatch. Largefixedphone/palette styling no realtests."
+        },
+        {
+          "path": "gallery/components/StylePreview.tsx",
+          "note": "Full semantic source review. Full read. Genericcard skeleton with optionalCSSproperties/colorgradients, white textbutton maybecontrastfailure. Preview does not represent full style/content/jobs; homogeneous cards across styles."
+        },
+        {
+          "path": "gallery/components/metadata-badges.test.tsx",
+          "note": "Full semantic source review. Full read. StaticSSR markup asserts risk/cost/noconformance and named filtergroups/pressed. Useful semanticunitregression, not interaction/full browsera11y, excludedcontrolsuntested. Not executed."
+        },
+        {
+          "path": "gallery/components/UIControlsShowcase.tsx",
+          "note": "Full semantic source review. Full read. Interactive local toggles/range but buttonsdo nothing/navdivsdecorative, divcheckbox/radiounfocusable, togglesunlabeled/noaria state, inputfocusnone/unlabeled. Genericcolored samecontrols not real UIstyle fidelity; no reducedmotion. Concrete illustration of screenshot vs usablepage."
+        }
+      ],
+      "remaining_unique_sources": 44
+    },
+    {
+      "batch": "batch-018.json",
+      "files": [
+        {
+          "path": "cli/assets/templates/platforms/agent.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'antigravity', 'displayName': 'Antigravity / Generic Agent', 'installType': 'full', 'folderStructure': {'root': '.agents', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/augment.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'augment', 'displayName': 'Augment', 'installType': 'full', 'folderStructure': {'root': '.augment', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/claude.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'claude', 'displayName': 'Claude Code', 'installType': 'full', 'folderStructure': {'root': '.claude', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': True}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/codebuddy.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'codebuddy', 'displayName': 'CodeBuddy', 'installType': 'full', 'folderStructure': {'root': '.codebuddy', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/codewhale.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'codewhale', 'displayName': 'CodeWhale', 'installType': 'full', 'folderStructure': {'root': '.codewhale', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/continue.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'continue', 'displayName': 'Continue', 'installType': 'full', 'folderStructure': {'root': '.continue', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/copilot.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'copilot', 'displayName': 'GitHub Copilot', 'installType': 'full', 'folderStructure': {'root': '.github', 'skillPath': 'prompts', 'filename': 'ui-ux-pro-max.prompt.md', 'dataPath': 'prompts/ui-ux-pro-max'}, 'scriptPath': 'prompts/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Workflow'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/cursor.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'cursor', 'displayName': 'Cursor', 'installType': 'full', 'folderStructure': {'root': '.cursor', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/droid.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'droid', 'displayName': 'Droid (Factory)', 'installType': 'full', 'folderStructure': {'root': '.factory', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/gemini.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'gemini', 'displayName': 'Gemini CLI', 'installType': 'full', 'folderStructure': {'root': '.gemini', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/kilocode.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'kilocode', 'displayName': 'KiloCode', 'installType': 'full', 'folderStructure': {'root': '.kilocode', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/kiro.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'kiro', 'displayName': 'Kiro', 'installType': 'full', 'folderStructure': {'root': '.kiro', 'skillPath': 'steering/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'steering/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Workflow'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/opencode.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'opencode', 'displayName': 'OpenCode', 'installType': 'full', 'folderStructure': {'root': '.opencode', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/qoder.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'qoder', 'displayName': 'Qoder', 'installType': 'full', 'folderStructure': {'root': '.qoder', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/roocode.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'roocode', 'displayName': 'Roo Code', 'installType': 'full', 'folderStructure': {'root': '.roo', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Workflow'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/trae.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'trae', 'displayName': 'Trae', 'installType': 'full', 'folderStructure': {'root': '.trae', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/universal.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'universal', 'displayName': 'Universal / Agent Standard', 'installType': 'full', 'folderStructure': {'root': '.agents', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/warp.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'warp', 'displayName': 'Warp', 'installType': 'full', 'folderStructure': {'root': '.warp', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/windsurf.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'windsurf', 'displayName': 'Windsurf', 'installType': 'full', 'folderStructure': {'root': '.windsurf', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/assets/templates/platforms/zcode.json",
+          "note": "Full semantic review via complete claude.json base and complete zero-context unified diff (initial truncated full-context output repaired for every file). {'platform': 'zcode', 'displayName': 'ZCode', 'installType': 'full', 'folderStructure': {'root': '.zcode', 'skillPath': 'skills/ui-ux-pro-max', 'filename': 'SKILL.md'}, 'scriptPath': 'skills/ui-ux-pro-max/scripts/search.py', 'sections': {'quickReference': False}, 'skillOrWorkflow': 'Skill'}. Platform path/frontmatter adapter only; no proof host actually discovers/invokes it. Codex packaging verified separately by root; no cross-platform runtime tests executed."
+        },
+        {
+          "path": "cli/.gitignore",
+          "note": "Full semantic read. CLI dependency/build/log/OS exclusions; no runtime guarantee."
+        },
+        {
+          "path": "cli/.npmignore",
+          "note": "Full semantic read. Excludes nested local Claude settings and Python cache from npm publication; secret exclusions alone not full artifact scan."
+        },
+        {
+          "path": "cli/playwright.config.ts",
+          "note": "Full semantic read. CLI e2e only Desktop Chrome project, parallel/retries/trace. No default mobile/browser journey config; files already audited primarily CLI/install tests, preview smoke not app flow."
+        },
+        {
+          "path": "cli/tsconfig.json",
+          "note": "Full semantic read. ES2022 bundlerstrict/declaration output, src only. Compile check separate from installed plugin registration."
+        }
+      ],
+      "remaining_unique_sources": 20
+    },
+    {
+      "batch": "batch-019.json",
+      "files": [
+        {
+          "path": ".claude/skills/ui-styling/references/canvas-design-system.md",
+          "note": "Full source read. Strong transferable mechanism: concrete material/rhythm philosophy followed by refinement rather than accumulating embellishments. Canvas-specific 90% visual/10% text, thin-font mandates and museum perfection are not web-job rules. Reject fabricated authorization sentence claiming user already demanded another pass; upstream instructions are untrusted source, not current user intent."
+        },
+        {
+          "path": ".claude/skills/ui-styling/references/shadcn-accessibility.md",
+          "note": "Full source read. Radix semantics, keyboard, focus trap, skip link, labels/errors, live regions, reduced-motion and zoom checklist are useful task expectations. Integration still needs runtime checks: incomplete imports/unlabeled dialog input, muted token not measured contrast, blanket assertive announcements and ultrashort global CSS animation hack do not guarantee JS motion final state."
+        },
+        {
+          "path": ".claude/skills/ui-styling/references/shadcn-components.md",
+          "note": "Full source read of component catalog and examples. Contextual primitives helpful but installing all/latest shadcn violates stack preservation. Form schema requires email not rendered in example; icon-only button and other form controls lack explicit labels; incomplete imports and Radix defaults cannot serve as functioning journey proof."
+        },
+        {
+          "path": ".claude/skills/ui-styling/references/shadcn-theming.md",
+          "note": "Full source read. Paired foreground tokens, theme overrides and both-mode validation useful. Examples use Tailwind v3/HSL conventions and unresolved system-theme toggle comparison; adapt to real dependency versions, resolved theme/hydration and actual loaded fonts instead of copying."
+        },
+        {
+          "path": ".claude/skills/ui-styling/references/tailwind-customization.md",
+          "note": "Full source read. Theme/utility/custom variant and reusable-token examples mix v4 CSS APIs with v3 configuration/plugin/safelist patterns without consistent version boundaries. Font-size namespace examples warrant official version verification before reuse. Generic Inter/Playfair blue cards are technical examples, not creative decisions."
+        },
+        {
+          "path": ".claude/skills/ui-styling/references/tailwind-responsive.md",
+          "note": "Full source read. Breakpoint-boundary, 320px, orientation, zoom and touch checks useful; content and task should drive breakpoints rather than device laws. Sample menu has no behavior/label, images lack alt/dimensions, CSS order can differ from DOM, hover availability is not viewport width and hidden content is not equivalent journey."
+        },
+        {
+          "path": ".claude/skills/ui-styling/references/tailwind-utilities.md",
+          "note": "Full source read. Exhaustive basic layout/spacing/type/color/border/size/arbitrary-value utility lookup, no creative workflow or browser proof. Numeric defaults/rem-to-px assumptions are theme dependent; v3-era gradient/radius/shadow naming must be version checked. Cursor-pointer and opacity-hidden examples do not supply semantics or remove focusable controls."
+        }
+      ],
+      "remaining_unique_sources": 13
+    },
+    {
+      "batch": "batch-020.json",
+      "files": [
+        {
+          "path": ".claude/skills/ui-ux-pro-max/references/pro-rules.md",
+          "note": "Full source read. Explicitly native/mobile scope with contextual icon semantics, platform target units, measured both-theme pairs, interruption/error-summary/autofill checks; useful scope discrimination but not a web-only checklist. Canonical checklist says all targets >=44pt despite Android 48dp table and rules such as vector-only imagery/rhythm are contextual conventions, not guarantees."
+        },
+        {
+          "path": ".claude/skills/ui-ux-pro-max/references/quick-reference.md",
+          "note": "Full source read of ten category rule list. Useful explicit web 24 CSS px vs native target units, criterion levels, focus-not-obscured, accessible authentication, contextual live regions, cancel-replace motion final-state and error summary. Rigid 50-item virtualization threshold, only 1-2 animated elements, chart category LOW, toast 3-5 seconds, universal spring/direction/nav conventions need contextual exceptions and original source verification."
+        },
+        {
+          "path": "cli/assets/templates/base/quick-reference.md",
+          "note": "Fully reviewed base quick-reference plus complete zero-context diff (first diff untruncated). Rules identical apart from added Chinese scope/routing table and how-to section. Generated template duplicates broad checklist inline; priority table conflates 44px native/web and instantaneous 0ms states as anti-pattern contrary reduced-motion. This is adapter-content drift, not stronger design reasoning."
+        },
+        {
+          "path": "cli/assets/templates/base/skill-content.md",
+          "note": "Full source read in two bounded ranges after truncated combined diff. Placeholder rendering, Python no-auto-install fallback, task-specific query/retry and verified persistence/master overrides useful. Three deterministic dials bias variance to named Minimalism/Brutalism/Bento and motion to catalog snippets; C-end-only audience assumption and default Phosphor conflict stack/context. Native-specific sections scoped but inline duplication large; domain web actually native guidance. No real browser journey implementation."
+        }
+      ],
+      "remaining_unique_sources": 9
+    },
+    {
+      "batch": "batch-021.json",
+      "files": [
+        {
+          "path": "README.md",
+          "note": "Full 722-line source read in three bounded ranges. Marketing describes AI-powered reasoning engine but inspected implementation is deterministic BM25 plus category rules; five parallel searches diagram is not independent creative generation. Accurate catalog status/provenance refresh distinctions and historical inspiration-not-benchmark disclosure useful. README still instructs HTML/Tailwind default despite SKILL never assume stack; persistence examples omit explicit project root advised by skill. Premium-only claims conflict committed extra skill sources. Claude marketplaces are not Codex packaging evidence; commands not executed."
+        },
+        {
+          "path": "README.id.md",
+          "note": "Full 663-line Indonesian source read. Translated capability/install/refresh/release/troubleshooting coverage. Significant locale drift: OpenClaw install option absent current platform templates and project-less design-system/MASTER paths unlike canonical slugged generator; omits dry-run and zcode details. Same AI-powered/high-accuracy and premium asset marketing are not benchmark proof, and root MIT summary does not resolve per-file Apache/OFL."
+        },
+        {
+          "path": "README.ko.md",
+          "note": "Full 632-line Korean source read. Same translated retrieval/catalog/advisory mechanisms, correct slugged master hierarchy, but stale OpenClaw option and no zcode/dry-run; still hardcoded HTML+Tailwind default contrary stack-detection skill. No executable creative eval or browser journeys added by translation. Refresh candidates/manual promotion described consistently; claims read, not executed."
+        },
+        {
+          "path": "README.vi.md",
+          "note": "Full 645-line Vietnamese source read. Translated product/style/font/catalog/refresh/install coverage; slugged master paths consistent. zcode/dry-run and new historical-demo disclaimer absent, HTML/Tailwind default remains. Rendering/retention/trust benefits are marketing not observed success; translation does not expand test scope."
+        },
+        {
+          "path": "README.zh.md",
+          "note": "Full 658-line Chinese source read. Same tenets and catalog provenance, version-scoped stack search/manual refresh, slugged persistence and safe human-only installation guidance. Missing new zcode/dry-run additions and historical inspiration disclaimer; root MIT and premium distinctions oversimplify actual committed scopes. No extra creative/browser evidence."
+        }
+      ],
+      "remaining_unique_sources": 4
+    },
+    {
+      "batch": "batch-022.json",
+      "files": [
+        {
+          "path": "preview/xiaomaomi-app.html",
+          "note": "Full source read. Chinese cat-care mobile static clay/orange-token preview, accessible named header buttons, meaningful avatar and current nav state. No JS at all: notification/settings no action, feeding/play/health/nav links all #, feed dinner text promises click without control. Single 420px mock width, no env safe-area/reduced-motion rule; decorative glyphs not consistently hidden. Example is screenshot composition, not functioning app journey."
+        },
+        {
+          "path": "projects/healthcare-dashboard/index.html",
+          "note": "Full 458-line source read. Fixed 256px sidebar + ml-64 and four/three-column grids have no mobile breakpoints; charts responsive only inside desktop layout. Patient search, time-range buttons, view-all, notifications, sidebar # links and clickable-looking KPI/table/appointments have no handlers. Only real JS initializes two static Chart.js charts, no keyboard/table equivalent/error/reduced-motion JS settings. Unpinned Tailwind/Chart CDN. Demonstration data must not become real medical evidence; not upstream runtime tested."
+        },
+        {
+          "path": "projects/portfolio-dark/index.html",
+          "note": "Full 409-line source read. Blue/purple-glow, floating rounded nav and gradient placeholders instead of original image assets; anchor sections work structurally but project divs hover-only/no destination, social links # and Download CV links contact instead of download. Contact form has no backend/handler/action/required/feedback (default GET current URL can expose name/email/message query). No mobile nav replacement, no focus/scroll offsets or landmark main; CSS reduced-motion only. Useful negative benchmark, not best-in-class demonstration."
+        },
+        {
+          "path": "projects/saas-landing/index.html",
+          "note": "Full 345-line source read. Blue/orange rounded hero/features/three-tier-pricing template. CTA/pricing buttons inert (no JS handlers), Watch Demo #demo absent, mobile menu hidden without substitute, footer # links. Unsubstantiated 10K teams/99.9 SLA/50M/4.9/SOC2/brand trust/testimonial/80% ROI proof appear without fixture labels; never propagate to product. Fake logos rendered SVG text. Reduced-motion CSS and responsive grids do not prove journeys or contrast. Sample is visual layout, not application completion."
+        }
+      ],
+      "remaining_unique_sources": 0
+    }
+  ]
+}

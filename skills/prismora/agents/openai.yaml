@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prismora"
+  short_description: "Creative web design with interactive proof"
+  default_prompt: "Use $prismora for this task, preserving its scope and reporting actual evidence."
+policy:
+  allow_implicit_invocation: true

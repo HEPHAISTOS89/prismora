@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "admin imports a raw Store report and invalid files stay client-side",
+  "status": "passed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 412,
+    "height": 839
+  },
+  "source_files": [
+    {
+      "path": "e2e/authenticated-flows.spec.ts",
+      "sha256": "974a7c6f302668ea5f94e9f7c4bfdad7a4d50b7833826d6051453646a8c8ad29"
+    }
+  ],
+  "events": [
+    {
+      "type": "click",
+      "tag": "summary",
+      "role": null,
+      "name": "Import a Store reportUpload the unmodified Store report: Apple TSV/TXT or Google Earnings CSV, up to",
+      "key": null,
+      "at": 1791006139240
+    },
+    {
+      "type": "change",
+      "tag": "select",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006139277
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006139299
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006139306
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006139314
+    },
+    {
+      "type": "click",
+      "tag": "button",
+      "role": null,
+      "name": "Import report",
+      "key": null,
+      "at": 1791006140639
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006140652
+    },
+    {
+      "type": "click",
+      "tag": "button",
+      "role": null,
+      "name": "Import report",
+      "key": null,
+      "at": 1791006140830
+    },
+    {
+      "type": "change",
+      "tag": "select",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006140874
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006140889
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006140898
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006140907
+    },
+    {
+      "type": "click",
+      "tag": "button",
+      "role": null,
+      "name": "Import report",
+      "key": null,
+      "at": 1791006140932
+    },
+    {
+      "type": "click",
+      "tag": "summary",
+      "role": null,
+      "name": "Record and finalize Store settlementRequires exact bank or Store evidence. Amount and currency must ",
+      "key": null,
+      "at": 1791006141323
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006141345
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006141357
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006141366
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006141379
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006141380
+    },
+    {
+      "type": "click",
+      "tag": "button",
+      "role": null,
+      "name": "Record settlement",
+      "key": null,
+      "at": 1791006141407
+    }
+  ],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

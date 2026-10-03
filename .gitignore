@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+.prismora/runtime/
+.prismora/screenshots/
+.prismora/traces/
+playwright-report/
+test-results/
+dist/
+*.log

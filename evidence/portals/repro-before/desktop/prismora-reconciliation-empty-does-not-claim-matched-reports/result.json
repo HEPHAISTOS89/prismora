@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "Prismora reconciliation empty does not claim matched reports",
+  "status": "failed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "source_files": [
+    {
+      "path": "e2e/prismora-recovery.spec.ts",
+      "sha256": "6cbf7de276969d20e8b9d8f17930bba2c2a83b26288ceda31f162eab77598d04"
+    }
+  ],
+  "events": [],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prismora browser"
+  short_description: "Inspect rendered web components and complete real browser jo"
+  default_prompt: "Use $prismora-browser for this task, preserving its scope and reporting actual evidence."
+policy:
+  allow_implicit_invocation: false

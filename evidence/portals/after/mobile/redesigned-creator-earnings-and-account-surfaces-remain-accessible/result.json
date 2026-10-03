@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "redesigned creator earnings and account surfaces remain accessible",
+  "status": "passed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "source_files": [
+    {
+      "path": "e2e/redesign-surfaces.spec.ts",
+      "sha256": "5c9ce7308c0bd983664aa4afd39472b4bbedd47249e2df1968cec0f73aada497"
+    }
+  ],
+  "events": [],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

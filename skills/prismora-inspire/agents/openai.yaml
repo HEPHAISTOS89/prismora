@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prismora inspire"
+  short_description: "Research and analyze web references, inspect accessible brow"
+  default_prompt: "Use $prismora-inspire for this task, preserving its scope and reporting actual evidence."
+policy:
+  allow_implicit_invocation: false

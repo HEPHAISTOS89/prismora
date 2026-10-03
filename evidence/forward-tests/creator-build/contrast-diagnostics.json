@@ -1,0 +1,160 @@
+{
+  "method": "Rendered text nodes and solid ancestor backgrounds only; no claim for placeholders, pseudo-elements or alpha overlays",
+  "pairs": [
+    {
+      "foreground": "rgb(232, 243, 236)",
+      "background": [
+        22,
+        60,
+        50
+      ],
+      "ratio": 10.69,
+      "required": 4.5,
+      "example": "aside.lab-boundary"
+    },
+    {
+      "foreground": "rgb(21, 45, 41)",
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "ratio": 14.59,
+      "required": 3,
+      "example": "a.wordmark"
+    },
+    {
+      "foreground": "rgb(23, 107, 85)",
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "ratio": 6.42,
+      "required": 4.5,
+      "example": "span."
+    },
+    {
+      "foreground": "rgb(21, 45, 41)",
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "ratio": 14.59,
+      "required": 4.5,
+      "example": "button.button menu-button"
+    },
+    {
+      "foreground": "rgb(87, 105, 99)",
+      "background": [
+        243,
+        245,
+        241
+      ],
+      "ratio": 5.31,
+      "required": 4.5,
+      "example": "p.eyebrow"
+    },
+    {
+      "foreground": "rgb(21, 45, 41)",
+      "background": [
+        243,
+        245,
+        241
+      ],
+      "ratio": 13.3,
+      "required": 3,
+      "example": "h1."
+    },
+    {
+      "foreground": "rgb(21, 45, 41)",
+      "background": [
+        243,
+        245,
+        241
+      ],
+      "ratio": 13.3,
+      "required": 4.5,
+      "example": "strong."
+    },
+    {
+      "foreground": "rgb(87, 105, 99)",
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "ratio": 5.82,
+      "required": 4.5,
+      "example": "p.summary-label"
+    },
+    {
+      "foreground": "rgb(87, 105, 99)",
+      "background": [
+        242,
+        245,
+        242
+      ],
+      "ratio": 5.3,
+      "required": 4.5,
+      "example": "button.filter"
+    },
+    {
+      "foreground": "rgb(34, 97, 68)",
+      "background": [
+        237,
+        246,
+        240
+      ],
+      "ratio": 6.65,
+      "required": 4.5,
+      "example": "span.status verified"
+    },
+    {
+      "foreground": "rgb(133, 80, 20)",
+      "background": [
+        255,
+        245,
+        231
+      ],
+      "ratio": 6.17,
+      "required": 4.5,
+      "example": "span.status pending"
+    },
+    {
+      "foreground": "rgb(88, 99, 108)",
+      "background": [
+        239,
+        242,
+        244
+      ],
+      "ratio": 5.47,
+      "required": 4.5,
+      "example": "span.status unknown"
+    },
+    {
+      "foreground": "rgb(87, 105, 99)",
+      "background": [
+        250,
+        251,
+        248
+      ],
+      "ratio": 5.61,
+      "required": 4.5,
+      "example": "span."
+    },
+    {
+      "foreground": "rgb(255, 255, 255)",
+      "background": [
+        23,
+        107,
+        85
+      ],
+      "ratio": 6.42,
+      "required": 4.5,
+      "example": "button.button primary"
+    }
+  ],
+  "failures": []
+}

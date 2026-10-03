@@ -1,0 +1,1 @@
+{"name":"prismora-browser-tools","version":"0.1.0","private":true,"type":"module","scripts":{"test:browser":"node --test tests/browser/*.test.mjs"},"devDependencies":{"@playwright/test":"1.62.1","@axe-core/playwright":"4.13.0"}}

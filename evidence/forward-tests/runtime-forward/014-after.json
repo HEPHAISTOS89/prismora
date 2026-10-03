@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "kind": "dom-probe",
+  "captured_at": "2026-10-03T05:25:54.515Z",
+  "url": "http://127.0.0.1:4281/examples/asset-lab.html",
+  "diagnostic_notice": "Geometry and styles are observations, not aesthetic quality verdicts. No input values or auth storage exported. DOM labels may still contain private content; artifacts stay local.",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "devicePixelRatio": 1
+  },
+  "document": {
+    "width": 390,
+    "height": 2645,
+    "horizontalOverflow": false
+  },
+  "regions": [
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "PrismoraMenuThe approachTry the labPause motion",
+      "box": {
+        "x": 23.390625,
+        "y": -2,
+        "width": 343.21875,
+        "height": 82
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "main",
+      "role": null,
+      "id": "home",
+      "name": "A design language for agentic workMake theunexpected.Prove it works.From a rough intention to a considered experience. Original assets, purposeful motion, and a",
+      "box": {
+        "x": 23.390625,
+        "y": 80,
+        "width": 343.21875,
+        "height": 2455.171875
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "A design language for agentic workMake theunexpected.Prove it works.From a rough intention to a considered experience. Original assets, purposeful motion, and a",
+      "box": {
+        "x": 23.390625,
+        "y": 80,
+        "width": 343.21875,
+        "height": 1055.625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "approach",
+      "name": "One direction.Many capabilities.Choose the medium that serves the experience. Not every dashboard needs a sculpture. Not every landing page needs another grid o",
+      "box": {
+        "x": 23.390625,
+        "y": 1264.40625,
+        "width": 343.21875,
+        "height": 613.296875
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "lab",
+      "name": "Use the page.Not just the image.Open the dialog, switch a capability, pause the motion, and submit a brief. These are local interface interactions; no AI genera",
+      "box": {
+        "x": 23.390625,
+        "y": 1877.703125,
+        "width": 343.21875,
+        "height": 657.46875
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "id": null,
+      "name": "Prismora · Private design labGenerated imagery + editable HTML + observed interactions",
+      "box": {
+        "x": 23.390625,
+        "y": 2535.171875,
+        "width": 343.21875,
+        "height": 107.375
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "color": "rgb(85, 101, 104)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    }
+  ],
+  "controls": [
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Prismora home",
+      "box": {
+        "x": 23.390625,
+        "y": 15.296875,
+        "width": 137.265625,
+        "height": 46.390625
+      },
+      "style": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": "29px",
+        "fontWeight": "400",
+        "lineHeight": "46.4px",
+        "letterSpacing": "-1px",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "menu",
+      "name": "Menu",
+      "box": {
+        "x": 296.578125,
+        "y": 14.703125,
+        "width": 70.03125,
+        "height": 47.59375
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Explore the local lab ↗",
+      "box": {
+        "x": 23.390625,
+        "y": 499.921875,
+        "width": 209.078125,
+        "height": 54.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(35, 79, 85)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "contract-open",
+      "name": "See the evidence contract",
+      "box": {
+        "x": 23.390625,
+        "y": 577.3125,
+        "width": 161.890625,
+        "height": 47.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": true,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-create",
+      "name": "Create",
+      "box": {
+        "x": 23.390625,
+        "y": 1530.71875,
+        "width": 66.03125,
+        "height": 44.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-assets",
+      "name": "Assets",
+      "box": {
+        "x": 97.421875,
+        "y": 1530.71875,
+        "width": 66.015625,
+        "height": 44.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(85, 101, 104)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-animate",
+      "name": "Animate",
+      "box": {
+        "x": 171.4375,
+        "y": 1530.71875,
+        "width": 75.359375,
+        "height": 44.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(85, 101, 104)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-verify",
+      "name": "Verify",
+      "box": {
+        "x": 254.796875,
+        "y": 1530.71875,
+        "width": 59.015625,
+        "height": 44.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(85, 101, 104)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "div",
+      "role": "tabpanel",
+      "id": "capability-panel",
+      "name": "Understand the product. Choose a direction.A vague request is a starting point, not a reason to fall back to a template. Preserve the objective, rethink the com",
+      "box": {
+        "x": 23.390625,
+        "y": 1606.109375,
+        "width": 343.21875,
+        "height": 219.59375
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": null
+    },
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Try a short brief ↓",
+      "box": {
+        "x": 23.390625,
+        "y": 1805.109375,
+        "width": 108.40625,
+        "height": 16
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "inline",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "textarea",
+      "role": null,
+      "id": "brief",
+      "name": "",
+      "box": {
+        "x": 23.390625,
+        "y": 2200.40625,
+        "width": 343.21875,
+        "height": 130
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 39, 42)",
+        "backgroundColor": "rgb(251, 250, 245)",
+        "display": "inline-block",
+        "position": "static",
+        "overflowX": "auto",
+        "overflowY": "auto"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "textarea"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Capture local brief ↗",
+      "box": {
+        "x": 23.390625,
+        "y": 2355,
+        "width": 196.625,
+        "height": 54.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(35, 79, 85)",
+        "display": "inline-flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    }
+  ],
+  "overflow": [],
+  "truncated": {
+    "controls": false,
+    "regions": false,
+    "overflow": false,
+    "textLimit": 160
+  },
+  "counts": {
+    "controls": 12,
+    "regions": 6
+  },
+  "reducedMotion": false
+}

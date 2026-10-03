@@ -1,0 +1,1107 @@
+{
+  "schema_version": 1,
+  "kind": "journey",
+  "environment": {
+    "boundary": "local-fixture",
+    "base_url": "http://127.0.0.1:4281/"
+  },
+  "model_identity": {
+    "status": "not-applicable"
+  },
+  "created_at": "2026-10-03T05:54:46.286Z",
+  "coverage": {
+    "declared": [
+      "mobile390 commission ledger",
+      "filter/search/sort",
+      "pending evidence review",
+      "note rejection and recovery",
+      "session-only note retention",
+      "unknown amounts",
+      "empty/export-disabled",
+      "dialog close/Escape",
+      "menu-open",
+      "menu-escape"
+    ],
+    "excluded": [
+      "backend",
+      "payout",
+      "live verification",
+      "cross-browser"
+    ]
+  },
+  "artifact_root": "evidence/forward-tests/creator-build/journey-mobile390",
+  "steps": [
+    {
+      "id": "load-ledger",
+      "type": "goto",
+      "executed": true,
+      "status": "pass",
+      "action": "goto",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "001-before.json",
+        "001-after.json",
+        "001.png"
+      ]
+    },
+    {
+      "id": "verified-filter",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "002-before.json",
+        "002-after.json",
+        "002.png"
+      ]
+    },
+    {
+      "id": "search-specific-record",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "003-before.json",
+        "003-after.json",
+        "003.png"
+      ]
+    },
+    {
+      "id": "clear-search",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "004-before.json",
+        "004-after.json",
+        "004.png"
+      ]
+    },
+    {
+      "id": "amount-sort",
+      "type": "select",
+      "executed": true,
+      "status": "pass",
+      "action": "select",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "005-before.json",
+        "005-after.json",
+        "005.png"
+      ]
+    },
+    {
+      "id": "next-step-pending",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "006-before.json",
+        "006-after.json",
+        "006.png"
+      ]
+    },
+    {
+      "id": "review-pending-details",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "007-before.json",
+        "007-after.json",
+        "007.png"
+      ]
+    },
+    {
+      "id": "short-note",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "value",
+      "observation": "{\"type\":\"value\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "008-before.json",
+        "008-after.json",
+        "008.png"
+      ]
+    },
+    {
+      "id": "note-error",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "009-before.json",
+        "009-after.json",
+        "009.png"
+      ]
+    },
+    {
+      "id": "note-valid",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "value",
+      "observation": "{\"type\":\"value\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "010-before.json",
+        "010-after.json",
+        "010.png"
+      ]
+    },
+    {
+      "id": "note-save",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "011-before.json",
+        "011-after.json",
+        "011.png"
+      ]
+    },
+    {
+      "id": "note-does-not-verify",
+      "type": "assert",
+      "executed": true,
+      "status": "pass",
+      "action": "assert",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "012-before.json",
+        "012-after.json",
+        "012.png"
+      ]
+    },
+    {
+      "id": "close-details",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "013-before.json",
+        "013-after.json",
+        "013.png"
+      ]
+    },
+    {
+      "id": "reopen-note",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "containsText",
+      "observation": "{\"type\":\"containsText\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "014-before.json",
+        "014-after.json",
+        "014.png"
+      ]
+    },
+    {
+      "id": "escape-dialog",
+      "type": "press",
+      "executed": true,
+      "status": "pass",
+      "action": "press",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "015-before.json",
+        "015-after.json",
+        "015.png"
+      ]
+    },
+    {
+      "id": "unknown-filter",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "016-before.json",
+        "016-after.json",
+        "016.png"
+      ]
+    },
+    {
+      "id": "unknown-detail",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "containsText",
+      "observation": "{\"type\":\"containsText\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "017-before.json",
+        "017-after.json",
+        "017.png"
+      ]
+    },
+    {
+      "id": "unknown-close",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "018-before.json",
+        "018-after.json",
+        "018.png"
+      ]
+    },
+    {
+      "id": "empty-search",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "019-before.json",
+        "019-after.json",
+        "019.png"
+      ]
+    },
+    {
+      "id": "empty-export-disabled",
+      "type": "assert",
+      "executed": true,
+      "status": "pass",
+      "action": "assert",
+      "expected": "disabled",
+      "observation": "{\"type\":\"disabled\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "020-before.json",
+        "020-after.json",
+        "020.png"
+      ]
+    },
+    {
+      "id": "reset-filters",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "021-before.json",
+        "021-after.json",
+        "021.png"
+      ]
+    },
+    {
+      "id": "no-overflow",
+      "type": "assert",
+      "executed": true,
+      "status": "pass",
+      "action": "assert",
+      "expected": "no-horizontal-overflow",
+      "observation": "{\"type\":\"no-horizontal-overflow\",\"actual\":false}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "022-before.json",
+        "022-after.json",
+        "022.png"
+      ]
+    },
+    {
+      "id": "menu-open",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "023-before.json",
+        "023-after.json",
+        "023.png"
+      ]
+    },
+    {
+      "id": "menu-escape",
+      "type": "press",
+      "executed": true,
+      "status": "pass",
+      "action": "press",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "024-before.json",
+        "024-after.json",
+        "024.png"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "load-ledger",
+      "type": "goto",
+      "executed": true,
+      "status": "pass",
+      "action": "goto",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "001-before.json",
+        "001-after.json",
+        "001.png"
+      ]
+    },
+    {
+      "id": "verified-filter",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "002-before.json",
+        "002-after.json",
+        "002.png"
+      ]
+    },
+    {
+      "id": "search-specific-record",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "003-before.json",
+        "003-after.json",
+        "003.png"
+      ]
+    },
+    {
+      "id": "clear-search",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "004-before.json",
+        "004-after.json",
+        "004.png"
+      ]
+    },
+    {
+      "id": "amount-sort",
+      "type": "select",
+      "executed": true,
+      "status": "pass",
+      "action": "select",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "005-before.json",
+        "005-after.json",
+        "005.png"
+      ]
+    },
+    {
+      "id": "next-step-pending",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "006-before.json",
+        "006-after.json",
+        "006.png"
+      ]
+    },
+    {
+      "id": "review-pending-details",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "007-before.json",
+        "007-after.json",
+        "007.png"
+      ]
+    },
+    {
+      "id": "short-note",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "value",
+      "observation": "{\"type\":\"value\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "008-before.json",
+        "008-after.json",
+        "008.png"
+      ]
+    },
+    {
+      "id": "note-error",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "009-before.json",
+        "009-after.json",
+        "009.png"
+      ]
+    },
+    {
+      "id": "note-valid",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "value",
+      "observation": "{\"type\":\"value\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "010-before.json",
+        "010-after.json",
+        "010.png"
+      ]
+    },
+    {
+      "id": "note-save",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "011-before.json",
+        "011-after.json",
+        "011.png"
+      ]
+    },
+    {
+      "id": "note-does-not-verify",
+      "type": "assert",
+      "executed": true,
+      "status": "pass",
+      "action": "assert",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "012-before.json",
+        "012-after.json",
+        "012.png"
+      ]
+    },
+    {
+      "id": "close-details",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "013-before.json",
+        "013-after.json",
+        "013.png"
+      ]
+    },
+    {
+      "id": "reopen-note",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "containsText",
+      "observation": "{\"type\":\"containsText\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "014-before.json",
+        "014-after.json",
+        "014.png"
+      ]
+    },
+    {
+      "id": "escape-dialog",
+      "type": "press",
+      "executed": true,
+      "status": "pass",
+      "action": "press",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "015-before.json",
+        "015-after.json",
+        "015.png"
+      ]
+    },
+    {
+      "id": "unknown-filter",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "count",
+      "observation": "{\"type\":\"count\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "016-before.json",
+        "016-after.json",
+        "016.png"
+      ]
+    },
+    {
+      "id": "unknown-detail",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "containsText",
+      "observation": "{\"type\":\"containsText\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "017-before.json",
+        "017-after.json",
+        "017.png"
+      ]
+    },
+    {
+      "id": "unknown-close",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "018-before.json",
+        "018-after.json",
+        "018.png"
+      ]
+    },
+    {
+      "id": "empty-search",
+      "type": "fill",
+      "executed": true,
+      "status": "pass",
+      "action": "fill",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "019-before.json",
+        "019-after.json",
+        "019.png"
+      ]
+    },
+    {
+      "id": "empty-export-disabled",
+      "type": "assert",
+      "executed": true,
+      "status": "pass",
+      "action": "assert",
+      "expected": "disabled",
+      "observation": "{\"type\":\"disabled\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "020-before.json",
+        "020-after.json",
+        "020.png"
+      ]
+    },
+    {
+      "id": "reset-filters",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "text",
+      "observation": "{\"type\":\"text\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "021-before.json",
+        "021-after.json",
+        "021.png"
+      ]
+    },
+    {
+      "id": "no-overflow",
+      "type": "assert",
+      "executed": true,
+      "status": "pass",
+      "action": "assert",
+      "expected": "no-horizontal-overflow",
+      "observation": "{\"type\":\"no-horizontal-overflow\",\"actual\":false}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "022-before.json",
+        "022-after.json",
+        "022.png"
+      ]
+    },
+    {
+      "id": "menu-open",
+      "type": "click",
+      "executed": true,
+      "status": "pass",
+      "action": "click",
+      "expected": "visible",
+      "observation": "{\"type\":\"visible\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "023-before.json",
+        "023-after.json",
+        "023.png"
+      ]
+    },
+    {
+      "id": "menu-escape",
+      "type": "press",
+      "executed": true,
+      "status": "pass",
+      "action": "press",
+      "expected": "hidden",
+      "observation": "{\"type\":\"hidden\",\"matched\":true}",
+      "method": "browser-interaction",
+      "claim": "interaction",
+      "artifact_paths": [
+        "024-before.json",
+        "024-after.json",
+        "024.png"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "001-before.json",
+      "sha256": "d3b678e117260ddd69b77cd9a5c04fbed3f4112b2b1c509e14b5b8245f8e8693"
+    },
+    {
+      "path": "001-after.json",
+      "sha256": "774ffa20156d630e6266d3e836c0c30dabde90b5e70b424618c79f3fd3a85ff5"
+    },
+    {
+      "path": "001.png",
+      "sha256": "cedc5dcd00b0e8ae3cb96f7a8a513e2a262aedf4b2216c3958552dcc0914c22a"
+    },
+    {
+      "path": "002-before.json",
+      "sha256": "5fa12e2fa6b8c1df6f31c18ccbcc11a242caa22dd19aa184848376ac0ae21aa4"
+    },
+    {
+      "path": "002-after.json",
+      "sha256": "1af05e14d0a2830dcc93900acd54fd72ccf514db2ef1e058b18184ae396704c4"
+    },
+    {
+      "path": "002.png",
+      "sha256": "409859a3c2ccac90fcf1e52c5773f061d6a9d63d178f0a5355b0b201ef772331"
+    },
+    {
+      "path": "003-before.json",
+      "sha256": "e39cb540f901ed0f2497914218a6dfe189f64e88f418e256c5d2162320887fbf"
+    },
+    {
+      "path": "003-after.json",
+      "sha256": "846d735ee98b94148823aae6849b25dced6763050acee920424c72abf5cceb61"
+    },
+    {
+      "path": "003.png",
+      "sha256": "b69dc786da55b526ac3c17ae6ee306eba8ea981b2ecec9497cddb22003892a96"
+    },
+    {
+      "path": "004-before.json",
+      "sha256": "a80f3b42b78c06e6650c3af3f215cc9eb68c404a0e71240f80876936e1e066f2"
+    },
+    {
+      "path": "004-after.json",
+      "sha256": "1265216ba0476e732b645d87078b32c2085e9293152e63aec69993728f9dd4ad"
+    },
+    {
+      "path": "004.png",
+      "sha256": "c880978817cae213ee849e10ec8663254121aabf6e0cf46263d883094ed0f362"
+    },
+    {
+      "path": "005-before.json",
+      "sha256": "2b38a8ac21480c1a08f40d0c3e2fcab70b523d23613b300d1236798be82fa824"
+    },
+    {
+      "path": "005-after.json",
+      "sha256": "38116447991a047977ddea34f9d0264c0ea66221d04cf0755f75fb270346a2e7"
+    },
+    {
+      "path": "005.png",
+      "sha256": "cd8854c7194d798d3092b2f08cada263401d62e4a4d5dead912c3ebab390edaa"
+    },
+    {
+      "path": "006-before.json",
+      "sha256": "11a43e08a5606f81656371d7c47623236c0f168f79948c2bb619999536f0e2b6"
+    },
+    {
+      "path": "006-after.json",
+      "sha256": "6ccb29e1090d627b91b4d71fea30fa6472fdb0f0ccd44840700a945bafd1e7f8"
+    },
+    {
+      "path": "006.png",
+      "sha256": "532c4b6580da94b1c6967d118a4086593db025de4773c1587bc142f1eb86f212"
+    },
+    {
+      "path": "007-before.json",
+      "sha256": "adf4113526a67ff8f81f61bed99d8359567a8d72af6a094a4241fce166b97ff5"
+    },
+    {
+      "path": "007-after.json",
+      "sha256": "4b45e2d102c58a6ef468d85e70fb494c82b9bbb6e866949eec8a0be81853b601"
+    },
+    {
+      "path": "007.png",
+      "sha256": "5768b67d8788f2fded3e0ca06a90f1d6436a93b85a7a8446102890bc8f5594a0"
+    },
+    {
+      "path": "008-before.json",
+      "sha256": "27e371d1ffcc3adfc29649ae325fadcbcd2f71684c99f7b65762bf66e2f5ee1e"
+    },
+    {
+      "path": "008-after.json",
+      "sha256": "4f5d813654a89da600194f0ec5b791d82fad5fbd1ddd6c5a9998356e52a2f421"
+    },
+    {
+      "path": "008.png",
+      "sha256": "0dbcd6f93ca5afa5d926658b491c6113a5633905201b36d5a5946cfd3f466fc6"
+    },
+    {
+      "path": "009-before.json",
+      "sha256": "05ffdbeb5bc6b354a1f82141d017590e2a09dc95302c4ce1dfc58d76897bca82"
+    },
+    {
+      "path": "009-after.json",
+      "sha256": "95d0df74262586e370b33e2bfb779cf4dff031891e9241c60979c78eb31f81f0"
+    },
+    {
+      "path": "009.png",
+      "sha256": "23041b024b4ba8d0e2785d1e15fee4f9aa22543035a28817959a3bbb9bdd1aa7"
+    },
+    {
+      "path": "010-before.json",
+      "sha256": "87fe70c1c1991f1269ac1e85d9b7dd9475de0191d2f43ebec9f7ab04e372d091"
+    },
+    {
+      "path": "010-after.json",
+      "sha256": "1d5801409c47022a4a3ba12946c04ffad9ea702b1356a92dc4bfaf66d7ac76c1"
+    },
+    {
+      "path": "010.png",
+      "sha256": "a7e804a75e95b724d6e06a3997f79b0f86a39257727d67adfe1b560cce50f158"
+    },
+    {
+      "path": "011-before.json",
+      "sha256": "8b1a43a4f8a7f8591ae336ba0ef8432fbc905810267926322ecbbeca46509e77"
+    },
+    {
+      "path": "011-after.json",
+      "sha256": "f019c44774e73a8ac2a03ad5ec44ca3db0bf708a8d6b6e5850c42802a9a03e97"
+    },
+    {
+      "path": "011.png",
+      "sha256": "5deeabb9580d52fc3e5d710516ad12660f9e42a50825612d23175e96a94e1aca"
+    },
+    {
+      "path": "012-before.json",
+      "sha256": "62fa76c80d0cc7a47696b2941fbb60ae071e3ac059720704ec85ecdbf6d50cdc"
+    },
+    {
+      "path": "012-after.json",
+      "sha256": "e88a6587bf28f785cd661ed168b516de8ae66a2bf40072d594d2a1cc8ad4c2ba"
+    },
+    {
+      "path": "012.png",
+      "sha256": "5deeabb9580d52fc3e5d710516ad12660f9e42a50825612d23175e96a94e1aca"
+    },
+    {
+      "path": "013-before.json",
+      "sha256": "309a2b8f8141255e244b71ae5be391673b2835a337bee5494829a5487fc2bd1c"
+    },
+    {
+      "path": "013-after.json",
+      "sha256": "062128dd588d7c94efe3bb5b633feb56a0629bf81fdd3e60eaf60aa621524af2"
+    },
+    {
+      "path": "013.png",
+      "sha256": "532c4b6580da94b1c6967d118a4086593db025de4773c1587bc142f1eb86f212"
+    },
+    {
+      "path": "014-before.json",
+      "sha256": "c53e5d2588d28f46145850bb59dc2205fb619efc706c2f387fd8cdc16cfba0a6"
+    },
+    {
+      "path": "014-after.json",
+      "sha256": "0c6f3dfef8a760b1b85248db4f6a7f98f71da780bd5ddfb502c468232729ee55"
+    },
+    {
+      "path": "014.png",
+      "sha256": "0e39903211ce86d224e7e7d59e1432484b48ae40b099c3676d5fdccbd0795945"
+    },
+    {
+      "path": "015-before.json",
+      "sha256": "23228c7cb7c211ea9bed8c89bd71d4b00cc8722b87247c48122b170ba19444bc"
+    },
+    {
+      "path": "015-after.json",
+      "sha256": "7e80d3d7d7522d4cac42db4f7fcd5a1cc664801f94e134b185c074f941ff96b2"
+    },
+    {
+      "path": "015.png",
+      "sha256": "385380fdb2abb8442e2a54d6817fdc5ba81aaa29b017e807fc12a4b851531c2f"
+    },
+    {
+      "path": "016-before.json",
+      "sha256": "9561ed247b94902a3ac42baab49d0dcb8ec080cadc94e20d6218b28218703172"
+    },
+    {
+      "path": "016-after.json",
+      "sha256": "72febb2cc88e351b3dc36dfe0589554a4fdd8978d50d11eedd0c397995adc860"
+    },
+    {
+      "path": "016.png",
+      "sha256": "dfde8150f3c7bde721cf453890fe15beae502d7ea7c951b46fef2d3fa6361ba9"
+    },
+    {
+      "path": "017-before.json",
+      "sha256": "072a80cc9461115c209c111f47d4bc7f67b4622fcf021e71b34295c626441b16"
+    },
+    {
+      "path": "017-after.json",
+      "sha256": "b723440ce2778fd17ba90fd255b4564ebe9e988884d0de008a152605464985d0"
+    },
+    {
+      "path": "017.png",
+      "sha256": "1ce5c471644a6820cb8885c27cea3c3ddc3acd991d143a8f8b53e249fa7dd85a"
+    },
+    {
+      "path": "018-before.json",
+      "sha256": "f51a0fc4e0041ba1aae6786df83b21cf47d94a585eb1c1d23d1c537f1cec992a"
+    },
+    {
+      "path": "018-after.json",
+      "sha256": "33d7905be9225da1eee8bebb74c34be051f2eec22e10510781da67b3a2dbced0"
+    },
+    {
+      "path": "018.png",
+      "sha256": "dfde8150f3c7bde721cf453890fe15beae502d7ea7c951b46fef2d3fa6361ba9"
+    },
+    {
+      "path": "019-before.json",
+      "sha256": "2e6ddc7ce58475a85415034e7cb36430b9fb40c82d111babc09fde50faa3a85a"
+    },
+    {
+      "path": "019-after.json",
+      "sha256": "f8f1d78eadad336065f6abec68c4142e3fe9915e3b75d51435ee7465468612b0"
+    },
+    {
+      "path": "019.png",
+      "sha256": "b09946d134af1ed17bef207317730a3ab3ce6415dc329a529e0c2adb475cfd8d"
+    },
+    {
+      "path": "020-before.json",
+      "sha256": "061dd5775dc24ede5f54c183dd3259fa100d7d4221aaa1480279d2263a5fe673"
+    },
+    {
+      "path": "020-after.json",
+      "sha256": "a49f3d4eab08c9c3b790245df5b4e324b17385be01003b73cc1e1ba4424ad2ad"
+    },
+    {
+      "path": "020.png",
+      "sha256": "b09946d134af1ed17bef207317730a3ab3ce6415dc329a529e0c2adb475cfd8d"
+    },
+    {
+      "path": "021-before.json",
+      "sha256": "baddeb17a91f640875de485caf02c4b8699bdca2c06d0a09e898ce8fbdcd9e42"
+    },
+    {
+      "path": "021-after.json",
+      "sha256": "6158bff13a8ee59a269e19f3353f1aa1230d23c419842df02c3422099c1ad1de"
+    },
+    {
+      "path": "021.png",
+      "sha256": "11fe23e7076e7bcffa337b929cbff170765d59b3d149eba1f8257558e623ec55"
+    },
+    {
+      "path": "022-before.json",
+      "sha256": "d5d0bdbc97224cda4c82e86aa0edb9ebe419be39c671af083fca22e86311e218"
+    },
+    {
+      "path": "022-after.json",
+      "sha256": "8956950505347bbc68c89b011b12893aadcc43600b38038d3361689a26e6ed89"
+    },
+    {
+      "path": "022.png",
+      "sha256": "11fe23e7076e7bcffa337b929cbff170765d59b3d149eba1f8257558e623ec55"
+    },
+    {
+      "path": "023-before.json",
+      "sha256": "b218ea69e59f9ed41b75c1e99f246a9bbb80247635ac2a18c9f2ead0608e61c5"
+    },
+    {
+      "path": "023-after.json",
+      "sha256": "c9f42e09c82bfbbd1036ef877807c9cfbd75d407690f017c4a0146d13bb63a92"
+    },
+    {
+      "path": "023.png",
+      "sha256": "4147bf9d195570befd369a593f3fa90cb7644b39f88e19eb4cd1982d4fd88a61"
+    },
+    {
+      "path": "024-before.json",
+      "sha256": "8304cef4d962392f301f4cfc55cd2065ee51f50092642e4d8ff9f1855f9dd91c"
+    },
+    {
+      "path": "024-after.json",
+      "sha256": "c829d7b146d39169ca76e10fd2d7bb191145df0f904a8593807b4555f35cbf5e"
+    },
+    {
+      "path": "024.png",
+      "sha256": "834591164d873b6d63cf8ae224b04c08e11a8fc57e84b450197867c50fb0c625"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "examples/creator-workspace-lab.html",
+      "sha256": "1f6a11a382c834b899efc5037497979d6387fd82902355d9afc21eb0a5e9e110"
+    }
+  ],
+  "network": [],
+  "consoleErrors": [],
+  "httpErrors": [],
+  "fatal": null,
+  "status": "pass",
+  "notice": "Browser assertions prove only declared local coverage. No production or exact image model proof."
+}

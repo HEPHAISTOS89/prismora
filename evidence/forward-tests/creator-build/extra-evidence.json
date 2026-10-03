@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "kind": "journey",
+  "environment": {
+    "boundary": "local-fixture",
+    "base_url": "http://127.0.0.1:4281/examples/creator-workspace-lab.html"
+  },
+  "model_identity": {
+    "status": "not-applicable"
+  },
+  "coverage": {
+    "declared": [
+      "keyboard-route",
+      "all-record-details",
+      "csv-pending",
+      "csv-unknown",
+      "reload-clears-notes",
+      "mobile-navigation-destinations"
+    ],
+    "excluded": [
+      "production",
+      "persistentdata",
+      "hardwaretouch",
+      "allaccessibility"
+    ]
+  },
+  "artifact_root": "evidence/forward-tests/creator-build",
+  "source_files": [
+    {
+      "path": "examples/creator-workspace-lab.html",
+      "sha256": "1f6a11a382c834b899efc5037497979d6387fd82902355d9afc21eb0a5e9e110"
+    }
+  ],
+  "steps": [
+    {
+      "id": "keyboard-route",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Use Tab from document to wordmark then navigation",
+      "expected": "Focusable controls in meaningful reading order",
+      "observation": "Keyboard Tab focused wordmark,then Commissions",
+      "artifact_paths": [
+        "keyboard-route-probe.json",
+        "keyboard-route.png"
+      ]
+    },
+    {
+      "id": "all-record-details",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Review each of five synthetic records",
+      "expected": "Dialog identity/status match the selected ledger record",
+      "observation": "All5 identifiers/statuses correct; Escape focus restored every time",
+      "artifact_paths": [
+        "all-record-details-probe.json",
+        "all-record-details.png"
+      ]
+    },
+    {
+      "id": "csv-pending",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Filter pending and export visible CSV",
+      "expected": "Downloaded file contains only2 pending rows,USD numeric values",
+      "observation": "Downloaded2 pending records,18.00 and16.20,commission_usd column",
+      "artifact_paths": [
+        "csv-pending-probe.json",
+        "csv-pending.png"
+      ]
+    },
+    {
+      "id": "csv-unknown",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Filter unknown and export visible CSV",
+      "expected": "Unknown amount blank,not0.00",
+      "observation": "Unknown amount exported blank; record status unknown",
+      "artifact_paths": [
+        "csv-unknown-probe.json",
+        "csv-unknown.png"
+      ]
+    },
+    {
+      "id": "reload-clears-notes",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Save a sample note then reload and reopen record",
+      "expected": "Session-only note disappears,record remainspending",
+      "observation": "Reload clears note; sample evidence status unchanged",
+      "artifact_paths": [
+        "reload-clears-notes-probe.json",
+        "reload-clears-notes.png"
+      ]
+    },
+    {
+      "id": "mobile-navigation-destinations",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Resize390,openmenu,clickeachnavigationdestination",
+      "expected": "Menu closes and corresponding hash reached",
+      "observation": "All3 mobile links close nav and reach intended section",
+      "artifact_paths": [
+        "mobile-navigation-destinations-probe.json",
+        "mobile-navigation-destinations.png"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "keyboard-route-probe.json",
+      "sha256": "ff05fd9363616fd30517d2a520e5dc322ffc9956c63865a951cf053d2332f3dc"
+    },
+    {
+      "path": "keyboard-route.png",
+      "sha256": "749d9fa8f37e8db738b8e9591e1c414813224c5f2aeaf657cd4518b580c55e49"
+    },
+    {
+      "path": "all-record-details-probe.json",
+      "sha256": "57e82edae94501b8849e63b6262824ca3d4128d81ce293a6e509fc27a1757f81"
+    },
+    {
+      "path": "all-record-details.png",
+      "sha256": "b8361f5a85ffa0420bbe05d43dc5d2924da725ea90f365df328aadbae11275c5"
+    },
+    {
+      "path": "pending-export.csv",
+      "sha256": "e9077bc2725e0b879fa9c35eb92c787dd364b111d07b2ffd3648e2cd2f6df880"
+    },
+    {
+      "path": "csv-pending-probe.json",
+      "sha256": "c78372ee9a9473c9e4404ae2c7c8f80d4191f60b1893d9237595f94104a15f23"
+    },
+    {
+      "path": "csv-pending.png",
+      "sha256": "af4bc1cc438512181d540750c0c48f71b6905cb7af1bde407987c6a8cda415ed"
+    },
+    {
+      "path": "unknown-export.csv",
+      "sha256": "fbb142e9c8f540b404b12773450f619accbbf67d98ee39ba67f574176cb2c686"
+    },
+    {
+      "path": "csv-unknown-probe.json",
+      "sha256": "ba3d34f7ac019989739eb4626a9e35687691c701d52265b797e2579f48e261d8"
+    },
+    {
+      "path": "csv-unknown.png",
+      "sha256": "fc58efe8beedd357ece3c95dbb76dd9597647dacd54b18e5c40ac0a2c89fb1a2"
+    },
+    {
+      "path": "reload-clears-notes-probe.json",
+      "sha256": "a0c80103cdbe76d57da599499ce99664fdb090bf3abb31f43aecdd5a05204891"
+    },
+    {
+      "path": "reload-clears-notes.png",
+      "sha256": "09a3a3dde26bdd1e984d88b347be153375a572e6c73ee541dcb5baf427db7684"
+    },
+    {
+      "path": "mobile-navigation-destinations-probe.json",
+      "sha256": "f6401a12d1cb6be7f6e3479741c5908d0f35d668473d8692b7c315fbc3593d28"
+    },
+    {
+      "path": "mobile-navigation-destinations.png",
+      "sha256": "cedc5dcd00b0e8ae3cb96f7a8a513e2a262aedf4b2216c3958552dcc0914c22a"
+    },
+    {
+      "path": "accessibility.json",
+      "sha256": "5e2e098f5969ab1b1558b6cffa16e203563c79be1a895a073ed33b3afe6f6915"
+    },
+    {
+      "path": "extra-interaction-log.json",
+      "sha256": "52dc9aac0a5706e63902be06c328ba3993abad0e9e8ec31f8890f65db44ac74d"
+    }
+  ],
+  "status": "pass"
+}

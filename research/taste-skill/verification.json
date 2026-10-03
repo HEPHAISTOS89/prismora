@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "kind": "audit-verification",
+  "commit": "ce26fc25c0e5e8cab638f883de62d9a86ee5e45b",
+  "tracked_file_set_matches": true,
+  "source_sha256_matches": true,
+  "all_inventory_statuses_resolved_with_coverage": true,
+  "plugin_json_parses": true,
+  "skill_frontmatter_count": 13,
+  "skill_names": {
+    "design-taste-frontend-v1": {
+      "path": "skills/taste-skill-v1/SKILL.md",
+      "lines": 226,
+      "description_bytes": 254
+    },
+    "gpt-taste": {
+      "path": "skills/gpt-tasteskill/SKILL.md",
+      "lines": 74,
+      "description_bytes": 312
+    },
+    "stitch-design-taste": {
+      "path": "skills/stitch-skill/SKILL.md",
+      "lines": 184,
+      "description_bytes": 259
+    },
+    "full-output-enforcement": {
+      "path": "skills/output-skill/SKILL.md",
+      "lines": 49,
+      "description_bytes": 203
+    },
+    "image-to-code": {
+      "path": "skills/image-to-code-skill/SKILL.md",
+      "lines": 1228,
+      "description_bytes": 555
+    },
+    "imagegen-frontend-mobile": {
+      "path": "skills/imagegen-frontend-mobile/SKILL.md",
+      "lines": 1465,
+      "description_bytes": 638
+    },
+    "imagegen-frontend-web": {
+      "path": "skills/imagegen-frontend-web/SKILL.md",
+      "lines": 987,
+      "description_bytes": 663
+    },
+    "minimalist-ui": {
+      "path": "skills/minimalist-skill/SKILL.md",
+      "lines": 85,
+      "description_bytes": 145
+    },
+    "design-taste-frontend": {
+      "path": "skills/taste-skill/SKILL.md",
+      "lines": 1206,
+      "description_bytes": 269
+    },
+    "industrial-brutalist-ui": {
+      "path": "skills/brutalist-skill/SKILL.md",
+      "lines": 92,
+      "description_bytes": 286
+    },
+    "redesign-existing-projects": {
+      "path": "skills/redesign-skill/SKILL.md",
+      "lines": 178,
+      "description_bytes": 225
+    },
+    "brandkit": {
+      "path": "skills/brandkit/SKILL.md",
+      "lines": 798,
+      "description_bytes": 464
+    },
+    "high-end-visual-design": {
+      "path": "skills/soft-skill/SKILL.md",
+      "lines": 98,
+      "description_bytes": 234
+    }
+  },
+  "license_paths": [
+    "LICENSE"
+  ],
+  "source_clean": true,
+  "upstream_code_executed": false,
+  "source_runtime_effectiveness_proven": false,
+  "report_sha256": "a2ff30c1f3c7b2c425deed74b337785d76b69943abb8df369fe8d3dd4e73bfc1",
+  "inventory_sha256": "05c6ceac2c282d82eb8a161f2b26f1fc8b6f2f397c539c4bedfca4abe7e6856d"
+}

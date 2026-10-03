@@ -1,0 +1,19 @@
+{
+  "name": "prismora-private",
+  "interface": {
+    "displayName": "Prismora private lab"
+  },
+  "plugins": [
+    {
+      "name": "prismora",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

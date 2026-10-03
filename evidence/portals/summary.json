@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "portal-evaluation",
+  "status": "pass",
+  "boundary": "local-mock",
+  "production_mutated": false,
+  "baseline_original": "/Users/hephaistos/Documents/Codex/2026-09-09/ok-ce-qui-se-passe-c/protlycreatorweb",
+  "original_head": "96004c548775cb044adedc41eec367b26e24b01e",
+  "original_status": "",
+  "baseline_initial": {
+    "passed": 17,
+    "failed": 11
+  },
+  "repro_before": {
+    "failed": 2,
+    "reason": "Error and empty state both incorrectly rendered Reports are matched, actual failing browser assertions saved"
+  },
+  "final": {
+    "startTime": "2026-10-03T05:41:53.091Z",
+    "duration": 43488.124,
+    "expected": 32,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "unit": {
+    "passed": 212,
+    "failed": 0,
+    "exit": 0
+  },
+  "lint_exit": 0,
+  "typecheck_exit": 0,
+  "declared_surface_groups": {
+    "admin": 12,
+    "creator": 7,
+    "login_compositions": 2
+  },
+  "viewports": [
+    {
+      "width": 1505,
+      "height": 1045
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "limitations": [
+    "Mock MFA/membership and financial endpoints, not live authentication/Store/backend proof",
+    "19 product surfaces inspected in two viewport states, not every state/control combination",
+    "Utility routes not all exercised: auth callbacks, email-changed, unauthorized, real MFA challenge",
+    "Automated axe zero findings does not establish full accessibility",
+    "No latency/device/network/browser-matrix/performance certification",
+    "No skill-on/off or human preference superiority benchmark"
+  ],
+  "repair": "Next action differentiates loading, unavailable, empty, no-filter-result and visible matched/unmatched; real retry recovery verified. Safety guard not weakened. Test fixture/RPC drift corrected separately."
+}

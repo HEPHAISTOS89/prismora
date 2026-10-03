@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "unknown paths show a safe recovery screen",
+  "status": "passed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 412,
+    "height": 839
+  },
+  "source_files": [
+    {
+      "path": "e2e/public-pages.spec.ts",
+      "sha256": "8f0650629c3786635b97c59f07374371c55aa166d8b9aa70a399f553bf410cc5"
+    }
+  ],
+  "events": [],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

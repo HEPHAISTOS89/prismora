@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "dom-probe",
+  "captured_at": "2026-10-03T05:51:39.760Z",
+  "url": "about:blank",
+  "diagnostic_notice": "Geometry and styles are observations, not aesthetic quality verdicts. No input values or auth storage exported. DOM labels may still contain private content; artifacts stay local.",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "devicePixelRatio": 1
+  },
+  "document": {
+    "width": 390,
+    "height": 844,
+    "horizontalOverflow": false
+  },
+  "regions": [],
+  "controls": [],
+  "overflow": [],
+  "truncated": {
+    "controls": false,
+    "regions": false,
+    "overflow": false,
+    "textLimit": 160
+  },
+  "counts": {
+    "controls": 0,
+    "regions": 0
+  },
+  "reducedMotion": true
+}

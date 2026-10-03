@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "admin overview stays focused and responsive",
+  "status": "passed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "source_files": [
+    {
+      "path": "e2e/authenticated-flows.spec.ts",
+      "sha256": "974a7c6f302668ea5f94e9f7c4bfdad7a4d50b7833826d6051453646a8c8ad29"
+    }
+  ],
+  "events": [],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

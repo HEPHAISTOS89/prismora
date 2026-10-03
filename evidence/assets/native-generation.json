@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "kind": "asset",
+  "path": "assets/optical-prism-v1.png",
+  "sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+  "provider": "native image_gen.imagegen",
+  "requested_model": "image 2.5 (user desired)",
+  "reported_model": null,
+  "generation_result": "exec-866ec942-073d-4525-a445-6fbc44bef69d.png returned by native tool",
+  "role": "independently animated optical sculpture foreground for Prismora local lab",
+  "width": 1240,
+  "height": 1268,
+  "alpha": true,
+  "inspected": true,
+  "inspection": "Viewed native returned image; coherent amber/petrol faceted glass silhouette, no text/UI; alpha yes via sips metadata; preserve raster (not editable 3D).",
+  "crop": {
+    "desktop": "object-fit:contain, intrinsic ratio; no clipping",
+    "mobile": "object-fit:contain max-width300px; no forced crop"
+  },
+  "motion": {
+    "trigger": "decorative autonomous float and explicit pause/resume button",
+    "amplitude": "9px vertical, +/-1deg rotation",
+    "duration": "8s ease-in-out",
+    "reduced_motion": "animation:none via media query"
+  },
+  "consuming_path": "examples/asset-lab.html",
+  "rights": {
+    "basis": "Generated through user-authorized native tool. No claim of exclusivity or cleared trademark rights."
+  },
+  "model_identity_note": "Tool returned image_url and output_hint only; no model identifier; cannot verify image2.5 backend.",
+  "environment": {
+    "boundary": "local-fixture",
+    "base_url": "http://127.0.0.1:4281/examples/asset-lab.html"
+  },
+  "coverage": {
+    "declared": [
+      "Actual native generation",
+      "Viewed native output",
+      "Metadata alpha and dimensions",
+      "Independent browser integration/motion verification in linked forward evidence"
+    ],
+    "excluded": [
+      "Backend model identifier",
+      "Independent internal3D layers",
+      "Universal quality/superiority",
+      "Live backend"
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "assets/optical-prism-v1.png",
+      "sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc"
+    },
+    {
+      "path": "examples/asset-lab.html",
+      "sha256": "b0332e35ddd37bd33490b5fe5066839560d85cfdb81d7a7dc014dc86ccc801b0"
+    }
+  ],
+  "model_identity": {
+    "status": "unknown",
+    "reason": "Native tool output contained image_url/output_hint, no model identifier"
+  },
+  "production": {
+    "method": "native image_gen.imagegen executed; original returned file copied unchanged",
+    "result_reference": "exec-866ec942-073d-4525-a445-6fbc44bef69d.png returned by native tool"
+  }
+}

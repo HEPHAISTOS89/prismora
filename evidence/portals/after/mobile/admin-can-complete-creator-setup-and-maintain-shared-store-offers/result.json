@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "admin can complete creator setup and maintain shared Store offers",
+  "status": "passed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 412,
+    "height": 839
+  },
+  "source_files": [
+    {
+      "path": "e2e/authenticated-flows.spec.ts",
+      "sha256": "2de717b9d1083d40d041b0b5165b28a170467548d261f77ab47b90feaafea180"
+    }
+  ],
+  "events": [
+    {
+      "type": "click",
+      "tag": "summary",
+      "role": null,
+      "name": "Add a creatorCreates the internal record only. Portal access and Store mapping are separate.Configur",
+      "key": null,
+      "at": 1791005702125
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005702172
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005702182
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005702215
+    },
+    {
+      "type": "click",
+      "tag": "button",
+      "role": null,
+      "name": "Create creator",
+      "key": null,
+      "at": 1791005702215
+    },
+    {
+      "type": "click",
+      "tag": "summary",
+      "role": null,
+      "name": "Belgium sandbox test accessGrant or remove test-only access for an existing Auth user.Configure",
+      "key": null,
+      "at": 1791005702271
+    },
+    {
+      "type": "change",
+      "tag": "select",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005702293
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005702303
+    },
+    {
+      "type": "change",
+      "tag": "textarea",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005703121
+    },
+    {
+      "type": "click",
+      "tag": "button",
+      "role": null,
+      "name": "Save test access",
+      "key": null,
+      "at": 1791005703121
+    }
+  ],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

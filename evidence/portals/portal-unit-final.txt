@@ -1,0 +1,23 @@
+
+> @protly/creator-portal@0.0.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/hephaistos/Documents/Codex/2026-10-02/hi-maneesh-please-finally-we-will-2/work/portal-lab
+
+(node:14903) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14896) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14901) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14923) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14927) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ Test Files  31 passed (31)
+      Tests  212 passed (212)
+   Start at  00:41:39
+   Duration  9.49s (transform 1.68s, setup 4.77s, import 33.35s, tests 6.59s, environment 31.06s)
+

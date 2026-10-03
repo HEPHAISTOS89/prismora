@@ -1,0 +1,15 @@
+{
+  "name": "prismora",
+  "version": "0.1.1",
+  "description": "Contextual creative web design, generated assets, purposeful motion, and interactive browser verification for Codex.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Prismora",
+    "shortDescription": "Create, use, inspect, and repair\u2014not just screenshot.",
+    "developerName": "Prismora",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Use Prismora to understand this web product, choose a distinctive direction, implement it, and verify its actual user journeys."
+    ]
+  }
+}

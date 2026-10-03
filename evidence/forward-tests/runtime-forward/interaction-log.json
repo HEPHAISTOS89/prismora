@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "kind": "browser-interaction-log",
+  "steps": [
+    {
+      "id": "desktop-load",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Navigate to asset lab at1440x1000",
+      "expected": "Hero content and generated image decode",
+      "observation": "{\"decoded\":true,\"width\":1240,\"height\":1268,\"animation\":\"float\"}",
+      "artifact_paths": [
+        "001-before.json",
+        "001-after.json",
+        "001.png"
+      ]
+    },
+    {
+      "id": "motion-pause",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click Pause motion",
+      "expected": "Raster animation paused and aria pressed true",
+      "observation": "aria-pressed true and animationPlayState paused",
+      "artifact_paths": [
+        "002-before.json",
+        "002-after.json",
+        "002.png"
+      ]
+    },
+    {
+      "id": "motion-resume",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click Resume motion",
+      "expected": "Animation running and pressed false",
+      "observation": "Animation resumed",
+      "artifact_paths": [
+        "003-before.json",
+        "003-after.json",
+        "003.png"
+      ]
+    },
+    {
+      "id": "dialog-keyboard",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Open evidence dialog then press Escape",
+      "expected": "Dialog closes and opener focus returns",
+      "observation": "Escape closed modal; focus restored",
+      "artifact_paths": [
+        "004-before.json",
+        "004-after.json",
+        "004.png"
+      ]
+    },
+    {
+      "id": "dialog-button",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Open dialog and click Close contract",
+      "expected": "Dialog closes and focus returns",
+      "observation": "Expected assertion observed",
+      "artifact_paths": [
+        "005-before.json",
+        "005-after.json",
+        "005.png"
+      ]
+    },
+    {
+      "id": "tabs-click",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click Assets,Animate,Verify,Create",
+      "expected": "Selected state, panel name and heading update",
+      "observation": "All four tabs updated selection and labelled panel",
+      "artifact_paths": [
+        "006-before.json",
+        "006-after.json",
+        "006.png"
+      ]
+    },
+    {
+      "id": "tabs-keyboard",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Press ArrowRight,End,Home on active tab",
+      "expected": "Roving focus and selection move together",
+      "observation": "ArrowRight/End/Home selection and focus observed",
+      "artifact_paths": [
+        "007-before.json",
+        "007-after.json",
+        "007.png"
+      ]
+    },
+    {
+      "id": "form-empty",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Click Capture local brief with empty textarea",
+      "expected": "Native validation blocks success",
+      "observation": "valueMissing true; no capture success",
+      "artifact_paths": [
+        "008-before.json",
+        "008-after.json",
+        "008.png"
+      ]
+    },
+    {
+      "id": "form-short",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Fill tiny brief then submit",
+      "expected": "Minlength validation blocks success",
+      "observation": "{\"tooShort\":true,\"valid\":false}",
+      "artifact_paths": [
+        "009-before.json",
+        "009-after.json",
+        "009.png"
+      ]
+    },
+    {
+      "id": "form-success",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Fill synthetic valid brief then submit",
+      "expected": "Explicit local-only success and no backend request",
+      "observation": "Local-only success; zero additional requests",
+      "artifact_paths": [
+        "010-before.json",
+        "010-after.json",
+        "010.png"
+      ]
+    },
+    {
+      "id": "mobile390",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Resize populated page to390x844",
+      "expected": "No horizontal overflow with populated form",
+      "observation": "No horizontal overflow; menu visible",
+      "artifact_paths": [
+        "011-before.json",
+        "011-after.json",
+        "011.png"
+      ]
+    },
+    {
+      "id": "mobile-menu-keyboard",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Open mobile menu and press Escape",
+      "expected": "Visible nav,then closed and focus returns",
+      "observation": "Expected assertion observed",
+      "artifact_paths": [
+        "012-before.json",
+        "012-after.json",
+        "012.png"
+      ]
+    },
+    {
+      "id": "mobile-menu-link",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Open menu then click Try the lab",
+      "expected": "Menu closes and destination reached",
+      "observation": "Navigation closed; #lab reached",
+      "artifact_paths": [
+        "013-before.json",
+        "013-after.json",
+        "013.png"
+      ]
+    },
+    {
+      "id": "mobile-dialog",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Open contract on mobile,close with button",
+      "expected": "Dialog fits viewport and returns focus",
+      "observation": "Dialog width 350; focus restored",
+      "artifact_paths": [
+        "014-before.json",
+        "014-after.json",
+        "014.png"
+      ]
+    },
+    {
+      "id": "mobile320",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Resize to320x800",
+      "expected": "No horizontal content clipping at320",
+      "observation": "No horizontal overflow at320",
+      "artifact_paths": [
+        "015-before.json",
+        "015-after.json",
+        "015.png"
+      ]
+    },
+    {
+      "id": "reduced-motion",
+      "executed": true,
+      "status": "pass",
+      "claim": "interaction",
+      "method": "browser-interaction",
+      "action": "Emulate reduced-motion and inspect raster",
+      "expected": "Static animation-none equivalent",
+      "observation": "Computed animationName none; media reduced-motion true",
+      "artifact_paths": [
+        "016-before.json",
+        "016-after.json",
+        "016.png"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "pathname": "/examples/asset-lab.html"
+    },
+    {
+      "method": "GET",
+      "pathname": "/assets/optical-prism-v1.png"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/readme-cta-tasteskill.svg",
+    "attributes": {
+      "width": "248",
+      "height": "44",
+      "viewBox": "0 0 248 44",
+      "role": "img",
+      "aria-label": "Visit tasteskill.dev"
+    },
+    "elements": {
+      "svg": 1,
+      "rect": 1,
+      "image": 1,
+      "text": 1
+    },
+    "texts": [
+      "tasteskill.dev"
+    ],
+    "active_elements": [],
+    "links": [
+      {
+        "type": "embedded-data-url",
+        "characters": 4399,
+        "sha256": "9aee69007028d069508168ecd7b7b63399d11b68e8c8e49bdac63fec9e405ed1"
+      }
+    ],
+    "events": []
+  },
+  {
+    "path": "assets/sponsors/imgly-logo.svg",
+    "attributes": {
+      "width": "62",
+      "height": "62",
+      "viewBox": "0 0 62 62",
+      "fill": "none",
+      "role": "img",
+      "aria-label": "IMG.LY"
+    },
+    "elements": {
+      "svg": 1,
+      "rect": 1,
+      "g": 1,
+      "path": 2
+    },
+    "texts": [],
+    "active_elements": [],
+    "links": [],
+    "events": []
+  },
+  {
+    "path": "assets/sponsors/reactbits-icon-dark.svg",
+    "attributes": {
+      "width": "233",
+      "height": "233",
+      "viewBox": "0 0 233 233",
+      "fill": "none"
+    },
+    "elements": {
+      "svg": 1,
+      "g": 1,
+      "path": 1
+    },
+    "texts": [],
+    "active_elements": [],
+    "links": [],
+    "events": []
+  },
+  {
+    "path": "assets/sponsors/reactbits-icon-light.svg",
+    "attributes": {
+      "width": "233",
+      "height": "233",
+      "viewBox": "0 0 233 233",
+      "fill": "none"
+    },
+    "elements": {
+      "svg": 1,
+      "g": 1,
+      "path": 1
+    },
+    "texts": [],
+    "active_elements": [],
+    "links": [],
+    "events": []
+  },
+  {
+    "path": "assets/sponsors/reactbits-logo-dark.svg",
+    "attributes": {
+      "width": "1074",
+      "height": "212",
+      "viewBox": "0 0 1074 212",
+      "fill": "none"
+    },
+    "elements": {
+      "svg": 1,
+      "path": 10
+    },
+    "texts": [],
+    "active_elements": [],
+    "links": [],
+    "events": []
+  },
+  {
+    "path": "assets/sponsors/reactbits-logo-light.svg",
+    "attributes": {
+      "width": "1074",
+      "height": "213",
+      "viewBox": "0 0 1074 213",
+      "fill": "none"
+    },
+    "elements": {
+      "svg": 1,
+      "path": 10
+    },
+    "texts": [],
+    "active_elements": [],
+    "links": [],
+    "events": []
+  },
+  {
+    "path": "assets/sponsors/vercel-logo.svg",
+    "attributes": {
+      "width": "62",
+      "height": "62",
+      "viewBox": "0 0 62 62",
+      "fill": "none",
+      "role": "img",
+      "aria-label": "Vercel"
+    },
+    "elements": {
+      "svg": 1,
+      "rect": 1,
+      "path": 1
+    },
+    "texts": [],
+    "active_elements": [],
+    "links": [],
+    "events": []
+  },
+  {
+    "path": "assets/vercel-oss-program-badge.svg",
+    "attributes": {
+      "width": "256",
+      "height": "32",
+      "viewBox": "0 0 256 32",
+      "fill": "none",
+      "role": "img",
+      "aria-label": "Vercel Open Source Program"
+    },
+    "elements": {
+      "svg": 1,
+      "rect": 1,
+      "g": 1,
+      "path": 42
+    },
+    "texts": [],
+    "active_elements": [],
+    "links": [],
+    "events": []
+  }
+]

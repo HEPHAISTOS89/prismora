@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "admin inspects a batch, respects the final-payout guard and records a sandbox item reference",
+  "status": "passed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "source_files": [
+    {
+      "path": "e2e/authenticated-flows.spec.ts",
+      "sha256": "974a7c6f302668ea5f94e9f7c4bfdad7a4d50b7833826d6051453646a8c8ad29"
+    }
+  ],
+  "events": [
+    {
+      "type": "click",
+      "tag": "summary",
+      "role": null,
+      "name": "Create a final residual payoutDisabled creators only. Overrides the threshold for eligible, received",
+      "key": null,
+      "at": 1791006116651
+    },
+    {
+      "type": "change",
+      "tag": "select",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006116705
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006116743
+    },
+    {
+      "type": "change",
+      "tag": "select",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006116875
+    },
+    {
+      "type": "change",
+      "tag": "select",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006116951
+    },
+    {
+      "type": "change",
+      "tag": "textarea",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006116958
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791006118299
+    },
+    {
+      "type": "click",
+      "tag": "button",
+      "role": null,
+      "name": "Save item",
+      "key": null,
+      "at": 1791006118299
+    }
+  ],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

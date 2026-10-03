@@ -1,0 +1,686 @@
+{
+  "schema_version": 1,
+  "kind": "dom-probe",
+  "captured_at": "2026-10-03T05:54:47.521Z",
+  "url": "http://127.0.0.1:4281/examples/creator-workspace-lab.html",
+  "diagnostic_notice": "Geometry and styles are observations, not aesthetic quality verdicts. No input values or auth storage exported. DOM labels may still contain private content; artifacts stay local.",
+  "viewport": {
+    "width": 320,
+    "height": 800,
+    "devicePixelRatio": 1
+  },
+  "document": {
+    "width": 320,
+    "height": 2143,
+    "horizontalOverflow": false
+  },
+  "regions": [
+    {
+      "tag": "aside",
+      "role": null,
+      "id": null,
+      "name": "Prototype environment",
+      "box": {
+        "x": 0,
+        "y": -635,
+        "width": 320,
+        "height": 46
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "color": "rgb(232, 243, 236)",
+        "backgroundColor": "rgb(22, 60, 50)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "header",
+      "role": null,
+      "id": null,
+      "name": "ProtlyCREATORMenuCommissionsWhat happens nextStatus guideAlex · sample creatorCreator code SAMPLE-ALEX",
+      "box": {
+        "x": 0,
+        "y": -589,
+        "width": 320,
+        "height": 68
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "flex",
+        "position": "relative",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "main",
+      "role": null,
+      "id": null,
+      "name": "Creator workspace / commissionsKnow what’s confirmed.A clear ledger, the evidence behind it, and your next step.September 2026Sample period · USD only Verified$",
+      "box": {
+        "x": 0,
+        "y": -521,
+        "width": 320,
+        "height": 2029.046875
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": null,
+      "name": "Commission summary",
+      "box": {
+        "x": 16,
+        "y": -295.125,
+        "width": 288,
+        "height": 275.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "id": "ledger",
+      "name": "Commission ledgerFive sample records. Every status has an explanation.Export visible CSV ↓All 5Verified 2Pending 2Unknown 1Search record or sourceSort commissio",
+      "box": {
+        "x": 16,
+        "y": 0.265625,
+        "width": 288,
+        "height": 690
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "aside",
+      "role": null,
+      "id": "next-step",
+      "name": "Your next stepEvidence firstReview what’s still pending.Two sample commissions need a receipt confirmation. Inspect their evidence before treating them as confi",
+      "box": {
+        "x": 16,
+        "y": 732.265625,
+        "width": 288,
+        "height": 626.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "grid",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "id": null,
+      "name": "Local prototype · USD amounts are synthetic, not your account balance.Clear records. Honest evidence. Useful next steps.",
+      "box": {
+        "x": 16,
+        "y": 1420.65625,
+        "width": 288,
+        "height": 59.390625
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "color": "rgb(87, 105, 99)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": -1,
+      "focused": false,
+      "clippedHorizontally": false
+    }
+  ],
+  "controls": [
+    {
+      "tag": "a",
+      "role": null,
+      "id": null,
+      "name": "Protly Creator home",
+      "box": {
+        "x": 12.796875,
+        "y": -572,
+        "width": 117.328125,
+        "height": 33
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "700",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.8px",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": ""
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "menu",
+      "name": "Menu",
+      "box": {
+        "x": 242.671875,
+        "y": -577.5,
+        "width": 64.53125,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "export",
+      "name": "Export visible CSV ↓",
+      "box": {
+        "x": 33,
+        "y": 100.265625,
+        "width": 145.375,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "All 5",
+      "box": {
+        "x": 37,
+        "y": 168.265625,
+        "width": 59.046875,
+        "height": 45
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "16.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(87, 105, 99)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Verified 2",
+      "box": {
+        "x": 99.046875,
+        "y": 168.265625,
+        "width": 59.046875,
+        "height": 45
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "16.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(87, 105, 99)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Pending 2",
+      "box": {
+        "x": 161.09375,
+        "y": 168.265625,
+        "width": 59.046875,
+        "height": 45
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "600",
+        "lineHeight": "16.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Unknown 1",
+      "box": {
+        "x": 223.140625,
+        "y": 168.265625,
+        "width": 59.859375,
+        "height": 45
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "16.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(87, 105, 99)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "input",
+      "role": null,
+      "id": "search",
+      "name": "",
+      "box": {
+        "x": 33,
+        "y": 229.265625,
+        "width": 131.703125,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "search"
+    },
+    {
+      "tag": "select",
+      "role": null,
+      "id": "sort",
+      "name": "Newest firstAmount: high to low",
+      "box": {
+        "x": 172.703125,
+        "y": 229.265625,
+        "width": 114.296875,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "block",
+        "position": "static",
+        "overflowX": "clip",
+        "overflowY": "clip"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "select-one"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Review COM-1041",
+      "box": {
+        "x": 217.640625,
+        "y": 395.765625,
+        "width": 69.359375,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 107, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Review COM-1039",
+      "box": {
+        "x": 217.640625,
+        "y": 561.265625,
+        "width": 69.359375,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(23, 107, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "review-pending",
+      "name": "Review 2 pending records →",
+      "box": {
+        "x": 16,
+        "y": 922.65625,
+        "width": 288,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(23, 107, 85)",
+        "display": "inline-flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": "close-dialog",
+      "name": "Close record details",
+      "box": {
+        "x": 215.75,
+        "y": 37,
+        "width": 65.25,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(21, 45, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    },
+    {
+      "tag": "textarea",
+      "role": null,
+      "id": "note",
+      "name": "",
+      "box": {
+        "x": 39,
+        "y": 467.5,
+        "width": 242,
+        "height": 90
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "display": "inline-block",
+        "position": "static",
+        "overflowX": "auto",
+        "overflowY": "auto"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": false,
+      "clippedHorizontally": false,
+      "targetHint": "textarea"
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "id": null,
+      "name": "Save local note",
+      "box": {
+        "x": 39,
+        "y": 618,
+        "width": 120.90625,
+        "height": 44
+      },
+      "style": {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(18, 85, 64)",
+        "display": "inline-flex",
+        "position": "static",
+        "overflowX": "visible",
+        "overflowY": "visible"
+      },
+      "disabled": false,
+      "tabIndex": 0,
+      "focused": true,
+      "clippedHorizontally": false,
+      "targetHint": "submit"
+    }
+  ],
+  "overflow": [],
+  "truncated": {
+    "controls": false,
+    "regions": false,
+    "overflow": false,
+    "textLimit": 160
+  },
+  "counts": {
+    "controls": 15,
+    "regions": 7
+  },
+  "reducedMotion": true
+}

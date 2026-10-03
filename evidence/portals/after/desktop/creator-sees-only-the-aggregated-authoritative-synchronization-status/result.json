@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "creator sees only the aggregated authoritative synchronization status",
+  "status": "passed",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "source_files": [
+    {
+      "path": "e2e/authenticated-flows.spec.ts",
+      "sha256": "2de717b9d1083d40d041b0b5165b28a170467548d261f77ab47b90feaafea180"
+    }
+  ],
+  "events": [
+    {
+      "type": "click",
+      "tag": "summary",
+      "role": null,
+      "name": "Purchase verificationRecent test activity for this creator codeSandbox",
+      "key": null,
+      "at": 1791005660288
+    }
+  ],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

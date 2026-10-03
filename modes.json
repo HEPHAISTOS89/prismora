@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "modes": {
+    "init": {
+      "skill": "prismora-brief",
+      "references": [],
+      "description": "Recover product intent without making the user design the site."
+    },
+    "explore": {
+      "skill": "prismora-inspire",
+      "references": [],
+      "description": "Find and synthesize references into distinct hypotheses."
+    },
+    "create": {
+      "skill": "prismora-build",
+      "references": [],
+      "description": "Create a coherent web experience and verify its journeys."
+    },
+    "redesign": {
+      "skill": "prismora-build",
+      "references": [],
+      "description": "Rethink an authorized existing surface, not merely recolor it."
+    },
+    "audit": {
+      "skill": "prismora-browser",
+      "references": [],
+      "description": "Inspect components and actually use their interactions."
+    },
+    "repair": {
+      "skill": "prismora-repair",
+      "references": [],
+      "description": "Reproduce, fix and retest specific failures."
+    },
+    "polish": {
+      "skill": "prismora-direction",
+      "references": [],
+      "description": "Refine the rendered design without unnecessary reinvention."
+    },
+    "assets": {
+      "skill": "prismora-assets",
+      "references": [],
+      "description": "Generate, inspect and integrate appropriate raster assets."
+    },
+    "animate": {
+      "skill": "prismora-motion",
+      "references": [],
+      "description": "Design purposeful, reversible, accessible motion."
+    },
+    "typography": {
+      "skill": "prismora-direction",
+      "references": [],
+      "description": "Resolve type hierarchy, fitting and expression."
+    },
+    "layout": {
+      "skill": "prismora-direction",
+      "references": [],
+      "description": "Resolve composition, rhythm and content density."
+    },
+    "responsive": {
+      "skill": "prismora-direction",
+      "references": [],
+      "description": "Adapt the experience across widths and inputs."
+    },
+    "verify": {
+      "skill": "prismora-browser",
+      "references": [],
+      "description": "Recheck stated claims with functional and visual evidence."
+    },
+    "resume": {
+      "skill": "prismora",
+      "references": [],
+      "description": "Recover decisions and unfinished work without duplicating state."
+    }
+  }
+}

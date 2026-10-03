@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "portal-test-result",
+  "title": "admin can inspect a batch and record one payout item reference",
+  "status": "timedOut",
+  "expected_status": "passed",
+  "viewport": {
+    "width": 412,
+    "height": 839
+  },
+  "source_files": [
+    {
+      "path": "e2e/authenticated-flows.spec.ts",
+      "sha256": "2de717b9d1083d40d041b0b5165b28a170467548d261f77ab47b90feaafea180"
+    }
+  ],
+  "events": [
+    {
+      "type": "click",
+      "tag": "summary",
+      "role": null,
+      "name": "Create a final residual payoutDisabled creators only. Overrides the threshold for eligible, received",
+      "key": null,
+      "at": 1791005683511
+    },
+    {
+      "type": "change",
+      "tag": "select",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005683590
+    },
+    {
+      "type": "change",
+      "tag": "input",
+      "role": null,
+      "name": "",
+      "key": null,
+      "at": 1791005683606
+    }
+  ],
+  "event_notice": "Actual DOM events from this final page; navigation resets per-document log. No input values, tokens or auth storage exported. Test source + actual Playwright assertions define journey expectations.",
+  "boundary": "local-mock"
+}

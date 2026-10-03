@@ -1,0 +1,21 @@
+{
+  "status": "source-frozen-and-final-checks-passed",
+  "source": "examples/creator-workspace-lab.html",
+  "source_sha256": "1f6a11a382c834b899efc5037497979d6387fd82902355d9afc21eb0a5e9e110",
+  "browser_runner_steps": 70,
+  "additional_recorded_checks": 6,
+  "current_evidence": [
+    "journey-desktop/evidence.json",
+    "journey-mobile390/evidence.json",
+    "journey-mobile320/evidence.json",
+    "extra-evidence.json"
+  ],
+  "superseded_evidence": "before/ contains pre-landmark-fix runs and does not represent current source",
+  "remaining": [
+    "Automated contrast incomplete; solid-background text diagnostic passed",
+    "No live verification/auth/payout/backend",
+    "No cross-browser/hardware-touch proof",
+    "No skill-on/off comparison or superiority certificate",
+    "Localization and backend integrations not implemented"
+  ]
+}
