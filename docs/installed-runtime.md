@@ -14,7 +14,7 @@ preserves project documents, models, unrelated plugins and unowned files.
 
 ## Explicit prerequisites
 
-Resource installation does **not** install Node packages, a browser, hooks or a
+The project-local Node resource installation does **not** install Node packages, a browser, hooks or a
 model. Provision the pinned dependencies from the installed `package.json` through
 your explicitly authorized dependency-management workflow. Do not treat resource
 presence as a working runtime. Test dependency mounts are explicit, disposable
@@ -54,3 +54,6 @@ dependency mount for the full prerequisite check. It compares source/installed
 context and guidance for all 14 modes, tests capability degradation, and exercises
 old-manifest migration, unowned/edited conflicts and safe uninstall. These tests do
 not attest receipt by a model, actual browser behavior or activation of hooks.
+
+## Complete Codex installation
+The separate `python3 scripts/install_codex.py` pathway automatically provisions production Node dependencies, Playwright Chromium, the pinned native detector and the bundled WASM detector. It executes browser/native/WASM smoke checks before reporting success. This does not install a browser extension, native Codex tool integration, model rights or global hooks. See [installation](INSTALL.md). Project-local resource copies are not an alternative complete host installation.
