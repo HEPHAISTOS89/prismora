@@ -1,0 +1,1 @@
+import React,{useEffect} from 'react';import {createRoot} from 'react-dom/client';import App from './App.jsx';import {connect} from './bridge.js';function Bridge(){useEffect(()=>{const bridge=connect();return ()=>bridge?.teardown();},[]);return null;}createRoot(document.getElementById('app')).render(<><Bridge/><App/></>);

@@ -1,0 +1,1 @@
+import {defineConfig} from 'vite';import path from 'node:path';import {svelte} from '@sveltejs/vite-plugin-svelte';const plugins=[svelte()];export default defineConfig({plugins,cacheDir:path.resolve('.vite-cache'),server:{host:'127.0.0.1',strictPort:true}});

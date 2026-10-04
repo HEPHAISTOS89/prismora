@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
-const exclusions=['.git','node_modules','.prismora','.cache','dist','build','coverage','test-results','playwright-report','research','evidence','package-lock.json'];
+const exclusions=['.git','node_modules','.prismora','.cache','.vite','.vite-cache','dist','build','coverage','test-results','playwright-report','research','evidence','package-lock.json'];
 function root(project){if(!project)throw Error('Project path required.');const r=path.resolve(project);check(r);return r;}
 function check(p){let c=p;while(true){try{if(fs.lstatSync(c).isSymbolicLink() && !(['/var','/tmp'].includes(c) && fs.realpathSync(c)==='/private'+c))throw Error(`Symlink not allowed: ${c}`);}catch(e){if(e.code!=='ENOENT')throw e;}if(c===path.dirname(c))break;c=path.dirname(c);}}
 function file(r,name){const p=path.join(r,'.prismora',name);check(p);return p;}

@@ -1,7 +1,7 @@
 /** Conservative literal-only render witness and financial-copy firewall.
  * Not universal financial understanding, CSS visibility, hydration or behavior proof.
  * Ordinary attribute expressions are ignored: AST guards preserve them separately.
- * The hash excludes every attribute, form value and placeholder.
+ * Text hash excludes attributes/form values. A separate static class-list hash binds visual class variants.
  */
 import {parseExpression} from '@babel/parser';
 import {createHash} from 'node:crypto';
@@ -24,17 +24,18 @@ function elementText(node){
  for(const attr of node.openingElement.attributes){
   if(attr.type!=='JSXAttribute'||attr.name.type!=='JSXIdentifier'||attr.name.name==='dangerouslySetInnerHTML'||attr.name.name==='id'&&attr.value?.type!=='StringLiteral')return null;
  }
+ const classes=node.openingElement.attributes.filter(a=>a.name?.name==='className');if(classes.length>1||classes.some(a=>a.value?.type!=='StringLiteral'))return null;const classText=[...new Set((classes[0]?.value?.value??'').split(/\s+/u).filter(Boolean))].sort().join(' ');const classTree=[[tag,classText]];
  let text='';for(const child of node.children){
   if(child.type==='JSXText')text+=reactLiteral(child.value);
-  else if(child.type==='JSXElement'){const nested=elementText(child);if(nested===null)return null;text+=nested.text;}
+  else if(child.type==='JSXElement'){const nested=elementText(child);if(nested===null)return null;text+=nested.text;classTree.push(...nested.classTree);}
   else return null; // expressions, fragments, comments, spread children: fail closed
- }return {text,tag};
+ }return {text,tag,classTree};
 }
 export function jsxRenderWitness(markup){
  if(typeof markup!=='string'||Buffer.byteLength(markup)>100000)return null;
  try{const parsed=parseExpression(markup,options);const result=elementText(parsed);if(result===null)return null;
   const text=result.text.replace(/\s+/gu,' ').trim();
-  return {textSha256:createHash('sha256').update(text,'utf8').digest('hex'),tag:result.tag};
+  return {textSha256:createHash('sha256').update(text,'utf8').digest('hex'),classSha256:createHash('sha256').update(JSON.stringify(result.classTree),'utf8').digest('hex'),tag:result.tag};
  }catch{return null;}
 }
 // Digits of any Unicode numeric category, currency symbols/codes, dates and

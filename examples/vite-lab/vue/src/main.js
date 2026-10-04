@@ -1,0 +1,1 @@
+import {createApp} from 'vue';import App from './App.vue';import {connect} from './bridge.js';const app=createApp(App);app.mount('#app');const bridge=connect();if(import.meta.hot)import.meta.hot.dispose(()=>bridge?.teardown());

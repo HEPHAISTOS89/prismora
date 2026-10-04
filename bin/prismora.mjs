@@ -16,7 +16,7 @@ const help=`Prismora ${pkg.version} — private experimental web-design infrastr
 Usage: prismora <command> [options]
   install | update | uninstall   Manage owned Codex resources (never dependencies)
   live --target FILE.html        Static-HTML picker/variants/accept/discard local lab
-  framework-live --file JSON     Opt-in synthetic hydrated controller (Next webpack presently)
+  framework-live --file JSON     Opt-in synthetic hydrated controller (Next webpack / Vite React, Vue, Svelte)
   live-request --file JSON        Send a declared local lab request
   source-map --selector CSS --file JSON  Verify explicit source association
   fidelity --reference PNG --render PNG  Measure equal-size pixel/region differences

@@ -1,0 +1,184 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "svelte": {
+      "name": "svelte",
+      "severity": "moderate",
+      "isDirect": true,
+      "via": [
+        {
+          "source": 1112297,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "svelte vulnerable to Cross-site Scripting",
+          "url": "https://github.com/advisories/GHSA-6738-r8g5-qwp3",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=5.46.0 <=5.46.3"
+        },
+        {
+          "source": 1113416,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte SSR attribute spreading includes inherited properties from prototype chain",
+          "url": "https://github.com/advisories/GHSA-crpf-4hrx-3jrp",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-915"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=5.51.4"
+        },
+        {
+          "source": 1113418,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte SSR does not validate dynamic element tag names in `<svelte:element>`",
+          "url": "https://github.com/advisories/GHSA-m56q-vw4c-c2cp",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=5.51.4"
+        },
+        {
+          "source": 1113419,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte affected by cross-site scripting via spread attributes in Svelte SSR",
+          "url": "https://github.com/advisories/GHSA-f7gr-6p89-r883",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=5.51.4"
+        },
+        {
+          "source": 1113420,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte affected by XSS in SSR `<option>` element",
+          "url": "https://github.com/advisories/GHSA-h7h7-mm68-gmrc",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=5.39.3 <5.51.5"
+        },
+        {
+          "source": 1114402,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte vulnerable to XSS during SSR with contenteditable `bind:innerText` and `bind:textContent`",
+          "url": "https://github.com/advisories/GHSA-phwv-c562-gvmh",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=5.53.4"
+        },
+        {
+          "source": 1118900,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte: SSR XSS via Insecure Promise Serialization in hydratable",
+          "url": "https://github.com/advisories/GHSA-f3cj-j4f6-wq85",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=5.46.0 <=5.55.6"
+        },
+        {
+          "source": 1120446,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte Vulnerable to XSS via DOM Clobbering of Internal Framework State",
+          "url": "https://github.com/advisories/GHSA-rcqx-6q8c-2c42",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=5.55.6"
+        },
+        {
+          "source": 1120449,
+          "name": "svelte",
+          "dependency": "svelte",
+          "title": "Svelte SSR vulnerable to cross-site scripting via spread attributes",
+          "url": "https://github.com/advisories/GHSA-pr6f-5x2q-rwfp",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-79"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": "<=5.55.6"
+        }
+      ],
+      "effects": [],
+      "range": "<=5.55.6",
+      "nodes": [
+        "node_modules/svelte"
+      ],
+      "fixAvailable": {
+        "name": "svelte",
+        "version": "5.57.1",
+        "isSemVerMajor": false
+      }
+    }
+  },
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 1,
+      "high": 0,
+      "critical": 0,
+      "total": 1
+    },
+    "dependencies": {
+      "prod": 42,
+      "dev": 0,
+      "optional": 1,
+      "peer": 2,
+      "peerOptional": 0,
+      "total": 44
+    }
+  }
+}

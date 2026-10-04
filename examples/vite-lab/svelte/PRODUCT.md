@@ -1,0 +1,1 @@
+Synthetic local controls only. Explicit application-owned reactive module state is preserved when App.svelte changes; editing the state module itself or reloading the document is not covered. No authentication, financial records, persistence or external services.

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {jsxRenderWitness,guardFinancialCopy} from '../../runtime/framework-render-witness.mjs';
 const sha=s=>createHash('sha256').update(s).digest('hex');
-const witness=(markup,text,tag='h1')=>assert.deepEqual(jsxRenderWitness(markup),{textSha256:sha(text),tag});
+const witness=(markup,text,tag='h1')=>{const actual=jsxRenderWitness(markup);assert(actual);assert.equal(actual.textSha256,sha(text));assert.equal(actual.tag,tag);assert.match(actual.classSha256,/^[a-f0-9]{64}$/);};
 test('static JSX text witness ignores attributes, class, input values and placeholder',()=>{
  witness('<h1 id="heading" className="foo">Hello</h1>','Hello');
  witness('<h1 id="heading" className="bar" title="Other">Hello</h1>','Hello');
@@ -26,7 +26,7 @@ test('Babel JSX entities yield rendered characters, not entity spelling',()=>{
 });
 test('ordinary attribute expressions retain deterministic child text',()=>{
  witness('<button id="add" onClick={()=>setCount(n=>n+1)} disabled={busy} style={{color: "red"}}>Add one</button>','Add one','button');
- witness('<h1 className={classes} aria-label={name}>Hello</h1>','Hello');
+ assert.equal(jsxRenderWitness('<h1 className={classes} aria-label={name}>Hello</h1>'),null,'Dynamic classes have no static class witness');
 });
 test('expressions anywhere in children have unknown witness',()=>{
  for(const markup of ['<h1>{count}</h1>','<h1>{"literal"}</h1>','<h1>{/* comment */}Hello</h1>','<h1>Hello <span>{value}</span></h1>','<h1>{...items}</h1>','<h1><>Hello</></h1>','<>Hello</>'])assert.equal(jsxRenderWitness(markup),null,markup);
@@ -65,3 +65,5 @@ test('literal arrays must be valid bounded arrays, without coercion',()=>{
   assert.throws(()=>guardFinancialCopy(bad,[]),/Bounded/);assert.throws(()=>guardFinancialCopy([],bad),/Bounded/);
  }
 });
+
+test('class-only root and nested variants have distinct complete static subtree witnesses; dynamic child classes fail closed',()=>{const a=jsxRenderWitness('<div className="a"><span className="x">Same</span></div>'),b=jsxRenderWitness('<div className="a"><span className="y">Same</span></div>');assert.equal(a.textSha256,b.textSha256);assert.notEqual(a.classSha256,b.classSha256);assert.equal(a.classSha256,sha(JSON.stringify([['div','a'],['span','x']])));assert.equal(jsxRenderWitness('<div><span className={classes}>Same</span></div>'),null);});

@@ -1,0 +1,1 @@
+import {mount} from 'svelte';import App from './App.svelte';import {connect} from './bridge.js';mount(App,{target:document.getElementById('app')});const bridge=connect();if(import.meta.hot)import.meta.hot.dispose(()=>bridge?.teardown());

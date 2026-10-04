@@ -1,0 +1,34 @@
+{
+  "schema_version": 3,
+  "at": "2026-10-04T00:04:02.150256+00:00",
+  "framework": "svelte-vite",
+  "source_acceptance": {
+    "status": "accepted",
+    "framework": "svelte",
+    "target": "src/App.svelte",
+    "id": "increment",
+    "before": "fc5da536f3f402a871e8dfcce95c5198df3c10bcd8483c8332d74649d00bba12",
+    "after": "5c41fc8f505d54b1a9894eabd80554e96e6ece61ecb389418d5ccef472219104"
+  },
+  "native_actions_observed": [
+    "ordinary count increment",
+    "synthetic form error and recovery",
+    "initial unsupported target refusal then visible-button selection recovery",
+    "class-only independent preview with original unchanged",
+    "explicit acceptance then target render-observed",
+    "count and form retained across accepted module update",
+    "postaccept Count2 and Final recovery"
+  ],
+  "evidence_kind": "native CUA actions and screenshots plus actual source receipt; not an aesthetic certificate",
+  "screenshots": {
+    "prismora-live-svelte-native.png": "4b012a38de314f89fbbfef2f7c5194ac07253ece6cbfd092467cb5f27987a7c9",
+    "prismora-live-svelte-accepted.png": "27d0a9bd015d12cc41f82ce2ac04c694f1d3eaf9763727d1fa60088d3c3f93e3"
+  },
+  "cleanup_transport_limitation": "Harness stdin unexpectedly closed; externally terminate only verified owned process groups and inspect ports/directory removal.",
+  "cleanup": {
+    "verified_owned_groups_exited": true,
+    "ports_not_listening": true,
+    "directory_removed": true,
+    "normal_helper_close_receipt": false
+  }
+}

@@ -86,17 +86,50 @@ function literalTemplateTexts(node,framework){
  return [...texts,texts.join('')];
 }
 function writeBackup(project,relative,text){const file=inside(project,relative,{exists:false});fs.mkdirSync(path.dirname(file),{recursive:true});if(fs.existsSync(file)){if(hash(fs.readFileSync(file))!==hash(text))throw Error('Backup collision or drift');return;}const temp=file+'.'+crypto.randomUUID();try{fs.writeFileSync(temp,text,{flag:'wx',mode:0o600});fs.renameSync(temp,file);}finally{if(fs.existsSync(temp))fs.unlinkSync(temp);}}
-export function acceptComponentVariant({project,target,id,variant,expectedSha}){
- project=fs.realpathSync(project);
- if(typeof variant!=='string'||Buffer.byteLength(variant)>100000)throw Error('Bounded component variant required');
- return withSourceLock({project,target},()=>{
-  const {file,text,mode}=readSource(project,target);if(hash(text)!==expectedSha)throw Error('Source drift: component acceptance refused');
+function componentReplacement(text,target,id,variant){
   const original=located(text,target,id),next=text.slice(0,original.start)+variant+text.slice(original.end),proposed=located(next,target,id);
   // Only the selected compiler node may occupy the replacement, not new sibling/script/style nodes.
   if(proposed.start!==original.start||proposed.end!==original.start+variant.length)throw Error('Variant must replace exactly one compiler element');
   const sig=original.doc.framework==='vue'?vueSignature:svelteSignature;
   if(JSON.stringify(sig(original.node))!==JSON.stringify(sig(proposed.node)))throw Error('Variant changes protected template structure, handlers, expressions, directives, routes or attributes');
   guardFinancialCopy(literalTemplateTexts(original.node,original.doc.framework),literalTemplateTexts(proposed.node,proposed.doc.framework));
+  return {original,next,proposed};
+}
+export function validateComponentVariant({project,target,id,variant,expectedSha}){
+ if(typeof variant!=='string'||Buffer.byteLength(variant)>100000)throw Error('Bounded component variant required');
+ const {text}=readSource(fs.realpathSync(project),target);if(expectedSha!==undefined&&hash(text)!==expectedSha)throw Error('Source drift: component validation refused');
+ const {original,next}=componentReplacement(text,target,id,variant);return {framework:original.doc.framework,before:hash(text),after:hash(next)};
+}
+export function componentRenderWitness({framework,markup}){
+ if(!['vue','svelte'].includes(framework)||typeof markup!=='string'||Buffer.byteLength(markup)>100000)return null;
+ try{
+  const root=framework==='vue'?parseVueTemplate(markup):parseSvelte(markup,{modern:true}).fragment;
+  const children=framework==='vue'?root.children:root.nodes;if(children.length!==1)return null;
+  const visit=n=>{
+   if(framework==='vue'){
+    if(n.type===2)return n.content;
+    if(n.type!==1||n.tagType!==0||['script','style','textarea','template','slot'].includes(n.tag)||n.props.some(p=>p.type===7&&['if','else','else-if','for','text','html','show'].includes(p.name)))return null;
+    let text='';for(const child of n.children){const v=visit(child);if(v===null)return null;text+=v;}return text;
+   }
+   if(n.type==='Text')return n.data;
+   if(n.type!=='RegularElement'||n.name.includes('-')||['script','style','textarea','template','slot'].includes(n.name)||n.attributes.some(a=>a.type==='SpreadAttribute'))return null;
+   let text='';for(const child of n.fragment.nodes){const v=visit(child);if(v===null)return null;text+=v;}return text;
+  };
+  const node=children[0],text=visit(node);if(text===null)return null;const classTree=[];
+  const classes=n=>{
+   if(framework==='vue'&&n.type===2||framework==='svelte'&&n.type==='Text')return;
+   let classText='';if(framework==='vue'){if(n.props.some(p=>p.type===7&&p.name==='bind'&&(!p.arg||p.arg.content==='class')))throw Error('Dynamic classes');const attrs=n.props.filter(p=>p.type===6&&p.name==='class');if(attrs.length>1)throw Error('Repeated class');classText=attrs[0]?.value?.content??'';}else{if(n.attributes.some(a=>a.type==='ClassDirective'))throw Error('Dynamic classes');const attrs=n.attributes.filter(a=>a.type==='Attribute'&&a.name==='class');if(attrs.length>1||attrs.some(a=>!Array.isArray(a.value)||a.value.some(v=>v.type!=='Text')))throw Error('Dynamic classes');classText=attrs[0]?.value?.map(v=>v.data).join('')??'';}
+   classTree.push([framework==='vue'?n.tag:n.name,[...new Set(classText.split(/\s+/u).filter(Boolean))].sort().join(' ')]);for(const child of framework==='vue'?n.children:n.fragment.nodes)classes(child);
+  };classes(node);if(classTree.length>512)return null;
+  return {textSha256:hash(text.replace(/\s+/gu,' ').trim()),classSha256:hash(JSON.stringify(classTree)),tag:framework==='vue'?node.tag:node.name};
+ }catch{return null;}
+}
+export function acceptComponentVariant({project,target,id,variant,expectedSha}){
+ project=fs.realpathSync(project);
+ if(typeof variant!=='string'||Buffer.byteLength(variant)>100000)throw Error('Bounded component variant required');
+ return withSourceLock({project,target},()=>{
+  const {file,text,mode}=readSource(project,target);if(hash(text)!==expectedSha)throw Error('Source drift: component acceptance refused');
+  const {original,next}=componentReplacement(text,target,id,variant);
   const targetKey=hash(target),backup=`.prismora/framework/backups/${expectedSha}.txt`,receiptPath=`.prismora/framework/component-receipts/${targetKey}.json`;
   const receipt={schema_version:3,status:'prepared',framework:original.doc.framework,target,id,before:expectedSha,after:hash(next),backup};
   writeBackup(project,backup,text);save(project,receiptPath,receipt);

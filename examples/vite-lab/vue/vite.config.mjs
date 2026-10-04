@@ -1,0 +1,1 @@
+import {defineConfig} from 'vite';import path from 'node:path';import vue from '@vitejs/plugin-vue';const plugins=[vue()];export default defineConfig({plugins,cacheDir:path.resolve('.vite-cache'),server:{host:'127.0.0.1',strictPort:true,watch:{usePolling:true,interval:100,atomic:true}}});

@@ -1,0 +1,1 @@
+import {mountFrameworkPicker} from './picker.mjs';export function connect(){const p=new URLSearchParams(location.search),controllerOrigin=p.get('prismoraController'),channelId=p.get('prismoraChannel');return controllerOrigin&&channelId?mountFrameworkPicker({controllerOrigin,channelId}):null;}

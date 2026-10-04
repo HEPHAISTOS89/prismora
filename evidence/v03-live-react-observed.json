@@ -1,0 +1,22 @@
+{
+  "status": "observed-pass",
+  "framework": "react",
+  "engine": "Vite8.3.2",
+  "cleanup": {
+    "processExited": true,
+    "directoryRemoved": true
+  },
+  "claims": [
+    "Compiler-backed selected source",
+    "Two real independent hydrated previews",
+    "Cycle/discard preserve source and working state",
+    "Explicit acceptance and same-document HMR retain count/name",
+    "Forms/error/recovery/keyboard/mobile"
+  ],
+  "limits": [
+    "Explicit trusted synthetic Next App Router/Vite React/Vue/Svelte fixtures only; not an OS sandbox or generic authenticated-app integration.",
+    "Controller SDK receipt is locally trusted metadata, not cryptographic proof of human gesture.",
+    "Cooperative filesystem locks and source hashes, not atomic CAS against noncooperating writers.",
+    "Preview state independent; general apps, authenticated services and unsupported framework versions require separate validation."
+  ]
+}

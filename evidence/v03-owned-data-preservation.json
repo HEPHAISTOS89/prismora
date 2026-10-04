@@ -1,0 +1,337 @@
+{
+  "baseline": "71f9935612408f5b3b8b984290fdd5e479d071b6",
+  "status": "observed-pass",
+  "protected_paths": 54,
+  "unchanged": 45,
+  "skills_with_additive_runtime_bridge": 9,
+  "limits": [
+    "Source corpus identity/additive guidance proof, not semantic applicability of every rule",
+    "Synthetic canonical product/decision/asset retention separately covered by regression tests"
+  ],
+  "files": [
+    {
+      "path": "assets/optical-prism-v1.png",
+      "baseline_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+      "current_sha256": "f714ae242d541360e45016f92123634ff57b12ce850cf87531d2c15b92081bfc",
+      "status": "hash-identical"
+    },
+    {
+      "path": "modes.json",
+      "baseline_sha256": "a9619795660dfbe7cf846c84d038e2552383b4c55c72388638c49274eb92911f",
+      "current_sha256": "a9619795660dfbe7cf846c84d038e2552383b4c55c72388638c49274eb92911f",
+      "status": "hash-identical"
+    },
+    {
+      "path": "schemas/config.schema.json",
+      "baseline_sha256": "964b039b0015c15fd84736e59c24869009aeffbac797d52fb5f9361ec36d03e8",
+      "current_sha256": "964b039b0015c15fd84736e59c24869009aeffbac797d52fb5f9361ec36d03e8",
+      "status": "hash-identical"
+    },
+    {
+      "path": "schemas/project.schema.json",
+      "baseline_sha256": "f973766ff9a66f59fb16ed9b2313f60dd212e305ba3f46f5f50b39fc6c58878a",
+      "current_sha256": "f973766ff9a66f59fb16ed9b2313f60dd212e305ba3f46f5f50b39fc6c58878a",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-assets/SKILL.md",
+      "baseline_sha256": "d085171d360ab3f55049b15de2666eb03c9c4c0280c367185e28d815878b73eb",
+      "current_sha256": "82c2abab68356325f4a9fdd40418716356adc169fa60f1e555ebe3841494536c",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-assets/agents/openai.yaml",
+      "baseline_sha256": "abe78aaf835306e6ce113ea9fe1691940789fdfcce972f55e4ef4179f99f9eba",
+      "current_sha256": "abe78aaf835306e6ce113ea9fe1691940789fdfcce972f55e4ef4179f99f9eba",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-assets/references/asset-plan.md",
+      "baseline_sha256": "3c3064979a97555393386bf07d21dace8a0344fcac1d1b7ce2913a81aba6fdd9",
+      "current_sha256": "3c3064979a97555393386bf07d21dace8a0344fcac1d1b7ce2913a81aba6fdd9",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-brief/SKILL.md",
+      "baseline_sha256": "52148e58b12ce80c5b89d5dbac7764a14663ab51286e34a98a71c6963f92c899",
+      "current_sha256": "66476b5e23f42fbfb48cca69c9b5ad5161bfd32268bb8e03cb3acc6386a87b01",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-brief/agents/openai.yaml",
+      "baseline_sha256": "9db668c9f67ae5d68558c7827123990158501fec9f45e92552eb4a172f43e5d1",
+      "current_sha256": "9db668c9f67ae5d68558c7827123990158501fec9f45e92552eb4a172f43e5d1",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-brief/references/surface-contracts.md",
+      "baseline_sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375",
+      "current_sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-browser/SKILL.md",
+      "baseline_sha256": "164f66e048aca9c1de62201b347c95a6adf8967e110c24ebf0c08c6db541b715",
+      "current_sha256": "3af09b1477d63ef3521a6064fa60d9223d7fefda21bd1b219df906b97d39c20e",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-browser/agents/openai.yaml",
+      "baseline_sha256": "3a1aa486ec5ecd2441172003bea2b23373d4873cc683b551ea0f62dfb3218b6c",
+      "current_sha256": "3a1aa486ec5ecd2441172003bea2b23373d4873cc683b551ea0f62dfb3218b6c",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-browser/references/coverage.md",
+      "baseline_sha256": "cfb24c9b2451522f4925cb789758b1ac99348d8ae2bc8266e6c08d59d9115ad1",
+      "current_sha256": "cfb24c9b2451522f4925cb789758b1ac99348d8ae2bc8266e6c08d59d9115ad1",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-browser/references/interaction-contracts.md",
+      "baseline_sha256": "b3b25c1b3928ee6f03b6581cb3134c6f30c16bdea1893efb0c93530d7ee5da60",
+      "current_sha256": "b3b25c1b3928ee6f03b6581cb3134c6f30c16bdea1893efb0c93530d7ee5da60",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-build/SKILL.md",
+      "baseline_sha256": "a52ae3766d11095a1cc86437a67f483b2b18a884de5a1dccf7aaf74f0c174aa9",
+      "current_sha256": "2a23399424d518302d1b643137b87672f0a096078513ab105c97acfc3aa31a19",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-build/agents/openai.yaml",
+      "baseline_sha256": "19fe5e73b6ce841b6a7bea9cf26dd806b6076fdf9bd452cbb11d577abbe93c76",
+      "current_sha256": "19fe5e73b6ce841b6a7bea9cf26dd806b6076fdf9bd452cbb11d577abbe93c76",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/SKILL.md",
+      "baseline_sha256": "b6b286c4e9a6c70c7c99b040c6065fe986ae7d8108ea4011d61df87dc4ea7b9e",
+      "current_sha256": "ffee08bacdf2554909f1f03ecf35f80f29b65b7ac051698fc804196e143d2adf",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-direction/agents/openai.yaml",
+      "baseline_sha256": "d017502baf2f2211476314550ad2da3c90bc707531cf01683f0c47cf433964c8",
+      "current_sha256": "d017502baf2f2211476314550ad2da3c90bc707531cf01683f0c47cf433964c8",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/anti-slop-rules.json",
+      "baseline_sha256": "3c67e7c809a1ecd205657ca287a1ca4ba8e66d1dcd16bad1dc0cfebee92b40af",
+      "current_sha256": "3c67e7c809a1ecd205657ca287a1ca4ba8e66d1dcd16bad1dc0cfebee92b40af",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/anti-slop.md",
+      "baseline_sha256": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4",
+      "current_sha256": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-ACCESS.json",
+      "baseline_sha256": "86a50f4c956dd88a21f3e7c2b7fbdbcdf3a57603ecbd71111831407da2d27fb1",
+      "current_sha256": "86a50f4c956dd88a21f3e7c2b7fbdbcdf3a57603ecbd71111831407da2d27fb1",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-BEHAVIOR.json",
+      "baseline_sha256": "280f7776e0935de938bc3f34eec6b35bb891401604710b919f739722d695b5a2",
+      "current_sha256": "280f7776e0935de938bc3f34eec6b35bb891401604710b919f739722d695b5a2",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-COLOR.json",
+      "baseline_sha256": "0bd8c4a6c6df136a7c5ff81d1ac8dae879e126ae02a48f0bd4194eaa8c987234",
+      "current_sha256": "0bd8c4a6c6df136a7c5ff81d1ac8dae879e126ae02a48f0bd4194eaa8c987234",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-COMPOSITION.json",
+      "baseline_sha256": "c4685d7a547fd28946a61bf02dc6eb98cdc66bbd4a024be32c9e4e007ebd2170",
+      "current_sha256": "c4685d7a547fd28946a61bf02dc6eb98cdc66bbd4a024be32c9e4e007ebd2170",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-COPY.json",
+      "baseline_sha256": "9442d7bcc90ce457d5ef19c4186795a49cba7840e4ddde86584a8000c7dfde3a",
+      "current_sha256": "9442d7bcc90ce457d5ef19c4186795a49cba7840e4ddde86584a8000c7dfde3a",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-DIRECTION.json",
+      "baseline_sha256": "cb215f28a02a80a621c66f3abfd3b36bb0543059881d69b9e85d27b6d2d7df2f",
+      "current_sha256": "cb215f28a02a80a621c66f3abfd3b36bb0543059881d69b9e85d27b6d2d7df2f",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-ENGINEERING.json",
+      "baseline_sha256": "dde5f6b01c90dd6e9b54b806c6e7e829a5763e865f9a2df6fe9d1696658b8e5e",
+      "current_sha256": "dde5f6b01c90dd6e9b54b806c6e7e829a5763e865f9a2df6fe9d1696658b8e5e",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-INTEGRITY.json",
+      "baseline_sha256": "5d6f0c6616a63a4993802b8b4be4fdbc7782a354bd758614d3ce718b2faa79c0",
+      "current_sha256": "5d6f0c6616a63a4993802b8b4be4fdbc7782a354bd758614d3ce718b2faa79c0",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-LABEL.json",
+      "baseline_sha256": "b615731884684bacb318645fdd700ba36264d79eb896ea67538115f5abdf1458",
+      "current_sha256": "b615731884684bacb318645fdd700ba36264d79eb896ea67538115f5abdf1458",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-MEDIA.json",
+      "baseline_sha256": "d6852c1b007adeace51a51086d52b4d8ad939a90af7f6a458e71d2bc74df9020",
+      "current_sha256": "d6852c1b007adeace51a51086d52b4d8ad939a90af7f6a458e71d2bc74df9020",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-MOTION.json",
+      "baseline_sha256": "4745cac80fbf0fecb76bd56be73333295ccec1819e9486822820a0beebac6f11",
+      "current_sha256": "4745cac80fbf0fecb76bd56be73333295ccec1819e9486822820a0beebac6f11",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-RESPONSIVE.json",
+      "baseline_sha256": "07073fab879abfb80ec7eb007ad7f76abf063e52f6a0370ad28ace91c9da3086",
+      "current_sha256": "07073fab879abfb80ec7eb007ad7f76abf063e52f6a0370ad28ace91c9da3086",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-STRUCTURE.json",
+      "baseline_sha256": "138d57b2e4978a37da2d853065017a4d64a725f748cbe5b8af6761d9b48efee2",
+      "current_sha256": "138d57b2e4978a37da2d853065017a4d64a725f748cbe5b8af6761d9b48efee2",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-TRUTH.json",
+      "baseline_sha256": "5de88e6874d9befb9a1693a082468fc1b683cd213d131afcabe946a5328040be",
+      "current_sha256": "5de88e6874d9befb9a1693a082468fc1b683cd213d131afcabe946a5328040be",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-TYPE.json",
+      "baseline_sha256": "7f5f1380b7d23d19251e001c8c5c8f4329c77d9c4b3ae3e4b66870edc030cef9",
+      "current_sha256": "7f5f1380b7d23d19251e001c8c5c8f4329c77d9c4b3ae3e4b66870edc030cef9",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-UNSUPPORTED.json",
+      "baseline_sha256": "9342b60213170bfda102effd2a02b6389357aa0387f43eba2e99c63b14359d48",
+      "current_sha256": "9342b60213170bfda102effd2a02b6389357aa0387f43eba2e99c63b14359d48",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/SC-WORKFLOW.json",
+      "baseline_sha256": "9d6318380d9359c37dc625685e1a61fc0773ab8d0ddffd5ad2fbee61f27ed950",
+      "current_sha256": "9d6318380d9359c37dc625685e1a61fc0773ab8d0ddffd5ad2fbee61f27ed950",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/atomic/index.json",
+      "baseline_sha256": "876f673692cc567fe4a34a78d6dd17c70e498956d4c1217ef89ada91fafc8214",
+      "current_sha256": "876f673692cc567fe4a34a78d6dd17c70e498956d4c1217ef89ada91fafc8214",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/source-rule-coverage.json",
+      "baseline_sha256": "d80641f8ef805614470104d6f859a7a584ec0c792d26b2507f012fa8661d338e",
+      "current_sha256": "d80641f8ef805614470104d6f859a7a584ec0c792d26b2507f012fa8661d338e",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/source-rule-coverage.md",
+      "baseline_sha256": "2562e57610581a6b5f51e8f7519b23b95026ed07d8319f1572e9f42d1bc5750c",
+      "current_sha256": "2562e57610581a6b5f51e8f7519b23b95026ed07d8319f1572e9f42d1bc5750c",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-direction/references/technical-craft.md",
+      "baseline_sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308",
+      "current_sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-inspire/SKILL.md",
+      "baseline_sha256": "4421860461782a2d64480967caa1b8cbdc20b3bba5d526fe5dc16f869ec74fca",
+      "current_sha256": "d63d24a3e1cffb19ca8519c95d44fe8fb3c629a499e31f3ce61f148a2b5678cc",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-inspire/agents/openai.yaml",
+      "baseline_sha256": "ada7ac87a5d4c2f2d3556912348df8a344f3ca8cd612444b278aafd638f48a7d",
+      "current_sha256": "ada7ac87a5d4c2f2d3556912348df8a344f3ca8cd612444b278aafd638f48a7d",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-motion/SKILL.md",
+      "baseline_sha256": "c26b0bd79c75e905b81f5bea74567d1137a3767f606fcd79934023d5b800edcc",
+      "current_sha256": "781c46863f69e7fc2858e5d9e596ed5e5cd6fd820afe20b50c2bb173d1ebb4bb",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-motion/agents/openai.yaml",
+      "baseline_sha256": "007e49223b69aa64dd506db9d0a6d18330931c16700038453a0fa7a25d576e71",
+      "current_sha256": "007e49223b69aa64dd506db9d0a6d18330931c16700038453a0fa7a25d576e71",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-motion/references/recipes.md",
+      "baseline_sha256": "f8edb8d6569a74dcece2dda2f81c393bad61a28737801cd34653a88cc8fa5f94",
+      "current_sha256": "f8edb8d6569a74dcece2dda2f81c393bad61a28737801cd34653a88cc8fa5f94",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora-repair/SKILL.md",
+      "baseline_sha256": "4ac6da4be15de19ea1b07a4acbb9b638151245731e47a35cb36412f7dd4509fb",
+      "current_sha256": "270ef416528aa80a4aac7e0e9828f8229884a9497582a52dd42650bd7de3d65b",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora-repair/agents/openai.yaml",
+      "baseline_sha256": "9da48579337d14d4770216fc602829f655aa28a5a3ae3aff8d2d98cb1cdcfb37",
+      "current_sha256": "9da48579337d14d4770216fc602829f655aa28a5a3ae3aff8d2d98cb1cdcfb37",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora/SKILL.md",
+      "baseline_sha256": "1dcc9535182593556f5a132db0967bd19339f1796fa2f4fe75f7c0a2f85095c9",
+      "current_sha256": "b565bb48423307c847b23e677b62ebe1eba92ef49abb2a1484520438b9de1a31",
+      "status": "original lines retained in order; runtime bridge additions only"
+    },
+    {
+      "path": "skills/prismora/agents/openai.yaml",
+      "baseline_sha256": "89a8c7c6adb9080299c2d9a8578479ae796501eb6a67f354cc77e01751ec04f9",
+      "current_sha256": "89a8c7c6adb9080299c2d9a8578479ae796501eb6a67f354cc77e01751ec04f9",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora/references/evidence.md",
+      "baseline_sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67",
+      "current_sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67",
+      "status": "hash-identical"
+    },
+    {
+      "path": "skills/prismora/references/worked-example.md",
+      "baseline_sha256": "7d7d9d28b68f4c8c45b2e76a85d23b0da05fc2d52ec44124f5dcac09105078e7",
+      "current_sha256": "7d7d9d28b68f4c8c45b2e76a85d23b0da05fc2d52ec44124f5dcac09105078e7",
+      "status": "hash-identical"
+    },
+    {
+      "path": "templates/project/DESIGN.md",
+      "baseline_sha256": "c871c76ddd7242522dff3d2e274baa115a9d37dbf1e1187b45da0b631ecd2179",
+      "current_sha256": "c871c76ddd7242522dff3d2e274baa115a9d37dbf1e1187b45da0b631ecd2179",
+      "status": "hash-identical"
+    },
+    {
+      "path": "templates/project/PRODUCT.md",
+      "baseline_sha256": "1e48b9dbb132469292ddc414b113a04923f1f0ae3bad2b7161aa44acb29818c8",
+      "current_sha256": "1e48b9dbb132469292ddc414b113a04923f1f0ae3bad2b7161aa44acb29818c8",
+      "status": "hash-identical"
+    }
+  ]
+}

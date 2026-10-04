@@ -1,0 +1,6 @@
+{
+  "name": "prismora-synthetic-react",
+  "private": true,
+  "type": "module",
+  "synthetic": true
+}

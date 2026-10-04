@@ -1,0 +1,661 @@
+[
+  {
+    "id": "prismora@0.2.0",
+    "name": "prismora",
+    "version": "0.2.0",
+    "size": 5398619,
+    "unpackedSize": 27274758,
+    "shasum": "29b66099960c53a3a26fc0643d499583d372f1e9",
+    "integrity": "sha512-5H26NycPGC1QywGMHY0eakUjsryb59RG1wPwL/y/EIGNDe1k4wMpQ+RkZUdWw5z5tN6gNKMgbEHT6h8jGtgJ1w==",
+    "filename": "prismora-0.2.0.tgz",
+    "files": [
+      {
+        "path": ".agents/plugins/marketplace.json",
+        "size": 332,
+        "mode": 420
+      },
+      {
+        "path": ".codex-plugin/plugin.json",
+        "size": 578,
+        "mode": 420
+      },
+      {
+        "path": "LICENSE",
+        "size": 340,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 5409,
+        "mode": 420
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "size": 1459,
+        "mode": 420
+      },
+      {
+        "path": "assets/optical-prism-v1.png",
+        "size": 1042867,
+        "mode": 420
+      },
+      {
+        "path": "bin/prismora.mjs",
+        "size": 9825,
+        "mode": 493
+      },
+      {
+        "path": "docs/ARCHITECTURE.md",
+        "size": 3864,
+        "mode": 420
+      },
+      {
+        "path": "docs/DECISIONS.md",
+        "size": 4912,
+        "mode": 420
+      },
+      {
+        "path": "docs/EVALUATION.md",
+        "size": 1751,
+        "mode": 420
+      },
+      {
+        "path": "docs/INSTALL.md",
+        "size": 3842,
+        "mode": 420
+      },
+      {
+        "path": "docs/lab/protly-local-runtime-findings.md",
+        "size": 1497,
+        "mode": 420
+      },
+      {
+        "path": "docs/SOURCES-AND-LICENSES.md",
+        "size": 3166,
+        "mode": 420
+      },
+      {
+        "path": "docs/STATUS.md",
+        "size": 2091,
+        "mode": 420
+      },
+      {
+        "path": "docs/v02/CLI.md",
+        "size": 4062,
+        "mode": 420
+      },
+      {
+        "path": "docs/v02/DELIVERY.md",
+        "size": 3465,
+        "mode": 420
+      },
+      {
+        "path": "docs/v02/SPEC.md",
+        "size": 7232,
+        "mode": 420
+      },
+      {
+        "path": "docs/v02/STATUS.md",
+        "size": 3089,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/audit/impeccable-backend-coverage.json",
+        "size": 1024601,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/audit/impeccable-backend.md",
+        "size": 50231,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/audit/impeccable-delivery-coverage.json",
+        "size": 1683338,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/audit/impeccable-delivery.md",
+        "size": 33720,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/audit/prismora-source-coverage.json",
+        "size": 723674,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/audit/prismora-source.md",
+        "size": 19321,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/RUNTIME.md",
+        "size": 5827,
+        "mode": 420
+      },
+      {
+        "path": "docs/v03/VERIFICATION.md",
+        "size": 2778,
+        "mode": 420
+      },
+      {
+        "path": "extension/background.js",
+        "size": 4141,
+        "mode": 420
+      },
+      {
+        "path": "extension/core.js",
+        "size": 2182113,
+        "mode": 420
+      },
+      {
+        "path": "extension/detector.js",
+        "size": 2238694,
+        "mode": 420
+      },
+      {
+        "path": "extension/extraction.json",
+        "size": 548,
+        "mode": 420
+      },
+      {
+        "path": "extension/icon.svg",
+        "size": 231,
+        "mode": 420
+      },
+      {
+        "path": "extension/LICENSE",
+        "size": 10766,
+        "mode": 420
+      },
+      {
+        "path": "extension/manifest.json",
+        "size": 542,
+        "mode": 420
+      },
+      {
+        "path": "extension/NOTICE.md",
+        "size": 503,
+        "mode": 420
+      },
+      {
+        "path": "extension/offscreen.html",
+        "size": 222,
+        "mode": 420
+      },
+      {
+        "path": "extension/offscreen.js",
+        "size": 1481,
+        "mode": 420
+      },
+      {
+        "path": "extension/popup.css",
+        "size": 675,
+        "mode": 420
+      },
+      {
+        "path": "extension/popup.html",
+        "size": 679,
+        "mode": 420
+      },
+      {
+        "path": "extension/popup.js",
+        "size": 1053,
+        "mode": 420
+      },
+      {
+        "path": "extension/provenance.json",
+        "size": 785,
+        "mode": 420
+      },
+      {
+        "path": "extension/snapshot.js",
+        "size": 31368,
+        "mode": 420
+      },
+      {
+        "path": "extension/validate-snapshot.js",
+        "size": 1432,
+        "mode": 420
+      },
+      {
+        "path": "modes.json",
+        "size": 2293,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 1190,
+        "mode": 420
+      },
+      {
+        "path": "runtime/component-frameworks.mjs",
+        "size": 9968,
+        "mode": 420
+      },
+      {
+        "path": "runtime/context.mjs",
+        "size": 5470,
+        "mode": 420
+      },
+      {
+        "path": "runtime/detect.mjs",
+        "size": 4231,
+        "mode": 420
+      },
+      {
+        "path": "runtime/engine.mjs",
+        "size": 3163,
+        "mode": 420
+      },
+      {
+        "path": "runtime/feedback.mjs",
+        "size": 6104,
+        "mode": 420
+      },
+      {
+        "path": "runtime/fidelity.mjs",
+        "size": 1996,
+        "mode": 420
+      },
+      {
+        "path": "runtime/framework-owner.mjs",
+        "size": 2287,
+        "mode": 420
+      },
+      {
+        "path": "runtime/framework.mjs",
+        "size": 5409,
+        "mode": 420
+      },
+      {
+        "path": "runtime/guidance.mjs",
+        "size": 3768,
+        "mode": 420
+      },
+      {
+        "path": "runtime/inspect.mjs",
+        "size": 16401,
+        "mode": 420
+      },
+      {
+        "path": "runtime/install.mjs",
+        "size": 7845,
+        "mode": 420
+      },
+      {
+        "path": "runtime/live.mjs",
+        "size": 10862,
+        "mode": 420
+      },
+      {
+        "path": "runtime/lock.mjs",
+        "size": 2015,
+        "mode": 420
+      },
+      {
+        "path": "runtime/paths.mjs",
+        "size": 1356,
+        "mode": 420
+      },
+      {
+        "path": "runtime/project-context.mjs",
+        "size": 3565,
+        "mode": 420
+      },
+      {
+        "path": "runtime/project.mjs",
+        "size": 11539,
+        "mode": 420
+      },
+      {
+        "path": "runtime/source-map.mjs",
+        "size": 965,
+        "mode": 420
+      },
+      {
+        "path": "runtime/verify.mjs",
+        "size": 5248,
+        "mode": 420
+      },
+      {
+        "path": "schemas/config.schema.json",
+        "size": 825,
+        "mode": 420
+      },
+      {
+        "path": "schemas/project.schema.json",
+        "size": 1144,
+        "mode": 420
+      },
+      {
+        "path": "scripts/browser/probe.mjs",
+        "size": 3610,
+        "mode": 420
+      },
+      {
+        "path": "scripts/browser/run.mjs",
+        "size": 12285,
+        "mode": 420
+      },
+      {
+        "path": "scripts/build_atomic_rules.py",
+        "size": 4916,
+        "mode": 420
+      },
+      {
+        "path": "scripts/check.py",
+        "size": 5300,
+        "mode": 420
+      },
+      {
+        "path": "scripts/prismora.py",
+        "size": 241,
+        "mode": 420
+      },
+      {
+        "path": "scripts/verify-delivery.py",
+        "size": 5959,
+        "mode": 420
+      },
+      {
+        "path": "scripts/verify-lab-v02.py",
+        "size": 3299,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-assets/agents/openai.yaml",
+        "size": 280,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-assets/references/asset-plan.md",
+        "size": 1407,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-assets/SKILL.md",
+        "size": 3994,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-brief/agents/openai.yaml",
+        "size": 278,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-brief/references/surface-contracts.md",
+        "size": 3184,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-brief/SKILL.md",
+        "size": 4047,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-browser/agents/openai.yaml",
+        "size": 282,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-browser/references/coverage.md",
+        "size": 1842,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-browser/references/interaction-contracts.md",
+        "size": 3581,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-browser/SKILL.md",
+        "size": 5004,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-build/agents/openai.yaml",
+        "size": 278,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-build/SKILL.md",
+        "size": 3885,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/agents/openai.yaml",
+        "size": 286,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/anti-slop-rules.json",
+        "size": 121485,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/anti-slop.md",
+        "size": 7906,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/index.json",
+        "size": 6258,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-ACCESS.json",
+        "size": 504747,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-BEHAVIOR.json",
+        "size": 1135866,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-COLOR.json",
+        "size": 595496,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-COMPOSITION.json",
+        "size": 1051845,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-COPY.json",
+        "size": 324496,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-DIRECTION.json",
+        "size": 2141201,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-ENGINEERING.json",
+        "size": 1280864,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-INTEGRITY.json",
+        "size": 719267,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-LABEL.json",
+        "size": 157450,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-MEDIA.json",
+        "size": 1200314,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-MOTION.json",
+        "size": 413637,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-RESPONSIVE.json",
+        "size": 366923,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-STRUCTURE.json",
+        "size": 623102,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-TRUTH.json",
+        "size": 388460,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-TYPE.json",
+        "size": 786595,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-UNSUPPORTED.json",
+        "size": 232161,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/atomic/SC-WORKFLOW.json",
+        "size": 3000134,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/source-rule-coverage.json",
+        "size": 590220,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/source-rule-coverage.md",
+        "size": 8309,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/references/technical-craft.md",
+        "size": 4161,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-direction/SKILL.md",
+        "size": 5523,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-inspire/agents/openai.yaml",
+        "size": 282,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-inspire/SKILL.md",
+        "size": 4171,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-motion/agents/openai.yaml",
+        "size": 280,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-motion/references/recipes.md",
+        "size": 3028,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-motion/SKILL.md",
+        "size": 3546,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-repair/agents/openai.yaml",
+        "size": 280,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora-repair/SKILL.md",
+        "size": 2391,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora/agents/openai.yaml",
+        "size": 247,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora/references/evidence.md",
+        "size": 2266,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora/references/worked-example.md",
+        "size": 1631,
+        "mode": 420
+      },
+      {
+        "path": "skills/prismora/SKILL.md",
+        "size": 6327,
+        "mode": 420
+      },
+      {
+        "path": "src/prismora/__init__.py",
+        "size": 100,
+        "mode": 420
+      },
+      {
+        "path": "src/prismora/cli.py",
+        "size": 19259,
+        "mode": 420
+      },
+      {
+        "path": "templates/project/DESIGN.md",
+        "size": 436,
+        "mode": 420
+      },
+      {
+        "path": "templates/project/PRODUCT.md",
+        "size": 284,
+        "mode": 420
+      },
+      {
+        "path": "vendor/impeccable/detector.js",
+        "size": 2238694,
+        "mode": 420
+      },
+      {
+        "path": "vendor/impeccable/LICENSE",
+        "size": 10766,
+        "mode": 420
+      },
+      {
+        "path": "vendor/impeccable/native-release.json",
+        "size": 1177,
+        "mode": 420
+      },
+      {
+        "path": "vendor/impeccable/NOTICE.md",
+        "size": 503,
+        "mode": 420
+      },
+      {
+        "path": "vendor/impeccable/provenance.json",
+        "size": 785,
+        "mode": 420
+      },
+      {
+        "path": "vendor/impeccable/rules.json",
+        "size": 21779,
+        "mode": 420
+      }
+    ],
+    "entryCount": 129,
+    "bundled": []
+  }
+]

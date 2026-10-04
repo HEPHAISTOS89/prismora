@@ -1,6 +1,6 @@
 # Hydrated framework live loop — implementation contract
 
-Status: **proposal, not implemented or proven by this document**. Scope: isolated local synthetic React, Next.js, Vue and Svelte applications. No Production, installed-plugin replacement, global hook or user-profile extension activation. Existing source: `runtime/live.mjs`, `framework.mjs`, `component-frameworks.mjs`, `framework-owner.mjs`, `paths.mjs`, `scripts/browser/run.mjs`, Next laboratory and framework tests. Implementation language remains Node/browser JS plus the existing compiler adapters; Rust is not required for this control-plane gap.
+Status: **implemented for explicitly declared synthetic Next App Router webpack and Vite React/Vue/Svelte fixtures; evidence in VERIFICATION.md. General app integration remains unproven.** Scope: isolated local synthetic React, Next.js, Vue and Svelte applications. No Production, installed-plugin replacement, global hook or user-profile extension activation. Existing source: `runtime/live.mjs`, `framework.mjs`, `component-frameworks.mjs`, `framework-owner.mjs`, `paths.mjs`, `scripts/browser/run.mjs`, Next laboratory and framework tests. Implementation language remains Node/browser JS plus the existing compiler adapters; Rust is not required for this control-plane gap.
 
 ## Decision and alternatives
 
@@ -128,3 +128,11 @@ For **each** supported framework/version/launcher:
 - Evidence binds source/compiler/SDK/controller/framework/launch revisions, exact viewport/state, semantic actions and resulting source/render. Redacted receipts/screenshots only; no credentials or arbitrary application DOM dump.
 
 Acceptance is complete only when those actual rendered journeys pass and affected technical/packaging checks pass. Existing Next Fast Refresh or compiler tests cannot substitute for the integrated picker/preview/accept loop. Main merge, remote push, registry publish and installed-plugin activation are separate operations.
+
+## Implemented Vite slice and preserved boundaries
+
+Preview uses the existing bounded copy/launch/close factory with pinned Vite8, explicit index/config/source files and preinstalled dependencyRoot. Framework plugins remain normal project imports; SDK is mounted by each application entry, not injected across CSP. JSX and Vue/Svelte source adapters share the controller protocol, locks and protected-source validation. Vue/Svelte validation has a non-writing proposal path. Full static native subtree class lists plus tag/text bind render witnesses; dynamic classes/children fail closed. This is not a computed-style or aesthetic certificate; the class-only browser journey separately observes actual computed padding.
+
+Vite generated cache names `.vite`/`.vite-cache` are excluded from authored inventory, preserving incomplete-inventory refusal for real authored overflow. Vue fixture uses explicit polling/atomic watcher settings because an actual experiment showed template-only in-place editing retained state while atomic replacement through the default macOS watcher reset it. Writer safety is not weakened to force HMR. Svelte5 local-state HMR reset is independently exercised as a limitation; the supported fixture retains application-owned reactive state in an unchanged `.svelte.js` module. No arbitrary form/state serialization or transmission to SDK/model is implemented.
+
+Actual checks cover the three hydrated variants/discard/accept/form/error/keyboard/390px journeys, same-document identity and count/name preservation under those declared policies. Do not generalize to arbitrary local state, changed store modules, other plugin versions, Turbopack or authenticated services.
