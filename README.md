@@ -25,17 +25,25 @@ The [source-specific coverage](skills/prismora-direction/references/source-rule-
 See the [combined floor](skills/prismora-direction/references/anti-slop.md), [initial comparative pilot](https://github.com/HEPHAISTOS89/prismora/blob/main/benchmarks/RESULTS.md), [integrated decisions](docs/DECISIONS.md) and [current status](docs/STATUS.md). The four-arm pilot is one guidance-only landing task, not an overall ranking. Initial Prismora contrast defects and baseline product-clarity advantages are retained; a separate repaired example passed36real browser steps. The [v0.2 two-case comparison](benchmarks/v02/RESULTS.md) exercised eight frozen outputs with264 real browser actions/168 assertions. All arms passed the bounded journeys; initial Prismora contrast/overflow defects were separately repaired and retested. No universal ranking or full-engine comparison is inferred.
 
 ## Install and test
-The intended public UX is `npx prismora install`, but **no public npm package has been published**. Authorized private-repository users can pack and invoke a local tarball:
+Authorized users of this private repository can install the complete Codex plugin from a clean clone:
 
 ```sh
-npm ci --ignore-scripts
-npm pack
-npx --package ./prismora-0.2.0.tgz prismora install --project /absolute/project --dry-run
-npx --package ./prismora-0.2.0.tgz prismora install --project /absolute/project
-npx --package ./prismora-0.2.0.tgz prismora init --project /absolute/project --product "Your product"
+git clone https://github.com/HEPHAISTOS89/prismora.git
+cd prismora
+python3 scripts/install_codex.py
 ```
 
-Install provisions instructions/resources, not a browser, dependencies, model access or an AI run. Existing edits are not overwritten; uninstall keeps project documents and evidence. See the [v0.2 CLI guide](docs/v02/CLI.md), [acceptance specification](docs/v02/SPEC.md) and [current v0.2 status](docs/v02/STATUS.md).
+Requires Python 3.11+, Node 20+, npm and a Codex CLI supporting `codex plugin`.
+The installer creates a sanitized immutable payload, registers only Prismora's marketplace,
+installs/enables the versioned plugin and installs locked runtime dependencies **without lifecycle scripts**.
+Repeat the same command after `git pull --ff-only` to update. Keep the clone at a stable path.
+Use `--skills-only` if you intentionally do not need the Node runtime.
+Reload Codex/start a new chat, then select `$prismora:prismora` in the skill picker.
+
+This is not a public npm package. Installation does not grant repository/model access,
+install a browser/extension/native engine or enable global hooks. Browser operations need
+an available native browser tool or separately provisioned Playwright browser. See the
+[installation guide](docs/INSTALL.md) for verification and failure recovery.
 
 See [installation](docs/INSTALL.md), [architecture](docs/ARCHITECTURE.md), [evaluation](docs/EVALUATION.md), [sources](docs/SOURCES-AND-LICENSES.md) and the `evidence` directory in the [private source repository](https://github.com/HEPHAISTOS89/prismora). Resource ZIPs intentionally omit detailed audit/QA records.
 
@@ -49,5 +57,5 @@ npm run test:browser
 
 No automatic production actions, hooks, model/API calls or dependency execution from upstream repositories. Preserve the existing project stack and other installed plugins. Tests and documentation explicitly separate local fixtures from live integrations.
 
-## Targeted runtime development branch
-The additional context/detection/feedback/live/fidelity commands are experimental source work, not a released upgrade. See [implemented boundaries and outstanding integrations](docs/v03/RUNTIME.md) before enabling any hook or extension. Run `npm run test:v03` for the new bounded runtime checks. No global hooks, extension installation or public release is implicit.
+## Targeted experimental runtime
+The additional context/detection/feedback/live/fidelity commands are included experimental runtime, not a claim of universal host integration. See [implemented boundaries and outstanding integrations](docs/v03/RUNTIME.md) before enabling any hook or extension. Run `npm run test:v03` for the new bounded runtime checks. No global hooks, extension installation or public release is implicit.
