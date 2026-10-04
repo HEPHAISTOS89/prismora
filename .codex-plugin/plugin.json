@@ -1,6 +1,6 @@
 {
   "name": "prismora",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Contextual creative web design, generated assets, purposeful motion, and interactive browser verification for Codex.",
   "skills": "./skills/",
   "interface": {

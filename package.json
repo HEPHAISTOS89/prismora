@@ -1,6 +1,6 @@
 {
   "name": "prismora",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "private": true,
   "type": "module",
   "scripts": {
@@ -35,7 +35,8 @@
     "THIRD_PARTY_NOTICES.md",
     "README.md",
     "vendor",
-    "extension"
+    "extension",
+    "scripts/provision-runtime.mjs"
   ],
   "dependencies": {
     "@axe-core/playwright": "4.13.0",

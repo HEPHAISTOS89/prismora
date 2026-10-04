@@ -4,3 +4,17 @@ test('pinned release has explicit hashes for five platforms',()=>{for(const [p,a
 test('actual local native engine detects positive fixture and preserves finding exit status', {skip:!verifiedEngine(process.cwd())},()=>{const r=nativeDetect({project:process.cwd(),target:'tests/v03/fixtures/native-positive.html'});assert.equal(r.status,'executed');assert(r.findings.some(f=>f.antipattern==='gradient-text'));const combined=detectSource({project:process.cwd(),target:'tests/v03/fixtures/native-positive.html'});assert(combined.findings.some(f=>f.rule_id==='impeccable-gradient-text'));assert.equal(nativeDetect({project:process.cwd(),target:'examples/runtime-lab.html'}).findings.length,0);});
 
 test('resource CLI help remains runnable without browser/image dependencies',async()=>{const {execFileSync}=await import('node:child_process');const project=fs.mkdtempSync(path.join(os.tmpdir(),'prismora-cli-bootstrap-'));for(const dir of ['bin','runtime','vendor'])fs.cpSync(path.resolve(dir),path.join(project,dir),{recursive:true});fs.copyFileSync('package.json',path.join(project,'package.json'));const text=execFileSync(process.execPath,[path.join(project,'bin/prismora.mjs'),'--help'],{encoding:'utf8'});assert(text.includes('Target')||text.includes('context'));});
+
+test('provisioned installed engine is shared with clean projects; tampered local override fails closed',{skip:!verifiedEngine(process.cwd())},async()=>{
+ const binary=verifiedEngine(process.cwd());if(!binary)throw Error('Run engine-fetch for actual native integration test');
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'prismora-shared-engine-')),project=fs.mkdtempSync(path.join(os.tmpdir(),'prismora-empty-project-'));
+ try{
+  fs.mkdirSync(path.join(root,'runtime'));for(const f of ['engine.mjs','paths.mjs'])fs.copyFileSync(path.resolve('runtime',f),path.join(root,'runtime',f));
+  fs.mkdirSync(path.join(root,'vendor/impeccable'),{recursive:true});fs.copyFileSync(path.resolve('vendor/impeccable/native-release.json'),path.join(root,'vendor/impeccable/native-release.json'));
+  fs.mkdirSync(path.join(root,'.prismora/engine'),{recursive:true});const name=process.platform==='win32'?'impeccable.exe':'impeccable';fs.copyFileSync(binary,path.join(root,'.prismora/engine',name));fs.chmodSync(path.join(root,'.prismora/engine',name),0o700);
+  const {nativeDetect:detect}=await import(new URL('file://'+path.join(root,'runtime/engine.mjs')));fs.copyFileSync(path.resolve('tests/v03/fixtures/native-positive.html'),path.join(project,'page.html'));
+  assert.equal(detect({project,target:'page.html'}).status,'unavailable');fs.writeFileSync(path.join(root,'.prismora/installation.json'),'{}');
+  const r=detect({project,target:'page.html'});assert.equal(r.status,'executed');assert(r.findings.some(f=>f.antipattern==='gradient-text'));assert(!fs.existsSync(path.join(project,'.prismora')));
+  fs.mkdirSync(path.join(project,'.prismora/engine'),{recursive:true});fs.writeFileSync(path.join(project,'.prismora/engine',name),'tampered');assert.throws(()=>detect({project,target:'page.html'}),/checksum/);
+ }finally{fs.rmSync(root,{recursive:true,force:true});fs.rmSync(project,{recursive:true,force:true});}
+});

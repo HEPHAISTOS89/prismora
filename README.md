@@ -36,13 +36,16 @@ python3 scripts/install_codex.py
 Requires Python 3.11+, Node 20+, npm and a Codex CLI supporting `codex plugin`.
 The installer creates a sanitized immutable payload, registers only Prismora's marketplace,
 installs/enables the versioned plugin and installs locked runtime dependencies **without lifecycle scripts**.
+By default it also installs Playwright Chromium, downloads the checksum-pinned native detector,
+and verifies the bundled WASM detector by actually running both engines on synthetic fixtures.
 Repeat the same command after `git pull --ff-only` to update. Keep the clone at a stable path.
 Use `--skills-only` if you intentionally do not need the Node runtime.
 Reload Codex/start a new chat, then select `$prismora:prismora` in the skill picker.
 
-This is not a public npm package. Installation does not grant repository/model access,
-install a browser/extension/native engine or enable global hooks. Browser operations need
-an available native browser tool or separately provisioned Playwright browser. See the
+This is not a public npm package. Installation does not grant repository/model access, install the extension or enable global hooks.
+Chromium uses the normal Playwright cache (or your explicit `PLAYWRIGHT_BROWSERS_PATH`).
+Unsupported native architectures or missing Linux browser system libraries cause an explicit
+incomplete-install error, not a success. No automatic privileged system-package changes. See the
 [installation guide](docs/INSTALL.md) for verification and failure recovery.
 
 See [installation](docs/INSTALL.md), [architecture](docs/ARCHITECTURE.md), [evaluation](docs/EVALUATION.md), [sources](docs/SOURCES-AND-LICENSES.md) and the `evidence` directory in the [private source repository](https://github.com/HEPHAISTOS89/prismora). Resource ZIPs intentionally omit detailed audit/QA records.

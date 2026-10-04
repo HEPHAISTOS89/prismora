@@ -68,7 +68,7 @@ def prepare_payload(root):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--skills-only', action='store_true', help='Skip optional Node runtime dependencies (not runtime-ready)')
+    parser.add_argument('--skills-only', action='store_true', help='Install only skills; skip dependencies, browser and engines (not runtime-ready)')
     args = parser.parse_args()
     if sys.version_info < (3, 11):
         raise RuntimeError('Python 3.11+ required')
@@ -104,12 +104,14 @@ def main():
     if not args.skills_only:
         run(['npm', 'ci', '--omit=dev', '--ignore-scripts', '--no-audit', '--no-fund', '--registry=https://registry.npmjs.org'], cwd=installed)
         verify_payload(payload, installed)
-        run(['node', str(installed / 'bin/prismora.mjs'), '--help'])
+        run(['node', str(installed / 'scripts/provision-runtime.mjs')])
+        verify_payload(payload, installed)
     registry = run(['codex', 'plugin', 'list', '--marketplace', MARKET, '--json'], capture=True)
     if not any(p['version'] == version and p['enabled'] and p['installed'] for p in registry['installed']):
         raise RuntimeError('Plugin not enabled in host registry')
     print(json.dumps({'version': version, 'installedPath': str(installed), 'verifiedFiles': files,
-                      'runtimeDependencies': not args.skills_only, 'globalHooksInstalled': False,
+                      'runtimeDependencies': not args.skills_only, 'browserAndEnginesVerified': not args.skills_only,
+                      'globalHooksInstalled': False,
                       'reloadRequired': True}, indent=2))
 
 

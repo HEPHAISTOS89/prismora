@@ -61,8 +61,8 @@ export async function inspectProject({project,url,widths=[1440,390,320],out,capt
   const report={schema_version:2,kind:'inspection',tool:{name:'prismora-inspect',implementation_sha256:hash(await fs.readFile(new URL(import.meta.url)))},captured_at:new Date().toISOString(),url:target.href,source_files:sources.files,source_scope:sources.scope,coverage:{requested_widths:widths,states:[],interactions:'not_attempted',aesthetic:'unknown'},findings:[],runtime_failures:[],network:{blocked_external:0,blocked_mutation:0,blocked_websocket:0},limitations:['Only initial unauthenticated page states are observed; no button, persistence, backend, real-device, or journey success is inferred.','Accessibility rules and geometry are diagnostics, not complete accessibility certification. Contrast can remain incomplete for imagery, overlays, complex backgrounds or inaccessible nodes.','GET-only same-origin requests are allowed; a server that mutates on GET cannot be guaranteed read-only.','DOM-to-source association and aesthetic quality are unknown. No input values, storage, DOM text, raw axe HTML or console messages are exported.']};
   const add=(width,rule,category,severity,rationale,location={},evidence={})=>report.findings.push({id:`finding-${report.findings.length+1}`,width,state:'initial',rule,category,severity,rationale,location,source_association:association(),evidence});
   let browser;
-  try { browser=await chromium.launch({channel:'chrome',headless:true}); }
-  catch { report.runtime_failures.push({code:'browser_unavailable',recovery:'Install Google Chrome, then rerun inspection; no browser coverage was obtained.'}); }
+  try { browser=await chromium.launch({headless:true}); }
+  catch { report.runtime_failures.push({code:'browser_unavailable',recovery:'Rerun the Prismora installer to provision Chromium; no browser coverage was obtained.'}); }
   if(browser) try {
     for(const width of widths) {
       const context=await browser.newContext({viewport:{width,height:900},serviceWorkers:'block',permissions:[],acceptDownloads:false});
