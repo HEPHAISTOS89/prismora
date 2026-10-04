@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import crypto from 'node:crypto';
+import {createRequire} from 'node:module';
 import {withExclusiveLock} from './lock.mjs';
 const hash = b => crypto.createHash('sha256').update(b).digest('hex');
 const payload = ['docs','README.md','bin','package.json','runtime','scripts','schemas','templates','src','assets','modes.json','LICENSE','THIRD_PARTY_NOTICES.md','vendor','extension'];
@@ -32,7 +33,11 @@ function desired(source,r) {
   for(const name of fs.readdirSync(skillRoot).sort()) if(/^prismora(?:-[a-z0-9-]+)?$/.test(name)) {
     const d=path.join(skillRoot,name);safe(source,d);
     if(!fs.statSync(d).isDirectory() || !fs.existsSync(path.join(d,'SKILL.md'))) throw Error(`Invalid skill resource: ${name}`);
-    for(const [rel,b] of collect(d)) result.set(path.join(r.skills,name,rel),b);
+    for(const [rel,b] of collect(d)) {
+      result.set(path.join(r.skills,name,rel),b);
+      // Keep a managed runtime-local corpus as well as the host discovery copy.
+      result.set(path.join(r.data,'resources','skills',name,rel),b);
+    }
   }
   if(!result.size) throw Error('No Prismora skills found in source.');
   for(const name of payload) {const p=path.join(source,name);safe(source,p);if(!fs.existsSync(p)) continue;
@@ -78,4 +83,28 @@ function operate(opts,mode){const r=roots(opts),lock=path.join(r.data,'install.l
 export const installResources=opts=>operate(opts,'install');
 export const updateResources=opts=>operate(opts,'update');
 export const uninstallResources=opts=>operate(opts,'uninstall');
-export function doctor({project,home}={}) {const r=roots({project,home,scope:project?'project':'global'});safe(r.base,path.join(r.data,'install.lock'));const m=manifest(r);return {schema_version:2,write_lock:{status:fs.existsSync(path.join(r.data,'install.lock'))?'present':'absent',recovery:'Do not remove an active or unknown lock. Inspect owner and interrupted operation before manual recovery.'},node:process.versions.node,installed:!!m,scope:r.scope,files:(m?.files??[]).map(f=>{const p=path.join(r.base,f.path);return {...f,status:!fs.existsSync(p)?'missing':hash(fs.readFileSync(p))===f.sha256?'current':'edited'};}),prerequisites:[{name:'Chrome',status:'unknown',recovery:'Install Chrome for browser inspection; doctor does not launch or download it.'},{name:'Native tools and model access',status:'unknown',recovery:'Discover available tools in your Codex session.'}]};}
+/** Presence is not runtime readiness. Resolve prerequisites without importing or installing them. */
+export function doctor({project,home}={}) {
+ const r=roots({project,home,scope:project?'project':'global'});safe(r.base,path.join(r.data,'install.lock'));
+ const m=manifest(r),resourceRoot=path.join(r.data,'resources');
+ const files=(m?.files??[]).map(f=>{const p=path.join(r.base,f.path);return {...f,status:!fs.existsSync(p)?'missing':!fs.statSync(p).isFile()?'invalid':hash(fs.readFileSync(p))===f.sha256?'current':'edited'};});
+ const dependencyManifest=path.join(resourceRoot,'package.json');let dependencies=[];
+ if(fs.existsSync(dependencyManifest)) {
+  try {const pkg=JSON.parse(fs.readFileSync(dependencyManifest,'utf8')),require=createRequire(dependencyManifest);
+   dependencies=Object.keys(pkg.dependencies??{}).map(name=>{try{return {name,status:'resolved',path:require.resolve(name)};}catch{return {name,status:'missing',recovery:'Provision this declared dependency explicitly in the installed resource environment; Prismora never installs dependencies silently.'};}});
+  }catch(e){dependencies=[{name:'package.json',status:'invalid',reason:e.message}];}
+ }
+ const atomicRoot=path.join(resourceRoot,'skills/prismora-direction/references/atomic');let corpus={status:'missing',recovery:'Update owned resources from a complete Prismora source. The runtime needs its own skills corpus, not only host skill-discovery copies.'};
+ try {const index=JSON.parse(fs.readFileSync(path.join(atomicRoot,'index.json'),'utf8'));if(!Array.isArray(index.policies)||!index.policies.length)throw Error('Invalid policy index');
+  for(const policy of index.policies){if(!/^SC-[A-Z]+$/.test(policy.id))throw Error('Invalid policy ID');const entry=JSON.parse(fs.readFileSync(path.join(atomicRoot,policy.id+'.json'),'utf8'));if(!Array.isArray(entry.rules))throw Error('Invalid policy rules');}
+  corpus={status:'available',policies:index.policies.length};
+ }catch(e){corpus.reason=e.message;}
+ const ownership=!!m&&files.every(f=>f.status==='current');
+ const nodeSupported=Number(process.versions.node.split('.')[0])>=20;
+ const cliPresent=fs.existsSync(path.join(resourceRoot,'bin/prismora.mjs'));
+ const contextReady=ownership&&nodeSupported&&cliPresent&&corpus.status==='available';
+ const ready=contextReady&&fs.existsSync(dependencyManifest)&&dependencies.every(d=>d.status==='resolved');
+ return {schema_version:2,write_lock:{status:fs.existsSync(path.join(r.data,'install.lock'))?'present':'absent',recovery:'Do not remove an active or unknown lock. Inspect owner and interrupted operation before manual recovery.'},node:process.versions.node,installed:!!m,scope:r.scope,files,
+  capabilities:{resource_ownership:ownership?'current':'not-current',node:nodeSupported?'supported':'unsupported',cli:cliPresent?'present':'missing',context_corpus:corpus,dependencies,context_runtime:{status:contextReady?'prerequisites-ready':'not-ready',commands:['context','guidance'],dependencies:'Node built-ins only',execution:'not-attempted'},runtime:{scope:'all-declared-dependencies',status:ready?'prerequisites-ready':'not-ready',execution:'not-attempted',limitations:['Resolution and owned hashes are prerequisite checks, not proof of CLI execution, browser availability or model receipt.']}},
+  prerequisites:[{name:'Chrome',status:'unknown',recovery:'Install Chrome for browser inspection; doctor does not launch or download it.'},{name:'Native tools and model access',status:'unknown',recovery:'Discover available tools in your Codex session.'}]};
+}

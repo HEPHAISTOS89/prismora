@@ -46,3 +46,11 @@ Make routine local reversible choices autonomously. Ask only for missing facts t
 A complete delivery states surfaces/states/viewports inspected; actions attempted and observed outcomes; corrections and retests; environment (live vs fixtures); untested cases and unavailable capabilities. Browser DOM diagnostics are not aesthetic proof; a screenshot is not journey proof; a mock response is not backend proof. Do not label unexecuted planned steps as passed.
 
 Read [evidence contract](references/evidence.md) for cross-mode evidence and [worked example](references/worked-example.md) when translating a vague request. Use the versioned Node CLI (`node bin/prismora.mjs --help`) from the actual package root for owned installation, preserved project initialization, local inspection and declared journey verification. It does not launch an AI model. `scripts/prismora.py` remains optional legacy routing/inventory/state tooling. Resolve paths from the actual installed payload, never guess. The local npm tarball is testable; public-registry `npx prismora install` is not published or proven.
+
+For a selected synthetic framework target, use the installed resource CLI's
+`model-prepare --id ELEMENT_ID` or the framework live controller. The opt-in
+project PreToolUse hook can deliver that exact bounded packet. Keep prepared,
+emitted, caller-acknowledged and independently observed host receipt distinct.
+After repair, use the controller's **Verify model repair** and exercise affected
+journeys; its source/target witness is not whole-product approval. Do not pretend
+an acknowledgement proves understanding. See `docs/model-loop.md` in resources.

@@ -21,6 +21,9 @@ Usage: prismora <command> [options]
   source-map --selector CSS --file JSON  Verify explicit source association
   fidelity --reference PNG --render PNG  Measure equal-size pixel/region differences
   context --target FILE --mode MODE [--page N] Emit routed context, not model-receipt proof
+  model-prepare --id ID           Prepare selection-bound context and source diagnostics
+  model-ack --file JSON           Record matching caller acknowledgement (not independent host proof)
+  model-status --id PACKET_ID     Read delivery and repair evidence
   guidance --target FILE --mode MODE   Bounded Prismora context for model delivery
   capture-fidelity --file JSON         Controlled local synthetic capture and regional metrics
   framework-owner --id ID [--url URL]  Unique parsed source and local rendered association
@@ -61,6 +64,9 @@ async function main(){
  const o=options();if(o.help){console.log(help);return;}const project=path.resolve(o.project??process.cwd());
  const common={project,source:o.source?path.resolve(o.source):source,scope:o.scope??'project',...(o.home?{home:path.resolve(o.home)}:{}),dryRun:!!o['dry-run']};let result;
  switch(command){
+ case 'model-prepare':{const {prepareModelPacket}=await import('../runtime/model-loop.mjs');result=await prepareModelPacket({project,id:required(o,'id'),mode:o.mode??'repair'});break;}
+ case 'model-ack':{const {acknowledgeModelPacket}=await import('../runtime/model-loop.mjs');result=acknowledgeModelPacket({...readJSON(required(o,'file')),project});break;}
+ case 'model-status':{const {modelPacket}=await import('../runtime/model-loop.mjs');result=modelPacket({project,id:required(o,'id')});break;}
  case 'guidance':result=buildGuidance({project,target:required(o,'target'),mode:o.mode??'repair'});break;
  case 'capture-fidelity':{const {captureFidelity}=await import('../runtime/capture-fidelity.mjs');result=await captureFidelity({...readJSON(required(o,'file')),project});break;}
  case 'framework-owner':{const {frameworkOwner}=await import('../runtime/framework-owner.mjs');result=await frameworkOwner({project,id:required(o,'id'),url:o.url});break;}

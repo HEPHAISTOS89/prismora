@@ -7,7 +7,7 @@ import {hash,inside,save} from './paths.mjs';
 const source=fileURLToPath(new URL('../',import.meta.url));
 const atomic=path.join(source,'skills/prismora-direction/references/atomic');
 const common=['SC-ACCESS','SC-INTEGRITY','SC-TRUTH'];
-const domains={init:['SC-WORKFLOW','SC-COPY'],explore:['SC-DIRECTION','SC-MEDIA'],create:['SC-COMPOSITION','SC-STRUCTURE','SC-BEHAVIOR','SC-TYPE','SC-COLOR','SC-ENGINEERING'],redesign:['SC-COMPOSITION','SC-STRUCTURE','SC-BEHAVIOR','SC-TYPE','SC-COLOR','SC-ENGINEERING'],polish:['SC-COMPOSITION','SC-TYPE','SC-COLOR'],assets:['SC-MEDIA'],animate:['SC-MOTION','SC-BEHAVIOR'],audit:['SC-ENGINEERING','SC-BEHAVIOR','SC-RESPONSIVE'],repair:['SC-ENGINEERING','SC-BEHAVIOR'],responsive:['SC-RESPONSIVE']};
+const domains={init:['SC-WORKFLOW','SC-COPY'],explore:['SC-DIRECTION','SC-MEDIA'],create:['SC-COMPOSITION','SC-STRUCTURE','SC-BEHAVIOR','SC-TYPE','SC-COLOR','SC-ENGINEERING'],redesign:['SC-COMPOSITION','SC-STRUCTURE','SC-BEHAVIOR','SC-TYPE','SC-COLOR','SC-ENGINEERING'],polish:['SC-COMPOSITION','SC-TYPE','SC-COLOR'],assets:['SC-MEDIA'],animate:['SC-MOTION','SC-BEHAVIOR'],audit:['SC-ENGINEERING','SC-BEHAVIOR','SC-RESPONSIVE'],repair:['SC-ENGINEERING','SC-BEHAVIOR'],responsive:['SC-RESPONSIVE'],typography:['SC-TYPE','SC-COPY','SC-RESPONSIVE'],layout:['SC-COMPOSITION','SC-STRUCTURE','SC-RESPONSIVE'],verify:['SC-ENGINEERING','SC-BEHAVIOR','SC-RESPONSIVE'],resume:['SC-WORKFLOW']};
 export function assembleContext({project,target,mode='audit',page=0,pageSize=40}) {
  if(!domains[mode])throw Error('Explicit supported mode required');
  if(!Number.isInteger(page)||page<0||!Number.isInteger(pageSize)||pageSize<1||pageSize>80)throw Error('Invalid context page');

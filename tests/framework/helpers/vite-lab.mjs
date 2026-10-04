@@ -5,7 +5,7 @@ export async function viteLab(framework,{headed=false,fixture=framework}={}){con
 export function fixtureRequestAllowed({url,method,appOrigin,controllerOrigin,previewOrigin}){
  let u;try{u=new URL(url);}catch{return false;}
  if(u.protocol!=='http:'||u.username||u.password)return false;
- if(u.origin===controllerOrigin)return method==='GET'&&['/','/controller.css','/controller.mjs','/framework-live-client.mjs'].includes(u.pathname)||method==='POST'&&/^\/api\/(select|propose|cycle|discard|preview-observed|accept|render-observed)$/.test(u.pathname);
+ if(u.origin===controllerOrigin)return method==='GET'&&['/','/controller.css','/controller.mjs','/framework-live-client.mjs'].includes(u.pathname)||method==='POST'&&/^\/api\/(select|model-check|model-repair-observed|model-status|propose|cycle|discard|preview-observed|accept|render-observed)$/.test(u.pathname);
  return method==='GET'&&[appOrigin,previewOrigin].filter(Boolean).includes(u.origin);
 }
 
