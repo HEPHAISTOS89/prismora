@@ -1,0 +1,245 @@
+...................................
+----------------------------------------------------------------------
+Ran 35 tests in 0.959s
+
+OK
+{
+  "error": "injected copy failure"
+}
+{
+  "created": "/private/var/folders/nq/ffy70v8x1yd6g9znqlhl2yq80000gn/T/tmp68rvn4ul/.prismora/session.json",
+  "preserved": [
+    "PRODUCT.md",
+    "DESIGN.md"
+  ]
+}
+{
+  "valid": false,
+  "errors": [
+    "document must be an object"
+  ]
+}
+{
+  "archive": "/private/var/folders/nq/ffy70v8x1yd6g9znqlhl2yq80000gn/T/tmpgfp5dshi/resources.zip",
+  "sha256": "aa1bc6029bc2de946756c0c50d32023c7e511dc027f30f3d9cd20439bff7a5bd",
+  "files": 3
+}
+
+> prismora@0.2.5 test:browser
+> node --test tests/browser/*.test.mjs
+
+✔ explicit same-origin fixture HMR accepted; default/read-only remain denied (1.96175ms)
+✔ no external, secondary origin, credentials, alternate socket or disguised paths (0.334416ms)
+✔ real valid+invalid form, semantic selects, checkbox, reversible menu, mobile, reduced-motion and privacy (1994.278167ms)
+✔ broken button actually fails observable expectation with before/after evidence (868.46425ms)
+✔ external request is blocked and credentials omitted (1022.211125ms)
+✔ production, remote origins, arbitrary evaluation and unsupported steps rejected (0.600458ms)
+✔ missing observable expectation rejected; screenshot does not claim interaction (868.313958ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5347.620833
+
+> prismora@0.2.5 test:v02
+> node --test tests/v02/*.test.mjs
+
+✔ source rules keep provenance, coherent precedence and original severity floor (11.7825ms)
+✔ all source candidates are dispositions, not fabricated runtime or semantic proof (73.163917ms)
+✔ only exact independently reviewed atomic snapshots enter installed lazy policies (451.58225ms)
+✔ real CLI project lifecycle, helpful errors, owned updates and retained user data (2834.962333ms)
+✔ real Chrome: seeded technical defects, repair, legitimate pattern, source freshness and secret minimization (3660.484375ms)
+✔ real Chrome: blocks external, mutation, WebSocket and permissions; rejects nonlocal/credential/query URLs (548.768459ms)
+✔ real installed CLI preserves routed context and guidance for every advertised mode (11341.341708ms)
+✔ unprovisioned installed CLI boots and emits context/guidance without dependency mounts (810.407542ms)
+✔ doctor reports missing dependencies and corpus separately from installation presence (420.739625ms)
+✔ runtime corpus is owned: edits block update/uninstall; repaired files upgrade and remove safely (629.282791ms)
+✔ update migrates an old manifest without claiming existing unowned corpus (532.463375ms)
+✔ install, dry-run, update and safe uninstall (36.771708ms)
+✔ unowned and edited conflicts preserve files (33.336167ms)
+✔ fake home global and symlink denial (32.384167ms)
+✔ transaction rolls back prior writes on rename failure (11.804875ms)
+✔ source symlink and hostile manifest denied (17.640583ms)
+✔ real cooperating processes exclude overlapping writes and preserve lock owner (292.72425ms)
+✔ generated Next trees cannot starve authored sources or docs (398.483834ms)
+✔ root config src docs prioritized over ancillary trees and cap is honest (121.427792ms)
+✔ env and symlinks remain excluded; hidden authored config remains eligible (4.0925ms)
+✔ byte size depth bounds stay explicit and authored edit changes hash (14.963125ms)
+✔ Next config is inspected not executed and escaping output literals ignored (1.8845ms)
+✔ config text or comments cannot declare authored root segments generated (7.342125ms)
+✔ init preserves docs and models; hashes detect stale evidence (45.493583ms)
+✔ reject malformed config and external URLs (7.182084ms)
+✔ decision and asset provenance, explicit unknowns and rejection (15.811625ms)
+✔ source exclusions and symlink references cannot become proof (6.106375ms)
+✔ asset and decision references become stale independently (9.74375ms)
+✔ inventory declares bounded omitted files (3.981792ms)
+✔ actual Chrome declared form journey, negative controls, retest, provenance and unknown coverage (4386.909042ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13898.930833
+
+> prismora@0.2.5 test:v03
+> node --test tests/v03/*.test.mjs
+
+✔ default creation guidance delivers positive composition, type, color and icons before corpus rules (94.215042ms)
+✔ large authoritative documents are deferred explicitly without starving craft (51.147584ms)
+✔ typography routing gives type and wrapping recipes without demanding broad redesign (33.460875ms)
+✔ minimum budget reports deferred craft and never silently claims domain delivery (199.429959ms)
+✔ installed resource CLI carries canonical craft source without model or network invocation (393.904917ms)
+✔ product text that fits alone cannot consume the positive domain allocation (52.522167ms)
+✔ craft revisions invalidate installed context identity and emitted guidance fingerprint (566.309167ms)
+✔ creative decision chain reaches broad creative modes, not routine repairs (2.758833ms)
+✔ default runtime budget carries creative relations, not only an optional reference link (169.972833ms)
+✔ compact recipe names its deeper canonical reference (0.237333ms)
+✔ optional engine stays unavailable offline and refuses tampered binary (5.585833ms)
+✔ pinned release has explicit hashes for five platforms (0.482417ms)
+﹣ actual local native engine detects positive fixture and preserves finding exit status (0.349959ms) # SKIP
+✔ resource CLI help remains runnable without browser/image dependencies (183.311708ms)
+﹣ provisioned installed engine is shared with clean projects; tampered local override fails closed (0.164875ms) # SKIP
+✔ same finding suppressed while active, correction retires it, identical regression emits again (21.799125ms)
+✔ successful clean scan does not resolve an unscanned different target (11.644333ms)
+✔ failed source scan retains prior findings and recovery does not duplicate an unchanged active issue (16.923709ms)
+✔ bounded deferred target is not resolved by clean files scanned before it (12.434208ms)
+✔ optional unavailable native lane does not retire previous native findings (3.681833ms)
+✔ legacy blacklist migrates conservatively and Stop catches a clean-edited target regression (9.618833ms)
+✔ Stop manifest only supported schemas; unsupported capabilities are explicit, not invented lifecycle events (0.349417ms)
+✔ deduplicated selected packet is not falsely marked emitted, while actual hook emission is recorded (366.732542ms)
+✔ stale selected packet falls back to current guidance with explicit association warning (146.853125ms)
+✔ specified regional SSIM observes equal/different pixels and rejects unbounded duplicate regions (16.727959ms)
+✔ parsed JSX maps unique literal ID, preserves handlers/directive/siblings and refuses stale source (46.12875ms)
+✔ bounded guidance preserves inherited product/child design and defers explicit coverage (95.90225ms)
+✔ pre-edit hook emits bounded actual guidance, deduplicates and refreshes after document change (191.78475ms)
+✔ canonical project data is target-linked, read-only and invalidates context after revision (48.507959ms)
+✔ existing target guidance errors emit explicit unverified context and recover after canonical data repair (149.87725ms)
+✔ post-edit clean target is remembered and Stop detects a later source issue instead of silently forgetting the edit (9.7395ms)
+✔ Codex raw/namespaced/JSON patch arguments cover moved destinations without shell guessing (2.434083ms)
+✔ live user selects, cycles, discards and accepts a real source variant; drift refuses writes (603.973958ms)
+✔ HTML mapping refuses ambiguous IDs and acceptance refuses stale source or invalid variant (4.966625ms)
+✔ HTML acceptance cannot silently remove handlers, destinations or form semantics (14.272ms)
+✔ HTML template subtree handlers and routes remain protected (2.879125ms)
+✔ static HTML acceptance protects financial literals and textarea defaults before source or receipt writes (15.280875ms)
+✔ selection → exact pending context/diagnostics → native hook emission → caller challenge ack; receipt never inferred (522.536292ms)
+✔ source/context drift rejects selected packets and acknowledgement rather than stale instructions (170.718542ms)
+✔ repair verification retains unresolved candidates, requires matching source, and distinguishes source from render (222.434917ms)
+✔ canonical associations stay data and legacy cannot overwrite roles or affect instructions (53.600792ms)
+✔ acknowledgement after actual source repair binds the original emitted challenge, not current instructions (133.209917ms)
+✔ new critical source defect and changed authority cannot become verified repair (112.066625ms)
+✔ actual installed CLI connects prepared selection, hook emission and caller acknowledgement without reading source CLI (933.794291ms)
+✔ concurrent decisions retain every successful append under cooperative model lock (198.547958ms)
+✔ licensed pinned WASM detector actually executes on synthetic rendered UI (1344.355166ms)
+✔ target context emits scoped candidates and explicit continuation, not receipt claim (85.843584ms)
+✔ paths reject escape and symlinks (1.277959ms)
+✔ source findings and short feedback retain evidence and deduplicate (1.503417ms)
+✔ hook opt-in, provider payload, actual event, emitted dedup and new regression (7.731291ms)
+✔ explicit source mapping is unique/current or honestly unknown/stale (1.163291ms)
+✔ fidelity zero for identical, catches removed region, rejects viewport mismatch (6.056042ms)
+✔ context denies secret target and hooks deny unsafe session names (3.039042ms)
+✔ fidelity bounds image dimensions before decoding (2.294875ms)
+ℹ tests 54
+ℹ suites 0
+ℹ pass 52
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 2
+ℹ todo 0
+ℹ duration_ms 2495.399583
+
+> prismora@0.2.5 test:framework
+> node --test tests/framework/*.test.mjs
+
+✔ vue: actual compiler ranges, text/static-class acceptance preserve script/styles/state/sibling (90.938625ms)
+✔ vue: refuses handler/expression/structure/form-attribute changes without source mutation (158.042084ms)
+✔ vue: refuses ambiguous/dynamic/custom/repeated ownership and invalid source syntax (16.035167ms)
+✔ vue: rejects escaping/symlink targets, unsupported preprocessed source and bounded input (2.9355ms)
+✔ vue: refuses a preexisting cooperative source lock, preserves owner and source (9.181625ms)
+✔ svelte: actual compiler ranges, text/static-class acceptance preserve script/styles/state/sibling (61.004792ms)
+✔ svelte: refuses handler/expression/structure/form-attribute changes without source mutation (53.185209ms)
+✔ svelte: refuses ambiguous/dynamic/custom/repeated ownership and invalid source syntax (12.583583ms)
+✔ svelte: rejects escaping/symlink targets, unsupported preprocessed source and bounded input (3.454167ms)
+✔ svelte: refuses a preexisting cooperative source lock, preserves owner and source (5.056916ms)
+✔ vue: classifies validated ID absence separately from unresolved ambiguity/compiler failure (5.4415ms)
+✔ vue: acceptance normalizes an explicit project-root alias before source lock (42.307417ms)
+✔ svelte: classifies validated ID absence separately from unresolved ambiguity/compiler failure (14.734875ms)
+✔ svelte: acceptance normalizes an explicit project-root alias before source lock (35.971792ms)
+✔ actual vue browser: compiler association, accept/discard, forms, keyboard and mobile (1130.384208ms)
+✔ actual svelte browser: compiler association, accept/discard, forms, keyboard and mobile (872.887333ms)
+✔ vue complete static class subtree witness and non-writing compiler validation (163.215708ms)
+✔ svelte complete static class subtree witness and non-writing compiler validation (88.842542ms)
+✔ known Vite generated caches cannot truncate authored source association inventory (4.636042ms)
+✔ fixture browser allowlist denies foreign loopback, write methods, credentials and unknown controller operations (480.554708ms)
+✔ Vite HMR socket allowlist limits owned origin, root endpoint and bounded token without recording token (1.380416ms)
+✔ actual isolated MV3 service worker, offscreen WASM and strict-CSP local page inspection (2610.92075ms)
+✔ controlled local fidelity capture binds stable pixels and explicit source revisions (824.297041ms)
+✔ vue compiler: protected amount/currency/rate/date/financial claim changes refuse before backup or receipt writes (222.653208ms)
+✔ vue compiler: class-only financial change allowed; nonfinancial copy ignores attribute and expression literals (17.955375ms)
+✔ vue compiler: script/style/textarea and handlers remain protected (24.087792ms)
+✔ svelte compiler: protected amount/currency/rate/date/financial claim changes refuse before backup or receipt writes (141.861458ms)
+✔ svelte compiler: class-only financial change allowed; nonfinancial copy ignores attribute and expression literals (36.630833ms)
+✔ svelte compiler: script/style/textarea and handlers remain protected (29.179583ms)
+✔ JSX financial literals are protected before acceptance while class-only and ordinary copy remain supported (19.212042ms)
+✔ JSX script/style/textarea literal contents are never treated as editable UI copy (0.493333ms)
+✔ JSX financial vocabulary split across native inline children remains protected (0.371875ms)
+✔ mounted controller pairs with real SDK, preserves controls, picks by keyboard and validates metadata without source token (918.768958ms)
+✔ foreign same-origin window, wrong channel, invalid metadata and replayed unsolicited events cannot select (523.316125ms)
+✔ reload invalidates selection/revision, bridge absence times out, reconnection and removal recover honestly (1103.383709ms)
+✔ Escape and teardown are explicit; cleanup leaves application working without selection events (465.926625ms)
+✔ actual SDK request exhaustion is surfaced as session-limit and iframe lifecycle reload recovers (726.82925ms)
+✔ authorized unfinished HTTP body has a bounded deadline and cannot hold controller shutdown indefinitely (3121.224209ms)
+✔ integrated hydrated Next controller: select, real variants/cycle/discard, explicit accept and state-preserving Fast Refresh (31861.031292ms)
+✔ live controller rejects missing capability, foreign Origin, stale/unsafe edits and real source drift without writing (6058.368625ms)
+✔ closing during real Next preview startup fences publication and cleans the owned session (9519.885875ms)
+✔ integrated react Vite: real independent variants, discard/accept, HMR retained state, forms and keyboard/mobile (7085.571834ms)
+✔ integrated vue Vite: real independent variants, discard/accept, HMR retained state, forms and keyboard/mobile (5437.924584ms)
+✔ integrated svelte Vite: real independent variants, discard/accept, HMR retained state, forms and keyboard/mobile (7068.918666ms)
+✔ native Svelte component-local state reset is exposed, not misrepresented as universal HMR preservation (1892.076041ms)
+✔ real class-only variant binds computed preview/original appearance, not old identical text (2985.492667ms)
+✔ real browser refuses requests to an unrelated loopback service before transmission (751.201334ms)
+✔ real react Vite preview startup failure refuses publication and removes owned directory (427.089792ms)
+✔ real vue Vite preview startup failure refuses publication and removes owned directory (427.759042ms)
+✔ real svelte Vite preview startup failure refuses publication and removes owned directory (353.447958ms)
+✔ live selected context, hook delivery, caller acknowledgement, real source repair/render/error/keyboard/mobile (2694.650708ms)
+✔ actual Next App Router: source association, preserved client form/navigation, Fast Refresh acceptance and recovery (11760.748333ms)
+✔ owner does not treat ambiguity as absence or pick first match across frameworks (818.265583ms)
+✔ actual working controls stay intact; explicit picker selects only metadata and controller revalidates revision (973.30775ms)
+✔ foreign window/origin/channel, unsupported fields and replay do not authorize picking; duplicates refused (699.216083ms)
+✔ Escape and pointercancel never select; reduced-motion SDK creates no effects; teardown removes observation and interception (513.089542ms)
+✔ pairing config refuses remote/credential/path origins, short channels and non-parent windows (281.101542ms)
+✔ bounded session never forgets request IDs and reauthorizes an old pick request (974.843791ms)
+✔ explicit pick consumes descendant pointer/key handlers; targeted render witness never exports text or input values (643.005833ms)
+✔ class-only root/nested variant cannot be witnessed by old text or an unrelated DOM update (396.271125ms)
+✔ two actual Next webpack previews preserve original source and run independent handlers/forms/navigation (15316.2765ms)
+✔ preview refuses source drift, secret/generated/outside/symlink/duplicate paths, protected changes and unsupported adapter (22.523541ms)
+✔ real Next startup failure terminates owned process and removes preview directory (582.365916ms)
+✔ source drift during actual Next startup refuses preview and cleans owned resources (5477.0865ms)
+✔ static JSX text witness ignores attributes, class, input values and placeholder (15.123125ms)
+✔ native static nested text concatenates without invented whitespace (1.931042ms)
+✔ React multiline JSX whitespace then normalized textContent (1.271833ms)
+✔ Babel JSX entities yield rendered characters, not entity spelling (0.907125ms)
+✔ ordinary attribute expressions retain deterministic child text (4.61075ms)
+✔ expressions anywhere in children have unknown witness (1.85175ms)
+✔ unsupported, dynamic ownership and executable/opaque nodes fail closed (2.60325ms)
+✔ invalid source and bounds return unknown without executing source (1.458334ms)
+✔ unchanged protected literals and class-only edits are allowed (0.321ms)
+✔ ordinary nonfinancial copy changes are allowed (5.394292ms)
+✔ numeric, currency, percentage, date changes are conservatively refused (1.16925ms)
+✔ EN/FR financial words on either side protect literal copy (2.291666ms)
+✔ literal arrays must be valid bounded arrays, without coercion (118.364083ms)
+✔ class-only root and nested variants have distinct complete static subtree witnesses; dynamic child classes fail closed (43.268458ms)
+✔ canonical source lock serializes lexical aliases and rejects symbolic aliases while honoring existing relative-target lock ownership (17.163125ms)
+ℹ tests 79
+ℹ suites 0
+ℹ pass 79
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 48986.433917
+{"structure": "pass", "regression_suites": "executed-successfully", "aesthetic_quality": "not-evaluated"}

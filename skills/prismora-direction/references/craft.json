@@ -1,7 +1,8 @@
 {
-  "version": 1,
+  "version": 2,
   "core": "Compose from the user's task and real content: choose the dominant object, then make type, color, spacing, icons and states support it. Make reversible craft decisions yourself; ask for product facts, not design vocabulary. Verify the actual render; guidance is not a quality verdict.",
   "domains": {
+    "creative": "For broad creation/redesign, form a product-specific concept from content, audience and a useful tension. Derive a causal chain: concept -> dominant structure -> type voice -> color roles -> icon grammar -> meaningful signature detail. Compare structural alternatives when direction is open, not recolors. Borrow reference principles, not a whole composition. Reject novelty that harms the task; test whether identity survives mobile and a name/logo swap. Read skills/prismora-direction/references/creative-direction.md for execution and rendered critique. No palette list or rule score proves taste.",
     "composition": "Name the primary task and dominant object (story, product demonstration, record or workspace). Set reading order, alignment anchors and relative emphasis around them; choose structure before decoration. Compare structural alternatives only for material uncertainty. Check first glance and dense state.",
     "typography": "Choose language-covered, licensed faces for a specific voice; assign display, body, control, data and metadata roles. Tune size, weight, leading, tracking and measure together. Inspect loaded and fallback faces, longest heading wraps and text zoom; preserve readable labels rather than shrinking everything.",
     "color": "Choose a canvas/ink relationship and a restrained accent with a task. Define foreground/background pairs for surfaces, actions, focus and status. Check actual contrast in default, hover, selected and error states, including image crops; pair status color with text or shape. Brand is not automatically success/danger.",
@@ -14,19 +15,91 @@
     "motion": "Use motion to explain causality, continuity, state or a deliberate expressive moment. Specify trigger, property, duration and interruption; avoid competing loops. Keep completion and focus usable under reduced motion. Test actual transitions, not a written easing name."
   },
   "operations": {
-    "init": ["content", "states"],
-    "explore": ["composition", "typography", "color", "assets"],
-    "create": ["composition", "typography", "color", "spacing", "iconography", "content", "states", "responsive", "assets", "motion"],
-    "redesign": ["composition", "typography", "color", "spacing", "iconography", "content", "states", "responsive", "assets", "motion"],
-    "polish": ["composition", "typography", "color", "spacing", "iconography", "responsive"],
-    "typography": ["typography", "spacing", "responsive"],
-    "layout": ["composition", "spacing", "responsive"],
-    "responsive": ["responsive", "typography", "states"],
-    "assets": ["assets", "composition", "color"],
-    "animate": ["motion", "states"],
-    "audit": ["composition", "typography", "color", "spacing", "iconography", "states", "responsive"],
-    "verify": ["states", "responsive"],
-    "repair": ["states"],
+    "init": [
+      "content",
+      "states"
+    ],
+    "explore": [
+      "creative",
+      "composition",
+      "typography",
+      "color",
+      "assets"
+    ],
+    "create": [
+      "creative",
+      "composition",
+      "typography",
+      "color",
+      "spacing",
+      "iconography",
+      "content",
+      "states",
+      "responsive",
+      "assets",
+      "motion"
+    ],
+    "redesign": [
+      "creative",
+      "composition",
+      "typography",
+      "color",
+      "spacing",
+      "iconography",
+      "content",
+      "states",
+      "responsive",
+      "assets",
+      "motion"
+    ],
+    "polish": [
+      "composition",
+      "typography",
+      "color",
+      "spacing",
+      "iconography",
+      "responsive"
+    ],
+    "typography": [
+      "typography",
+      "spacing",
+      "responsive"
+    ],
+    "layout": [
+      "composition",
+      "spacing",
+      "responsive"
+    ],
+    "responsive": [
+      "responsive",
+      "typography",
+      "states"
+    ],
+    "assets": [
+      "assets",
+      "composition",
+      "color"
+    ],
+    "animate": [
+      "motion",
+      "states"
+    ],
+    "audit": [
+      "composition",
+      "typography",
+      "color",
+      "spacing",
+      "iconography",
+      "states",
+      "responsive"
+    ],
+    "verify": [
+      "states",
+      "responsive"
+    ],
+    "repair": [
+      "states"
+    ],
     "resume": []
   },
   "limits": [

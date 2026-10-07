@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'Lire une carte'
+- 'Observer ensemble'
+
+    at file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/benchmarks/creative-direction/verify.mjs:17:150 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'Lire une carte',
+  expected: 'Observer ensemble',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v25.2.1

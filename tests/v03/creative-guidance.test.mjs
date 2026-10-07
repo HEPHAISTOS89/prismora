@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {craftContext} from '../../runtime/craft.mjs';
+import {buildGuidance} from '../../runtime/guidance.mjs';
+test('creative decision chain reaches broad creative modes, not routine repairs',()=>{for(const mode of ['explore','create','redesign']){const c=craftContext(mode);assert(c.domains.some(d=>d.id==='creative'),'missing constructive creative direction for '+mode);}for(const mode of ['repair','typography','verify','resume'])assert(!craftContext(mode).domains.some(d=>d.id==='creative'));});
+test('default runtime budget carries creative relations, not only an optional reference link',t=>{const project=fs.mkdtempSync(path.join(os.tmpdir(),'prismora-creative-'));t.after(()=>fs.rmSync(project,{recursive:true,force:true}));fs.writeFileSync(path.join(project,'page.html'),'<main><h1>Observatory night</h1></main>');for(const mode of ['create','redesign']){const g=buildGuidance({project,target:'page.html',mode});assert(g.coverage.craft.emitted_domains.includes('creative'));for(const domain of ['color','typography','iconography'])assert(g.coverage.craft.emitted_domains.includes(domain));assert.match(g.text,/causal chain/);assert.match(g.text,/structural/);assert(g.characters<=8000);}});
+test('compact recipe names its deeper canonical reference',()=>assert.match(craftContext('create').domains.find(d=>d.id==='creative')?.recipe??'',/creative-direction\.md/));

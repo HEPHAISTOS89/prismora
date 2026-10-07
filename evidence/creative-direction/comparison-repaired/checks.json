@@ -1,0 +1,113 @@
+{
+  "status": "pass",
+  "environment": "Same Chromium/reduced-motion/four widths/loopback/synthetic exact fixture",
+  "results": [
+    {
+      "name": "a",
+      "sha256": "c44de8c18829cac18fb797cdf49f65d6ad88684a900fa2985176b5fc79a5f2e9",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        }
+      ],
+      "actions": [
+        "fixture integrity 1440",
+        "keyboard selection and list count 1440",
+        "theme and accent normalized search 1440",
+        "selection survives filter, removal focus, reload clears 1440",
+        "fixture integrity 768",
+        "keyboard selection and list count 768",
+        "theme and accent normalized search 768",
+        "selection survives filter, removal focus, reload clears 768",
+        "fixture integrity 390",
+        "keyboard selection and list count 390",
+        "theme and accent normalized search 390",
+        "selection survives filter, removal focus, reload clears 390",
+        "fixture integrity 320",
+        "keyboard selection and list count 320",
+        "theme and accent normalized search 320",
+        "selection survives filter, removal focus, reload clears 320"
+      ],
+      "failures": [],
+      "page_errors": [],
+      "external_requests": []
+    },
+    {
+      "name": "b",
+      "sha256": "b6b226f6a262519a816d80c6cfe19f82838408d522784b8a3e04c4ed4b935b6f",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        }
+      ],
+      "actions": [
+        "fixture integrity 1440",
+        "keyboard selection and list count 1440",
+        "theme and accent normalized search 1440",
+        "selection survives filter, removal focus, reload clears 1440",
+        "fixture integrity 768",
+        "keyboard selection and list count 768",
+        "theme and accent normalized search 768",
+        "selection survives filter, removal focus, reload clears 768",
+        "fixture integrity 390",
+        "keyboard selection and list count 390",
+        "theme and accent normalized search 390",
+        "selection survives filter, removal focus, reload clears 390",
+        "fixture integrity 320",
+        "keyboard selection and list count 320",
+        "theme and accent normalized search 320",
+        "selection survives filter, removal focus, reload clears 320"
+      ],
+      "failures": [],
+      "page_errors": [],
+      "external_requests": []
+    }
+  ],
+  "limits": [
+    "Single generation each, one brief, not a superiority study",
+    "Axe partial accessibility only",
+    "No screen reader/browser zoom/device/real persistence tested"
+  ]
+}

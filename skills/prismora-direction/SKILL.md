@@ -6,6 +6,9 @@ description: "Design and refine web composition, typography, color/material syst
 # Visual direction is a system of relationships
 Work from product intent and actual content. Find one coherent expression with deliberate hierarchy and a recognizable visual idea. Avoid interchangeable assembly, but do not ban cards, gradients, Inter, system fonts, rounded corners, badges or symmetry universally. Their appropriateness is contextual.
 
+## Constructive creativity
+For an open-ended creation or substantial redesign, use [creative direction](references/creative-direction.md) alongside senior craft. Build a product-specific concept and derive structural, typographic, color and icon decisions together. Explore materially different directions when selection is open; do not impose novelty on an established brand or turn a repair into a redesign. The creative recipe is emitted in explore/create/redesign runtime context. A rendered pilot is not proof of reliable model improvement.
+
 ## Positive craft before exclusions
 For substantial creation/redesign or cross-domain polish, use [senior craft](references/senior-craft.md). Compose a product-specific proposition, resolve a representative slice, then coordinate type, color, rhythm, icons, assets, responsive states and purposeful motion. The compact [craft recipes](references/craft.json) are also emitted by the actual runtime ahead of archival rule candidates; emission still does not establish application or quality.
 

@@ -1,0 +1,251 @@
+{
+  "status": "pass",
+  "environment": "Chromium loopback / reduced motion / synthetic / same author",
+  "results": [
+    {
+      "name": "atlas",
+      "sha256": "2957fb584f6273ef0471b04f3fdb394e1bd3c1248c6e54872209dd68576c400d",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        }
+      ],
+      "journeys": [
+        {
+          "width": 1440,
+          "interactive_map_repères": 3
+        },
+        {
+          "width": 1440,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 768,
+          "interactive_map_repères": 3
+        },
+        {
+          "width": 768,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 390,
+          "interactive_map_repères": 3
+        },
+        {
+          "width": 390,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 320,
+          "interactive_map_repères": 3
+        },
+        {
+          "width": 320,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        }
+      ],
+      "root_text_200_percent": {
+        "width": 320,
+        "overflow": false,
+        "not_browser_zoom": true
+      },
+      "page_errors": []
+    },
+    {
+      "name": "field",
+      "sha256": "9967a798a8bcf714aaf3bfb8b5b727deb30ed6278caa393c7e6903457ce3d73e",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        }
+      ],
+      "journeys": [
+        {
+          "width": 1440,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 768,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 390,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 320,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        }
+      ],
+      "root_text_200_percent": {
+        "width": 320,
+        "overflow": false,
+        "not_browser_zoom": true
+      },
+      "page_errors": []
+    },
+    {
+      "name": "instrument",
+      "sha256": "ca2c1e3f7ef5f370dcb75cb3f58f238378393081547e86a2fc2d263c7cc3dcee",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe_violations": 0,
+          "incomplete": []
+        }
+      ],
+      "journeys": [
+        {
+          "width": 1440,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 768,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 390,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        },
+        {
+          "width": 320,
+          "keyboard_select_all": 3,
+          "simulated_choice": true,
+          "duplicate_disabled": true,
+          "reopen_resets": true,
+          "Escape_and_close": true,
+          "focus_restored": true
+        }
+      ],
+      "root_text_200_percent": {
+        "width": 320,
+        "overflow": false,
+        "not_browser_zoom": true
+      },
+      "page_errors": []
+    }
+  ],
+  "limits": [
+    "Self-authored pilot; no independent generation or blind preference evidence",
+    "Axe is partial; incompletes need contextual manual review",
+    "No real bookings/backend/devices",
+    "System font rendering is platform-dependent",
+    "Root-font resize is not actual browser zoom"
+  ]
+}

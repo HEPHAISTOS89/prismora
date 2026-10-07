@@ -1,0 +1,39 @@
+{
+  "id": "ev-bc1f2e5abaf74338",
+  "kind": "command",
+  "at": "2026-10-07T06:46:28.204959+00:00",
+  "contract_digest": "4f9ff990fbe78c8b4385e794175cc64073c4d07db4d3c6e340225abaca3643e8",
+  "check": "C1",
+  "requirement": "R1",
+  "argv": [
+    "node",
+    "--test",
+    "tests/v03/craft-guidance.test.mjs",
+    "tests/v03/creative-guidance.test.mjs"
+  ],
+  "outcome": "success",
+  "exit_code": 0,
+  "elapsed_seconds": 1.685271,
+  "watch": [
+    "skills/prismora-direction/references/craft.json",
+    "skills/prismora-direction/references/creative-direction.md",
+    "skills/prismora-direction/SKILL.md",
+    "skills/prismora-build/SKILL.md",
+    "tests/v03/creative-guidance.test.mjs"
+  ],
+  "snapshot": {
+    "skills/prismora-direction/references/craft.json": "09b7ceba06e8d791390b92e948a1eabd054dda3515f72bea911cf75360f2788f",
+    "skills/prismora-direction/references/creative-direction.md": "3da3f2f87fc99f95c1f369e64a27bb12db099f1935f01a8539a6bb8bfdaca97c",
+    "skills/prismora-direction/SKILL.md": "566e269ab95cdb07c78f27baf7ca507a7be794f5416e1a89661cd0deb191f27d",
+    "skills/prismora-build/SKILL.md": "9141fc6881444ce31bccd595f835e6dee3ae300b04b8616d8bd739f19b214474",
+    "tests/v03/creative-guidance.test.mjs": "3545eb0bdccc81d4d584735bdd6df58a5e66358a581842da3eb63d486e2c3e4c"
+  },
+  "inputs_changed": false,
+  "output": "✔ default creation guidance delivers positive composition, type, color and icons before corpus rules (92.29025ms)\n✔ large authoritative documents are deferred explicitly without starving craft (50.211958ms)\n✔ typography routing gives type and wrapping recipes without demanding broad redesign (20.644ms)\n✔ minimum budget reports deferred craft and never silently claims domain delivery (83.145542ms)\n✔ installed resource CLI carries canonical craft source without model or network invocation (410.743666ms)\n✔ product text that fits alone cannot consume the positive domain allocation (46.529375ms)\n✔ craft revisions invalidate installed context identity and emitted guidance fingerprint (531.276375ms)\n✔ creative decision chain reaches broad creative modes, not routine repairs (4.196209ms)\n✔ default runtime budget carries creative relations, not only an optional reference link (136.113958ms)\n✔ compact recipe names its deeper canonical reference (0.20925ms)\nℹ tests 10\nℹ suites 0\nℹ pass 10\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1428.66375\n",
+  "output_sha256": "f6a0d2af40a92456125040c101604d96375f4b89dc1a0d258ba2d29c5543ba07",
+  "output_bytes": 1098,
+  "truncated": false,
+  "error": "",
+  "reused": false,
+  "limitation": "Process outcome only; relevance of the check and unobserved dependencies require human/model judgment."
+}

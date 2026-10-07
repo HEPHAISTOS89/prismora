@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "results": [
+    {
+      "name": "a",
+      "failures": [],
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "failures": [],
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        }
+      ]
+    }
+  ]
+}

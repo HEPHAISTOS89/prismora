@@ -1,0 +1,22 @@
+{
+  "L1": {
+    "brief": "library",
+    "condition": "revised",
+    "source": "b"
+  },
+  "L2": {
+    "brief": "library",
+    "condition": "baseline",
+    "source": "a"
+  },
+  "C1": {
+    "brief": "culture",
+    "condition": "baseline",
+    "source": "a"
+  },
+  "C2": {
+    "brief": "culture",
+    "condition": "revised",
+    "source": "b"
+  }
+}

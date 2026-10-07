@@ -1,0 +1,245 @@
+{
+  "status": "pass",
+  "results": [
+    {
+      "name": "a",
+      "sha256": "722b3832b73dc069d40d939b6852e308c1a005cde7690e92c725aa5e523090e7",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        }
+      ],
+      "failures": [],
+      "journeys": [
+        {
+          "width": 1440,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        }
+      ],
+      "page_errors": [],
+      "external_requests": [],
+      "nojs_content": true
+    },
+    {
+      "name": "b",
+      "sha256": "7650f0336de2c4d0beceb53ad044e7023ce4dc499a63e3f5c1e7ca3b88b152f9",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        }
+      ],
+      "failures": [],
+      "journeys": [
+        {
+          "width": 1440,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        }
+      ],
+      "page_errors": [],
+      "external_requests": [],
+      "nojs_content": true
+    }
+  ]
+}

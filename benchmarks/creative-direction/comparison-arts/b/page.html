@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Écouter autrement — programme fictif</title>
+<style>
+:root{--paper:#f7f6ee;--ink:#182927;--blue:#2444be;--soft:#dbe1f5;--line:#a5afaa;--red:#bf3c29}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,summary{-webkit-tap-highlight-color:transparent}a{color:inherit}.skip{position:absolute;left:20px;top:-100px;background:var(--ink);color:var(--paper);padding:14px;z-index:5}.skip:focus{top:15px}:focus-visible{outline:3px solid var(--red);outline-offset:6px}header{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:26px 4.7%;border-bottom:1px solid var(--ink);font-size:14px}.wordmark{font-weight:700;font-size:16px}.fiction{display:flex;gap:9px;align-items:center}.fiction:before{content:"";width:9px;height:9px;border:1px solid currentColor;border-radius:50%}main{max-width:1600px;margin:auto;padding:66px 4.7% 0}.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:9%;align-items:end;padding-bottom:62px}h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(54px,6.4vw,96px);letter-spacing:-.065em;line-height:1.02;margin:0;max-width:680px}h1 span{display:block;color:var(--blue)}.intro-copy{max-width:440px;padding-bottom:6px}.intro-copy p{font-size:21px;line-height:1.48;margin:0 0 23px}.intro-copy small{font-size:14px;line-height:1.5;display:block;color:#4d5955}.index-head{display:flex;justify-content:space-between;gap:16px;margin-bottom:17px}.index-head h2{margin:0;font-size:16px;font-weight:400}.index-head p{font-size:13px;margin:0;color:#4d5955}.programme{border-top:1px solid var(--ink)}details{border-bottom:1px solid var(--ink)}summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:25% 1fr 100px;gap:30px;align-items:center;padding:29px 0;position:relative;min-height:160px}summary::-webkit-details-marker{display:none}summary:hover .name,details[open] .name{color:var(--blue)}summary:hover .notation{color:var(--blue)}.notation{color:var(--ink);width:100%;max-width:270px;height:92px;display:block}.name{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,3.3vw,50px);line-height:1.12;letter-spacing:-.045em;display:block;transition:color .15s}.choice-copy{display:flex;flex-direction:column;gap:13px}.action{font-size:13px;color:#4d5955;display:flex;gap:9px;align-items:center}.action:before{content:"+";font-size:21px;line-height:16px;color:var(--blue)}.when-open{display:none}details[open] .when-open{display:inline}details[open] .when-closed{display:none}details[open] .action:before{content:"−"}.duration{text-align:right;align-self:start;padding-top:17px;font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}.detail{display:grid;grid-template-columns:25% 1fr 100px;gap:30px;padding:0 0 34px}.detail-inner{grid-column:2 / 4;max-width:750px;border-left:3px solid var(--blue);padding:10px 0 0 25px}.description{font-size:clamp(23px,2.2vw,32px);line-height:1.4;margin:0 0 24px;max-width:660px}.detail-note{font-size:14px;line-height:1.6;max-width:550px;margin:0 0 23px;color:#4d5955}.return{display:none;align-items:center;gap:15px;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:inherit;font-size:14px;padding:10px 0;cursor:pointer;min-height:44px}.js .return{display:inline-flex}.return:hover{color:var(--blue);border-color:var(--blue)}footer{max-width:1600px;margin:0 auto;display:flex;justify-content:space-between;align-items:start;gap:30px;padding:30px 4.7% 37px;font-size:12px;line-height:1.5;color:#4d5955}footer p{margin:0;max-width:440px}.footer-mark{font-family:Georgia,'Times New Roman',serif;font-size:23px;color:var(--blue);white-space:nowrap}.notation path,.notation circle,.notation line{vector-effect:non-scaling-stroke}@media(min-width:1700px){header{padding-left:calc((100% - 1450px)/2);padding-right:calc((100% - 1450px)/2)}}@media(max-width:760px){header{padding:20px 6%;align-items:start}.wordmark{font-size:14px;max-width:90px;line-height:1.2}.fiction{font-size:12px;align-items:start}.fiction:before{margin-top:3px;flex-shrink:0}main{padding:39px 6% 0}.intro{display:block;padding-bottom:37px}h1{font-size:clamp(53px,11vw,76px);max-width:550px}.intro-copy{padding:26px 0 0;max-width:500px}.intro-copy p{font-size:18px;margin-bottom:16px}.intro-copy small{font-size:13px}.index-head{display:block}.index-head p{margin-top:7px;font-size:12px}summary{grid-template-columns:1fr auto;column-gap:12px;padding:21px 0 25px;min-height:0}.notation{grid-column:1 / 3;width:160px;height:43px;margin-bottom:9px;justify-self:start}.name{font-size:clamp(29px,7vw,41px)}.duration{padding-top:7px;font-size:14px}.action{font-size:12px}.detail{display:block;padding-bottom:27px}.detail-inner{padding-left:17px}.description{font-size:23px}.detail-note{font-size:13px}footer{padding:25px 6% 30px;display:block}.footer-mark{display:block;margin-top:23px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media(forced-colors:active){.detail-inner{border-color:CanvasText}.notation{color:CanvasText}}
+</style>
+</head>
+<body>
+<a class="skip" href="#programme">Aller aux promenades</a>
+<header><div class="wordmark">Écouter autrement</div><div class="fiction">Programme fictif · démo locale</div></header>
+<main>
+<section class="intro" aria-labelledby="title">
+<h1 id="title">Écouter<span>autrement.</span></h1>
+<div class="intro-copy"><p>Trois promenades sonores.<br>Trois façons de prêter attention.</p><small>Choisissez une façon d’écouter pour découvrir sa durée et son intention. Cette démo ne propose ni réservation ni lecture audio.</small></div>
+</section>
+<div class="index-head"><h2 id="programme-heading">Quelle écoute vous attire ?</h2><p>Ouvrez un titre pour découvrir les détails.</p></div>
+<section id="programme" class="programme" aria-labelledby="programme-heading" tabindex="-1">
+<details>
+<summary id="sons-summary"><svg class="notation" viewBox="0 0 270 92" aria-hidden="true" focusable="false"><path d="M0 46H270" stroke="currentColor" stroke-width="1" fill="none"/><g fill="var(--paper)" stroke="currentColor" stroke-width="2"><circle cx="31" cy="46" r="3"/><circle cx="86" cy="46" r="6"/><circle cx="122" cy="46" r="2"/><circle cx="179" cy="46" r="4"/><circle cx="234" cy="46" r="2"/></g><path d="M86 29V22M179 33V29M31 56V60M234 35V31" stroke="currentColor" stroke-width="1.5"/></svg><span class="choice-copy"><span class="name">Sons minuscules</span><span class="action"><span class="when-closed">Découvrir cette écoute</span><span class="when-open">Refermer les détails</span></span></span><span class="duration">30 min</span></summary>
+<div class="detail"><div class="detail-inner"><p class="description">Prêter attention aux petits sons qui passent d’habitude inaperçus.</p><p class="detail-note">Promenade fictive de 30 min. Cette présentation décrit une intention d’écoute, pas un parcours réel. Aucun lieu, horaire ou enregistrement n’est fourni.</p><button class="return" type="button">← Retour aux trois écoutes</button></div></div>
+</details>
+<details>
+<summary id="voix-summary"><svg class="notation" viewBox="0 0 270 92" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 57C27 57 25 21 51 21S78 72 104 72S132 30 158 30S186 59 212 59S242 36 270 36"/><path d="M0 35C30 35 27 68 53 68S79 28 105 28S132 61 158 61S188 21 214 21S242 58 270 58"/></g></svg><span class="choice-copy"><span class="name">Voix du quartier</span><span class="action"><span class="when-closed">Découvrir cette écoute</span><span class="when-open">Refermer les détails</span></span></span><span class="duration">50 min</span></summary>
+<div class="detail"><div class="detail-inner"><p class="description">Explorer la présence des voix dans les espaces partagés.</p><p class="detail-note">Promenade fictive de 50 min. Cette présentation décrit une intention d’écoute, pas un parcours réel. Aucun lieu, horaire ou enregistrement n’est fourni.</p><button class="return" type="button">← Retour aux trois écoutes</button></div></div>
+</details>
+<details>
+<summary id="silences-summary"><svg class="notation" viewBox="0 0 270 92" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 46H73M197 46H270"/><path d="M73 38V54M197 38V54"/></g><circle cx="135" cy="46" r="2.5" fill="currentColor"/></svg><span class="choice-copy"><span class="name">Silences habités</span><span class="action"><span class="when-closed">Découvrir cette écoute</span><span class="when-open">Refermer les détails</span></span></span><span class="duration">20 min</span></summary>
+<div class="detail"><div class="detail-inner"><p class="description">Observer les pauses et les respirations d’un lieu.</p><p class="detail-note">Promenade fictive de 20 min. Cette présentation décrit une intention d’écoute, pas un parcours réel. Aucun lieu, horaire ou enregistrement n’est fourni.</p><button class="return" type="button">← Retour aux trois écoutes</button></div></div>
+</details>
+</section>
+</main>
+<footer><p>Les tracés sont des notations visuelles originales, pas des formes d’onde issues d’un enregistrement. Toutes les promenades présentées sont fictives.</p><span class="footer-mark">L’attention, en trois mouvements.</span></footer>
+<script>
+'use strict';
+document.documentElement.classList.add('js');
+const walks = Array.from(document.querySelectorAll('details'));
+walks.forEach(walk => {
+  const summary = walk.querySelector('summary');
+  walk.querySelector('.return').addEventListener('click', () => {
+    walk.open = false;
+    summary.focus();
+  });
+  walk.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && walk.open) {
+      event.preventDefault();
+      walk.open = false;
+      summary.focus();
+    }
+  });
+});
+</script>
+</body>
+</html>

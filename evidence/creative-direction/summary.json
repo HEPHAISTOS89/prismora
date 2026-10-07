@@ -1,0 +1,75 @@
+{
+  "status": "bounded_iteration_verified_not_global_quality_certification",
+  "tests": {
+    "passed": 203,
+    "failed": 0,
+    "skipped": 2,
+    "skips": "actual optional native engines not provisioned"
+  },
+  "final_cases": [
+    {
+      "group": "pilot",
+      "name": "atlas",
+      "source": "benchmarks/creative-direction/atlas.html",
+      "sha256": "2957fb584f6273ef0471b04f3fdb394e1bd3c1248c6e54872209dd68576c400d",
+      "receipt": "checks.json",
+      "source_matches": true
+    },
+    {
+      "group": "pilot",
+      "name": "field",
+      "source": "benchmarks/creative-direction/field.html",
+      "sha256": "9967a798a8bcf714aaf3bfb8b5b727deb30ed6278caa393c7e6903457ce3d73e",
+      "receipt": "checks.json",
+      "source_matches": true
+    },
+    {
+      "group": "pilot",
+      "name": "instrument",
+      "source": "benchmarks/creative-direction/instrument.html",
+      "sha256": "ca2c1e3f7ef5f370dcb75cb3f58f238378393081547e86a2fc2d263c7cc3dcee",
+      "receipt": "checks.json",
+      "source_matches": true
+    },
+    {
+      "group": "library-final",
+      "name": "a",
+      "source": "benchmarks/creative-direction/comparison/a/page.repaired.html",
+      "sha256": "c44de8c18829cac18fb797cdf49f65d6ad88684a900fa2985176b5fc79a5f2e9",
+      "receipt": "comparison-repaired/checks.json",
+      "source_matches": true
+    },
+    {
+      "group": "library-final",
+      "name": "b",
+      "source": "benchmarks/creative-direction/comparison/b/page.repaired.html",
+      "sha256": "b6b226f6a262519a816d80c6cfe19f82838408d522784b8a3e04c4ed4b935b6f",
+      "receipt": "comparison-repaired/checks.json",
+      "source_matches": true
+    },
+    {
+      "group": "culture-final",
+      "name": "a",
+      "source": "benchmarks/creative-direction/comparison-arts/a/page.repaired.html",
+      "sha256": "722b3832b73dc069d40d939b6852e308c1a005cde7690e92c725aa5e523090e7",
+      "receipt": "comparison-arts-repaired/checks.json",
+      "source_matches": true
+    },
+    {
+      "group": "culture-final",
+      "name": "b",
+      "source": "benchmarks/creative-direction/comparison-arts/b/page.repaired.html",
+      "sha256": "3dc35c7267e3bf8042399d23886de4d1500360e90536bc71ece50e3b908efd79",
+      "receipt": "comparison-arts-repaired/checks.json",
+      "source_matches": true
+    }
+  ],
+  "initial_generation_results": "Mixed, failures retained; independent critique has no overall winner",
+  "method_adoption": "candidate research branch only",
+  "remote": "Repository not found; no push; reason unknown",
+  "limits": [
+    "No repeatability or human taste/usability study",
+    "No inference that engineering tests prove creativity",
+    "Manual repairs are not unassisted generation outcomes"
+  ]
+}

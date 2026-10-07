@@ -1,0 +1,15 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: atlas resized text overflow
+    at file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/benchmarks/creative-direction/verify.mjs:20:73 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v25.2.1

@@ -1,0 +1,71 @@
+✖ creative decision chain reaches broad creative modes, not routine repairs (1.965ms)
+✖ default runtime budget carries creative relations, not only an optional reference link (83.739625ms)
+✖ compact recipe names its deeper canonical reference (1.448209ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 225.948208
+
+✖ failing tests:
+
+test at tests/v03/creative-guidance.test.mjs:8:1
+✖ creative decision chain reaches broad creative modes, not routine repairs (1.965ms)
+  AssertionError [ERR_ASSERTION]: missing constructive creative direction for explore
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/creative-guidance.test.mjs:8:165)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/v03/creative-guidance.test.mjs:9:1
+✖ default runtime budget carries creative relations, not only an optional reference link (83.739625ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(g.coverage.craft.emitted_domains.includes('creative'))
+  
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/creative-guidance.test.mjs:9:422)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/v03/creative-guidance.test.mjs:10:1
+✖ compact recipe names its deeper canonical reference (1.448209ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /creative-direction\.md/. Input:
+  
+  ''
+  
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/creative-guidance.test.mjs:10:71)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '',
+    expected: /creative-direction\.md/,
+    operator: 'match',
+    diff: 'simple'
+  }

@@ -1,0 +1,137 @@
+{
+  "status": "fail",
+  "results": [
+    {
+      "name": "a",
+      "failures": [],
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "failures": [],
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        }
+      ]
+    }
+  ]
+}

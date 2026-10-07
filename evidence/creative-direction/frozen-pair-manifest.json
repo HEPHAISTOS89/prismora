@@ -1,0 +1,43 @@
+{
+  "baseline_commit": "9d9fd769bf41f8dd6272076bc0d794c6ca616965",
+  "revised_scope": "same runtime + craft v2 creative domain and explanation; no main/build prose supplied",
+  "files": {
+    "benchmarks/creative-direction/comparison/BRIEF.txt": "2d6c3543e0c14975b91038d9c6088bf6f8f3904dbe8838c5a6005c2e0961cda9",
+    "benchmarks/creative-direction/comparison/a/input.json": "0d4c6c7565f08f755796743d053d1897cf917b4854b9dd8e050d67e8a67587f0",
+    "benchmarks/creative-direction/comparison/a/instructions.txt": "48d0a2a29e09de99656f934784f35f81b8840efbbd298c007d0b8fba449e8c4f",
+    "benchmarks/creative-direction/comparison/a/notes.md": "1cbb8e6f2a197578143a2e1c42f6e606b85e8cf3b58438342a576fec951aba6b",
+    "benchmarks/creative-direction/comparison/a/page.html": "5c2ab797122d9905657b6e55f6babcab137b283d7ca2e6204bd8766872eed352",
+    "benchmarks/creative-direction/comparison/a/page.repaired.html": "c44de8c18829cac18fb797cdf49f65d6ad88684a900fa2985176b5fc79a5f2e9",
+    "benchmarks/creative-direction/comparison/a/references/anti-slop.md": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4",
+    "benchmarks/creative-direction/comparison/a/references/senior-craft.md": "e49025a3c487db39be8ecae76bc199085bb5ed780ad0170dfccd04d615258846",
+    "benchmarks/creative-direction/comparison/b/input.json": "44e18c8d56862a6f63fcac445bee57a4f9b38aa03cfbd372314bc73a95bb71ad",
+    "benchmarks/creative-direction/comparison/b/instructions.txt": "c76d25252f05b0b98a303d0bb1ab6f4b2ee879edacc64ef28e688af856e00f97",
+    "benchmarks/creative-direction/comparison/b/notes.md": "f77acd40fde494d07f1490ee304ce33a9f7190067c611628c49a8fe17bdedf83",
+    "benchmarks/creative-direction/comparison/b/page.html": "81c5a46a11ff2d0230e18930987cfd407ef0ed05c413d9ff6aac0a9eb6d95ec4",
+    "benchmarks/creative-direction/comparison/b/page.repaired.html": "b6b226f6a262519a816d80c6cfe19f82838408d522784b8a3e04c4ed4b935b6f",
+    "benchmarks/creative-direction/comparison/b/references/anti-slop.md": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4",
+    "benchmarks/creative-direction/comparison/b/references/creative-direction.md": "3da3f2f87fc99f95c1f369e64a27bb12db099f1935f01a8539a6bb8bfdaca97c",
+    "benchmarks/creative-direction/comparison/b/references/senior-craft.md": "e49025a3c487db39be8ecae76bc199085bb5ed780ad0170dfccd04d615258846",
+    "benchmarks/creative-direction/comparison-arts/BRIEF.txt": "0800d0e389d1847505c5b6a824f84312317d9bd0701c0684d41913c91ad887fe",
+    "benchmarks/creative-direction/comparison-arts/a/input.json": "563f312de40cf4ac9a6ee4a620a92606effc7815f725ae0773344a7125fcee26",
+    "benchmarks/creative-direction/comparison-arts/a/instructions.txt": "008343b6249ffaae027407937274644651e3d8656022fdc24aa8f3f4d180e9a0",
+    "benchmarks/creative-direction/comparison-arts/a/notes.md": "c457521ba16dba31fb8a1b09d1249daf9dec0c84b065001315314e65787fd438",
+    "benchmarks/creative-direction/comparison-arts/a/page.html": "37641844e36785260caa1fac9b94a12aaff032681f3a624d8bb9c0bd9a60f505",
+    "benchmarks/creative-direction/comparison-arts/a/page.repaired.html": "722b3832b73dc069d40d939b6852e308c1a005cde7690e92c725aa5e523090e7",
+    "benchmarks/creative-direction/comparison-arts/a/references/anti-slop.md": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4",
+    "benchmarks/creative-direction/comparison-arts/a/references/senior-craft.md": "e49025a3c487db39be8ecae76bc199085bb5ed780ad0170dfccd04d615258846",
+    "benchmarks/creative-direction/comparison-arts/b/input.json": "7b0b2d04af016f0824f920128f19a4e879a8c12dfea96c2475e1a9b1e60e3e8a",
+    "benchmarks/creative-direction/comparison-arts/b/instructions.txt": "e5971a064f7a38f0da6c56416ef120d580d26d7098d84ba5b8928da13971ba5a",
+    "benchmarks/creative-direction/comparison-arts/b/notes.md": "ed779e77eaeb0de601406a36b07b75ea5a7c4784e80a462f4c736ed11ff681ad",
+    "benchmarks/creative-direction/comparison-arts/b/page.html": "352133022cfb556acab7ef6c254c812a51e22018140865531e6cd88aa9dd9e0f",
+    "benchmarks/creative-direction/comparison-arts/b/page.repaired.html": "3dc35c7267e3bf8042399d23886de4d1500360e90536bc71ece50e3b908efd79",
+    "benchmarks/creative-direction/comparison-arts/b/references/anti-slop.md": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4",
+    "benchmarks/creative-direction/comparison-arts/b/references/creative-direction.md": "3da3f2f87fc99f95c1f369e64a27bb12db099f1935f01a8539a6bb8bfdaca97c",
+    "benchmarks/creative-direction/comparison-arts/b/references/senior-craft.md": "e49025a3c487db39be8ecae76bc199085bb5ed780ad0170dfccd04d615258846"
+  },
+  "limits": [
+    "Availability and consumed-file self-reports differ",
+    "No forensic read isolation",
+    "No repeated runs per condition/brief"
+  ]
+}

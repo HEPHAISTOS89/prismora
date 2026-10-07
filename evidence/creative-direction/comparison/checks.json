@@ -1,0 +1,185 @@
+{
+  "status": "fail",
+  "environment": "Same Chromium/reduced-motion/four widths/loopback/synthetic exact fixture",
+  "results": [
+    {
+      "name": "a",
+      "sha256": "5c2ab797122d9905657b6e55f6babcab137b283d7ca2e6204bd8766872eed352",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "aria-prohibited-attr",
+              "targets": [
+                [
+                  "#selected-count"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "actions": [
+        "fixture integrity 1440",
+        "keyboard selection and list count 1440",
+        "theme and accent normalized search 1440",
+        "selection survives filter, removal focus, reload clears 1440",
+        "fixture integrity 768",
+        "keyboard selection and list count 768",
+        "theme and accent normalized search 768",
+        "selection survives filter, removal focus, reload clears 768",
+        "fixture integrity 390",
+        "keyboard selection and list count 390",
+        "theme and accent normalized search 390",
+        "selection survives filter, removal focus, reload clears 390",
+        "fixture integrity 320",
+        "keyboard selection and list count 320",
+        "theme and accent normalized search 320",
+        "selection survives filter, removal focus, reload clears 320"
+      ],
+      "failures": [],
+      "page_errors": [],
+      "external_requests": []
+    },
+    {
+      "name": "b",
+      "sha256": "81c5a46a11ff2d0230e18930987cfd407ef0ed05c413d9ff6aac0a9eb6d95ec4",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [
+            {
+              "id": "heading-order",
+              "targets": [
+                [
+                  "li[data-id=\"0\"] > .record > h3"
+                ]
+              ]
+            }
+          ],
+          "incomplete": []
+        }
+      ],
+      "actions": [
+        "fixture integrity 1440",
+        "keyboard selection and list count 1440",
+        "theme and accent normalized search 1440",
+        "selection survives filter, removal focus, reload clears 1440",
+        "fixture integrity 768",
+        "keyboard selection and list count 768",
+        "theme and accent normalized search 768",
+        "selection survives filter, removal focus, reload clears 768",
+        "fixture integrity 390",
+        "keyboard selection and list count 390",
+        "theme and accent normalized search 390",
+        "selection survives filter, removal focus, reload clears 390",
+        "fixture integrity 320",
+        "keyboard selection and list count 320",
+        "theme and accent normalized search 320",
+        "selection survives filter, removal focus, reload clears 320"
+      ],
+      "failures": [],
+      "page_errors": [],
+      "external_requests": []
+    }
+  ],
+  "limits": [
+    "Single generation each, one brief, not a superiority study",
+    "Axe partial accessibility only",
+    "No screen reader/browser zoom/device/real persistence tested"
+  ]
+}

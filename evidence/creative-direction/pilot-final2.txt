@@ -1,0 +1,1 @@
+Three directions: responsive, Axe and keyboard/local simulation checks passed

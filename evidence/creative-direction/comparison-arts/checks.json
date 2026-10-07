@@ -1,0 +1,356 @@
+{
+  "status": "fail",
+  "results": [
+    {
+      "name": "a",
+      "sha256": "37641844e36785260caa1fac9b94a12aaff032681f3a624d8bb9c0bd9a60f505",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        }
+      ],
+      "failures": [
+        {
+          "width": 1440,
+          "i": 0,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 1440,
+          "i": 1,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 1440,
+          "i": 2,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 768,
+          "i": 0,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 768,
+          "i": 1,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 768,
+          "i": 2,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 390,
+          "i": 0,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 390,
+          "i": 1,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 390,
+          "i": 2,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 320,
+          "i": 0,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 320,
+          "i": 1,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        },
+        {
+          "width": 320,
+          "i": 2,
+          "check": "expanded axe",
+          "ids": [
+            "page-has-heading-one"
+          ]
+        }
+      ],
+      "journeys": [
+        {
+          "width": 1440,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        }
+      ],
+      "page_errors": [],
+      "external_requests": [],
+      "nojs_content": true
+    },
+    {
+      "name": "b",
+      "sha256": "352133022cfb556acab7ef6c254c812a51e22018140865531e6cd88aa9dd9e0f",
+      "widths": [
+        {
+          "width": 1440,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 768,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 390,
+          "overflow": false,
+          "axe": [],
+          "incomplete": []
+        },
+        {
+          "width": 320,
+          "overflow": true,
+          "axe": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "targets": [
+                [
+                  ".footer-mark"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "failures": [],
+      "journeys": [
+        {
+          "width": 1440,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 1440,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 768,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 390,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 0,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 1,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        },
+        {
+          "width": 320,
+          "choice": 2,
+          "keyboard": true,
+          "exact_description": true,
+          "Escape_return_focus": true
+        }
+      ],
+      "page_errors": [],
+      "external_requests": [],
+      "nojs_content": true
+    }
+  ],
+  "limits": [
+    "Single generation per condition for this brief",
+    "Not a blind human quality judgment",
+    "Axe partial accessibility; no device/screenreader/browser zoom"
+  ]
+}
