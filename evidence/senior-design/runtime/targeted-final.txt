@@ -1,0 +1,26 @@
+✔ default creation guidance delivers positive composition, type, color and icons before corpus rules (60.164292ms)
+✔ large authoritative documents are deferred explicitly without starving craft (43.657208ms)
+✔ typography routing gives type and wrapping recipes without demanding broad redesign (20.7765ms)
+✔ minimum budget reports deferred craft and never silently claims domain delivery (80.393375ms)
+✔ installed resource CLI carries canonical craft source without model or network invocation (339.565125ms)
+✔ product text that fits alone cannot consume the positive domain allocation (39.486083ms)
+✔ craft revisions invalidate installed context identity and emitted guidance fingerprint (503.01975ms)
+✔ parsed JSX maps unique literal ID, preserves handlers/directive/siblings and refuses stale source (26.806916ms)
+✔ bounded guidance preserves inherited product/child design and defers explicit coverage (63.703209ms)
+✔ pre-edit hook emits bounded actual guidance, deduplicates and refreshes after document change (72.931083ms)
+✔ canonical project data is target-linked, read-only and invalidates context after revision (42.488584ms)
+✔ selection → exact pending context/diagnostics → native hook emission → caller challenge ack; receipt never inferred (344.685042ms)
+✔ source/context drift rejects selected packets and acknowledgement rather than stale instructions (128.809834ms)
+✔ repair verification retains unresolved candidates, requires matching source, and distinguishes source from render (189.951041ms)
+✔ canonical associations stay data and legacy cannot overwrite roles or affect instructions (47.518041ms)
+✔ acknowledgement after actual source repair binds the original emitted challenge, not current instructions (136.815833ms)
+✔ new critical source defect and changed authority cannot become verified repair (108.974708ms)
+✔ actual installed CLI connects prepared selection, hook emission and caller acknowledgement without reading source CLI (881.731875ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1977.216625

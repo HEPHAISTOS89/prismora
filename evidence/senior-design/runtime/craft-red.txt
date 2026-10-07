@@ -1,0 +1,111 @@
+✖ default creation guidance delivers positive composition, type, color and icons before corpus rules (64.012833ms)
+✖ large authoritative documents are deferred explicitly without starving craft (50.9785ms)
+✖ typography routing gives type and wrapping recipes without demanding broad redesign (20.771792ms)
+✖ minimum budget reports deferred craft and never silently claims domain delivery (42.889ms)
+✖ installed resource CLI carries canonical craft source without model or network invocation (375.480917ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 687.451
+
+✖ failing tests:
+
+test at tests/v03/craft-guidance.test.mjs:10:1
+✖ default creation guidance delivers positive composition, type, color and icons before corpus rules (64.012833ms)
+  AssertionError [ERR_ASSERTION]: missing positive composition recipe
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/craft-guidance.test.mjs:10:282)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/v03/craft-guidance.test.mjs:11:1
+✖ large authoritative documents are deferred explicitly without starving craft (50.9785ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(g.coverage.craft?.emitted_domains.includes('typography'))
+  
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/craft-guidance.test.mjs:11:187)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/v03/craft-guidance.test.mjs:12:1
+✖ typography routing gives type and wrapping recipes without demanding broad redesign (20.771792ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(p.craft?.domains.some(d=>d.id==='typography'))
+  
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/craft-guidance.test.mjs:12:193)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/v03/craft-guidance.test.mjs:13:1
+✖ minimum budget reports deferred craft and never silently claims domain delivery (42.889ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(g.coverage.craft)
+  
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/craft-guidance.test.mjs:13:197)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/v03/craft-guidance.test.mjs:14:1
+✖ installed resource CLI carries canonical craft source without model or network invocation (375.480917ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(g.coverage.craft?.emitted_domains.includes('color'))
+  
+      at TestContext.<anonymous> (file:///Users/hephaistos/Documents/Codex/2026-10-07/je-veux-qu-on-continue-a-7/work/prismora/tests/v03/craft-guidance.test.mjs:14:520)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

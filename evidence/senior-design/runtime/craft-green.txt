@@ -1,0 +1,24 @@
+✔ default creation guidance delivers positive composition, type, color and icons before corpus rules (59.481084ms)
+✔ large authoritative documents are deferred explicitly without starving craft (40.585125ms)
+✔ typography routing gives type and wrapping recipes without demanding broad redesign (18.333167ms)
+✔ minimum budget reports deferred craft and never silently claims domain delivery (76.27025ms)
+✔ installed resource CLI carries canonical craft source without model or network invocation (327.403083ms)
+✔ parsed JSX maps unique literal ID, preserves handlers/directive/siblings and refuses stale source (25.949833ms)
+✔ bounded guidance preserves inherited product/child design and defers explicit coverage (61.212083ms)
+✔ pre-edit hook emits bounded actual guidance, deduplicates and refreshes after document change (72.3415ms)
+✔ canonical project data is target-linked, read-only and invalidates context after revision (41.237875ms)
+✔ selection → exact pending context/diagnostics → native hook emission → caller challenge ack; receipt never inferred (339.09325ms)
+✔ source/context drift rejects selected packets and acknowledgement rather than stale instructions (125.807333ms)
+✔ repair verification retains unresolved candidates, requires matching source, and distinguishes source from render (188.07725ms)
+✔ canonical associations stay data and legacy cannot overwrite roles or affect instructions (44.868625ms)
+✔ acknowledgement after actual source repair binds the original emitted challenge, not current instructions (130.845875ms)
+✔ new critical source defect and changed authority cannot become verified repair (117.164208ms)
+✔ actual installed CLI connects prepared selection, hook emission and caller acknowledgement without reading source CLI (891.286833ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1969.791125

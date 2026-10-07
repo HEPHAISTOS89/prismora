@@ -25,3 +25,6 @@ dist/
 .prismora/fidelity/
 
 work/
+
+# Nested synthetic-project context is transient; curated receipts live in evidence/.
+**/.prismora/context/
