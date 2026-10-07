@@ -1,0 +1,1054 @@
+{
+  "environment": "Local synthetic HTTP, Chrome headless actual render; no backend",
+  "timestamp": "2026-10-07T06:07:34.147Z",
+  "receipts": [
+    {
+      "name": "repair-workshop",
+      "width": 1440,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "heading": {
+          "x": 150,
+          "y": 208.5,
+          "width": 629.984375,
+          "height": 243.9375,
+          "top": 208.5,
+          "right": 779.984375,
+          "bottom": 452.4375,
+          "left": 150
+        },
+        "controls": [
+          {
+            "text": "Roue Libre",
+            "box": {
+              "x": 150,
+              "y": 24,
+              "width": 121.78125,
+              "height": 39,
+              "top": 24,
+              "right": 271.78125,
+              "bottom": 63,
+              "left": 150
+            }
+          },
+          {
+            "text": "Les ateliers",
+            "box": {
+              "x": 1011.625,
+              "y": 30.75,
+              "width": 86.015625,
+              "height": 25.5,
+              "top": 30.75,
+              "right": 1097.640625,
+              "bottom": 56.25,
+              "left": 1011.625
+            }
+          },
+          {
+            "text": "Comment ça se passe",
+            "box": {
+              "x": 1121.640625,
+              "y": 30.75,
+              "width": 168.359375,
+              "height": 25.5,
+              "top": 30.75,
+              "right": 1290,
+              "bottom": 56.25,
+              "left": 1121.640625
+            }
+          },
+          {
+            "text": "Choisir un atelier",
+            "box": {
+              "x": 150,
+              "y": 570.9375,
+              "width": 170.078125,
+              "height": 51.1875,
+              "top": 570.9375,
+              "right": 320.078125,
+              "bottom": 622.125,
+              "left": 150
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 1090,
+              "y": 858.078125,
+              "width": 200,
+              "height": 51.1875,
+              "top": 858.078125,
+              "right": 1290,
+              "bottom": 909.265625,
+              "left": 1090
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 1090,
+              "y": 1004.078125,
+              "width": 200,
+              "height": 51.1875,
+              "top": 1004.078125,
+              "right": 1290,
+              "bottom": 1055.265625,
+              "left": 1090
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 1090,
+              "y": 1150.078125,
+              "width": 200,
+              "height": 51.1875,
+              "top": 1150.078125,
+              "right": 1290,
+              "bottom": 1201.265625,
+              "left": 1090
+            }
+          },
+          {
+            "text": "Simuler ma réservation",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          {
+            "text": "Fermer",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "repair-workshop",
+      "width": 1440,
+      "axeViolations": []
+    },
+    {
+      "name": "repair-workshop",
+      "width": 1440,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Réserver en démo"
+    },
+    {
+      "name": "repair-workshop",
+      "width": 768,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 768,
+        "viewport": 768,
+        "heading": {
+          "x": 22,
+          "y": 202.5,
+          "width": 502,
+          "height": 104.84375,
+          "top": 202.5,
+          "right": 524,
+          "bottom": 307.34375,
+          "left": 22
+        },
+        "controls": [
+          {
+            "text": "Roue Libre",
+            "box": {
+              "x": 22,
+              "y": 22,
+              "width": 121.78125,
+              "height": 39,
+              "top": 22,
+              "right": 143.78125,
+              "bottom": 61,
+              "left": 22
+            }
+          },
+          {
+            "text": "Les ateliers",
+            "box": {
+              "x": 467.625,
+              "y": 28.75,
+              "width": 86.015625,
+              "height": 25.5,
+              "top": 28.75,
+              "right": 553.640625,
+              "bottom": 54.25,
+              "left": 467.625
+            }
+          },
+          {
+            "text": "Comment ça se passe",
+            "box": {
+              "x": 577.640625,
+              "y": 28.75,
+              "width": 168.359375,
+              "height": 25.5,
+              "top": 28.75,
+              "right": 746,
+              "bottom": 54.25,
+              "left": 577.640625
+            }
+          },
+          {
+            "text": "Choisir un atelier",
+            "box": {
+              "x": 22,
+              "y": 425.84375,
+              "width": 170.078125,
+              "height": 51.1875,
+              "top": 425.84375,
+              "right": 192.078125,
+              "bottom": 477.03125,
+              "left": 22
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 140,
+              "y": 877.078125,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 877.078125,
+              "right": 318.859375,
+              "bottom": 928.265625,
+              "left": 140
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 140,
+              "y": 1165.265625,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1165.265625,
+              "right": 318.859375,
+              "bottom": 1216.453125,
+              "left": 140
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 140,
+              "y": 1453.453125,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1453.453125,
+              "right": 318.859375,
+              "bottom": 1504.640625,
+              "left": 140
+            }
+          },
+          {
+            "text": "Simuler ma réservation",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          {
+            "text": "Fermer",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "repair-workshop",
+      "width": 768,
+      "axeViolations": []
+    },
+    {
+      "name": "repair-workshop",
+      "width": 768,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Réserver en démo"
+    },
+    {
+      "name": "repair-workshop",
+      "width": 390,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 390,
+        "viewport": 390,
+        "heading": {
+          "x": 22,
+          "y": 198.5,
+          "width": 346,
+          "height": 138,
+          "top": 198.5,
+          "right": 368,
+          "bottom": 336.5,
+          "left": 22
+        },
+        "controls": [
+          {
+            "text": "Roue Libre",
+            "box": {
+              "x": 22,
+              "y": 22,
+              "width": 106.375,
+              "height": 34.5,
+              "top": 22,
+              "right": 128.375,
+              "bottom": 56.5,
+              "left": 22
+            }
+          },
+          {
+            "text": "Les ateliers",
+            "box": {
+              "x": 225.453125,
+              "y": 22,
+              "width": 142.546875,
+              "height": 21,
+              "top": 22,
+              "right": 368,
+              "bottom": 43,
+              "left": 225.453125
+            }
+          },
+          {
+            "text": "Comment ça se passe",
+            "box": {
+              "x": 225.453125,
+              "y": 55,
+              "width": 142.546875,
+              "height": 21,
+              "top": 55,
+              "right": 368,
+              "bottom": 76,
+              "left": 225.453125
+            }
+          },
+          {
+            "text": "Choisir un atelier",
+            "box": {
+              "x": 22,
+              "y": 455,
+              "width": 170.078125,
+              "height": 51.1875,
+              "top": 455,
+              "right": 192.078125,
+              "bottom": 506.1875,
+              "left": 22
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 113,
+              "y": 1157.078125,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1157.078125,
+              "right": 291.859375,
+              "bottom": 1208.265625,
+              "left": 113
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 113,
+              "y": 1417.265625,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1417.265625,
+              "right": 291.859375,
+              "bottom": 1468.453125,
+              "left": 113
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 113,
+              "y": 1677.453125,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1677.453125,
+              "right": 291.859375,
+              "bottom": 1728.640625,
+              "left": 113
+            }
+          },
+          {
+            "text": "Simuler ma réservation",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          {
+            "text": "Fermer",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "repair-workshop",
+      "width": 390,
+      "axeViolations": []
+    },
+    {
+      "name": "repair-workshop",
+      "width": 390,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Réserver en démo"
+    },
+    {
+      "name": "repair-workshop",
+      "width": 320,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 320,
+        "viewport": 320,
+        "heading": {
+          "x": 22,
+          "y": 198.5,
+          "width": 276,
+          "height": 184,
+          "top": 198.5,
+          "right": 298,
+          "bottom": 382.5,
+          "left": 22
+        },
+        "controls": [
+          {
+            "text": "Roue Libre",
+            "box": {
+              "x": 22,
+              "y": 22,
+              "width": 106.375,
+              "height": 34.5,
+              "top": 22,
+              "right": 128.375,
+              "bottom": 56.5,
+              "left": 22
+            }
+          },
+          {
+            "text": "Les ateliers",
+            "box": {
+              "x": 155.453125,
+              "y": 22,
+              "width": 142.546875,
+              "height": 21,
+              "top": 22,
+              "right": 298,
+              "bottom": 43,
+              "left": 155.453125
+            }
+          },
+          {
+            "text": "Comment ça se passe",
+            "box": {
+              "x": 155.453125,
+              "y": 55,
+              "width": 142.546875,
+              "height": 21,
+              "top": 55,
+              "right": 298,
+              "bottom": 76,
+              "left": 155.453125
+            }
+          },
+          {
+            "text": "Choisir un atelier",
+            "box": {
+              "x": 22,
+              "y": 552,
+              "width": 170.078125,
+              "height": 51.1875,
+              "top": 552,
+              "right": 192.078125,
+              "bottom": 603.1875,
+              "left": 22
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 113,
+              "y": 1326.078125,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1326.078125,
+              "right": 291.859375,
+              "bottom": 1377.265625,
+              "left": 113
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 113,
+              "y": 1614.265625,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1614.265625,
+              "right": 291.859375,
+              "bottom": 1665.453125,
+              "left": 113
+            }
+          },
+          {
+            "text": "Réserver en démo",
+            "box": {
+              "x": 113,
+              "y": 1902.453125,
+              "width": 178.859375,
+              "height": 51.1875,
+              "top": 1902.453125,
+              "right": 291.859375,
+              "bottom": 1953.640625,
+              "left": 113
+            }
+          },
+          {
+            "text": "Simuler ma réservation",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          {
+            "text": "Fermer",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "repair-workshop",
+      "width": 320,
+      "axeViolations": []
+    },
+    {
+      "name": "repair-workshop",
+      "width": 320,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Réserver en démo"
+    },
+    {
+      "name": "repair-workshop",
+      "action": "Tab",
+      "active": {
+        "text": "Roue Libre",
+        "outline": "solid"
+      }
+    },
+    {
+      "name": "repair-workshop",
+      "action": "empty submit",
+      "outcome": "Ajoutez un prénom fictif pour poursuivre la simulation."
+    },
+    {
+      "name": "repair-workshop",
+      "action": "valid synthetic submit",
+      "outcome": "Simulation terminée. Aucune réservation réelle, aucun envoi et aucune donnée enregistrée.",
+      "disabled": true
+    },
+    {
+      "name": "repair-workshop",
+      "reducedMotion": true,
+      "scroll": "auto",
+      "errors": [],
+      "sha256": "d71ae7ea667880debf77e69e228211b4b80e88cb7699ad2ea88e4f4a21a3f712"
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 1440,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "heading": {
+          "x": 80,
+          "y": 134,
+          "width": 726,
+          "height": 115,
+          "top": 134,
+          "right": 806,
+          "bottom": 249,
+          "left": 80
+        },
+        "controls": [
+          {
+            "text": "Parcourir les pièces",
+            "box": {
+              "x": 1225.640625,
+              "y": 28,
+              "width": 134.359375,
+              "height": 21,
+              "top": 28,
+              "right": 1360,
+              "bottom": 49,
+              "left": 1225.640625
+            }
+          },
+          {
+            "text": "Ouvrir les détails du vase",
+            "box": {
+              "x": 902.578125,
+              "y": 722.71875,
+              "width": 171.953125,
+              "height": 38,
+              "top": 722.71875,
+              "right": 1074.53125,
+              "bottom": 760.71875,
+              "left": 902.578125
+            }
+          },
+          {
+            "text": "Détails du bol",
+            "box": {
+              "x": 596.453125,
+              "y": 1424.390625,
+              "width": 93.546875,
+              "height": 65.734375,
+              "top": 1424.390625,
+              "right": 690,
+              "bottom": 1490.125,
+              "left": 596.453125
+            }
+          },
+          {
+            "text": "Détails du pichet",
+            "box": {
+              "x": 1244.921875,
+              "y": 1509.390625,
+              "width": 115.078125,
+              "height": 65.734375,
+              "top": 1509.390625,
+              "right": 1360,
+              "bottom": 1575.125,
+              "left": 1244.921875
+            }
+          },
+          {
+            "text": "Fermer les détails",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 1440,
+      "axeViolations": []
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 1440,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Ouvrir les détails du vase"
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 768,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 768,
+        "viewport": 768,
+        "heading": {
+          "x": 24,
+          "y": 122,
+          "width": 417,
+          "height": 61.4375,
+          "top": 122,
+          "right": 441,
+          "bottom": 183.4375,
+          "left": 24
+        },
+        "controls": [
+          {
+            "text": "Parcourir les pièces",
+            "box": {
+              "x": 609.640625,
+              "y": 24,
+              "width": 134.359375,
+              "height": 21,
+              "top": 24,
+              "right": 744,
+              "bottom": 45,
+              "left": 609.640625
+            }
+          },
+          {
+            "text": "Ouvrir les détails du vase",
+            "box": {
+              "x": 441.8125,
+              "y": 601.1875,
+              "width": 171.953125,
+              "height": 38,
+              "top": 601.1875,
+              "right": 613.765625,
+              "bottom": 639.1875,
+              "left": 441.8125
+            }
+          },
+          {
+            "text": "Détails du bol",
+            "box": {
+              "x": 24,
+              "y": 1194.5625,
+              "width": 93.546875,
+              "height": 38,
+              "top": 1194.5625,
+              "right": 117.546875,
+              "bottom": 1232.5625,
+              "left": 24
+            }
+          },
+          {
+            "text": "Détails du pichet",
+            "box": {
+              "x": 396.5,
+              "y": 1279.5625,
+              "width": 115.078125,
+              "height": 38,
+              "top": 1279.5625,
+              "right": 511.578125,
+              "bottom": 1317.5625,
+              "left": 396.5
+            }
+          },
+          {
+            "text": "Fermer les détails",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 768,
+      "axeViolations": []
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 768,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Ouvrir les détails du vase"
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 390,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 390,
+        "viewport": 390,
+        "heading": {
+          "x": 24,
+          "y": 122,
+          "width": 342,
+          "height": 59,
+          "top": 122,
+          "right": 366,
+          "bottom": 181,
+          "left": 24
+        },
+        "controls": [
+          {
+            "text": "Parcourir les pièces",
+            "box": {
+              "x": 231.640625,
+              "y": 24,
+              "width": 134.359375,
+              "height": 21,
+              "top": 24,
+              "right": 366,
+              "bottom": 45,
+              "left": 231.640625
+            }
+          },
+          {
+            "text": "Ouvrir les détails du vase",
+            "box": {
+              "x": 24,
+              "y": 1074.296875,
+              "width": 171.953125,
+              "height": 38,
+              "top": 1074.296875,
+              "right": 195.953125,
+              "bottom": 1112.296875,
+              "left": 24
+            }
+          },
+          {
+            "text": "Détails du bol",
+            "box": {
+              "x": 24,
+              "y": 1623.03125,
+              "width": 93.546875,
+              "height": 38,
+              "top": 1623.03125,
+              "right": 117.546875,
+              "bottom": 1661.03125,
+              "left": 24
+            }
+          },
+          {
+            "text": "Détails du pichet",
+            "box": {
+              "x": 24,
+              "y": 2186.765625,
+              "width": 115.078125,
+              "height": 38,
+              "top": 2186.765625,
+              "right": 139.078125,
+              "bottom": 2224.765625,
+              "left": 24
+            }
+          },
+          {
+            "text": "Fermer les détails",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 390,
+      "axeViolations": []
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 390,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Ouvrir les détails du vase"
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 320,
+      "state": "initial",
+      "geometry": {
+        "documentWidth": 320,
+        "viewport": 320,
+        "heading": {
+          "x": 24,
+          "y": 122,
+          "width": 272,
+          "height": 118,
+          "top": 122,
+          "right": 296,
+          "bottom": 240,
+          "left": 24
+        },
+        "controls": [
+          {
+            "text": "Parcourir les pièces",
+            "box": {
+              "x": 161.640625,
+              "y": 24,
+              "width": 134.359375,
+              "height": 21,
+              "top": 24,
+              "right": 296,
+              "bottom": 45,
+              "left": 161.640625
+            }
+          },
+          {
+            "text": "Ouvrir les détails du vase",
+            "box": {
+              "x": 24,
+              "y": 1183.734375,
+              "width": 171.953125,
+              "height": 38,
+              "top": 1183.734375,
+              "right": 195.953125,
+              "bottom": 1221.734375,
+              "left": 24
+            }
+          },
+          {
+            "text": "Détails du bol",
+            "box": {
+              "x": 24,
+              "y": 1732.46875,
+              "width": 93.546875,
+              "height": 38,
+              "top": 1732.46875,
+              "right": 117.546875,
+              "bottom": 1770.46875,
+              "left": 24
+            }
+          },
+          {
+            "text": "Détails du pichet",
+            "box": {
+              "x": 24,
+              "y": 2296.203125,
+              "width": 115.078125,
+              "height": 38,
+              "top": 2296.203125,
+              "right": 139.078125,
+              "bottom": 2334.203125,
+              "left": 24
+            }
+          },
+          {
+            "text": "Fermer les détails",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 320,
+      "axeViolations": []
+    },
+    {
+      "name": "ceramics-editorial",
+      "width": 320,
+      "action": "primary click → dialog → Escape",
+      "outcome": "dialog visible then closed",
+      "active": "Ouvrir les détails du vase"
+    },
+    {
+      "name": "ceramics-editorial",
+      "action": "Tab",
+      "active": {
+        "text": "Parcourir les pièces",
+        "outline": "solid"
+      }
+    },
+    {
+      "name": "ceramics-editorial",
+      "action": "open piece 0",
+      "title": "Le creux et la lumière"
+    },
+    {
+      "name": "ceramics-editorial",
+      "action": "open piece 1",
+      "title": "En équilibre"
+    },
+    {
+      "name": "ceramics-editorial",
+      "action": "open piece 2",
+      "title": "Le geste vertical"
+    },
+    {
+      "name": "ceramics-editorial",
+      "reducedMotion": true,
+      "scroll": "auto",
+      "errors": [],
+      "sha256": "b85c1a1098736526da61f84655028a1c3bcc18cc8b8ea22a0d3836bdcee29966"
+    }
+  ]
+}

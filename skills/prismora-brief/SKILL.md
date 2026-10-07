@@ -13,6 +13,9 @@ A sector is context, not a palette rule. Examine frequency of use, expertise, de
 
 Infer routine reversible design decisions rather than asking users for font pairings, easing or exact margins. Ask a concise question only when the answer changes audience, factual claims, business priorities, permissions or hard constraints. While waiting, do independent authorized work without locking an unsupported direction.
 
+## Make the interpretation usable
+Give the user a short plain-language proposition, not an intake questionnaire: intended visitor/task, preserved facts and a concrete direction to test. Keep missing facts explicit. “Premium”, “warm” and “simple” are hypotheses about relationships, not preset palettes. Use direction’s [feedback translations](../prismora-direction/references/senior-craft.md#4-translate-ordinary-feedback-without-moving-design-work-to-the-user) when needed; make reversible choices yourself and show a focused comparison for material ambiguity.
+
 ## Define the surface
 Record: target routes/components; create vs visual refinement vs structural redesign; primary and secondary tasks; factual content/proof; current and required loading/error/empty/success states; widths/input methods; preserved capabilities, terminology, brand and stack; environment and forbidden external effects. Choose the user's language/tone from the request, not a path or user name.
 

@@ -1,0 +1,33 @@
+{
+  "url": "http://127.0.0.1:4387/repair-workshop.html",
+  "environment": "synthetic local",
+  "checks": [
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "overflow": false
+    },
+    "filter freins: one matching session",
+    "selection, honest local simulation, disabled confirmation",
+    "cancel clears panel and returns focus",
+    "full session disabled and filter restored",
+    "FAQ disclosure",
+    "keyboard Tab reaches skip link, Enter activates",
+    "keyboard skip, CTA, filter traversal, session selection and confirmation",
+    {
+      "axeViolations": [],
+      "pageErrors": []
+    }
+  ]
+}

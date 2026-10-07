@@ -1,0 +1,10 @@
+{
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "nodes": 1
+    }
+  ],
+  "source_sha256": "b22dda4807853934cf2585579c2ab56a14e5c6ff43d5ed2a549e1eb64897186c"
+}

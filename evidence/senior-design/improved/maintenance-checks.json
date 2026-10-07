@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "source_sha256": "9021d7ce21d9f3b19ed02771bdcbd2ce43a8551f2a1ef0f7fa9ce51e35b50810",
+  "widths": [
+    1440,
+    768,
+    390,
+    320
+  ],
+  "journeys": [
+    "keyboard open",
+    "Escape focus return",
+    "state change",
+    "focus recovery after rerender",
+    "state filter",
+    "empty search",
+    "restore filters"
+  ],
+  "font": "Inter loaded via document.fonts check",
+  "axe_violations": 0,
+  "axe_incomplete": [
+    "color-contrast"
+  ],
+  "pageerrors": [],
+  "author": "coordinator-authored demonstration after independent worker limit",
+  "limits": [
+    "Not independent model-quality comparison",
+    "Chromium synthetic local fixture only",
+    "No backend or real device"
+  ]
+}

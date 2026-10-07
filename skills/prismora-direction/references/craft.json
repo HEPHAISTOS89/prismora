@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "core": "Compose from the user's task and real content: choose the dominant object, then make type, color, spacing, icons and states support it. Make reversible craft decisions yourself; ask for product facts, not design vocabulary. Verify the actual render; guidance is not a quality verdict.",
+  "domains": {
+    "composition": "Name the primary task and dominant object (story, product demonstration, record or workspace). Set reading order, alignment anchors and relative emphasis around them; choose structure before decoration. Compare structural alternatives only for material uncertainty. Check first glance and dense state.",
+    "typography": "Choose language-covered, licensed faces for a specific voice; assign display, body, control, data and metadata roles. Tune size, weight, leading, tracking and measure together. Inspect loaded and fallback faces, longest heading wraps and text zoom; preserve readable labels rather than shrinking everything.",
+    "color": "Choose a canvas/ink relationship and a restrained accent with a task. Define foreground/background pairs for surfaces, actions, focus and status. Check actual contrast in default, hover, selected and error states, including image crops; pair status color with text or shape. Brand is not automatically success/danger.",
+    "spacing": "Use grouping distances: within a label/value pair < between peer items < between task groups. Align repeatable anchors; distinguish narrative rhythm from record density. Check actual glyph baselines, longest labels and densest content. Optical exceptions serve a visible relationship, not arbitrary novelty.",
+    "iconography": "Use one compatible icon grammar: family, stroke/fill, optical size and meaning. Align icons optically with adjacent type; test at actual control size. Label unfamiliar or consequential actions. Decorative icons are hidden; icon-only controls have specific names. Do not add an icon to every sentence.",
+    "content": "Build each section around an information job: explain, demonstrate, prove, choose or act. Use real domain nouns and truthful evidence; mark synthetic fixtures. Translate vague feedback into observable changes without inventing claims. Remove repetition, not required context or accessible instructions.",
+    "states": "Design the primary action with loading, disabled, error, empty and success outcomes appropriate to the real contract. Keep keyboard focus visible, recovery possible and controls named. Test the actual journey and content extremes; a beautiful success screenshot does not prove function.",
+    "responsive": "Specify transformations, not just scaling: reorder by meaning, disclose navigation, recrop media, retain faithful record labels and reachable actions. Check narrow/wide/intermediate breakpoints, long content, text zoom and keyboard focus. Internal scrolling is explicit; do not hide document overflow globally.",
+    "assets": "Choose code-first, asset-led or hybrid from what explains this product. Assign each asset a semantic role, rights/source and crop/focal point. Keep actual product UI faithful and text/controls live. Inspect every used asset at desktop/mobile size; omit decoration that competes with the task.",
+    "motion": "Use motion to explain causality, continuity, state or a deliberate expressive moment. Specify trigger, property, duration and interruption; avoid competing loops. Keep completion and focus usable under reduced motion. Test actual transitions, not a written easing name."
+  },
+  "operations": {
+    "init": ["content", "states"],
+    "explore": ["composition", "typography", "color", "assets"],
+    "create": ["composition", "typography", "color", "spacing", "iconography", "content", "states", "responsive", "assets", "motion"],
+    "redesign": ["composition", "typography", "color", "spacing", "iconography", "content", "states", "responsive", "assets", "motion"],
+    "polish": ["composition", "typography", "color", "spacing", "iconography", "responsive"],
+    "typography": ["typography", "spacing", "responsive"],
+    "layout": ["composition", "spacing", "responsive"],
+    "responsive": ["responsive", "typography", "states"],
+    "assets": ["assets", "composition", "color"],
+    "animate": ["motion", "states"],
+    "audit": ["composition", "typography", "color", "spacing", "iconography", "states", "responsive"],
+    "verify": ["states", "responsive"],
+    "repair": ["states"],
+    "resume": []
+  },
+  "limits": [
+    "Original Prismora recipes, not new upstream rules or a style template.",
+    "Apply only to the authorized surface and relevant decisions. Existing user/brand/product constraints remain authoritative.",
+    "Emission, compliance and quality are different claims. No aesthetic score is inferred from these recipes."
+  ]
+}

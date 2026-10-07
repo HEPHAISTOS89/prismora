@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:4387/repair-workshop.html",
+  "environment": "synthetic local",
+  "checks": [
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "overflow": false
+    },
+    "filter freins: one matching session",
+    "selection, honest local simulation, disabled confirmation",
+    "cancel clears panel and returns focus",
+    "full session disabled and filter restored",
+    "FAQ disclosure",
+    "keyboard Tab reaches skip link, Enter activates",
+    {
+      "keyboardNext": "Aller au contenuDémo locale · Ateliers et dates fictifs · Aucune réservation réelleRoue LibreLes ateliersDates & réservationAtelier vélo · LyonUn vélo qui roule.Et vous qui savez faire.Une crevaison, des freins à régler, une chaîne à entretenir : découvrez des ateliers pour apprendre à prendre soin de votre vélo.Choisir un atelierMettre les mainsà la mécanique.Comprendre le geste, l’essayer, recommencer. Une proposition d’ateliers à découvrir ci-dessous.Qu’aimeriez-voussavoir réparer ?Trois formats proposés pour cette démonstration. Le programme réel reste à confirmer.Pour commencer · 1 h 30Réparer une crevaisonDémonter la roue, repérer la fuite et remplacer une chambre à air. Pour ne plus rester sur le bord du chemin.Prendre confiance · 2 hRetrouver de bons freinsComprendre les points de réglage et reconnaître les signes d’usure sur un freinage à patins.Les gestes réguliers · 1 hEntretenir sa transmissionNettoyer et lubrifier la chaîne, vérifier son état et comprendre les bons gestes d’entretien.Un moment pour apprendre.Choisissez une séance pour essayer le parcours de réservation. Toutes les dates et disponibilités ci-dessous sont fictives.Voir les séancesTous les ateliersCrevaisonFreinsTransmission3 séances fictives17 oct.Samedi 2026Réparer une crevaison10 h – 11 h 30 · Séance disponible (démo)Choisir cette séance21 oct.Mercredi 2026Retrouver de bons freins18 h – 20 h · Séance disponible (démo)Choisir cette séance24 oct.Samedi 2026Entretenir sa transmission10 h – 11 h · Séance complète (démo)CompletVotre séance de démonstrationAucune place ne sera bloquée. Aucun nom, email ou paiement n’est demandé.Simuler la réservationAnnuler la sélection<p>Activez JavaScript pour voir les dates fictives et essayer le parcours local.</p>Avant de venir.Les informations à préciser avant l’ouverture des réservations réelles.Où se déroulent les ateliers ?À Lyon. L’adresse exacte n’est pas confirmée dans cette démonstration.Quel est le tarif ?Les tarifs ne sont pas encore confirmés. Aucun montant ni paiement n’est présenté ici.Faut-il venir avec son vélo ?Les modalités, le matériel fourni et les vélos compatibles restent à confirmer pour chaque atelier.Roue Libre · Atelier de réparation de vélos, LyonPrototype local. Aucune donnée envoyée.\nconst data=[{id:1,type:'crevaison',day:'17 oct.',weekday:'Samedi 2026',title:'Réparer une crevaison',time:'10 h – 11 h 30',open:true},{id:2,type:'freins',day:'21 oct.',weekday:'Mercredi 2026',title:'Retrouver de bons freins',time:'18 h – 20 h',open:true},{id:3,type:'transmission',day:'24 oct.',weekday:'Samedi 2026',title:'Entretenir sa transmission',time:'10 h – 11 h',open:false}];let origin=null;const panel=document.querySelector('#selection');const topic=document.querySelector('#topic');const confirmButton=document.querySelector('#confirm');function render(){const rows=data.filter(x=>topic.value==='all'||x.type===topic.value);document.querySelector('#count').textContent=rows.length+' séance'+(rows.length>1?'s':'')+' fictive'+(rows.length>1?'s':'');document.querySelector('#sessions').innerHTML=rows.map(s=>`<article class=\"session\"><div class=\"date\">${s.day}<small>${s.weekday}</small></div><div><h3>${s.title}</h3><p>${s.time} · ${s.open?'Séance disponible (démo)':'Séance complète (démo)'}</p></div><button data-id=\"${s.id}\" ${s.open?'':'disabled'} aria-label=\"${s.open?'Choisir':'Complet :'} ${s.title}, ${s.day}\">${s.open?'Choisir cette séance':'Complet'}</button></article>`).join('');}function reset(){panel.hidden=true;document.querySelector('#result').textContent='';confirmButton.disabled=false;confirmButton.textContent='Simuler la réservation';}topic.addEventListener('change',()=>{reset();render()});document.querySelector('#sessions').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;reset();origin=b;const s=data.find(x=>x.id===Number(b.dataset.id));document.querySelector('#chosen').textContent=s.title+' · '+s.day+' 2026 · '+s.time;panel.hidden=false;panel.focus();});document.querySelector('#cancel').addEventListener('click',()=>{reset();origin?.focus()});confirmButton.addEventListener('click',()=>{confirmButton.disabled=true;confirmButton.textContent='Simulation terminée';document.querySelector('#result').textContent='Parcours terminé : votre choix a été simulé uniquement dans cette page. Aucune réservation n’a été créée. Vous pouvez annuler et essayer une autre séance.'});render();\n\n"
+    },
+    {
+      "axeViolations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "reason": "Initial illustration rendering depended on JavaScript; static SVG retained in separate repaired output",
+  "javaScriptDisabled": true,
+  "visibleIllustrations": 3,
+  "boundaries": "Details require JS; editorial content and illustrations remain available"
+}

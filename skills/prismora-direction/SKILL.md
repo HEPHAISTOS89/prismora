@@ -6,6 +6,11 @@ description: "Design and refine web composition, typography, color/material syst
 # Visual direction is a system of relationships
 Work from product intent and actual content. Find one coherent expression with deliberate hierarchy and a recognizable visual idea. Avoid interchangeable assembly, but do not ban cards, gradients, Inter, system fonts, rounded corners, badges or symmetry universally. Their appropriateness is contextual.
 
+## Positive craft before exclusions
+For substantial creation/redesign or cross-domain polish, use [senior craft](references/senior-craft.md). Compose a product-specific proposition, resolve a representative slice, then coordinate type, color, rhythm, icons, assets, responsive states and purposeful motion. The compact [craft recipes](references/craft.json) are also emitted by the actual runtime ahead of archival rule candidates; emission still does not establish application or quality.
+
+Translate ordinary feedback into a focused visible hypothesis. “More polished” is not automatically beige, a serif or wider padding. Preserve good contextual choices such as a mandated font or useful dense table. Bounded fixes do not need the full method.
+
 ## Combined anti-slop floor
 For a substantial creation, redesign or rendered quality audit, read [the combined anti-slop floor](references/anti-slop.md). It combines source-backed Impeccable and Taste exclusions into hard integrity/function refusals, strong visual defaults and conditional preferences. Do not deliver a triggered visual default unchanged merely by saying "intentional" or "premium": recompose it or support a local product-specific exception in the actual render. Do not treat a font name, hex or card count alone as proof of slop. Small bounded fixes use only applicable rules, not a mandatory full-catalog review. For source-specific contradictions or substantial anti-slop review, read [source coverage and precedence](references/source-rule-coverage.md). It preserves pinned provenance and explicit adoption limits; do not claim all upstream atomic rules are integrated merely because source accounting passes.
 

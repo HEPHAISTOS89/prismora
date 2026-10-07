@@ -6,6 +6,11 @@ description: "Design, redesign, explore, audit or repair websites and web applic
 # Prismora — creative initiative, accountable delivery
 Turn an imperfect request into a distinctive, useful web experience, then use it in a browser. Surprise in the solution; preserve the objective. Websites, landing pages and web applications only. Scope redesign according to authorized changes; keep working product contracts and stack.
 
+## Speak the user’s language first
+A user can say “make this warmer”, “this feels generic”, or “I want a polished booking page” without knowing modes or design terms. Infer the operation and locate the real target yourself. Start with a short working interpretation: who uses it, what they should understand/do, and the visible direction you will try. Make routine reversible craft choices; ask only for missing product facts or constraints that materially change the work.
+
+Keep implementation machinery behind the scenes. Do not make the user choose fonts, spacing scales, icon libraries or CLI commands to receive a good design. For substantial creation/redesign, use direction’s [senior craft method](../prismora-direction/references/senior-craft.md) to coordinate the domains; show a representative slice when a preference needs resolving. For a small fix, use only the affected relationship. Natural-language feedback is a design input, not a request to restart the whole process.
+
 ## Entry and capabilities
 The design-language shorthand is `/prismora <mode> <target>`. Codex's supported skill invocation is `$prismora:prismora <mode> <target>` or the skill picker. Do not claim a custom slash command registered merely because this folder exists. Plugin selection and native skill discovery are separate from actual execution.
 

@@ -1,0 +1,61 @@
+{
+  "name": "prismora",
+  "version": "0.2.5",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:browser": "node --test tests/browser/*.test.mjs",
+    "test:v02": "node --test tests/v02/*.test.mjs",
+    "test:v03": "node --test tests/v03/*.test.mjs",
+    "test:next": "node --test tests/framework/next.test.mjs",
+    "test:framework": "node --test tests/framework/*.test.mjs"
+  },
+  "bin": {
+    "prismora": "bin/prismora.mjs"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "runtime",
+    "skills",
+    "scripts/*.py",
+    "scripts/browser/*.mjs",
+    "src/**/*.py",
+    "schemas",
+    "templates",
+    "assets",
+    "docs",
+    "modes.json",
+    ".codex-plugin",
+    ".agents/plugins",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "vendor",
+    "extension",
+    "scripts/provision-runtime.mjs"
+  ],
+  "dependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "@babel/parser": "7.28.5",
+    "@playwright/test": "1.62.1",
+    "@vue/compiler-dom": "3.5.26",
+    "@vue/compiler-sfc": "3.5.26",
+    "parse5": "8.0.0",
+    "pngjs": "7.0.0",
+    "svelte": "5.57.1"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@vitejs/plugin-react": "6.1.1",
+    "@vitejs/plugin-vue": "6.0.9",
+    "esbuild": "0.28.2",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "vite": "8.3.2",
+    "vue": "3.5.26"
+  }
+}

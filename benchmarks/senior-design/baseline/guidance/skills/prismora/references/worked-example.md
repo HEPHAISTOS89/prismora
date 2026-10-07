@@ -1,0 +1,8 @@
+# From "make my focus app premium" to decisions
+Do not begin with a dark video hero. Inspect what the product actually does and which audience visits. If it blocks distractions, demonstrate that behavior with real product UI; if it is a reading journal, typography and a reading sample may communicate more honestly. Identify primary action (try it, purchase, join a waitlist) from existing product truth, not invented capabilities.
+
+Compare an editorial direction (quiet reading rhythm), an operational direction (immediate product demonstration), and an immersive direction (original atmosphere with a clear functional foreground) only when the request warrants exploration. They should differ in hierarchy and storytelling, not only palette. Reject a visually seductive proposal that hides the actual value.
+
+For an asset-led choice, describe the composition: focal subject on right, clear negative space behind left DOM headline, mobile crop/focal point, separate alpha foreground if it must move. Generate through the real available tool. Keep the actual product screenshot faithful and all text/forms interactive. Animate only the isolated layers; reduced-motion retains the static composition.
+
+Use the page: invalid email has useful feedback; accepted input reaches an observed local fixture success; double-submit is prevented; failure enables retry; mobile menu opens/closes and returns focus. A simulated waitlist is labeled simulated. No invented 7,943 users, success persistence or backend access. If generating imagery adds no value to an operational dashboard, retain it for onboarding/empty state or do not add it.

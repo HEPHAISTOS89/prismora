@@ -1,0 +1,65 @@
+{
+  "frozen_at": "2026-10-07T05:59:50.275766+00:00",
+  "consumed": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "52bbdbce05f0fcfccadd45f02b60e69b2b2728b3a4f6b9cb49d00d67b372d13f",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora/SKILL.md",
+      "sha256": "01a8f8298c368ef10b9c7b3b2c3fe96bb6380ca71ebe3c08e4a94dcc394a43ee",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-brief/SKILL.md",
+      "sha256": "d140e37c6e225f2d8b58dc02bf61e32ff4f9243c0c4fb00ecc60afff7209dd49",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-build/SKILL.md",
+      "sha256": "b462e4f4127f895c91185a7793fc588f1d6ccb47d743b0822eef11690f75bb19",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-direction/SKILL.md",
+      "sha256": "0fce6c7812a2604f9b1b9b0907ef23f5b0f33738fcca599674d8812f5641c6f3",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-browser/SKILL.md",
+      "sha256": "3af09b1477d63ef3521a6064fa60d9223d7fefda21bd1b219df906b97d39c20e",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora/references/evidence.md",
+      "sha256": "39526207e8afaad6ba587b64f3fce5719782b53e917bab9c86295afec24a1e67",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-brief/references/surface-contracts.md",
+      "sha256": "b09d2696e5b8ea3fecd6f105b69c01b824e2e51a8476fce0f92139f6461b5375",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-direction/references/senior-craft.md",
+      "sha256": "e49025a3c487db39be8ecae76bc199085bb5ed780ad0170dfccd04d615258846",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-direction/references/technical-craft.md",
+      "sha256": "cc19e448d24ffc03d9a8d336f6f8fe51dd9013c794ed93f99cef4d760d3d4308",
+      "status": "read"
+    },
+    {
+      "path": "skills/prismora-direction/references/anti-slop.md",
+      "sha256": "3974482b31e1f64b22dd1b41e654f5accb0cfcabc6d0018d8e422f9bd59753a4",
+      "status": "read"
+    }
+  ],
+  "available_not_read": [
+    "skills/prismora-direction/references/anti-slop-rules.json",
+    "skills/prismora-direction/references/atomic/index.json"
+  ],
+  "note": "No baseline or research/senior-design read. Runtime candidates will be separately recorded."
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "mode": "create",
+    "candidates": 3656,
+    "pages": 92,
+    "page0Policies": [
+      "SC-INTEGRITY",
+      "SC-TRUTH",
+      "SC-ACCESS",
+      "SC-BEHAVIOR"
+    ],
+    "page0Levels": [
+      "F"
+    ],
+    "guidanceCharacters": 7346,
+    "emittedRules": 11,
+    "pendingPages": 91,
+    "containsComposition": false,
+    "containsType": false,
+    "containsColor": false
+  },
+  {
+    "mode": "redesign",
+    "candidates": 3656,
+    "pages": 92,
+    "page0Policies": [
+      "SC-INTEGRITY",
+      "SC-TRUTH",
+      "SC-ACCESS",
+      "SC-BEHAVIOR"
+    ],
+    "page0Levels": [
+      "F"
+    ],
+    "guidanceCharacters": 7350,
+    "emittedRules": 11,
+    "pendingPages": 91,
+    "containsComposition": false,
+    "containsType": false,
+    "containsColor": false
+  },
+  {
+    "mode": "polish",
+    "candidates": 2078,
+    "pages": 52,
+    "page0Policies": [
+      "SC-INTEGRITY",
+      "SC-TRUTH",
+      "SC-ACCESS"
+    ],
+    "page0Levels": [
+      "F"
+    ],
+    "guidanceCharacters": 7478,
+    "emittedRules": 11,
+    "pendingPages": 51,
+    "containsComposition": false,
+    "containsType": false,
+    "containsColor": false
+  },
+  {
+    "mode": "typography",
+    "candidates": 1624,
+    "pages": 41,
+    "page0Policies": [
+      "SC-INTEGRITY",
+      "SC-TRUTH",
+      "SC-ACCESS",
+      "SC-RESPONSIVE"
+    ],
+    "page0Levels": [
+      "F"
+    ],
+    "guidanceCharacters": 7464,
+    "emittedRules": 11,
+    "pendingPages": 40,
+    "containsComposition": false,
+    "containsType": false,
+    "containsColor": false
+  },
+  {
+    "mode": "layout",
+    "candidates": 1935,
+    "pages": 49,
+    "page0Policies": [
+      "SC-INTEGRITY",
+      "SC-TRUTH",
+      "SC-ACCESS",
+      "SC-RESPONSIVE"
+    ],
+    "page0Levels": [
+      "F"
+    ],
+    "guidanceCharacters": 7456,
+    "emittedRules": 11,
+    "pendingPages": 48,
+    "containsComposition": false,
+    "containsType": false,
+    "containsColor": false
+  },
+  {
+    "mode": "responsive",
+    "candidates": 1113,
+    "pages": 28,
+    "page0Policies": [
+      "SC-INTEGRITY",
+      "SC-TRUTH",
+      "SC-ACCESS",
+      "SC-RESPONSIVE"
+    ],
+    "page0Levels": [
+      "F"
+    ],
+    "guidanceCharacters": 7464,
+    "emittedRules": 11,
+    "pendingPages": 27,
+    "containsComposition": false,
+    "containsType": false,
+    "containsColor": false
+  },
+  {
+    "mode": "repair",
+    "candidates": 2254,
+    "pages": 57,
+    "page0Policies": [
+      "SC-INTEGRITY",
+      "SC-TRUTH",
+      "SC-ACCESS",
+      "SC-BEHAVIOR"
+    ],
+    "page0Levels": [
+      "F"
+    ],
+    "guidanceCharacters": 7346,
+    "emittedRules": 11,
+    "pendingPages": 56,
+    "containsComposition": false,
+    "containsType": false,
+    "containsColor": false
+  }
+]

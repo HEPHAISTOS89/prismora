@@ -12,6 +12,18 @@ Design-language shorthand: `/prismora create the landing page`, `/prismora audit
 
 Modes: init, explore, create, redesign, audit, repair, polish, assets, animate, typography, layout, responsive, verify, resume.
 
+## No design vocabulary required
+
+After installation, select Prismora and describe the result you need in ordinary language:
+
+- “Make our booking page warmer and easier to understand. Keep the existing brand and form.”
+- “This dashboard is cluttered. Help people compare the records without hiding important data.”
+- “The typography feels unfinished. Show me what you would change and why.”
+
+Prismora should infer the relevant mode, inspect the product, make reversible design choices, and explain the visible result. You should not need to choose hex codes, font pairings or icon libraries. Missing business facts remain questions or explicit unknowns, not invented testimonials or capabilities.
+
+The development branch adds a positive craft layer covering composition, type, color, spacing, icons, content, states, responsive behavior, assets and motion. It is delivered before archival rule candidates, with explicit budget deferrals. Read [implementation and evidence boundaries](docs/SENIOR-DESIGN.md). Better delivery is measured; universal aesthetic superiority is not established.
+
 ## System
 One main skill + eight explicit capability skills; context-dependent visual knowledge; Node/npm CLI for owned resource lifecycle, preserved product/design configuration, source-bound inspection and declared journeys; legacy optional Python routing/inventory/session/evidence; Playwright runner for real safe local interactions; native browser and image tools preferred when available.
 

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "repair-workshop",
+    "action": "Tab to primary then Enter",
+    "open": true
+  },
+  {
+    "name": "repair-workshop",
+    "action": "Tab within modal",
+    "active": "BUTTON"
+  },
+  {
+    "name": "repair-workshop",
+    "action": "Escape restores trigger",
+    "active": "Réserver en démo"
+  },
+  {
+    "name": "repair-workshop",
+    "action": "section navigation click",
+    "hash": "#ateliers"
+  },
+  {
+    "name": "repair-workshop",
+    "action": "200% root font at 640",
+    "width": 640
+  },
+  {
+    "name": "ceramics-editorial",
+    "action": "Tab to primary then Enter",
+    "open": true
+  },
+  {
+    "name": "ceramics-editorial",
+    "action": "Tab within modal",
+    "active": "BODY"
+  },
+  {
+    "name": "ceramics-editorial",
+    "action": "Escape restores trigger",
+    "active": "Ouvrir les détails du vase"
+  },
+  {
+    "name": "ceramics-editorial",
+    "action": "section navigation click",
+    "hash": "#pieces"
+  },
+  {
+    "name": "ceramics-editorial",
+    "action": "200% root font at 640",
+    "width": 640
+  }
+]
