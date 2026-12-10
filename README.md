@@ -3,7 +3,7 @@
 
 Prismora transforms a vague request into a product-specific web direction, creates and integrates original assets, implements purposeful motion, then uses the page in a browser and repairs observed failures. A screenshot is not a user journey.
 
-Private experimental 0.2 system, with source-reviewed design guidance and executed local laboratory checks. Web/landing pages/web applications first. Universal superiority over existing systems is a goal, not an established result.
+Experimental 0.2 system, with source-reviewed design guidance and executed local laboratory checks. Web/landing pages/web applications first. Universal superiority over existing systems is a goal, not an established result.
 
 ## Use
 Design-language shorthand: `/prismora create the landing page`, `/prismora audit checkout`, `/prismora assets hero`, `/prismora animate onboarding`, `/prismora repair the failed submit`.
@@ -25,7 +25,7 @@ The [source-specific coverage](skills/prismora-direction/references/source-rule-
 See the [combined floor](skills/prismora-direction/references/anti-slop.md), [initial comparative pilot](https://github.com/HEPHAISTOS89/prismora/blob/main/benchmarks/RESULTS.md), [integrated decisions](docs/DECISIONS.md) and [current status](docs/STATUS.md). The four-arm pilot is one guidance-only landing task, not an overall ranking. Initial Prismora contrast defects and baseline product-clarity advantages are retained; a separate repaired example passed36real browser steps. The [v0.2 two-case comparison](benchmarks/v02/RESULTS.md) exercised eight frozen outputs with264 real browser actions/168 assertions. All arms passed the bounded journeys; initial Prismora contrast/overflow defects were separately repaired and retested. No universal ranking or full-engine comparison is inferred.
 
 ## Install and test
-Authorized users of this private repository can install the complete Codex plugin from a clean clone:
+Install the complete Codex plugin from a clean clone:
 
 ```sh
 git clone https://github.com/HEPHAISTOS89/prismora.git
@@ -48,7 +48,7 @@ Unsupported native architectures or missing Linux browser system libraries cause
 incomplete-install error, not a success. No automatic privileged system-package changes. See the
 [installation guide](docs/INSTALL.md) for verification and failure recovery.
 
-See [installation](docs/INSTALL.md), [architecture](docs/ARCHITECTURE.md), [evaluation](docs/EVALUATION.md), [sources](docs/SOURCES-AND-LICENSES.md) and the `evidence` directory in the [private source repository](https://github.com/HEPHAISTOS89/prismora). Resource ZIPs intentionally omit detailed audit/QA records.
+See [installation](docs/INSTALL.md), [architecture](docs/ARCHITECTURE.md), [evaluation](docs/EVALUATION.md), [sources](docs/SOURCES-AND-LICENSES.md) and the `evidence` directory in the [source repository](https://github.com/HEPHAISTOS89/prismora). Resource ZIPs intentionally omit detailed audit/QA records.
 
 ```sh
 python3.13 scripts/prismora.py --help
